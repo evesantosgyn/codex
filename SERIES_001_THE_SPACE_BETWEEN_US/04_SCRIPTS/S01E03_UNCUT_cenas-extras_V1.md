@@ -407,7 +407,7 @@ She closes her eyes. The same way.
   - Olivia: provocação afetuosa, o riso na voz.
   - Uma pausa de 1,5 s antes de "Our floor".
 - **Diálogo na cama (UNCUT):** três falas em sussurro, a 30 cm. Uma pausa longa (3 s) antes de "...Nothing. Sleep." A voz de Olivia carrega o que ela não diz.
-- **Respiração:** a respiração natural das duas, próxima, no beijo e na cena de amor, desacelerando no "depois". **O riso baixo de Claire** com o cabelo frio. Nenhum som sexual.
+- **Respiração:** a respiração natural das duas, próxima, no beijo e na cena de amor, desacelerando no "depois". **O riso baixo de Claire** com o cabelo frio. **Gemidos (N61):** Claire contida, quase engolidos, e por isso mais fortes quando escapam; Olivia mais solta, o nome de Claire num sussurro. Naturais, nunca exagerados.
 - **Ambiência:** chuva forte na noite; na manhã, a cidade acordando, a mesma de "Morning Light".
 - **Foley:**
   - a chave e a porta;

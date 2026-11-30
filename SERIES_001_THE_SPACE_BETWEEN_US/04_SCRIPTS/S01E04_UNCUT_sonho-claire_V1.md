@@ -165,7 +165,7 @@ She closes her hand.
 ## Audio direction
 
 - **Diálogo:** uma fala, só na UNCUT. "Wake up, Claire.", um sussurro colado no ouvido.
-- **Respiração:** a das duas, natural e próxima, ficando mais lenta no "depois". Nenhum som sexual.
+- **Respiração:** a das duas, natural e próxima, ficando mais lenta no "depois". **Gemidos (N61):** no sonho Claire não segura: é o único lugar em que ela se ouve assim. Olivia, baixa. Tudo sob o zumbido da mesa de luz, que vai sumindo.
 - **Ambiência:**
   - no sonho, **só o zumbido da mesa de luz**, que vai sumindo até o silêncio;
   - no presente, a manhã da cidade e o apartamento.

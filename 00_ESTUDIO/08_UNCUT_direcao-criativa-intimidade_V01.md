@@ -20,7 +20,7 @@
 5. **Sonho:** mostra desejo, não acontecimento. Usa os visuais do presente. **Não resolve** a relação: não substitui a reconciliação, não decide o que o roteiro ainda não decidiu. A intensidade segue o estágio da relação no episódio (seção 4).
 6. **Toda lembrança e todo sonho tem moldura clara** de entrada e saída (de quem é, quando começa e onde acorda ou volta), para o público nunca confundir com o presente.
 7. **Nível de intensidade:** a seção 4 (R0–R4) continua valendo. Atos sexuais explícitos não são representados; a intimidade sugerida usa elipse.
-8. **Cenas de amor (N60):** seguem o padrão de `00_ESTUDIO/09_referencia-cenas-de-amor_V01.md` §3 (cinco tempos; planos de 6 a 12 s; roupa íntima opaca, costas, colo e barriga; **closes de corpo sem rosto permitidos na UNCUT**, como na referência). Isso substitui, para as cenas de amor UNCUT, o "evitar enquadramentos voyeurísticos" da §5. Continua proibido: nudez, atos sexuais, genitais, sons sexuais.
+8. **Cenas de amor (N60):** seguem o padrão de `00_ESTUDIO/09_referencia-cenas-de-amor_V01.md` §3 (cinco tempos; planos de 6 a 12 s; roupa íntima opaca, costas, colo e barriga; **closes de corpo sem rosto permitidos na UNCUT**, como na referência). Isso substitui, para as cenas de amor UNCUT, o "evitar enquadramentos voyeurísticos" da §5. Continua proibido: nudez, atos sexuais, genitais. **Gemidos e sons de prazer naturais são permitidos na UNCUT (N61)**, substituindo o "evitar sons sexuais" da §5.
 9. **Referências técnicas:** Body Reference Pack de Claire e de Olivia e Couple Reference Pack (Drive do estúdio, registrados em `SERIES_001_THE_SPACE_BETWEEN_US/02_CHARACTERS/REFERENCIAS_CORPO-CASAL_V01.md`, V141). São material técnico, não autorização para antecipar a história (seção 7).
 
 ---
@@ -225,7 +225,7 @@ Utilizar:
 - Foley de roupas e movimentos.
 - Trilha sonora seletiva.
 
-Evitar efeitos exagerados e sons sexuais.
+Evitar efeitos exagerados. ~~Evitar sons sexuais~~: na UNCUT, gemidos e sons de prazer naturais são permitidos (N61, adendo §0).
 
 ---
 

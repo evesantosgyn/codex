@@ -36,7 +36,7 @@ A sequência dura **~2:10** (3:49–5:58) e vai em cinco tempos:
 | Estrutura em tempos (faísca → caminho → cama → preto → depois) | Compatível | **Adotar** como padrão de toda cena de amor |
 | Planos longos, de 6 a 15 s | §14 (amor devagar) | **Adotar** |
 | Beijos no pescoço, maxilar e ombro; mãos no cabelo, na cintura, nos lençóis | Compatível | **Adotar** |
-| Rostos em entrega (olhos fechados, cabeça para trás, boca entreaberta) | Compatível (sem sons sexuais) | **Adotar**, com a respiração natural que já usamos |
+| Rostos em entrega (olhos fechados, cabeça para trás, boca entreaberta) | Compatível (gemidos permitidos, N61) | **Adotar**, com a respiração natural que já usamos |
 | A parede: uma pressiona a outra | Compatível, se houver reciprocidade visível | **Adotar**, alternando quem conduz |
 | Pretos como elipse | §0 do manual UNCUT | **Adotar** |
 | O "depois" com ternura doméstica | R4 ("cenas de despertar juntas") | **Adotar**: já temos em "Morning Light" e no despertar de "Two Seconds" |
@@ -56,7 +56,7 @@ A sequência dura **~2:10** (3:49–5:58) e vai em cinco tempos:
    - beijos no pescoço, maxilar, ombro e clavícula;
    - rostos em entrega;
    - mãos agarrando lençol, cabelo e cintura.
-4. **Closes de corpo sem rosto (N60), como na referência:** a mão sobre o sutiã, a cintura, o quadril, as costas, a barriga; o corpo coberto por roupa íntima opaca ou lençol. **Não aparece:** nudez, atos sexuais, genitais. Sem sons sexuais.
+4. **Closes de corpo sem rosto (N60), como na referência:** a mão sobre o sutiã, a cintura, o quadril, as costas, a barriga; o corpo coberto por roupa íntima opaca ou lençol. **Não aparece:** nudez, atos sexuais, genitais. **Som (N61):** gemidos e sons de prazer naturais permitidos na UNCUT, no tom de cada personagem.
 5. **Reciprocidade visível** em cada tempo: quem conduz alterna; ninguém só recebe.
 6. **Personagem acima do gênero:**
    - **Claire** se entrega por etapas e com gestos pequenos; o descontrole dela vale mais porque é raro;
