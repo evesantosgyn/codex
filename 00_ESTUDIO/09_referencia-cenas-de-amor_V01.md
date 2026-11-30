@@ -1,6 +1,6 @@
 # Referência para as cenas de amor · V01
 
-> **Status:** PROPOSED. Análise e proposta de padrão, aguardando aprovação de Evelin.
+> **Status:** **APROVADO** (N60, 2026-11-30): o padrão da seção 3, com os **closes de corpo sem rosto adotados como na referência** (decisão de Evelin, que substitui a recomendação da seção 2). A entrada de lingerie como número à parte e as adaptações da seção 4 seguem PROPOSED.
 > **Fonte:** "Dangerously Yours, Special Episode, Uncut Version", série GL feita com IA por outro estúdio. Está na pasta de referências do Drive: 11:25, 1080p, 30 fps.
 > **Uso:** só como referência de **linguagem**: ritmo, estrutura, luz e o que se mostra. Princípio 5: não copiamos cenários, figurinos, objetos nem momentos distintivos da obra (o pedido com anel, o corredor de hotel com arandelas, a lingerie vermelha de corações, a janela com o skyline, os cavalos na praia).
 > **Como analisei:** contatos a cada 5 s no episódio inteiro, a cada 2 s na sequência de amor (3:45–6:00) e detecção de cortes. **O áudio não foi analisado.**
@@ -41,7 +41,7 @@ A sequência dura **~2:10** (3:49–5:58) e vai em cinco tempos:
 | Pretos como elipse | §0 do manual UNCUT | **Adotar** |
 | O "depois" com ternura doméstica | R4 ("cenas de despertar juntas") | **Adotar**: já temos em "Morning Light" e no despertar de "Two Seconds" |
 | **Roupa íntima à mostra**, ombros, costas, colo e barriga | N57 dizia "nada abaixo da clavícula fora das silhuetas" | **Relaxar, só na UNCUT:** roupa íntima opaca, ombros, costas, colo e barriga, sempre dentro de um plano das duas ou com rosto no quadro |
-| **Closes de partes do corpo sem rosto** (sutiã com mão, quadril) | Manual UNCUT §5: "Evitar enquadramentos voyeurísticos" | **Não adotar.** Mão no corpo, sim, mas com o rosto de quem sente no quadro. Nossa intimidade continua nos rostos e nas mãos |
+| **Closes de partes do corpo sem rosto** (sutiã com mão, quadril) | Manual UNCUT §5: "Evitar enquadramentos voyeurísticos" | ~~Não adotar~~ → **ADOTADO como na referência (N60)**, só na UNCUT: a mão sobre a roupa íntima, a cintura, o quadril, as costas, sem rosto no quadro. Sem nudez |
 | Lingerie como espetáculo (a entrada em lingerie) | §2: "a sensualidade deve surgir da atuação e da história" | **Não adotar** a entrada-desfile. A roupa íntima aparece porque a roupa sai, não como número à parte |
 
 **Resultado:** dá para chegar **muito perto** da intensidade da referência sem nudez e sem enquadramento voyeurístico. A diferença fica no olhar da câmera: a referência às vezes olha o corpo; a nossa olha as duas.
@@ -50,13 +50,13 @@ A sequência dura **~2:10** (3:49–5:58) e vai em cinco tempos:
 
 1. **Cinco tempos:** faísca → caminho → cama → preto → depois. O "depois" é obrigatório: é onde a cena vira história.
 2. **Duração** da parte de amor (do caminho ao preto): de 1:15 a 2:30. Planos de 6 a 12 s. Sem diálogo durante. A música corre contínua por baixo da respiração.
-3. **Na UNCUT pode aparecer:**
+3. **Na UNCUT pode aparecer** (sempre UNCUT_ONLY):
    - roupa íntima opaca, de acordo com a personagem e aprovada no figurino;
    - ombros, costas, colo, barriga, pernas;
    - beijos no pescoço, maxilar, ombro e clavícula;
    - rostos em entrega;
    - mãos agarrando lençol, cabelo e cintura.
-4. **Não aparece:** nudez, atos sexuais, closes isolados de seios, quadril ou virilha. Cada plano de corpo tem um rosto no quadro ou é um plano das duas. Sem sons sexuais.
+4. **Closes de corpo sem rosto (N60), como na referência:** a mão sobre o sutiã, a cintura, o quadril, as costas, a barriga; o corpo coberto por roupa íntima opaca ou lençol. **Não aparece:** nudez, atos sexuais, genitais. Sem sons sexuais.
 5. **Reciprocidade visível** em cada tempo: quem conduz alterna; ninguém só recebe.
 6. **Personagem acima do gênero:**
    - **Claire** se entrega por etapas e com gestos pequenos; o descontrole dela vale mais porque é raro;

@@ -88,6 +88,7 @@ Manual: `00_ESTUDIO/08_UNCUT_direcao-criativa-intimidade_V01.md`, aprovado como 
 - **A história não muda.** Nenhuma cena aprovada ou travada é cortada, substituída ou reescrita. A intimidade entra em **cenas extras** de cada episódio; um episódio pode ter mais de 9 cenas.
 - **Até Claire e Olivia ficarem juntas no presente,** beijos e cenas de amor acontecem **só em lembranças** (sete anos atrás: Claire sem franja, Olivia de cabelo mais longo, 28 e 26 anos) **e sonhos** (visuais do presente; desejo, não acontecimento; não resolvem a relação). Depois, no presente.
 - Escala **R0–R4**; sem atos sexuais explícitos; elipse; consentimento e reciprocidade; toda lembrança e todo sonho com moldura clara de entrada e saída.
+- **Cenas de amor (N60):** padrão de `00_ESTUDIO/09_referencia-cenas-de-amor_V01.md` (cinco tempos: faísca → caminho → cama → preto → depois; planos de 6 a 12 s). Na UNCUT: roupa íntima opaca, costas, colo, barriga e **closes de corpo sem rosto, como na referência**. Nunca nudez, atos sexuais ou sons sexuais.
 - Cada plano é classificado **COMMON / ORIGINAL_ONLY / UNCUT_ONLY / ALT_ORIGINAL**; a ORIGINAL não exporta material UNCUT_ONLY ou sem classificação.
 - Lembranças viram cânone quando aprovadas e nunca contradizem o aprovado. Referências de corpo e de casal: `SERIES_001_THE_SPACE_BETWEEN_US/02_CHARACTERS/REFERENCIAS_CORPO-CASAL_V01.md` (V141).
 - Propor → aprovação de Evelin → roteiro e decupagem → HPS. Nada de geração ou serviço pago sem autorização.
