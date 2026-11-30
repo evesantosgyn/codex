@@ -177,21 +177,21 @@ and doesn't start the van.
 | **Episode** | S01E03 |
 | **Scene ID** | S01E03_SC009_UC01 |
 | **Scene title** | Eight Minutes |
-| **Distribution** | Mista: o beijo é COMMON; o corredor e o quarto são UNCUT_ONLY; há um ALT_ORIGINAL |
-| **Romantic intensity** | R3 (beijo) na ORIGINAL; R4 (elipse até o quarto) na UNCUT |
+| **Distribution** | Mista: o beijo é COMMON; o corredor, **a cena de amor** e a conversa na cama são UNCUT_ONLY; há um ALT_ORIGINAL |
+| **Romantic intensity** | R3 (beijo) na ORIGINAL; **R4 (cena de amor por fragmentos, silhueta e elipse; conversa na cama)** na UNCUT (direção de Evelin, N57) |
 | **Characters** | Claire (28 na lembrança, 35 no presente); Olivia (26) |
 | **Location** | Apartamento de Claire, sete anos atrás: a entrada (ambiente 1, **a mesma porta da SC003 do piloto**), o corredor e o quarto; a sala (ambiente 2). Saída: o ateliê de Claire, no presente (SC009) |
 | **Wardrobe** | **Noite:** Claire de pijama de seda preto. Olivia molhada de chuva, com jaqueta de lona clara e a **bolsa de câmera de lona verde** (a mesma de hoje). **Manhã:** Claire de ombro nu, edredom branco (= V80). Os figurinos novos precisam de aprovação |
-| **Estimated duration** | UNCUT ~1:30 · ORIGINAL ~1:05 |
+| **Estimated duration** | UNCUT ~2:45 · ORIGINAL ~1:05 |
 | **Narrative purpose** | Mostrar, do lado de Claire, o que veio oito minutos depois da mensagem da SC009: a última noite. E a manhã em que ela acorda sozinha, sem saber |
-| **Emotional purpose** | Paixão e alegria. Depois, a confiança de Claire na manhã seguinte, que o público já sabe ser a manhã da partida |
+| **Emotional purpose** | Paixão e alegria; a última vez que as duas se amaram. Olivia quase conta o segredo e não conta. Depois, a confiança de Claire na manhã seguinte, que o público já sabe ser a manhã da partida |
 | **Relationship state before** | Presente: "You kept them." / "So did you." |
 | **Relationship state after** | Presente: igual. Claire olha para a entrada do apartamento |
 | **Continuity restrictions** | A mensagem na tela é **exatamente** a da N52: "Love you too, baby. I'll be home in 8 minutes", 9:42 PM, sem ano (V139). Olivia chega 11 minutos depois (N56). A manhã repete a cama da V80 e de "Morning Light", agora do lado de Claire. A entrada é a da ficha do apartamento: porta de madeira escura, puxador de bronze, espelho redondo, aparador. "Our floor" confirma a N54 |
 | **Consent and reciprocity** | Olivia se aproxima; Claire responde por inteiro, com as mãos no cabelo molhado de Olivia. As duas escolhem |
 | **Insertion point** | **Depois da SC009** ("She doesn't put it back."). O "END OF EPISODE 03" passa para depois desta cena |
 | **Original version** | Os planos 1 a 9, o ALT 10A e os planos 12 a 14 |
-| **Uncut version** | Os planos 1 a 14, sem o 10A |
+| **Uncut version** | Os planos 1 a 14 e 10B a 10H, sem o 10A |
 
 ## Screenplay
 
@@ -262,9 +262,58 @@ The wet jacket falls on the floorboards.
 At the bedroom door Claire pulls her back for one more kiss,
 against the frame, slower.
 
-They go in. The door swings almost shut.
+INT. CLAIRE'S BEDROOM — CONTINUOUS
 
-A line of warm lamplight through the gap.
+One lamp. Rain streaming down the window; its moving shadows
+fall across the bed, across them.
+
+Claire peels the wet shirt over Olivia's head. Olivia's hair,
+soaked, falls cold on her own bare shoulders. Claire laughs,
+softly, at the cold. Her head tilted back. The laugh from the
+photograph on her wall.
+
+Olivia undoes the first button of the black silk. Looks at her.
+Claire answers by undoing the next one herself.
+
+The bed. The sheet.
+
+Fragments, in the lamplight and the rain-shadows:
+Claire's fingers spread on Olivia's back.
+The camera tattoo, the inside of the forearm, on the pillow
+beside Claire's face.
+Two hands interlaced, pressed into the pillow.
+Olivia's mouth at Claire's collarbone.
+Claire's eyes closing. Her lips parting on a breath.
+
+Silhouettes against the rain-lit window.
+
+The lamp. The rain.
+
+LATER
+
+The lamp is off. Only the city glow and the rain on the window.
+
+They lie facing each other, the sheet pulled up to their
+shoulders, foreheads almost touching. Claire is almost asleep.
+
+Olivia watches her.
+
+                    OLIVIA
+               (a whisper)
+          Claire...
+
+                    CLAIRE
+               (eyes closed)
+          Mm?
+
+A long beat. Olivia's lips part. Whatever it is, it's right there.
+
+                    OLIVIA
+          ...Nothing. Sleep.
+
+Claire smiles, already asleep.
+
+Olivia doesn't close her eyes.
 [/UNCUT]
 
 [ALT_ORIGINAL]
@@ -310,6 +359,13 @@ She closes her eyes. The same way.
 | 8 | Claire: "Our floor" a desmonta | 85 mm | Parada | O sorriso que ela não segura | COMMON |
 | 9 | O beijo; depois, fragmentos: mãos no cabelo molhado, a mão na seda, a tatuagem, as testas | 85 a 100 mm | Leve na mão, aproximando | Reciprocidade clara | COMMON |
 | 10 | O corredor: Olivia de costas, a jaqueta caindo; o batente, o segundo beijo; a porta quase fecha; a luz pela fresta | 35 a 50 mm | Acompanha devagar | Elipse | UNCUT_ONLY |
+| 10B | O quarto: um abajur; a sombra da chuva escorrendo pelo lençol e por elas | 35 mm | Parada | A sombra da chuva é a textura da cena inteira | UNCUT_ONLY |
+| 10C | Claire tira a camisa molhada de Olivia pela cabeça; o cabelo frio cai nos ombros; **Claire ri** | 85 mm | Leve na mão | O riso aberto da foto da parede (V55), cabeça inclinada. Ver nota abaixo | UNCUT_ONLY |
+| 10D | Olivia abre o primeiro botão da seda e espera; Claire abre o segundo | 100 mm | Parada | A resposta dela, sem palavra. Para na clavícula | UNCUT_ONLY |
+| 10E | Fragmentos: os dedos de Claire nas costas de Olivia; a tatuagem no travesseiro; as mãos entrelaçadas no travesseiro; a boca de Olivia na clavícula; os olhos de Claire fechando | 100 mm macro | Parada | Nada abaixo da clavícula; costas e ombros, só | UNCUT_ONLY |
+| 10F | Silhuetas contra a janela iluminada pela chuva | 35 mm | Parada | Sombra, sem detalhe de corpo | UNCUT_ONLY |
+| 10G | Insert: o abajur; a chuva | 50 mm | Parada | Elipse | UNCUT_ONLY |
+| 10H | Depois: frente a frente no travesseiro, o lençol nos ombros; "Claire..." / "Mm?" / "...Nothing. Sleep." | 85 mm, dois closes e um plano das duas | Parada | Olivia quase conta. Não conta. Fica acordada: é o "não dormiu" de "Morning Light" | UNCUT_ONLY |
 | 10A | Insert: a jaqueta no chão, a poça, o abajur | 50 mm | Parada | Elipse | ALT_ORIGINAL |
 | 11 | Manhã: plano alto da cama, a luz com sombra de folhas | 35 mm | Parada | Claire dormindo, sozinha no quadro | UNCUT_ONLY |
 | 12 | Claire acorda, a mão no lado vazio; sorri no travesseiro | 85 mm | Parada | EXP-C-52, versão de sete anos atrás. Confiança total: é o que dói | COMMON |
@@ -328,11 +384,13 @@ She closes her eyes. The same way.
   - Claire: seca no texto, a voz baixa e quente.
   - Olivia: provocação afetuosa, o riso na voz.
   - Uma pausa de 1,5 s antes de "Our floor".
-- **Respiração:** no beijo, a respiração natural das duas. Nenhum som sexual.
+- **Diálogo na cama (UNCUT):** três falas em sussurro, a 30 cm. Uma pausa longa (3 s) antes de "...Nothing. Sleep." A voz de Olivia carrega o que ela não diz.
+- **Respiração:** a respiração natural das duas, próxima, no beijo e na cena de amor, desacelerando no "depois". **O riso baixo de Claire** com o cabelo frio. Nenhum som sexual.
 - **Ambiência:** chuva forte na noite; na manhã, a cidade acordando, a mesma de "Morning Light".
 - **Foley:**
   - a chave e a porta;
   - a bolsa no chão;
+  - a camisa molhada; a seda; os botões; o lençol;
   - a jaqueta molhada;
   - a seda;
   - o celular vibrando;
@@ -343,7 +401,7 @@ She closes her eyes. The same way.
 
 ## Production requirements
 
-- **Keyframes:** ~11, dos planos 2, 4, 5, 6, 7 (dois), 8, 9, 10, 11 e 12.
+- **Keyframes:** ~18, dos planos 2, 4, 5, 6, 7 (dois), 8, 9, 10, 10B, 10C, 10D, 10E (dois), 10F, 10H, 11 e 12.
   - O plano 3 é uma composição a partir da SC009 SH08.
   - Os planos 1, 13 e 14 vêm da SC009.
 - **Referências:**
@@ -359,7 +417,11 @@ She closes her eyes. The same way.
   - o relógio da parede marca 9:53 quando a chave gira;
   - a tatuagem no antebraço esquerdo;
   - a altura no beijo (Olivia 5 cm mais alta, as duas descalças em casa: a referência é o CP06);
-  - mãos no cabelo.
+  - mãos no cabelo;
+  - na cena de amor, nada abaixo da clavícula fora das silhuetas e das costas;
+  - reciprocidade visível em cada passo (10D).
+
+> **Nota de personagem (10C):** a bíblia de Claire limita o riso aberto no presente (`limits.laugh_open`). Aqui ela tem 28 anos, antes da ferida, e o riso é o da foto V55. É justamente o contraste com a Claire de hoje. Proponho registrar como **exceção das lembranças**, junto com a aprovação desta cena.
 
 ---
 

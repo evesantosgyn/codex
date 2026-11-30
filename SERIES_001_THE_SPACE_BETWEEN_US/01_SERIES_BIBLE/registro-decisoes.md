@@ -12,7 +12,7 @@ Legenda de status:
 
 | # | Decisão | Status | Versão/Origem |
 |---|---|---|---|
-| N57 | **O sonho de Claire ("Two Seconds") continua até uma cena de amor entre as duas** (direção de Evelin). Sonho, com os visuais do presente; R4 só na UNCUT, por fragmentos, silhueta e elipse; a ORIGINAL corta no beijo. O roteiro, o lugar onde a cena entra e os detalhes seguem como proposta (`04_SCRIPTS/S01E04_UNCUT_sonho-claire_V1.md`) | APROVADO (direção, 2026-11-30) | N53, N55 |
+| N57 | **"Eight Minutes" continua até uma cena de amor entre as duas** (direção de Evelin): a lembrança da última noite, sete anos atrás, vai do beijo na entrada ao quarto. R4 só na UNCUT, por fragmentos, silhueta e elipse, seguida de uma conversa na cama; a ORIGINAL corta no beijo. *(Corrigido no mesmo dia: o registro anterior atribuía a direção ao sonho de Claire por engano.)* Roteiro e detalhes seguem como proposta (`04_SCRIPTS/S01E03_UNCUT_cenas-extras_V1.md`) | APROVADO (direção, 2026-11-30) | N53, N55 |
 | N56 | **A última mensagem (N52) era uma mensagem comum, não uma promessa quebrada.** Na noite de **14 de maio**, Olivia mandou "Love you too, baby. I'll be home in 8 minutes" às 21:42 e **chegou em casa**: foi a última noite das duas. Na **manhã seguinte** ela fotografou Claire dormindo (V80) e partiu (SC006). Depois disso, a conversa escrita termina e as tentativas de Claire são ligações (V139). Corrige o texto da N52 e define o que a V139 deixou em aberto | APROVADO (2026-11-30) | Evelin, sobre a proposta das cenas extras |
 | N55 | **UNCUT, versões:** beijos (R2–R3) entram nas **duas versões** (COMMON); a parte na cama e a intimidade sugerida (R4) são **UNCUT_ONLY**, com um **ALT_ORIGINAL** mais curto da mesma cena para a ORIGINAL. As cenas extras começam pelo **EP03**; EP01 e EP02 ficam como estão por enquanto | APROVADO (2026-11-30) | N53 |
 | N54 | **P24 resolvida: há sete anos Claire e Olivia moravam juntas** no apartamento de Claire (o mesmo de hoje, P15). Olivia tinha a chave; o "home" da última mensagem (N52) é esse apartamento; a foto de Claire dormindo (V80) foi feita no quarto de Claire | APROVADO (2026-11-30) | P24 |
@@ -258,7 +258,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
-| 2026-11-30 | O sonho de Claire continua até uma cena de amor (N57) | Showrunner GL AI |
+| 2026-11-30 | "Eight Minutes" continua até uma cena de amor (N57; corrigido: não era o sonho) | Showrunner GL AI |
 | 2026-11-30 | A última mensagem era comum; Olivia chegou em casa naquela noite e partiu na manhã seguinte (N56, corrige a N52) | Showrunner GL AI |
 | 2026-11-30 | Moravam juntas há sete anos (N54); tatuagem já existia (V142); beijos nas duas versões, R4 só na UNCUT com ALT_ORIGINAL; cenas extras começam pelo EP03 (N55) | Showrunner GL AI |
 | 2026-11-30 | Regra UNCUT: intimidade em cenas extras, por lembranças e sonhos até ficarem juntas (N53); referências de corpo e de casal registradas (V141) | Showrunner GL AI |
