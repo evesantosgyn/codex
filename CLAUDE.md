@@ -81,6 +81,17 @@ A partir da SC005 do EP03 vale o **HERFRAME Production Standard 1.0** (`00_ESTUD
 - **H3 suspenso** até a licença ser esclarecida; **LTX não aprovado** até o fim dos benchmarks. Os pacotes H3 do CO à SC004 do EP03 ficam preservados e são convertidos aos poucos, quando cada cena entrar em produção. A correção B do EP02 espera o motor.
 - **Uma mudança de tecnologia não obriga a reescrever a história, recriar keyframes ou refazer a pré-produção.** P-15, V70, V71 e todas as decisões criativas continuam valendo.
 
+## UNCUT e cenas extras de intimidade (N53)
+
+Manual: `00_ESTUDIO/08_UNCUT_direcao-criativa-intimidade_V01.md`, aprovado como regra, com o adendo da seção 0 prevalecendo.
+
+- **A história não muda.** Nenhuma cena aprovada ou travada é cortada, substituída ou reescrita. A intimidade entra em **cenas extras** de cada episódio; um episódio pode ter mais de 9 cenas.
+- **Até Claire e Olivia ficarem juntas no presente,** beijos e cenas de amor acontecem **só em lembranças** (sete anos atrás: Claire sem franja, Olivia de cabelo mais longo, 28 e 26 anos) **e sonhos** (visuais do presente; desejo, não acontecimento; não resolvem a relação). Depois, no presente.
+- Escala **R0–R4**; sem atos sexuais explícitos; elipse; consentimento e reciprocidade; toda lembrança e todo sonho com moldura clara de entrada e saída.
+- Cada plano é classificado **COMMON / ORIGINAL_ONLY / UNCUT_ONLY / ALT_ORIGINAL**; a ORIGINAL não exporta material UNCUT_ONLY ou sem classificação.
+- Lembranças viram cânone quando aprovadas e nunca contradizem o aprovado. Referências de corpo e de casal: `SERIES_001_THE_SPACE_BETWEEN_US/02_CHARACTERS/REFERENCIAS_CORPO-CASAL_V01.md` (V141).
+- Propor → aprovação de Evelin → roteiro e decupagem → HPS. Nada de geração ou serviço pago sem autorização.
+
 ## Pipeline de produção (7 fases)
 
 `01 SCRIPT LOCK → 02 VISUAL DEVELOPMENT → 03 SHOT DESIGN → 04 AI GENERATION → 05 AUDIO & EDITING → 06 QUALITY CONTROL → 07 MASTER & DELIVERY`

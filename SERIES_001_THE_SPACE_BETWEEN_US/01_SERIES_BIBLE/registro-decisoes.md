@@ -12,6 +12,7 @@ Legenda de status:
 
 | # | Decisão | Status | Versão/Origem |
 |---|---|---|---|
+| N53 | **UNCUT e cenas extras de intimidade: regra do estúdio** (`00_ESTUDIO/08_UNCUT_direcao-criativa-intimidade_V01.md`, aprovado com o adendo da seção 0). (1) A história não muda: nenhuma cena aprovada ou travada é cortada, substituída ou reescrita. (2) As cenas de intimidade entram **como cenas extras** de cada episódio; um episódio pode ter mais de 9 cenas. (3) Enquanto Claire e Olivia não estão juntas no presente, beijos e cenas de amor acontecem **só em lembranças** (sete anos atrás, visuais do passado: Claire sem franja V09, Olivia de cabelo mais longo N31) **e sonhos** (visuais do presente; desejo, não acontecimento; não resolvem a relação). (4) Quando ficarem juntas de fato, a intimidade vai para o presente. (5) Escala R0–R4, sem atos sexuais explícitos; elipse na intimidade sugerida; moldura clara de entrada e saída em toda lembrança e sonho. (6) Classificação por plano COMMON / ORIGINAL_ONLY / UNCUT_ONLY / ALT_ORIGINAL | APROVADO (2026-11-30) | Direção Evelin + doc UNCUT V1.0 |
 | N01 | Investigação como pano de fundo ("opção A") | APROVADO | Evolução da 1ª decisão |
 | N02 | Gênero principal: comédia romântica com humor inteligente | APROVADO | V2.1 |
 | N03 | Identidades dramáticas de Claire e Olivia | APROVADO | V2.1 |
@@ -76,6 +77,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V141 | **Body Reference Pack de Claire e de Olivia (16 + 16) e Couple Reference Pack (9) registrados como referência técnica** (`02_CHARACTERS/REFERENCIAS_CORPO-CASAL_V01.md`, com Drive ID e SHA-256; arquivos no Drive, não no Git). Altura conferida no CP01: razão 0,972 contra 0,971 do cânone (1,65 × 1,70). Visuais do presente; para as lembranças faltam referências de sete anos atrás | APROVADO (2026-11-30) | Drive do estúdio |
 | V01 | Apartamento de Claire: prancha conceitual; numeração da planta corrigida **em texto** na ficha (imagem mantida) | APROVADO (2026-11-12) | P05 |
 | V02 | Claire Bennett Architecture Studio: **Planta B é a oficial**, acrescida das áreas da Planta A (sala de Claire, sala de reuniões de vidro, lounge) e das janelas a oeste | APROVADO (2026-11-12) | P04 |
 | V03 | Café de Manhattan: nome oficial **"The Quiet Hour"** (substitui "Riverdale Cafe") | APROVADO (2026-11-12) | P08 |
@@ -251,6 +253,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-11-30 | Regra UNCUT: intimidade em cenas extras, por lembranças e sonhos até ficarem juntas (N53); referências de corpo e de casal registradas (V141) | Showrunner GL AI |
 | 2026-11-30 | EP03 SC009: 19 keyframes aprovados; cena entregue ao Pedro; pré-produção do EP03 completa (V140) | Showrunner GL AI |
 | 2026-11-30 | SC009: data sem ano na mensagem antiga; as tentativas de Claire foram ligações (V139) | Showrunner GL AI |
 | 2026-11-30 | Marcas visíveis permitidas nos keyframes (V138) | Showrunner GL AI |
