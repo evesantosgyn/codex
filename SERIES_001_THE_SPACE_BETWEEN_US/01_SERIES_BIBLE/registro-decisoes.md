@@ -12,6 +12,7 @@ Legenda de status:
 
 | # | Decisão | Status | Versão/Origem |
 |---|---|---|---|
+| N62 | **EP03: as duas cenas extras APROVADAS** (`04_SCRIPTS/S01E03_UNCUT_cenas-extras_V1.md`). **"Morning Light"** (S01E03_SC007_UC01) entre a SC007 e a SC008: lembrança de Olivia, a manhã da partida; sai na van com June entrando (a SC008 segue igual). **"Eight Minutes"** (S01E03_SC009_UC01) depois da SC009, com o "END OF EPISODE 03" depois dela: lembrança de Claire, a última noite; na UNCUT, a cena de amor no padrão N60 com gemidos (N61) e **a entrada de Claire de lingerie de renda preta** depois do primeiro preto (no lugar em que a referência a coloca), o beijo na janela de chuva; depois, "...Nothing. Sleep." e a manhã. **Exceções de personagem nas lembranças e sonhos:** o riso aberto de Claire e Claire tomando a iniciativa (limites da Character Bible valem para o presente). As cenas de amor de "Two Seconds" (EP04 CO) também aprovadas como revisadas. O EP03 passa a ter o cold open, as SC001–SC009 e duas cenas extras | APROVADO (2026-11-30) | N53–N61 |
 | N61 | **Gemidos e sons de prazer naturais são permitidos nas cenas de amor da UNCUT** (decisão de Evelin). Substitui o "evitar sons sexuais" do manual UNCUT §5 e da N60. Seguem a personagem: Claire contida, Olivia mais solta; naturais, nunca exagerados | APROVADO (2026-11-30) | N60 |
 | N60 | **Padrão de cena de amor aprovado** (`00_ESTUDIO/09_referencia-cenas-de-amor_V01.md` §3, a partir da referência "Dangerously Yours, Special Episode, Uncut"): cinco tempos (faísca → caminho → cama → preto → depois); planos de 6 a 12 s; na UNCUT, roupa íntima opaca, costas, colo e barriga, e **closes de corpo sem rosto, como na referência** (decisão de Evelin; substitui o "nada abaixo da clavícula" e o "evitar enquadramentos voyeurísticos" nas cenas de amor UNCUT). Continua proibido: nudez, atos sexuais, genitais (sons: ver N61). A entrada de lingerie como número à parte e os figurinos íntimos seguem como proposta | APROVADO (2026-11-30) | N53, N57 |
 | N59 | **O sonho de Claire, "Two Seconds", é o COLD OPEN DO EP04 "Almost"**, aprovado como está escrito (`04_SCRIPTS/S01E04_UNCUT_sonho-claire_V1.md`): começa como o toque da SC006 do EP03, mas a mão de Olivia não sai; Claire retribui; o beijo; na UNCUT, a cena de amor por fragmentos, silhueta e elipse e "Wake up, Claire."; na ORIGINAL, o âmbar engole o beijo. Claire acorda sozinha no quarto, de manhã, com a mão espalmada no lado vazio da cama e a tira no criado-mudo. Título. A escaleta do EP04 parte daqui | APROVADO (2026-11-30) | N58 |
@@ -85,6 +86,8 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V144 | **Linguagem visual das lembranças:** a cor e o grão das fotos de Olivia (V55, V80): mais quente, grão de filme, luz natural; o presente mantém as assinaturas atuais. Moldura: toda lembrança começa e termina num rosto do presente | APROVADO (2026-11-30) | N62 |
+| V143 | **Figurinos das cenas extras e do sonho APROVADOS:** **Claire, sete anos atrás:** pijama de seda preto com **conjunto de lingerie de renda preta** (sutiã e calcinha); a **camisa branca oversized** dela (Olivia a veste na manhã de "Morning Light"). **Olivia, sete anos atrás:** **jaqueta de lona clara**, camisa por baixo e **top de algodão cru**; a bolsa de câmera de lona verde (a mesma de hoje). **Claire no sonho (EP04 CO):** **combinação de seda preta** sob a blusa L7. Imagens de referência a gerar | APROVADO (2026-11-30) | N62 |
 | V142 | **P25 resolvida: a tatuagem de câmera de Olivia (V27) já existia há sete anos**; aparece nas lembranças | APROVADO (2026-11-30) | P25 |
 | V141 | **Body Reference Pack de Claire e de Olivia (16 + 16) e Couple Reference Pack (9) registrados como referência técnica** (`02_CHARACTERS/REFERENCIAS_CORPO-CASAL_V01.md`, com Drive ID e SHA-256; arquivos no Drive, não no Git). Altura conferida no CP01: razão 0,972 contra 0,971 do cânone (1,65 × 1,70). Visuais do presente; para as lembranças faltam referências de sete anos atrás | APROVADO (2026-11-30) | Drive do estúdio |
 | V01 | Apartamento de Claire: prancha conceitual; numeração da planta corrigida **em texto** na ficha (imagem mantida) | APROVADO (2026-11-12) | P05 |
@@ -262,6 +265,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-11-30 | EP03: Morning Light e Eight Minutes aprovadas, com a lingerie; exceções de personagem nas lembranças (N62); figurinos (V143); cor das lembranças (V144) | Showrunner GL AI |
 | 2026-11-30 | Gemidos permitidos nas cenas de amor UNCUT (N61) | Showrunner GL AI |
 | 2026-11-30 | Padrão de cena de amor, com closes de corpo sem rosto como na referência (N60) | Showrunner GL AI |
 | 2026-11-30 | O sonho de Claire é o cold open do EP04, aprovado como está (N59) | Showrunner GL AI |

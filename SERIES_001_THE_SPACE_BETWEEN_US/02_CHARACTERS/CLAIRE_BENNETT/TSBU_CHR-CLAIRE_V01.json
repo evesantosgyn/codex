@@ -96,9 +96,9 @@
   ],
   "interpretation_rule": "Her control is the armor of someone who still feels. The eyes betray her first, then the breath, the mouth last. The stronger the emotion, the less she moves.",
   "limits": {
-    "laugh_open": "never in S1; approved exception (V134): EP02 SC009 SH09, the B-roll filmed by Olivia's camera, away from her",
+    "laugh_open": "never in S1; approved exception (V134): EP02 SC009 SH09, the B-roll filmed by Olivia's camera, away from her; memories of seven years ago are exempt (N62): at 28, before the wound, she laughs openly (EP03 SC009_UC01, the laugh of the V55 photo)",
     "shout": "never in S1",
-    "touch": "never initiates until EP08; when touched, does not pull away and does not respond",
+    "touch": "never initiates until EP08; when touched, does not pull away and does not respond; memories and dreams are exempt (N53, N62): in memories she initiates freely; in dreams she does what she does not do awake (EP04 CO)",
     "tears": {
       "1": "default subtext",
       "2": "only EP03 SC006 (EP02 SC009 SH20 cuts to black before the tear, V134)",

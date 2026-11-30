@@ -1,6 +1,6 @@
 # EP03 "The Things We Kept" · Cenas extras (UNCUT) · V1
 
-> **Status:** PROPOSED. **V1 revisada** com o padrão de cena de amor (N60). Aguardando aprovação de Evelin.
+> **Status:** **APROVADO** (N62, 2026-11-30): "Morning Light" entre a SC007 e a SC008 (June entra na van); "Eight Minutes" depois da SC009, com as cenas de amor do padrão N60, os gemidos (N61) e **a entrada de Claire de lingerie** (10L2–10L8); figurinos V143; cor das lembranças V144; o riso de Claire como exceção das lembranças. Aguardando aprovação de Evelin.
 > **Regras:** N53 (intimidade só em lembranças e sonhos até ficarem juntas), N54 (moravam juntas), N55 (beijos COMMON; R4 UNCUT_ONLY com ALT_ORIGINAL), V142 (tatuagem já existia).
 > **Nada do roteiro V1 aprovado muda.** As duas cenas entram entre cenas existentes. O EP03 passa a ter o cold open, as SC001 a SC009 e duas cenas extras.
 
@@ -182,7 +182,7 @@ and doesn't start the van.
 | **Characters** | Claire (28 na lembrança, 35 no presente); Olivia (26) |
 | **Location** | Apartamento de Claire, sete anos atrás: a entrada (ambiente 1, **a mesma porta da SC003 do piloto**), o corredor e o quarto; a sala (ambiente 2). Saída: o ateliê de Claire, no presente (SC009) |
 | **Wardrobe** | **Noite:** Claire de pijama de seda preto. Olivia molhada de chuva, com jaqueta de lona clara e a **bolsa de câmera de lona verde** (a mesma de hoje). **Manhã:** Claire de ombro nu, edredom branco (= V80). Os figurinos novos precisam de aprovação |
-| **Estimated duration** | UNCUT ~3:15 (cena de amor ~1:30, planos de 6 a 12 s) · ORIGINAL ~1:05 |
+| **Estimated duration** | UNCUT ~4:00 (cena de amor ~1:30 + a lingerie ~0:45, planos de 6 a 12 s) · ORIGINAL ~1:05 |
 | **Narrative purpose** | Mostrar, do lado de Claire, o que veio oito minutos depois da mensagem da SC009: a última noite. E a manhã em que ela acorda sozinha, sem saber |
 | **Emotional purpose** | Paixão e alegria; a última vez que as duas se amaram. Olivia quase conta o segredo e não conta. Depois, a confiança de Claire na manhã seguinte, que o público já sabe ser a manhã da partida |
 | **Relationship state before** | Presente: "You kept them." / "So did you." |
@@ -191,7 +191,7 @@ and doesn't start the van.
 | **Consent and reciprocity** | Olivia se aproxima; Claire responde por inteiro, com as mãos no cabelo molhado de Olivia. As duas escolhem |
 | **Insertion point** | **Depois da SC009** ("She doesn't put it back."). O "END OF EPISODE 03" passa para depois desta cena |
 | **Original version** | Os planos 1 a 9, o ALT 10A e os planos 12 a 14 |
-| **Uncut version** | Os planos 1 a 14 e 10B a 10M, sem o 10A |
+| **Uncut version** | Os planos 1 a 14, 10B a 10M e 10L2 a 10L8, sem o 10A |
 
 ## Screenplay
 
@@ -308,6 +308,39 @@ Silhouettes against the rain-lit window.
 
 LATER
 
+The bathroom door opens. Warm light behind it.
+
+CLAIRE stands in the doorway in black lace. Nothing else. Hair
+loose down her back, no bangs, the dark-red lipstick.
+
+For a second she is the woman in the photograph on her wall:
+unafraid of being looked at.
+
+Olivia, on the bed, propped on one elbow in the cotton top,
+forgets to breathe.
+
+                    OLIVIA
+               (barely)
+          ...Hi.
+
+Claire doesn't answer. She crosses the room slowly, the rain-
+shadows sliding over her skin.
+
+Olivia meets her standing, at the window.
+
+Against the rain-streaked glass, the city blurred behind them:
+the kiss, slower now. Claire's hands in Olivia's hair. Olivia's
+hands at the small of Claire's back, on the lace at her hip.
+
+Olivia's mouth at Claire's shoulder, the strap of black lace.
+
+Claire's head falls back against the cold glass. Her breath
+fogs it.
+
+                                                  FADE TO BLACK.
+
+LATER
+
 The lamp is off. Only the city glow and the rain on the window.
 
 They lie facing each other, the sheet pulled up to their
@@ -387,6 +420,13 @@ She closes her eyes. The same way.
 | 10J | Claire, close: olhos fechados, a cabeça afundando no travesseiro, o fôlego saindo; a tatuagem no travesseiro ao lado | 85 mm | Parada | A entrega de Claire, rara: por isso pesa | UNCUT_ONLY |
 | 10K | As mãos entrelaçadas no travesseiro; o cabelo de Olivia caindo sobre as duas | 100 mm macro | Parada | — | UNCUT_ONLY |
 | 10L | Silhuetas contra a janela de chuva; fade para o preto | 35 mm | Parada | Elipse | UNCUT_ONLY |
+| 10L2 | O quarto, depois do primeiro preto: a porta do banheiro abre, luz quente atrás; **Claire de lingerie de renda preta** no batente | 50 mm | Parada | Por um segundo, a mulher da foto V55: sem medo de ser olhada | UNCUT_ONLY |
+| 10L3 | Olivia na cama, apoiada no cotovelo, de top de algodão; "...Hi." | 85 mm | Parada | Esquece de respirar | UNCUT_ONLY |
+| 10L4 | Claire atravessa o quarto devagar; a sombra da chuva escorrendo na pele | 35 mm | Acompanha devagar | O passo dela, sem pressa | UNCUT_ONLY |
+| 10L5 | Na janela de chuva, as duas de pé: o beijo, a cidade borrada atrás | 50 mm | Parada | — | UNCUT_ONLY |
+| 10L6 | Close de corpo: as mãos de Olivia na base das costas de Claire, na renda do quadril | 100 mm macro | Parada | Sem rosto (N60) | UNCUT_ONLY |
+| 10L7 | Close de corpo: a boca de Olivia no ombro, na alça de renda | 100 mm | Parada | Sem rosto (N60) | UNCUT_ONLY |
+| 10L8 | Claire: a cabeça tomba no vidro frio; o fôlego embaça o vidro; fade para o preto | 85 mm | Parada | Elipse | UNCUT_ONLY |
 | 10M | Depois: frente a frente, o lençol nos ombros; "Claire..." / "Mm?" / "...Nothing. Sleep." | 85 mm, dois closes e um plano das duas | Parada | Olivia quase conta. Não conta. Fica acordada | UNCUT_ONLY |
 | 10A | Insert: a jaqueta no chão, a poça, o abajur | 50 mm | Parada | Elipse | ALT_ORIGINAL |
 | 11 | Manhã: plano alto da cama, a luz com sombra de folhas | 35 mm | Parada | Claire dormindo, sozinha no quadro | UNCUT_ONLY |
@@ -432,7 +472,7 @@ She closes her eyes. The same way.
   - o quarto, **sem prancha**;
   - Body e Couple Packs;
   - **as referências de sete anos atrás** (as mesmas da outra cena).
-- **Figurinos a aprovar:** o pijama de seda preto de Claire, com **sutiã de renda preta** por baixo; a jaqueta de lona de Olivia, com **top de algodão cru** por baixo da camisa; a camisa branca.
+- **Figurinos a aprovar:** o pijama de seda preto de Claire, com o **conjunto de renda preta** por baixo (sutiã e calcinha; é a lingerie do 10L2); a jaqueta de lona de Olivia, com **top de algodão cru** por baixo da camisa; a camisa branca.
 - **HPS:** os mesmos campos novos (`distribution`, `romantic_intensity`).
 - **QC:**
   - a mensagem exata, 9:42 PM;
@@ -449,7 +489,7 @@ She closes her eyes. The same way.
 
 ## Approval status
 
-**PROPOSED.** Aguardando aprovação de Evelin, item por item:
+**APROVADO** (N62, V143, V144). Itens:
 
 1. ~~A leitura de cânone~~: resolvida pela N56.
 2. "Morning Light" entre a SC007 e a SC008, incluindo June entrar na van.

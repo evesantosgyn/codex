@@ -198,4 +198,4 @@ She closes her hand.
 
 ## Approval status
 
-**APROVADO** (N58, N59). A cena de amor foi **revisada pelo padrão N60** (a mesa de luz como cama, closes de corpo, a combinação de seda preta: PROPOSED, a aprovar). O resto, como está escrito: o lugar, a cena de amor, a fala "Wake up, Claire." (só na UNCUT) e o despertar com a mão na cama e a tira no criado-mudo.
+**APROVADO** (N58, N59). A cena de amor foi **revisada pelo padrão N60** e aprovada (N62): a mesa de luz como cama, closes de corpo, a combinação de seda preta (V143), gemidos (N61). O resto, como está escrito: o lugar, a cena de amor, a fala "Wake up, Claire." (só na UNCUT) e o despertar com a mão na cama e a tira no criado-mudo.
