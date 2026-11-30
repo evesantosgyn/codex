@@ -40,7 +40,7 @@ Claire tinha **28** anos e Olivia **26**.
 
 ## O que Claire sabe e o que não sabe
 
-- **Sabe:** Olivia partiu sem explicação adequada e parou de responder às tentativas de contato.
+- **Sabe:** Olivia partiu sem explicação adequada e parou de responder às tentativas de contato. *(V139: as tentativas foram ligações e recados de voz; a última mensagem escrita da conversa é de Olivia, N52.)*
 - **Não sabe:** a ligação entre a investigação, os investidores e a oportunidade profissional que ela própria recebeu na época.
 - **Revelação maior:** Olivia achava que protegia o futuro de Claire, sem nunca perguntar que futuro Claire queria.
 

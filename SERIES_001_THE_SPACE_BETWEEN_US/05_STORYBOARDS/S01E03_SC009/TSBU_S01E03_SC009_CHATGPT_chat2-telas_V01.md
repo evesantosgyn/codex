@@ -17,7 +17,7 @@
 
 We are making macro keyframes of phone screens for a cinematic drama, 16:9, photorealistic, at night. Two women write to each other for the first time in seven years. **All text on screen must be in English and EXACTLY as written below, spelled correctly.** Modern smartphones with a clean messaging interface (brands may show, V138).
 
-**The old message (canon):** seven years ago, the last message in their thread was sent by **Olivia**: **"Love you too, baby. I'll be home in 8 minutes"**. On Claire's phone it is a **received** bubble (left). On Olivia's phone it is a **sent** bubble (right). It shows a small old date.
+**The old message (canon):** seven years ago, the last message in their thread was sent by **Olivia**: **"Love you too, baby. I'll be home in 8 minutes"**. On Claire's phone it is a **received** bubble (left). On Olivia's phone it is a **sent** bubble (right). It shows the date **"May 14, 9:42 PM"** (no year, V139). The phone clock reads around **10:28 PM**.
 
 **Claire's phone:** black, in her hand (R1); silver-case white-dial watch on her LEFT wrist; no rings; the cool light of her study.
 **Olivia's phone:** in the van, on top of the worn metal box with luggage stickers (R3, R4); thin gold rings; rain light and the warm dashboard glow.
