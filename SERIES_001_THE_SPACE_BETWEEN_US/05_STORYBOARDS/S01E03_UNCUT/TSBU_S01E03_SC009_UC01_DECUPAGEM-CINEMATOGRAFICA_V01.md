@@ -141,7 +141,7 @@ Keyframes **a gerar**: `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_UC01_SH##_K
 | Roteiro aprovado (N62) | `04_SCRIPTS/S01E03_UNCUT_cenas-extras_V1.md` §2 |
 | Claire aos 28 (V145) e o pijama (V146) | `06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE-28_V01.png` · `S01E03_LOOK_CLAIRE-28_PIJAMA_V01.png` |
 | Olivia aos 26 (V147) | `S01E03_LOOK_OLIVIA-26_V01.png` |
-| Os figurinos íntimos | `S01E03_FIGURINO-PECAS_V01.png` (**a aprovar**). Renda **forrada** no corpo |
+| Os figurinos íntimos | `S01E03_FIGURINO-PECAS_V01.png` (V149). Renda **forrada** no corpo |
 | A foto da parede (V55) e a de Claire dormindo (V80) | `S01E02_PROP_FOTO-CLAIRE-ANTIGA_V02.png` · `S01E03_PROP_FOTO-CLAIRE-DORMINDO_V01.png` |
 | A porta (piloto, SC003) | `S01E01_SC003_KF-C-DOOR_V01.png` · `S01E01_SC003_KF-OPEN_V02.png` |
 | O apartamento | `03_LOCATIONS/APARTAMENTO_CLAIRE/apartamento_prancha.webp` · `ficha.md` |

@@ -86,6 +86,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V149 | **Figurinos íntimos e da manhã APROVADOS** (`06_GENERATED_ASSETS/IMAGES/S01E03_FIGURINO-PECAS_V01.png`, foto de produto): o conjunto de renda preta (sutiã sem aro e calcinha; **no corpo, com forro**, N60), a combinação de seda preta (EP04 CO), o top de algodão cru de Olivia e a camisa branca de Claire. Corrige a V147: a renda agora tem referência | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V148 | **Olivia aos 26 com a camisa branca de Claire APROVADA** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA-26_CAMISA_V01.png`): a camisa grande, mangas dobradas, a câmera de médio formato com visor por cima (bate com os negativos 120 quadrados). Referência de figurino: nos keyframes de "Morning Light", ela olha para a câmera no colo e a cama tem o edredom branco da V80 | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V147 | **Olivia aos 26: referência de identidade e figurino APROVADA** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA-26_V01.png`): frente, três quartos, perfil e corpo inteiro; cabelo loiro-escuro longo e solto; pinta abaixo do lábio, lado esquerdo; **uma** tatuagem de câmera no antebraço esquerdo; jaqueta de lona cor de areia, camiseta cinza com o top de algodão cru na gola, jeans escuro, botas, a bolsa de lona verde; argolas e colares finos, sem relógio. **O conjunto de renda preta** (V143) não teve referência: o ChatGPT recusou a imagem vestida e a foto de produto; fica descrito em texto para o Pedro gerar no motor dos planos íntimos | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V146 | **Claire aos 28: pijama de seda preto APROVADO** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE-28_PIJAMA_V01.png`): blusa de manga longa com gola e calça longa, brilho suave, caimento solto; descalça | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
@@ -269,6 +270,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-11-30 | Figurinos íntimos e da manhã aprovados (V149) | Showrunner GL AI |
 | 2026-11-30 | Olivia aos 26 com a camisa branca aprovada (V148) | Showrunner GL AI |
 | 2026-11-30 | Olivia aos 26: referência aprovada (V147); a renda preta fica para o Pedro | Showrunner GL AI |
 | 2026-11-30 | Claire aos 28: pijama de seda preto aprovado (V146) | Showrunner GL AI |
