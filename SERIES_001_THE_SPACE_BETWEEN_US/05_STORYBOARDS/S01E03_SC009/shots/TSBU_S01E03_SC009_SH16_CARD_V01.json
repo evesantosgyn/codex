@@ -40,7 +40,7 @@
       "sfx": "",
       "music": ""
     },
-    "neutral_prompt": "Static macro of Olivia's screen: the thread with \"Claire\" (her own old sent bubble \"Love you too, baby. I'll be home in 8 minutes\" on the right, Claire's new \"You kept them.\" on the left); in the text field: \"So did you.\"; her thumb over send. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
+    "neutral_prompt": "Static macro of Olivia's screen: the thread with \"Claire\" (her own old sent bubble \"Love you too, baby. I'll be home in 8 minutes\" on the right, Claire's new \"You kept them.\" on the left); in the text field: \"So did you.\"; her thumb moves from the keyboard to the send button (never back to delete). Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
     "forbidden": [
       "spoken dialogue",
       "tears falling",
@@ -70,6 +70,7 @@
       "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V02.png"
     ],
     "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH16_KF_V01.png": "1545bf8f27f9adc5646803538010ce91aa5938012213e305c41a739ed218ec27",
       "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png": "56cff69589098f73be590ccbfb6eaa3fb5efa0220517b3d87be1d9fd7d475468",
       "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png": "06afe521de855196e5afdb92352c1b5ffb4f6ef2bc4d479061eb90ca1564d63b",
       "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH03_KF_V01.png": "545122a6ee4c05fc6615c73bc8c5e92bf11871e3412baa7f4a39d42f7fab1a33",
