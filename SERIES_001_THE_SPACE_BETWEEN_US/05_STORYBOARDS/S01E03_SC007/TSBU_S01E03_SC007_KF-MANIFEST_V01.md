@@ -6,3 +6,4 @@
 | Arquivo | Planos | Chat | Refs | Edições | SHA-256 | Aprovador | Data | Decisão |
 |---|---|---|---|---|---|---|---|---|
 | `TSBU_S01E03_SC007_SH01_KF_V01.png` | SH01 | 1 (Olivia) | R2 | nenhuma. Nota: o anel fino na mão esquerda (anéis finos permitidos; ela usa anel nas duas mãos no SH13 da SC006) | `c0907a996d140aa11793b450b7daaf8335251d98b783f881afd5421d03b42188` | Evelin | 2026-11-30 | registro da cena ao fim |
+| `TSBU_S01E03_SC007_SH02_KF_V02.png` | SH02 | 1 (Olivia) | R1, R3, R4 (O-19) | V01 → V02: testa solta; de irritada para a perda (O-19) | `5e3390678dbeaa75e1064a8a19c2b1795aafac7b3079cf512f09d35dfbccad79` | Evelin | 2026-11-30 | registro da cena ao fim |
