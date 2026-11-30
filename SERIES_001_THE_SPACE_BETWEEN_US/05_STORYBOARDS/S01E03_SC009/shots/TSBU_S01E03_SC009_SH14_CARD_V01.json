@@ -40,7 +40,7 @@
       "sfx": "",
       "music": ""
     },
-    "neutral_prompt": "Subtle handheld: June at the wheel glances, sees the name, and turns her face away toward her own rainy window. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
+    "neutral_prompt": "Subtle handheld: June at the wheel glances toward Olivia's phone, sees the name, and slowly turns her face away to her own rainy window, softening; she does not look back. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
     "forbidden": [
       "smiling",
       "looking back at the phone",
@@ -74,6 +74,7 @@
       "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V02.png"
     ],
     "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH14_KF_V01.png": "b02a79c1ab8023984a0dfcba2574e3a40a993acb028b0d86d26df42d6e93455c",
       "02_CHARACTERS/JUNE_PARK/june-park_identity-pack.webp": "b003ae2b4b0f63b9087523ad85f37f420a90491f262be60e4176ab0296758cd1",
       "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_JUNE_V01.png": "177bd7620595f5a3d74d09275be8996c78fb028f199c3bf53eb3d9affb0c202d",
       "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH08_KF_V02.png": "8d5bd385f0843ec6e985e632251009f73b7e5dfdb4b88b5071a189c21408eb0a",
