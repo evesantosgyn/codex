@@ -5,3 +5,4 @@
 
 | Arquivo | Planos | Chat | Refs | Edições | SHA-256 | Aprovador | Data | Decisão |
 |---|---|---|---|---|---|---|---|---|
+| `TSBU_S01E03_SC009_SH01_KF_V01.png` | SH01 | 1 (Claire) | R1, R2, R3, R4 | nenhuma. **Aprovado com a maçã nas costas do iMac: o Pedro apaga o logo na restauração** (marca reconhecível) | `eabcfde7f94cfbc452dfb496890bd4aa11b1de3502dd5bf6ae3eb3b32f56dde1` | Evelin | 2026-11-30 | registro da cena ao fim |
