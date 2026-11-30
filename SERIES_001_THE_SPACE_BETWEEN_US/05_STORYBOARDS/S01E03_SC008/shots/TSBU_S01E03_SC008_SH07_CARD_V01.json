@@ -1,0 +1,119 @@
+{
+  "shot_id": "S01E03_SC008_SH07",
+  "scene_id": "S01E03_SC008",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N51"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "She admits it",
+    "action": "Without lifting her eyes from the box",
+    "dialogue": [
+      {
+        "character": "OLIVIA",
+        "line": "I know.",
+        "delivery": "simple, no defense, ~2 words/s; a long breath out after",
+        "pause_before_s": 1.5,
+        "on_screen": true
+      }
+    ],
+    "emotion": "No defense",
+    "tears_level": 0,
+    "gaze": "Down at the box",
+    "camera": "light handheld",
+    "framing": "= SH03",
+    "lens_reference": "50mm",
+    "duration_s": 2,
+    "reaction_of": null,
+    "continuity": [
+      "Axis: production van, left-hand drive: June in the driver seat (left of frame from behind), Olivia in the passenger seat (right); June looks right toward Olivia; Olivia looks DOWN at the box, never out of the window",
+      "Olivia L1: messy dark-blond bun, green-hazel eyes, ONE beauty mark below her lower lip on her left side, the long olive-green wool coat, olive shirt, no watch, one thin gold ring; the closed metal box with luggage stickers (LISBON, DETROIT, MANILA) on her lap"
+    ],
+    "sound": {
+      "dialogue": "OLIVIA: I know.",
+      "ambience": "The parked van; the muffled street; rain starting on the roof and glass, growing",
+      "sfx": "",
+      "music": ""
+    },
+    "neutral_prompt": "Subtle handheld close-up: Olivia, eyes on the box, says simply: \"I know.\" Night, the van parked in front of the dark old factory, engine off; rain just beginning on the windshield (drops, not yet a sheet); cold street light, faces half in shadow, the faint glow of a laptop on the bench behind. From SH11 on, the dashboard lights are on, a low warm glow on both faces.",
+    "forbidden": [
+      "music",
+      "tears",
+      "jokes or deadpan comedy",
+      "Olivia looking out of the window"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-OLIVIA",
+        "look_id": "L1",
+        "expression_ids": [
+          "EXP-O-20"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH03_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH04_KF_V02.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC008_KF-VAN-WS_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V01.png"
+    ],
+    "asset_hashes": {
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png": "56cff69589098f73be590ccbfb6eaa3fb5efa0220517b3d87be1d9fd7d475468",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png": "06afe521de855196e5afdb92352c1b5ffb4f6ef2bc4d479061eb90ca1564d63b",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH04_KF_V02.png": "ed27248ebfdeff7a36586c2a1130e54f4db8a7dbb4186322ca933853797c9c6e",
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png": "d727b4a11a476f642f4dfe6334c89b886e44ee2e0f5977b369b8332a4ab8d213",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC008_KF-VAN-WS_V01.png": "9d04d592c314736964ecd8fbcb97c6bc2245504c75b7ce690bc3b4899018e61a",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V01.png": "c0907a996d140aa11793b450b7daaf8335251d98b783f881afd5421d03b42188"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

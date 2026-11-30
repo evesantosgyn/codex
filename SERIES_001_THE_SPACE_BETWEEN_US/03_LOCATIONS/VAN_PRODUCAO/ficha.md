@@ -1,7 +1,7 @@
 # A van de produção — Cenário secundário
 
 **Status:** locação APROVADA na escaleta do EP02 (N30) · **visual APROVADO (V56)**
-**Prancha:** `van_prancha.png` · **Cenas:** EP02 SC008
+**Prancha:** `van_prancha.png` · **Cenas:** EP02 SC008 · EP03 SC008–SC009 (parada diante da fábrica, à noite, chuva começando; N51)
 
 ## Ficha
 - **O quê:** a van da equipe do documentário (Olivia e June), estacionada numa rua tranquila de Manhattan à noite.

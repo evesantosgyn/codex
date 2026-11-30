@@ -1,0 +1,95 @@
+{
+  "shot_id": "S01E03_SC008_SH02",
+  "scene_id": "S01E03_SC008",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N51"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "The night closing in",
+    "action": "The first raindrops on the glass; street lights blurred",
+    "dialogue": [],
+    "emotion": "—",
+    "tears_level": 0,
+    "gaze": "—",
+    "camera": "static",
+    "framing": "The windshield",
+    "lens_reference": "100mm macro",
+    "duration_s": 3,
+    "reaction_of": null,
+    "continuity": [
+      "Axis: production van, left-hand drive: June in the driver seat (left of frame from behind), Olivia in the passenger seat (right); June looks right toward Olivia; Olivia looks DOWN at the box, never out of the window"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "The parked van; the muffled street; rain starting on the roof and glass, growing",
+      "sfx": "Drops on glass and roof",
+      "music": ""
+    },
+    "neutral_prompt": "Static macro: the first raindrops landing on the windshield of the van at night, street lights blurred into warm discs behind them. Night, the van parked in front of the dark old factory, engine off; rain just beginning on the windshield (drops, not yet a sheet); cold street light, faces half in shadow, the faint glow of a laptop on the bench behind. From SH11 on, the dashboard lights are on, a low warm glow on both faces.",
+    "forbidden": [
+      "music",
+      "tears",
+      "jokes or deadpan comedy",
+      "Olivia looking out of the window"
+    ],
+    "characters": []
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH02_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [],
+    "voice_refs": [],
+    "location_refs": [
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC008_KF-VAN-WS_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V01.png"
+    ],
+    "asset_hashes": {
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png": "d727b4a11a476f642f4dfe6334c89b886e44ee2e0f5977b369b8332a4ab8d213",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC008_KF-VAN-WS_V01.png": "9d04d592c314736964ecd8fbcb97c6bc2245504c75b7ce690bc3b4899018e61a",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V01.png": "c0907a996d140aa11793b450b7daaf8335251d98b783f881afd5421d03b42188"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

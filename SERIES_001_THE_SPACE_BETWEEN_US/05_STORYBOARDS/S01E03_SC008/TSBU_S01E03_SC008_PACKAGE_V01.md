@@ -6,7 +6,7 @@
 | Campo | Valor |
 |---|---|
 | Série / episódio / cena | TSBU · S01E03 "The Things We Kept" · SC008 "You Left One" |
-| Versão / status | V01 · 🟡 **PROPOSTO** (aguarda o G1) |
+| Versão / status | V01 · ✅ **APROVADO** (2026-11-30, N51) |
 | Roteiro de origem | `04_SCRIPTS/S01E03_THE-THINGS-WE-KEPT_V1.md`, Scene 008 (APROVADO, N42) |
 | Duração-alvo | **~33 s** de planos · **~45–50 s** com as pausas (roteiro: 0:45) |
 | Planos / keyframes | **12 planos** · **8 keyframes**, todos novos |
@@ -119,7 +119,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH##_KF_V##.png
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | 🟡 pacote proposto |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote aprovado (N51); keyframes a gerar |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 

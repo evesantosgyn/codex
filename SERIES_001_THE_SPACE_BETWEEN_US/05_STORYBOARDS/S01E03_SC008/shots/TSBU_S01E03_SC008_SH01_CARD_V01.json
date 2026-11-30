@@ -1,0 +1,127 @@
+{
+  "shot_id": "S01E03_SC008_SH01",
+  "scene_id": "S01E03_SC008",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N51"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "The two of them, after",
+    "action": "June at the wheel, engine off; Olivia with the box on her lap; the dark street and the factory through the windshield",
+    "dialogue": [],
+    "emotion": "Quiet",
+    "tears_level": 0,
+    "gaze": "Ahead",
+    "camera": "light handheld",
+    "framing": "Wide from behind the front seats",
+    "lens_reference": "24mm",
+    "duration_s": 4,
+    "reaction_of": null,
+    "continuity": [
+      "Axis: production van, left-hand drive: June in the driver seat (left of frame from behind), Olivia in the passenger seat (right); June looks right toward Olivia; Olivia looks DOWN at the box, never out of the window",
+      "June L5: straight dark-brown-to-black hair loose at the collarbone, dark brown eyes, burgundy chunky knit sweater, the caramel overcoat of the night, white-dial watch with a dark strap on her LEFT wrist; NEVER olive green",
+      "Olivia L1: messy dark-blond bun, green-hazel eyes, ONE beauty mark below her lower lip on her left side, the long olive-green wool coat, olive shirt, no watch, one thin gold ring; the closed metal box with luggage stickers (LISBON, DETROIT, MANILA) on her lap"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "The parked van; the muffled street; rain starting on the roof and glass, growing",
+      "sfx": "Rain beginning",
+      "music": ""
+    },
+    "neutral_prompt": "Subtle handheld wide from behind the front seats: June at the wheel in her caramel overcoat, Olivia in the passenger seat in her long olive coat with the closed metal box on her lap; through the windshield the dark street and the old factory; the first raindrops on the glass. Night, the van parked in front of the dark old factory, engine off; rain just beginning on the windshield (drops, not yet a sheet); cold street light, faces half in shadow, the faint glow of a laptop on the bench behind. From SH11 on, the dashboard lights are on, a low warm glow on both faces.",
+    "forbidden": [
+      "music",
+      "tears",
+      "jokes or deadpan comedy",
+      "Olivia looking out of the window"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-JUNE",
+        "look_id": "L5",
+        "expression_ids": [
+          "EXP-J-20"
+        ]
+      },
+      {
+        "character_id": "CHR-OLIVIA",
+        "look_id": "L1",
+        "expression_ids": [
+          "EXP-O-20"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/JUNE_PARK/june-park_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_JUNE_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC005_SH05_KF_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC009_KF-J1_V01.png",
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH04_KF_V02.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC008_KF-VAN-WS_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V01.png"
+    ],
+    "asset_hashes": {
+      "02_CHARACTERS/JUNE_PARK/june-park_identity-pack.webp": "b003ae2b4b0f63b9087523ad85f37f420a90491f262be60e4176ab0296758cd1",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_JUNE_V01.png": "177bd7620595f5a3d74d09275be8996c78fb028f199c3bf53eb3d9affb0c202d",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC005_SH05_KF_V01.png": "8d9c6bd7f826a2b385ff999b6f4ee7a5c8b617b215355ef0075227cb46875b3b",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC009_KF-J1_V01.png": "78669ba3a935eb6f13daa884e9eba305d54e2e2ebad8589aef23cf14d3303c33",
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png": "56cff69589098f73be590ccbfb6eaa3fb5efa0220517b3d87be1d9fd7d475468",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png": "06afe521de855196e5afdb92352c1b5ffb4f6ef2bc4d479061eb90ca1564d63b",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH04_KF_V02.png": "ed27248ebfdeff7a36586c2a1130e54f4db8a7dbb4186322ca933853797c9c6e",
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png": "d727b4a11a476f642f4dfe6334c89b886e44ee2e0f5977b369b8332a4ab8d213",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC008_KF-VAN-WS_V01.png": "9d04d592c314736964ecd8fbcb97c6bc2245504c75b7ce690bc3b4899018e61a",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V01.png": "c0907a996d140aa11793b450b7daaf8335251d98b783f881afd5421d03b42188"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}
