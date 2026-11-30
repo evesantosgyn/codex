@@ -5,3 +5,4 @@
 
 | Arquivo | Planos | Chat | Refs | Edições | SHA-256 | Aprovador | Data | Decisão |
 |---|---|---|---|---|---|---|---|---|
+| `TSBU_S01E03_SC007_SH01_KF_V01.png` | SH01 | 1 (Olivia) | R2 | nenhuma. Nota: o anel fino na mão esquerda (anéis finos permitidos; ela usa anel nas duas mãos no SH13 da SC006) | `c0907a996d140aa11793b450b7daaf8335251d98b783f881afd5421d03b42188` | Evelin | 2026-11-30 | registro da cena ao fim |
