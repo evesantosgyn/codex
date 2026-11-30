@@ -1,0 +1,115 @@
+{
+  "shot_id": "S01E03_SC009_SH14",
+  "scene_id": "S01E03_SC009",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N52"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "Not hers to read",
+    "action": "She sees the name and turns her face to her own window, giving privacy",
+    "dialogue": [],
+    "emotion": "Warmth",
+    "tears_level": 0,
+    "gaze": "Away, out of her window",
+    "camera": "light handheld",
+    "framing": "June at the wheel",
+    "lens_reference": "50mm",
+    "duration_s": 3,
+    "reaction_of": null,
+    "continuity": [
+      "Crosscut: Claire alone in her study at night (iMac, warm desk lamp, photo wall behind her on the left; no window, the rain only as sound) <-> Olivia and June in the parked van in front of the dark factory (June at the wheel, Olivia in the passenger seat, rain on the glass, dashboard on)",
+      "June L5: straight dark-brown-to-black hair loose at the collarbone, caramel overcoat over burgundy sweater, white-dial watch on her LEFT wrist; NEVER olive green"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "Study: muffled rain outside, the low hum of the iMac. Van: rain on the roof and glass, the engine idling",
+      "sfx": "",
+      "music": ""
+    },
+    "neutral_prompt": "Subtle handheld: June at the wheel glances, sees the name, and turns her face away toward her own rainy window. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
+    "forbidden": [
+      "smiling",
+      "looking back at the phone",
+      "spoken dialogue",
+      "tears falling",
+      "phone brand logos",
+      "misspelled on-screen text"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-JUNE",
+        "look_id": "L5",
+        "expression_ids": [
+          "EXP-J-11"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH14_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/JUNE_PARK/june-park_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_JUNE_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH08_KF_V02.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-STUDY-WS_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-WALL_V02.png",
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V02.png"
+    ],
+    "asset_hashes": {
+      "02_CHARACTERS/JUNE_PARK/june-park_identity-pack.webp": "b003ae2b4b0f63b9087523ad85f37f420a90491f262be60e4176ab0296758cd1",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_JUNE_V01.png": "177bd7620595f5a3d74d09275be8996c78fb028f199c3bf53eb3d9affb0c202d",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH08_KF_V02.png": "8d5bd385f0843ec6e985e632251009f73b7e5dfdb4b88b5071a189c21408eb0a",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-STUDY-WS_V01.png": "bfdd490b82978905f5f36e99ed9944122901feb604668b35133a69e99b59d88d",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-WALL_V02.png": "3666e6457b07b55cf0bc8bbbb60848309cf92ef593bf70e383dffff451ce475c",
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png": "d727b4a11a476f642f4dfe6334c89b886e44ee2e0f5977b369b8332a4ab8d213",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V02.png": "113c7bf6d92d298213e4570ebd6085b593b3edd53e70357dfa96ad9c2b002cd1"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "shot_id": "S01E03_SC009_SH16",
+  "scene_id": "S01E03_SC009",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N52"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "Only the truth",
+    "action": "In the field: \"So did you.\"; her thumb over send",
+    "dialogue": [],
+    "emotion": "—",
+    "tears_level": 0,
+    "gaze": "—",
+    "camera": "static",
+    "framing": "= SH15",
+    "lens_reference": "100mm macro",
+    "duration_s": 3,
+    "reaction_of": null,
+    "continuity": [
+      "Crosscut: Claire alone in her study at night (iMac, warm desk lamp, photo wall behind her on the left; no window, the rain only as sound) <-> Olivia and June in the parked van in front of the dark factory (June at the wheel, Olivia in the passenger seat, rain on the glass, dashboard on)",
+      "Olivia L1: messy dark-blond bun, ONE beauty mark below her lower lip on her left side, the long olive-green wool coat, no watch, thin gold rings; the closed metal box with luggage stickers on her lap"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "Study: muffled rain outside, the low hum of the iMac. Van: rain on the roof and glass, the engine idling",
+      "sfx": "",
+      "music": ""
+    },
+    "neutral_prompt": "Static macro of Olivia's screen: the thread with \"Claire\" (her own old sent bubble \"Love you too, baby. I'll be home in 8 minutes\" on the right, Claire's new \"You kept them.\" on the left); in the text field: \"So did you.\"; her thumb over send. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
+    "forbidden": [
+      "spoken dialogue",
+      "tears falling",
+      "phone brand logos",
+      "misspelled on-screen text"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-OLIVIA",
+        "look_id": "L1",
+        "expression_ids": []
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH16_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH03_KF_V01.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-STUDY-WS_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-WALL_V02.png",
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V02.png"
+    ],
+    "asset_hashes": {
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png": "56cff69589098f73be590ccbfb6eaa3fb5efa0220517b3d87be1d9fd7d475468",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png": "06afe521de855196e5afdb92352c1b5ffb4f6ef2bc4d479061eb90ca1564d63b",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH03_KF_V01.png": "545122a6ee4c05fc6615c73bc8c5e92bf11871e3412baa7f4a39d42f7fab1a33",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-STUDY-WS_V01.png": "bfdd490b82978905f5f36e99ed9944122901feb604668b35133a69e99b59d88d",
+      "06_GENERATED_ASSETS/IMAGES/S01E02_SC009_KF-WALL_V02.png": "3666e6457b07b55cf0bc8bbbb60848309cf92ef593bf70e383dffff451ce475c",
+      "03_LOCATIONS/VAN_PRODUCAO/van_prancha.png": "d727b4a11a476f642f4dfe6334c89b886e44ee2e0f5977b369b8332a4ab8d213",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V02.png": "113c7bf6d92d298213e4570ebd6085b593b3edd53e70357dfa96ad9c2b002cd1"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

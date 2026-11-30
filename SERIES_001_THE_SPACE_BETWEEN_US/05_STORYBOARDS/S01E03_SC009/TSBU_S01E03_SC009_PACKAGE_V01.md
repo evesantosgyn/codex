@@ -6,7 +6,7 @@
 | Campo | Valor |
 |---|---|
 | Série / episódio / cena | TSBU · S01E03 "The Things We Kept" · SC009 "Delivered" (última cena do episódio) |
-| Versão / status | V01 · 🟡 **PROPOSTO** (aguarda o G1) |
+| Versão / status | V01 · ✅ **APROVADO** (2026-11-30, N52) |
 | Roteiro de origem | `04_SCRIPTS/S01E03_THE-THINGS-WE-KEPT_V1.md`, Scene 009 (APROVADO, N42) |
 | Duração-alvo | **~1:11** de planos · **~1:30** com os silêncios (roteiro: 1:30) |
 | Planos / keyframes | **23 planos** em três blocos (ateliê → van → ateliê) · **19 keyframes** (18 novos, 1 por edição do WALL do EP02) |
@@ -16,7 +16,7 @@
 - **Antes (SC007–SC008):** Claire guardou a tira no bolso interno e apagou a luz. Na van, Olivia disse "I know.": deixou a tira de propósito.
 - **Durante:**
     - **O ateliê:** Claire chega e **não tira o casaco**. Tira da parede **a foto antiga** (V55, ela aos 28, rindo), com moldura e tudo, e a põe na mesa. Ao lado, a tira do bolso. Segura a tira contra a luz branca da tela: **a mesma manhã, os dois lados dela.**
-    - Pega o celular. Abre **o contato de Olivia que nunca apagou** (N11). A última mensagem é de sete anos atrás. O polegar para. Digita **"You kept them."** Uma pausa longa. **Envia.**
+    - Pega o celular. Abre **o contato de Olivia que nunca apagou** (N11). A última mensagem é de sete anos atrás, **de Olivia: "Love you too, baby. I'll be home in 8 minutes"** (N52). O polegar para. Digita **"You kept them."** Uma pausa longa. **Envia.**
     - **A van:** o celular de Olivia acende **em cima da caixa**. **"Claire."** **Olivia também nunca apagou o número.** Ela olha muito tempo. June vê o nome e **olha pela janela, dando privacidade**. Olivia digita, para, apaga, digita de novo: **"So did you."** Envia.
     - **O ateliê:** o celular vibra na mesa, ao lado da foto e da tira. Claire lê. Olha para a parede: **o espaço vazio onde a moldura ficava.** **Ela não a põe de volta.** CUT TO BLACK.
 - **Função:** o gancho do EP04 ("Almost"): **a primeira conversa direta das duas em sete anos começou, fora do horário de trabalho.**
@@ -54,7 +54,7 @@
 - **Texto nas telas (em inglês, exato do roteiro, gerado na imagem, V87):**
     - no celular de Claire: o contato **"Olivia"**; **"You kept them."**; e, na resposta, **"So did you."**;
     - no celular de Olivia: **"Claire"**; **"You kept them."**; e **"So did you."** sendo digitado.
-    - **A última mensagem de sete anos atrás** (proposta): aparece **desfocada e ilegível**, com só a data indicando que é antiga, para não inventarmos o que foi escrito.
+    - **A última mensagem de sete anos atrás (N52, cânone):** de **Olivia**, num balão recebido à esquerda, **legível**: **"Love you too, baby. I'll be home in 8 minutes"**. A data fica pequena e só indica que é antiga. Foi a promessa que Olivia não cumpriu; depois dela, Olivia parou de responder. No celular de Olivia, a mesma mensagem aparece como enviada, à direita.
 - **Cenas adjacentes:** a SC008 terminou com o motor ligado e o painel aceso; o EP04 começa na manhã seguinte.
 
 ## 6. Roteiro e decupagem
@@ -70,7 +70,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 | SH05 | 3 s | Claire, close, a luz da tela · 85 mm | Parada | Olha a tira contra a luz | C-20 | — | SH05 |
 | SH06 | 2 s | = SH03 | Parada | Devolve a tira à mesa, ao lado da foto | — | — | SH03 |
 | SH07 | 3 s | O celular na mão · 100 mm macro | Parada | Rola os contatos; para em **"Olivia"** | — | — | SH07 |
-| SH08 | 4 s | A conversa antiga · 100 mm macro | Parada | A última mensagem, de sete anos atrás, desfocada; no campo de texto: **"You kept them."**; o polegar sobre o enviar | — | — | SH08 |
+| SH08 | 4 s | A conversa antiga · 100 mm macro | Parada | A última mensagem, de sete anos atrás, de Olivia: **"Love you too, baby. I'll be home in 8 minutes"**; no campo de texto: **"You kept them."**; o polegar sobre o enviar | — | — | SH08 |
 | SH09 | 3 s | Claire, close, a luz do celular · 85 mm | Parada | O polegar parado; uma pausa longa | C-53 | — | SH09 |
 | SH10 | 2 s | = SH08 | Parada | Envia: o balão **"You kept them."** sobe; **Delivered** | — | (o som de envio) | SH10 |
 | SH11 | 3 s | Olivia, close, na van · 50 mm | Leve na mão | O celular acende em cima da caixa e ilumina o rosto dela; ela prende o ar | O-23 | (a chuva; o motor) | SH11 |
@@ -98,7 +98,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 | `SH04_KF` | SH04 | A tira segurada pelas bordas contra a tela branca do iMac; a foto na mesa embaixo |
 | `SH05_KF` | SH05 | Claire, close, olhando a tira, a luz fria da tela no rosto (C-20) |
 | `SH07_KF` | SH07 | Macro: o celular preto na mão dela, a lista de contatos parada em "Olivia" |
-| `SH08_KF` | SH08 | Macro: a conversa, a mensagem antiga desfocada, "You kept them." no campo, o polegar |
+| `SH08_KF` | SH08 | Macro: a conversa, a mensagem antiga de Olivia legível à esquerda, "You kept them." no campo, o polegar |
 | `SH09_KF` | SH09 | Claire, close, a luz do celular no rosto, o polegar parado (C-53) |
 | `SH10_KF` | SH10 | Macro: o balão "You kept them." enviado, "Delivered" |
 | `SH11_KF` | SH11 | Olivia na van, a luz do celular no rosto, prendendo o ar (O-23) |
@@ -106,7 +106,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 | `SH13_KF` | SH13, 17 | Olivia, os olhos cheios, a esperança (O-41) |
 | `SH14_KF` | SH14 | June virando o rosto para a janela dela, dando privacidade |
 | `SH15_KF` | SH15 | Macro: o polegar de Olivia apagando uma linha desfocada |
-| `SH16_KF` | SH16 | Macro: "So did you." no campo de texto, o polegar sobre o enviar |
+| `SH16_KF` | SH16 | Macro: a conversa no celular de Olivia (a mensagem antiga dela à direita, "You kept them." de Claire à esquerda) e "So did you." no campo de texto, o polegar sobre o enviar |
 | `SH18_KF` | SH18 | O celular de Claire na mesa, ao lado da foto e da tira: "Olivia" · "So did you." |
 | `SH19_KF` | SH19 | Claire, close, lendo, a esperança com medo (C-45) |
 | `SH20_KF` | SH20, 22 | Claire, close, olhando a parede |
@@ -144,7 +144,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 
 ## 10. QC e aprovação
 - [ ] Nenhuma fala em voz alta; os textos das telas exatos, em inglês
-- [ ] A mensagem antiga desfocada e ilegível
+- [ ] A mensagem antiga legível e exata: "Love you too, baby. I'll be home in 8 minutes" (de Olivia)
 - [ ] Claire de casaco; a tira sai do bolso interno
 - [ ] Claire não chora e não sorri aberto; Olivia: os olhos enchem, nada cai
 - [ ] June vira para a janela dela e não volta a olhar a tela
@@ -153,14 +153,14 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | 🟡 pacote proposto |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote aprovado (N52); keyframes a gerar |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 
 ## 11. Pontos para decisão
 1. A decupagem: 23 planos em três blocos (ateliê → van → ateliê), ~1:11, 19 keyframes.
 2. **Claire ainda de casaco** no ateliê: ela foi direto, e a tira sai do bolso interno.
-3. **A mensagem de sete anos atrás desfocada e ilegível**, para não inventarmos o que foi escrito. Se você quiser definir o texto, ele vira cânone.
+3. ✅ **A mensagem de sete anos atrás (N52):** de Olivia, legível: "Love you too, baby. I'll be home in 8 minutes".
 4. **O que Olivia apaga** (SH15) fica desfocado, pelo mesmo motivo.
 5. **A música de encerramento** entrando quando "So did you." chega e seguindo pelo preto.
 6. **A parede vazia** (SH21) por edição do WALL do EP02, para o espaço ser exatamente onde a foto ficava.
