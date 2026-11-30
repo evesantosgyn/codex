@@ -63,29 +63,29 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 
 | Plano | Dur. | Enquadramento · lente | Câmera | Ação | Expressão | Fala | Keyframe |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SH01 | 4 s | Geral do ateliê · 24 mm | Parada | Claire, de casaco, diante da parede de fotos, só a luz da tela e da luminária | C-27 | (a chuva lá fora) | SH01 |
-| SH02 | 3 s | A moldura na parede · 100 mm macro | Parada | As mãos tiram da parede a foto pequena (ela aos 28, rindo); fica a marca pálida no lugar | — | (o prego) | SH02 |
-| SH03 | 4 s | A mesa, de cima · 50 mm | Parada | Ela deita a moldura na mesa; ao lado, a tira que tira do bolso interno | — | (o vidro na madeira) | SH03 |
-| SH04 | 4 s | A tira contra a tela · 50 mm | Parada | Segura a tira contra a luz branca da tela; embaixo, na mesa, a foto. **A mesma manhã, os dois lados dela** | — | — | SH04 |
-| SH05 | 3 s | Claire, close, a luz da tela · 85 mm | Parada | Olha a tira contra a luz | C-20 | — | SH05 |
-| SH06 | 2 s | = SH03 | Parada | Devolve a tira à mesa, ao lado da foto | — | — | SH03 |
-| SH07 | 3 s | O celular na mão · 100 mm macro | Parada | Rola os contatos; para em **"Olivia"** | — | — | SH07 |
-| SH08 | 4 s | A conversa antiga · 100 mm macro | Parada | A última mensagem, de sete anos atrás, de Olivia: **"Love you too, baby. I'll be home in 8 minutes"**; no campo de texto: **"You kept them."**; o polegar sobre o enviar | — | — | SH08 |
-| SH09 | 3 s | Claire, close, a luz do celular · 85 mm | Parada | O polegar parado; uma pausa longa | C-53 | — | SH09 |
-| SH10 | 2 s | = SH08 | Parada | Envia: o balão **"You kept them."** sobe; **Delivered** | — | (o som de envio) | SH10 |
-| SH11 | 3 s | Olivia, close, na van · 50 mm | Leve na mão | O celular acende em cima da caixa e ilumina o rosto dela; ela prende o ar | O-23 | (a chuva; o motor) | SH11 |
-| SH12 | 3 s | O celular em cima da caixa · 100 mm macro | Parada | Na tela: **"Claire"** · **"You kept them."**; os adesivos da caixa em volta | — | (a vibração) | SH12 |
-| SH13 | 4 s | = SH11 | Leve na mão | Ela olha muito tempo; os olhos enchem, nada cai | O-41 | — | SH13 |
-| SH14 | 3 s | June, ao volante · 50 mm | Leve na mão | Vê o nome e vira o rosto para a janela dela, dando privacidade | J-11 | — | SH14 |
-| SH15 | 3 s | O celular de Olivia · 100 mm macro | Parada | Ela digita uma linha mais longa, para, apaga (o texto desfocado, ilegível) | — | (o teclado) | SH15 |
-| SH16 | 3 s | = SH15 | Parada | No campo: **"So did you."**; o polegar sobre o enviar | — | — | SH16 |
-| SH17 | 2 s | = SH13 | Leve na mão | Uma respiração; ela envia | O-38 | (o som de envio) | SH13 |
-| SH18 | 2 s | O celular de Claire na mesa · 50 mm | Parada | Vibra ao lado da foto e da tira; na tela: **"Olivia"** · **"So did you."** | — | (a vibração na madeira) | SH18 |
-| SH19 | 3 s | Claire, close, a luz do celular · 85 mm | Parada | Lê. Quase sem ar | C-45 | — | SH19 |
-| SH20 | 3 s | Claire, close, virando para a parede · 85 mm | Parada | Ergue os olhos para a parede de fotos | C-45 | — | SH20 |
-| SH21 | 4 s | A parede de fotos · 35 mm | Parada | **O espaço vazio** onde a moldura ficava: a marca pálida e o prego | — | — | SH21 |
-| SH22 | 3 s | = SH20 | Parada | **Ela não a põe de volta.** Fica | C-45 | — | SH20 |
-| SH23 | 3 s | Preto | — | **CUT TO BLACK.** END OF EPISODE 03 | — | (a música de encerramento) | — |
+| SH01 | 4 s | Geral do ateliê · 24 mm | Parada | Claire, de casaco, diante da parede de fotos, só a luz da tela e da luminária | C-27 | (a chuva lá fora) | SH01 V01 |
+| SH02 | 3 s | A moldura na parede · 100 mm macro | Parada | As mãos tiram da parede a foto pequena (ela aos 28, rindo); fica a marca pálida no lugar | — | (o prego) | SH02 V01 |
+| SH03 | 4 s | A mesa, de cima · 50 mm | Parada | Ela deita a moldura na mesa; ao lado, a tira que tira do bolso interno | — | (o vidro na madeira) | SH03 V01 |
+| SH04 | 4 s | A tira contra a tela · 50 mm | Parada | Segura a tira contra a luz branca da tela; embaixo, na mesa, a foto. **A mesma manhã, os dois lados dela** | — | — | SH04 V01 |
+| SH05 | 3 s | Claire, close, a luz da tela · 85 mm | Parada | Olha a tira contra a luz | C-20 | — | SH05 V04 |
+| SH06 | 2 s | = SH03 | Parada | Devolve a tira à mesa, ao lado da foto | — | — | SH03 V01 |
+| SH07 | 3 s | O celular na mão · 100 mm macro | Parada | Rola os contatos; para em **"Olivia"** | — | — | SH07 V02 |
+| SH08 | 4 s | A conversa antiga · 100 mm macro | Parada | A última mensagem, de sete anos atrás, de Olivia: **"Love you too, baby. I'll be home in 8 minutes"**; no campo de texto: **"You kept them."**; o polegar sobre o enviar | — | — | SH08 V02 |
+| SH09 | 3 s | Claire, close, a luz do celular · 85 mm | Parada | O polegar parado; uma pausa longa | C-53 | — | SH09 V01 |
+| SH10 | 2 s | = SH08 | Parada | Envia: o balão **"You kept them."** sobe; **Delivered** | — | (o som de envio) | SH10 V01 |
+| SH11 | 3 s | Olivia, close, na van · 50 mm | Leve na mão | O celular acende em cima da caixa e ilumina o rosto dela; ela prende o ar | O-23 | (a chuva; o motor) | SH11 V02 |
+| SH12 | 3 s | O celular em cima da caixa · 100 mm macro | Parada | Na tela: **"Claire"** · **"You kept them."**; os adesivos da caixa em volta | — | (a vibração) | SH12 V02 |
+| SH13 | 4 s | = SH11 | Leve na mão | Ela olha muito tempo; os olhos enchem, nada cai | O-41 | — | SH13 V03 |
+| SH14 | 3 s | June, ao volante · 50 mm | Leve na mão | Vê o nome e vira o rosto para a janela dela, dando privacidade | J-11 | — | SH14 V01 |
+| SH15 | 3 s | O celular de Olivia · 100 mm macro | Parada | Ela digita uma linha mais longa, para, apaga (o texto desfocado, ilegível) | — | (o teclado) | SH15 V02 |
+| SH16 | 3 s | = SH15 | Parada | No campo: **"So did you."**; o polegar sobre o enviar | — | — | SH16 V01 |
+| SH17 | 2 s | = SH13 | Leve na mão | Uma respiração; ela envia | O-38 | (o som de envio) | SH13 V03 |
+| SH18 | 2 s | O celular de Claire na mesa · 50 mm | Parada | Vibra ao lado da foto e da tira; na tela: **"Olivia"** · **"So did you."** | — | (a vibração na madeira) | SH18 V03 |
+| SH19 | 3 s | Claire, close, a luz do celular · 85 mm | Parada | Lê. Quase sem ar | C-45 | — | SH19 V03 |
+| SH20 | 3 s | Claire, close, virando para a parede · 85 mm | Parada | Ergue os olhos para a parede de fotos | C-45 | — | SH20 V03 |
+| SH21 | 4 s | A parede de fotos · 35 mm | Parada | **O espaço vazio** onde a moldura ficava: a marca pálida e o prego | — | — | SH21 V01 |
+| SH22 | 3 s | = SH20 | Parada | **Ela não a põe de volta.** Fica | C-45 | — | SH20 V03 |
+| SH23 | 3 s | Preto | — | **CUT TO BLACK.** END OF EPISODE 03 | — | (a música de encerramento) | preto |
 
 **Total ≈ 1:11** de planos. **Planos médios frontais:** 0 de 23. **Nenhuma fala em voz alta**: as palavras estão nas telas.
 
@@ -120,7 +120,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 | O celular de Claire | `S01E01_SC004_KF-INS-CONTACT_V03.png` | Aprovado |
 | A tira, o casaco | SC006 e SC007 | Aprovados |
 | Olivia e June na van | keyframes da SC008 | Aprovados |
-| Keyframes da cena | 18 novos + 1 edição | A gerar |
+| Keyframes da cena | 18 novos + 1 edição (dois por composição: SH13 e SH18) | ✅ Aprovados (V140) |
 
 ## 8. Geração (direção neutra)
 - **Bloco de interpretação, Claire:** *Claire comes home and doesn't even take off her coat. She takes the old photograph off the wall and lays it beside the strip: the same morning, from both sides. She opens the number she never deleted, types three words and holds her thumb over them for a long time before she sends. When the answer comes, she reads it almost without breathing, looks at the empty place on the wall, and leaves it empty. Hope that is afraid of itself. No tears, no smile.*
@@ -152,7 +152,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | ✅ pacote aprovado (N52); keyframes a gerar |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote (N52), 19 keyframes e animatic (V140) |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 
