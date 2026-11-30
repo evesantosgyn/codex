@@ -8,3 +8,4 @@
 | `TSBU_S01E03_SC009_SH01_KF_V01.png` | SH01 | 1 (Claire) | R1, R2, R3, R4 | nenhuma. **Aprovado com a maçã nas costas do iMac, que fica** (decisão da responsável, 2026-11-30: não apagar) | `eabcfde7f94cfbc452dfb496890bd4aa11b1de3502dd5bf6ae3eb3b32f56dde1` | Evelin | 2026-11-30 | registro da cena ao fim |
 | `TSBU_S01E03_SC009_SH02_KF_V01.png` | SH02 | 1 (Claire) | R4, R5 | nenhuma (a foto confere com a V55) | `39c495039bafe9dc372176a0350ce3a915f4ccd5b91a7f09225a05ebd90fc4a1` | Evelin | 2026-11-30 | registro da cena ao fim |
 | `TSBU_S01E03_SC009_SH03_KF_V01.png` | SH03, SH06 | 1 (Claire) | SH02_KF V01, R6 | nenhuma. Referência R5 do SH18 | `e981822afcc3ed8bed816a87ec753574e4bcb995f4dc737d8319db68c8bb8dae` | Evelin | 2026-11-30 | registro da cena ao fim |
+| `TSBU_S01E03_SC009_SH04_KF_V01.png` | SH04 | 1 (Claire) | SH03_KF V01, R6 | nenhuma | `3e667d42e6d259a6812a941630cdb867c2acbd611d03ca7f8af5d4de487e2073` | Evelin | 2026-11-30 | registro da cena ao fim |
