@@ -4,14 +4,6 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 ## Abertas
 
-### P24 — Sete anos atrás: elas moravam juntas? (2026-11-30)
-- A última mensagem diz "I'll be home in 8 minutes" (N52), e a foto de Claire dormindo é "the morning you left" (V80). Nenhum documento aprovado diz se "home" era o apartamento de Claire (o mesmo de hoje, P15) **dividido** pelas duas, ou se Olivia tinha a própria casa.
-- **Afeta as lembranças da regra N53:** se Olivia abre a porta com a própria chave ou toca a campainha; de quem é a cama da foto; onde ficavam as coisas dela.
-- Não decidir sem Evelin.
-
-### P25 — A tatuagem de Olivia já existia há sete anos? (2026-11-30)
-- A tatuagem de câmera (V27) é traço fixo no presente. Não há registro de quando foi feita. Nas lembranças o antebraço esquerdo aparece (abraços, mãos), então precisa de resposta antes do primeiro keyframe do passado.
-
 ### P11 — Pipeline técnico (PARCIAL)
 - ✅ Vídeo: **MiniMax H3 (Hailuo 3)**. ✅ Consistência: **LoRA** por personagem (decisão de 2026-11-12; ver `00_ESTUDIO/04_manual-ferramentas.md`).
 - Falta: modelo-base das LoRAs e onde rodam; quais personagens já têm LoRA; ferramenta de imagem/keyframe; origem das vozes ✅ (áudio nativo do H3); montagem; legendas; workflows do ComfyUI; se o 3868×2160 do teste veio de upscale.
@@ -25,6 +17,14 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 - Voice Identity Packs: ferramenta definida (**áudio nativo do MiniMax H3**). ✅ Clipes de referência de **Claire** e **Maya** extraídos da SC001 (2026-11-12); ampliados na v02 (Claire 5,6 s; Maya 6,85 s). Falta definir as vozes de **Olivia** (SC003) e **June** (SC005).
 
 ## Resolvidas
+
+### P24 — Sete anos atrás: elas moravam juntas? (2026-11-30) ✅ RESOLVIDA (N54: moravam juntas, no apartamento de Claire)
+- A última mensagem diz "I'll be home in 8 minutes" (N52), e a foto de Claire dormindo é "the morning you left" (V80). Nenhum documento aprovado diz se "home" era o apartamento de Claire (o mesmo de hoje, P15) **dividido** pelas duas, ou se Olivia tinha a própria casa.
+- **Afeta as lembranças da regra N53:** se Olivia abre a porta com a própria chave ou toca a campainha; de quem é a cama da foto; onde ficavam as coisas dela.
+- Não decidir sem Evelin.
+
+### P25 — A tatuagem de Olivia já existia há sete anos? (2026-11-30) ✅ RESOLVIDA (V142: já existia)
+- A tatuagem de câmera (V27) é traço fixo no presente. Não há registro de quando foi feita. Nas lembranças o antebraço esquerdo aparece (abraços, mãos), então precisa de resposta antes do primeiro keyframe do passado.
 
 ### P23 — EP02 aprovado × limites das Character Bibles (2026-11-28)
 O EP02 foi decupado e gerado antes das bíblias (V93–V127). Ao refazer as decupagens cinematográficas do EP02, três planos aprovados contrariam limites aprovados depois:
