@@ -49,7 +49,7 @@
 - **Objetos:**
     - **a foto antiga** (V55, Claire aos 28, rindo, sem franja), pequena e baixa na parede, como no WALL do EP02;
     - **a tira** (a mesma da SC006 e da SC007);
-    - **o celular de Claire** (o do piloto, preto) e **o celular de Olivia** (novo, sem marca);
+    - **o celular de Claire** (o do piloto, preto) e **o celular de Olivia** (novo);
     - o iMac, a luminária, a câmera na mesa do ateliê.
 - **Texto nas telas (em inglês, exato do roteiro, gerado na imagem, V87):**
     - no celular de Claire: o contato **"Olivia"**; **"You kept them."**; e, na resposta, **"So did you."**;
@@ -149,7 +149,6 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH##_KF_V##.png
 - [ ] Claire não chora e não sorri aberto; Olivia: os olhos enchem, nada cai
 - [ ] June vira para a janela dela e não volta a olhar a tela
 - [ ] A foto antiga é a V55; a parede fica com o espaço vazio no fim
-- [ ] Os celulares sem marca visível
 
 | Gate | Responsável | Status |
 |---|---|---|

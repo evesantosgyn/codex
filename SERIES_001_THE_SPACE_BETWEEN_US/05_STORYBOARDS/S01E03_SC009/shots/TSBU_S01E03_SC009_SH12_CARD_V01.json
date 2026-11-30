@@ -40,11 +40,10 @@
       "sfx": "The vibration",
       "music": ""
     },
-    "neutral_prompt": "Static macro: a phone lying on the worn metal box with luggage stickers; on the lock screen a message notification from \"Claire\": \"You kept them.\" No brand logo. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
+    "neutral_prompt": "Static macro: a phone lying on the worn metal box with luggage stickers; on the lock screen a message notification from \"Claire\": \"You kept them.\" Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
     "forbidden": [
       "spoken dialogue",
       "tears falling",
-      "phone brand logos",
       "misspelled on-screen text"
     ],
     "characters": [

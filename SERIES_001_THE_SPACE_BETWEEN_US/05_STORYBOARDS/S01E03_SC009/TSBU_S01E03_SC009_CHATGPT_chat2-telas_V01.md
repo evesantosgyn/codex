@@ -15,7 +15,7 @@
 
 # Cole no chat, antes do primeiro pedido
 
-We are making macro keyframes of phone screens for a cinematic drama, 16:9, photorealistic, at night. Two women write to each other for the first time in seven years. **All text on screen must be in English and EXACTLY as written below, spelled correctly.** Generic modern smartphones, **no brand logos**, a clean generic messaging interface.
+We are making macro keyframes of phone screens for a cinematic drama, 16:9, photorealistic, at night. Two women write to each other for the first time in seven years. **All text on screen must be in English and EXACTLY as written below, spelled correctly.** Modern smartphones with a clean messaging interface (brands may show, V138).
 
 **The old message (canon):** seven years ago, the last message in their thread was sent by **Olivia**: **"Love you too, baby. I'll be home in 8 minutes"**. On Claire's phone it is a **received** bubble (left). On Olivia's phone it is a **sent** bubble (right). It shows a small old date.
 
@@ -35,4 +35,4 @@ We are making macro keyframes of phone screens for a cinematic drama, 16:9, phot
 | **SH18_KF** | R5, R1 | Static, 50mm: on the desk of R5, **beside the small framed photograph and the negative strip**, Claire's black phone lights up with a notification from **"Olivia"**: **"So did you."** |
 
 ## Autochecagem
-`[ID] · texto exato, em inglês, sem erro ✔/✖ · a mensagem antiga do lado certo (Claire: recebida, à esquerda; Olivia: enviada, à direita) ✔/✖ · sem marca no celular ✔/✖ · Claire: relógio prateado no pulso esquerdo, sem anéis ✔/✖ · Olivia: anéis finos ✔/✖`
+`[ID] · texto exato, em inglês, sem erro ✔/✖ · a mensagem antiga do lado certo (Claire: recebida, à esquerda; Olivia: enviada, à direita) ✔/✖ · Claire: relógio prateado no pulso esquerdo, sem anéis ✔/✖ · Olivia: anéis finos ✔/✖`

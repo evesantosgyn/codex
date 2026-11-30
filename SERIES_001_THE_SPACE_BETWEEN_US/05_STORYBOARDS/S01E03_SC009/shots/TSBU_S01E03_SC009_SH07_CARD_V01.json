@@ -40,11 +40,10 @@
       "sfx": "Thumb on glass",
       "music": ""
     },
-    "neutral_prompt": "Static macro: Claire's black phone in her hand, the contact list stopped on the name \"Olivia\". No brand logo. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
+    "neutral_prompt": "Static macro: Claire's black phone in her hand, the contact list stopped on the name \"Olivia\". Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
     "forbidden": [
       "spoken dialogue",
       "tears falling",
-      "phone brand logos",
       "misspelled on-screen text"
     ],
     "characters": [
