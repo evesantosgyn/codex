@@ -12,8 +12,8 @@
 | **Romantic intensity** | R4 na UNCUT; R3 na ORIGINAL |
 | **Characters** | Claire (35, quem sonha); Olivia (33, no sonho) |
 | **Location** | **O escritório do capataz no sonho.** A mesa de luz acesa, mas as paredes, o vidro e o salão somem no escuro: só existe o brilho âmbar. Saída: **o quarto de Claire, no presente**, de manhã |
-| **Wardrobe** | Os looks da SC006: **Claire L7** (blusa de seda vermelho-escura, relógio de caixa prateada no pulso esquerdo, pingente vermelho-escuro) e **Olivia L1** (camisa verde-oliva aberta sobre o top preto, coque bagunçado, anel fino dourado). Ao acordar: Claire de pijama de seda preto (figurino proposto em "Eight Minutes") |
-| **Estimated duration** | UNCUT ~1:45 · ORIGINAL ~0:45 |
+| **Wardrobe** | Os looks da SC006: **Claire L7** (blusa de seda vermelho-escura, relógio de caixa prateada no pulso esquerdo, pingente vermelho-escuro) e **Olivia L1** (camisa verde-oliva aberta sobre o top preto, coque bagunçado, anel fino dourado). Por baixo da blusa de Claire, uma **combinação de seda preta** (figurino novo, a aprovar). Ao acordar: Claire de pijama de seda preto (figurino proposto em "Eight Minutes") |
+| **Estimated duration** | UNCUT ~2:20 (cena de amor ~1:20, planos de 6 a 12 s) · ORIGINAL ~0:45 |
 | **Narrative purpose** | Mostrar o que Claire não fez na SC006: no sonho, ela retribui o toque |
 | **Emotional purpose** | O desejo que ela não admite acordada. A frustração de acordar sozinha alimenta o "Almost" do EP04 |
 | **Relationship state before** | O toque de dois segundos; "You kept them." / "So did you." |
@@ -22,7 +22,7 @@
 | **Consent and reciprocity** | A cena inverte o real. Na SC006 Claire não retribuiu; no sonho, **é ela quem entrelaça os dedos e quem puxa Olivia para perto**. Olivia espera a resposta antes de cada passo, e a resposta de Claire é sempre clara |
 | **Insertion point** | **O cold open do EP04** (N59): a manhã seguinte à noite do EP03. Depois dele, o título |
 | **Original version** | Os planos 1 a 7, o ALT 8A e os planos 15 a 17 |
-| **Uncut version** | Os planos 1 a 17, sem o 8A |
+| **Uncut version** | Os planos 1 a 17 (com 8B, 11B a 11D e 12B), sem o 8A |
 
 ## Screenplay
 
@@ -56,23 +56,35 @@ across the corner of the table.
 The kiss. Slow. As if they both remember how.
 
 [UNCUT]
+Olivia's hands at Claire's waist. She lifts her, and Claire is
+sitting on the edge of the light table, the glow rising around
+her.
+
 Olivia's fingers find the clasp of Claire's watch. She opens it.
 Sets it on the glass. Time, put down.
 
 Claire pulls the pin from Olivia's bun. The hair falls.
 
-The olive shirt slides off Olivia's shoulder. The camera tattoo
-against the dark-red silk at Claire's back.
+Olivia lays her back.
 
-One button of the silk blouse. Another. Claire's collarbone in
-the amber light.
+Claire, lying on the glowing glass, the negatives under her
+shoulders. Her face lit from below, all amber.
 
-Silhouettes against the glow. Two shapes becoming one.
+The dark-red silk opens, button by button, over black silk.
 
-Breath. Mouths. Hands interlaced, pressed flat on the glass,
-exactly where they were. Now neither lets go.
+Slow, in the amber:
+Olivia's mouth at the hollow of Claire's throat.
+Claire's hands pulling the olive shirt off Olivia's shoulders.
+The black top. The camera tattoo against the red silk.
+Olivia's hand over the black silk, at Claire's waist, her hip.
+Claire's back arching off the glass.
+Claire's face: eyes closed, the amber on her parted lips.
+Hands interlaced, pressed flat on the glass, exactly where they
+were. Now neither lets go.
 
 The light table brightens until it's all there is.
+
+                                                  FLARE TO WHITE.
 
 LATER
 
@@ -127,14 +139,19 @@ She closes her hand.
 | 5 | Plano das duas: Claire se levanta e puxa Olivia pelas mãos | 50 mm | Leve na mão | — | COMMON |
 | 6 | O beijo, perfil, contra o brilho | 85 mm | Aproxima devagar | Devagar | COMMON |
 | 7 | Fragmento: as bocas, os olhos fechados | 100 mm | Parada | — | COMMON |
-| 8 | Insert: Olivia solta o relógio de Claire e o deixa no vidro | 100 mm macro | Parada | O tempo posto de lado | UNCUT_ONLY |
+| 8 | Olivia ergue Claire pela cintura e a senta na borda da mesa de luz | 50 mm | Leve na mão | O brilho subindo em volta dela | UNCUT_ONLY |
 | 8A | O âmbar cresce e engole o quadro | 85 mm | Parada | Elipse | ALT_ORIGINAL |
+| 8B | Insert: Olivia solta o relógio de Claire e o deixa no vidro | 100 mm macro | Parada | O tempo posto de lado | UNCUT_ONLY |
 | 9 | Claire tira o grampo do coque de Olivia; o cabelo cai | 85 mm | Parada | — | UNCUT_ONLY |
-| 10 | A camisa verde-oliva desliza do ombro; a tatuagem contra a seda vermelha | 100 mm | Parada | Do ombro para cima | UNCUT_ONLY |
-| 11 | Dois botões da blusa; a clavícula de Claire no âmbar | 100 mm macro | Parada | Para na clavícula | UNCUT_ONLY |
-| 12 | Silhuetas contra o brilho | 35 mm | Parada | Sombra, sem detalhe de corpo | UNCUT_ONLY |
-| 13 | As mãos entrelaçadas e apertadas no vidro, no mesmo lugar da SC006 | 100 mm macro | Parada | Agora nenhuma solta | UNCUT_ONLY |
-| 14 | Depois: Claire deitada no peito de Olivia; "Wake up, Claire" | 50 mm, plano alto | Parada | Paz. Olivia sussurra | UNCUT_ONLY |
+| 10 | Olivia deita Claire no vidro aceso; os negativos sob os ombros; o rosto iluminado de baixo | 35 mm, plano alto | Parada | A mesa de luz vira a cama do sonho | UNCUT_ONLY |
+| 11 | A blusa vermelha abrindo botão a botão sobre a combinação de seda preta | 100 mm | Parada | Sem rosto (N60) | UNCUT_ONLY |
+| 11B | Close de corpo: a boca de Olivia na base do pescoço de Claire | 100 mm | Parada | Sem rosto (N60) | UNCUT_ONLY |
+| 11C | As mãos de Claire tirando a camisa verde-oliva dos ombros de Olivia; o top preto; a tatuagem contra a seda vermelha | 85 mm | Parada | Quem conduz alterna | UNCUT_ONLY |
+| 11D | Close de corpo: a mão de Olivia sobre a seda preta, na cintura, no quadril | 100 mm macro | Parada | Sem rosto (N60) | UNCUT_ONLY |
+| 12 | As costas de Claire arqueando sobre o vidro | 50 mm | Parada | Silhueta contra o brilho | UNCUT_ONLY |
+| 12B | Claire, close: olhos fechados, o âmbar nos lábios entreabertos | 85 mm | Parada | EXP-C-18 levado ao limite | UNCUT_ONLY |
+| 13 | As mãos entrelaçadas e apertadas no vidro, no mesmo lugar da SC006; o brilho estoura para o branco | 100 mm macro | Parada | Agora nenhuma solta | UNCUT_ONLY |
+| 14 | Depois: Claire deitada no peito de Olivia, no brilho; "Wake up, Claire" | 50 mm, plano alto | Parada | Paz. Olivia sussurra | UNCUT_ONLY |
 | 15 | Claire acorda, olhos abertos, a franja (presente) | 85 mm | Parada | EXP-C-52 | COMMON |
 | 16 | Insert: a mão espalmada no lado vazio da cama, como no vidro | 100 mm macro | Parada | — | COMMON |
 | 17 | A tira no criado-mudo; Claire fecha a mão | 50 mm | Parada | O que ela não vai dizer | COMMON |
@@ -143,7 +160,7 @@ She closes her hand.
   - o sonho só tem a mesa de luz, de baixo, em âmbar. Nenhuma outra fonte; o escuro em volta é absoluto, sem o azul do salão: é isso que diz "sonho";
   - o presente tem a luz fria da manhã, pela janela do quarto. É a assinatura fria de Claire.
 - **Ritmo:** amor devagar (§14). Os planos 1 e 2 seguem a contagem da SC006 até o "três", que nunca existiu.
-- **Regra de enquadramento:** nada abaixo da clavícula nos fragmentos; o corpo só em silhueta. A intimidade está nas mãos, na respiração e no relógio posto de lado.
+- **Enquadramento (N60):** closes de corpo sem rosto permitidos, como na referência; roupa íntima sempre cobrindo; nenhuma nudez. O fim estoura para o branco, não para o preto: é sonho.
 
 ## Audio direction
 
@@ -172,7 +189,7 @@ She closes her hand.
 - **HPS:** os campos `distribution` e `romantic_intensity` nos cards (com o Pedro).
 - **Motor:** cada motor tem as próprias regras para cenas íntimas. Não presumir que todos fazem o mesmo; o Pedro verifica. Nada de contornar restrições: o que não puder ser gerado vira elipse.
 - **QC:**
-  - nada abaixo da clavícula fora da silhueta;
+  - nenhuma nudez: a combinação e o top preto sempre cobrindo (N60);
   - o relógio no pulso esquerdo antes de sair e de volta no pulso ao acordar;
   - a tatuagem no antebraço esquerdo;
   - as mãos no plano 13;
@@ -181,4 +198,4 @@ She closes her hand.
 
 ## Approval status
 
-**APROVADO** (N58, N59). É o cold open do EP04 como está escrito: o lugar, a cena de amor, a fala "Wake up, Claire." (só na UNCUT) e o despertar com a mão na cama e a tira no criado-mudo.
+**APROVADO** (N58, N59). A cena de amor foi **revisada pelo padrão N60** (a mesa de luz como cama, closes de corpo, a combinação de seda preta: PROPOSED, a aprovar). O resto, como está escrito: o lugar, a cena de amor, a fala "Wake up, Claire." (só na UNCUT) e o despertar com a mão na cama e a tira no criado-mudo.
