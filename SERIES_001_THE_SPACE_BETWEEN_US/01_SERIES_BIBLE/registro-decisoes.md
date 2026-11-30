@@ -86,6 +86,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V147 | **Olivia aos 26: referência de identidade e figurino APROVADA** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA-26_V01.png`): frente, três quartos, perfil e corpo inteiro; cabelo loiro-escuro longo e solto; pinta abaixo do lábio, lado esquerdo; **uma** tatuagem de câmera no antebraço esquerdo; jaqueta de lona cor de areia, camiseta cinza com o top de algodão cru na gola, jeans escuro, botas, a bolsa de lona verde; argolas e colares finos, sem relógio. **O conjunto de renda preta** (V143) não teve referência: o ChatGPT recusou a imagem vestida e a foto de produto; fica descrito em texto para o Pedro gerar no motor dos planos íntimos | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V146 | **Claire aos 28: pijama de seda preto APROVADO** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE-28_PIJAMA_V01.png`): blusa de manga longa com gola e calça longa, brilho suave, caimento solto; descalça | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V145 | **Claire aos 28: referência de identidade APROVADA** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE-28_V01.png`): frente, três quartos e perfil; sem franja, testa à mostra; cabelo castanho-escuro uniforme; olhos castanho-escuros; batom vinho, argolas douradas; sem relógio, anel ou colar. Confere com a V55 e a V80. **Lição:** para sete anos atrás, a referência de rosto é a V55/V80, não o identity pack de hoje (a franja muda a leitura do rosto) | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V144 | **Linguagem visual das lembranças:** a cor e o grão das fotos de Olivia (V55, V80): mais quente, grão de filme, luz natural; o presente mantém as assinaturas atuais. Moldura: toda lembrança começa e termina num rosto do presente | APROVADO (2026-11-30) | N62 |
@@ -267,6 +268,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-11-30 | Olivia aos 26: referência aprovada (V147); a renda preta fica para o Pedro | Showrunner GL AI |
 | 2026-11-30 | Claire aos 28: pijama de seda preto aprovado (V146) | Showrunner GL AI |
 | 2026-11-30 | Claire aos 28: referência de identidade aprovada (V145) | Showrunner GL AI |
 | 2026-11-30 | EP03: Morning Light e Eight Minutes aprovadas, com a lingerie; exceções de personagem nas lembranças (N62); figurinos (V143); cor das lembranças (V144) | Showrunner GL AI |
