@@ -65,39 +65,39 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH##_KF_V##.png
 
 | Plano | Dur. | Enquadramento · lente | Câmera | Ação | Expressão | Fala | Keyframe |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SH01 | 4 s | Do salão escuro, pelo vidro · 24 mm | Parada | O salão vazio, azul; um refletor de trabalho no chão; lá dentro, o escritório brilhando só com a mesa de luz, as duas debruçadas | C-02, O-03 | — | SH01 |
-| SH02 | 2 s | Insert do casaco · 50 mm | Parada | O casaco cinza-chumbo de Claire na cadeira. Ela não o vestiu | — | — | SH02 |
-| SH03 | 2 s | Mãos de Olivia · 50 mm | Parada | Fecha um envelope e o arquiva na caixa | — | — | SH03 |
-| SH04 | 2,5 s | Olivia, close, luz âmbar de baixo · 85 mm | Leve na mão | Dando a saída a Claire, com carinho | O-14 | OLIVIA: "It's after six." | SH04 |
-| SH05 | 2,5 s | Claire na altura da mesa, na lupa · 50 mm | Parada | Sem levantar os olhos | C-07 | CLAIRE: "I know what time it is." | SH05 |
-| SH06 | 2 s | = SH04 | Leve na mão | Olivia olha para ela; Claire não ergue os olhos | O-05 | — | SH04 |
-| SH07 | 2 s | Mão na caixa, de cima · 100 mm macro | Parada | Um único envelope restante; a mão de Olivia para em cima dele | — | — | SH07 |
-| SH08 | 2 s | = SH04 | Leve na mão | A pausa: ela sabe o que tem nele | O-23 | — | SH08 |
-| SH09 | 2 s | Mãos, de cima · 50 mm | Parada | Ela deita a tira no vidro | — | — | INS-SLEEVE V02 (SC003) |
-| SH10 | 2 s | = SH05 | Parada | Claire se inclina para a lupa | C-02 | — | SH05 |
-| SH11 | 4 s | Pela lupa | Parada | Em negativo: uma cama, uma janela, um rosto dormindo, cabelo longo no travesseiro, sem franja | — | — | SH11 (digital) |
-| SH12 | 4 s | = SH05 | Parada | Claire fica muito tempo debruçada; não se mexe | C-23 | — | SH05 |
-| SH13 | 3 s | Mãos no scanner · 50 mm | Parada | Sem que ninguém peça, Olivia passa a tira no scanner | — | — | SH13 |
-| SH14 | 4 s | Insert do laptop · 50 mm | Parada | Positiva: Claire dormindo, aos 28. Luz suave, desprotegida | — | — | SH14 |
-| SH15 | 3 s | As duas, na altura da mesa · 35 mm | Parada | Claire se endireita devagar; não olha para Olivia | C-24, O-49 | — | SH15 |
-| SH16 | 3 s | Claire, close · 85 mm | Parada | Baixo, sem olhar para Olivia | C-24 | CLAIRE: "You took this the morning you left." | SH16 |
-| SH17 | 3,5 s | Olivia, close, olhando a tela · 85 mm | Leve na mão | Uma pausa longa, e a verdade | O-29 | OLIVIA: "Yes." | SH08 |
-| SH18 | 3 s | = SH16 | Parada | A voz mais baixa | C-25 | CLAIRE: "You could have woken me." | SH16 |
-| SH19 | 3 s | = SH15 | Parada | Silêncio longo; a mesa zumbe | C-25, O-49 | — | SH15 |
-| SH20 | 2,5 s | = SH17 | Leve na mão | Olha a foto, não Claire | O-49 | OLIVIA: "If I'd woken you..." | SH08 |
-| SH21 | 2 s | Close extremo da boca de Olivia · 100 mm macro | Parada | A respiração | O-23 | — | SH21 |
-| SH22 | 2,5 s | = SH17 | Leve na mão | — | O-27 | OLIVIA: "...I wouldn't have gone." | SH08 |
-| SH23 | 2,5 s | Claire, close · 85 mm | Parada | Fecha os olhos | C-25 | — | SH23 |
-| SH24 | 5 s | Claire, close, o perfil contra o vidro escuro · 85 mm | Parada | Abre os olhos molhados; uma lágrima escapa; ela vira o rosto para o vidro escuro (o reflexo dela no vidro) e enxuga com as costas da mão | C-26 | — | SH24 |
-| SH25 | 3 s | Olivia, close · 85 mm | Leve na mão | Vê a lágrima. Não vai até ela | O-13 | — | SH25 |
-| SH26 | 4 s | = SH25 | Leve na mão | Quase sem voz | O-39 | OLIVIA: "I've looked at it every year since." | SH25 |
-| SH27 | 2 s | Mão de Claire, na mesa de luz · 100 mm macro | Parada | Uma respiração funda; a mão vai à tira, para guardá-la e encerrar aquilo | — | — | SH27 |
-| SH28 | 3 s | As mãos, de cima, na mesa de luz · 100 mm macro | **Avanço lento (exceção)** | **A mão de Olivia cobre a de Claire**, espalmada no vidro aceso. Um segundo. Dois | O-18 | — | SH28 |
-| SH29 | 3 s | Claire, close · 85 mm | Parada | Não puxa a mão; os olhos baixos nas mãos; a respiração para | C-21 | — | SH29 |
-| SH30 | 2 s | Olivia, close · 85 mm | Leve na mão | Olha as duas mãos | O-18 | — | SH30 |
-| SH31 | 2 s | = SH28 | Parada | **É Olivia quem levanta a mão primeiro** | — | — | SH28 → SH31 |
-| SH32 | 2,5 s | = SH30 | Leve na mão | A perda já no rosto | O-19 | — | SH32 |
-| SH33 | 4 s | = SH15 | Parada | As duas na luz da mesa. Nenhuma fala | C-21, O-19 | → CUT TO | SH15 |
+| SH01 | 4 s | Do salão escuro, pelo vidro · 24 mm | Parada | O salão vazio, azul; um refletor de trabalho no chão; lá dentro, o escritório brilhando só com a mesa de luz, as duas debruçadas | C-02, O-03 | — | SH01 V03 |
+| SH02 | 2 s | Insert do casaco · 50 mm | Parada | O casaco cinza-chumbo de Claire na cadeira. Ela não o vestiu | — | — | SH02 V02 |
+| SH03 | 2 s | Mãos de Olivia · 50 mm | Parada | Fecha um envelope e o arquiva na caixa | — | — | SH03 V02 |
+| SH04 | 2,5 s | Olivia, close, luz âmbar de baixo · 85 mm | Leve na mão | Dando a saída a Claire, com carinho | O-14 | OLIVIA: "It's after six." | SH04 V01 |
+| SH05 | 2,5 s | Claire na altura da mesa, na lupa · 50 mm | Parada | Sem levantar os olhos | C-07 | CLAIRE: "I know what time it is." | SH05 V03 |
+| SH06 | 2 s | = SH04 | Leve na mão | Olivia olha para ela; Claire não ergue os olhos | O-05 | — | SH04 V01 |
+| SH07 | 2 s | Mão na caixa, de cima · 100 mm macro | Parada | Um único envelope restante; a mão de Olivia para em cima dele | — | — | SH07 V01 |
+| SH08 | 2 s | = SH04 | Leve na mão | A pausa: ela sabe o que tem nele | O-23 | — | SH08 V01 |
+| SH09 | 2 s | Mãos, de cima · 50 mm | Parada | Ela deita a tira no vidro | — | — | INS-SLEEVE_V02 (SC003) |
+| SH10 | 2 s | = SH05 | Parada | Claire se inclina para a lupa | C-02 | — | SH05 V03 |
+| SH11 | 4 s | Pela lupa | Parada | Em negativo: uma cama, uma janela, um rosto dormindo, cabelo longo no travesseiro, sem franja | — | — | SH11 V01 (digital) |
+| SH12 | 4 s | = SH05 | Parada | Claire fica muito tempo debruçada; não se mexe | C-23 | — | SH05 V03 |
+| SH13 | 3 s | Mãos no scanner · 50 mm | Parada | Sem que ninguém peça, Olivia passa a tira no scanner | — | — | SH13 V02 |
+| SH14 | 4 s | Insert do laptop · 50 mm | Parada | Positiva: Claire dormindo, aos 28. Luz suave, desprotegida | — | — | SH14 V01 |
+| SH15 | 3 s | As duas, na altura da mesa · 35 mm | Parada | Claire se endireita devagar; não olha para Olivia | C-24, O-49 | — | SH15 V02 |
+| SH16 | 3 s | Claire, close · 85 mm | Parada | Baixo, sem olhar para Olivia | C-24 | CLAIRE: "You took this the morning you left." | SH16 V02 |
+| SH17 | 3,5 s | Olivia, close, olhando a tela · 85 mm | Leve na mão | Uma pausa longa, e a verdade | O-29 | OLIVIA: "Yes." | SH08 V01 |
+| SH18 | 3 s | = SH16 | Parada | A voz mais baixa | C-25 | CLAIRE: "You could have woken me." | SH16 V02 |
+| SH19 | 3 s | = SH15 | Parada | Silêncio longo; a mesa zumbe | C-25, O-49 | — | SH15 V02 |
+| SH20 | 2,5 s | = SH17 | Leve na mão | Olha a foto, não Claire | O-49 | OLIVIA: "If I'd woken you..." | SH08 V01 |
+| SH21 | 2 s | Close extremo da boca de Olivia · 100 mm macro | Parada | A respiração | O-23 | — | SH21 V01 |
+| SH22 | 2,5 s | = SH17 | Leve na mão | — | O-27 | OLIVIA: "...I wouldn't have gone." | SH08 V01 |
+| SH23 | 2,5 s | Claire, close · 85 mm | Parada | Fecha os olhos | C-25 | — | SH23 V01 |
+| SH24 | 5 s | Claire, close, o perfil contra o vidro escuro · 85 mm | Parada | Abre os olhos molhados; uma lágrima escapa; ela vira o rosto para o vidro escuro (o reflexo dela no vidro) e enxuga com as costas da mão | C-26 | — | SH24 V03 |
+| SH25 | 3 s | Olivia, close · 85 mm | Leve na mão | Vê a lágrima. Não vai até ela | O-13 | — | SH25 V01 |
+| SH26 | 4 s | = SH25 | Leve na mão | Quase sem voz | O-39 | OLIVIA: "I've looked at it every year since." | SH25 V01 |
+| SH27 | 2 s | Mão de Claire, na mesa de luz · 100 mm macro | Parada | Uma respiração funda; a mão vai à tira, para guardá-la e encerrar aquilo | — | — | SH27 V01 |
+| SH28 | 3 s | As mãos, de cima, na mesa de luz · 100 mm macro | **Avanço lento (exceção)** | **A mão de Olivia cobre a de Claire**, espalmada no vidro aceso. Um segundo. Dois | O-18 | — | SH28 V03 |
+| SH29 | 3 s | Claire, close · 85 mm | Parada | Não puxa a mão; os olhos baixos nas mãos; a respiração para | C-21 | — | SH29 V03 |
+| SH30 | 2 s | Olivia, close · 85 mm | Leve na mão | Olha as duas mãos | O-18 | — | SH30 V02 |
+| SH31 | 2 s | = SH28 | Parada | **É Olivia quem levanta a mão primeiro** | — | — | SH28 V03 → SH31 V01 |
+| SH32 | 2,5 s | = SH30 | Leve na mão | A perda já no rosto | O-19 | — | SH32 V02 |
+| SH33 | 4 s | = SH15 | Parada | As duas na luz da mesa. Nenhuma fala | C-21, O-19 | → CUT TO | SH15 V02 |
 
 **Total ≈ 1:34** de planos. **Planos médios frontais:** 0 de 33 (os closes são de três quartos, iluminados de baixo). **Uma personagem falando por geração.** As falas curtas ("Yes.", "It's after six.") em clipes de 5–6 s, e a fala de Olivia dividida em dois planos com a respiração no meio.
 
@@ -113,7 +113,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH##_KF_V##.png
 | `SH07_KF` | SH07 | De cima, a caixa aberta com um único envelope; a mão de Olivia parada sobre ele |
 | `SH11_KF` | SH11 | **Pela lupa** (feito aqui): um círculo do negativo V81, Claire dormindo, invertida |
 | `SH13_KF` | SH13 | As mãos de Olivia passando a tira no scanner, à noite |
-| `SH14_KF` | SH14 | O laptop na mesa escura, **a foto V80 na tela** (gerada no ChatGPT, V87) |
+| `SH14_KF` | SH14 | O laptop na mesa escura, **a foto V80 na tela** (a cena no ChatGPT; a foto V80 original colada digitalmente) |
 | `SH15_KF` | SH15, 19, 33 | As duas na altura da mesa, rostos em âmbar, sem se olhar; o laptop aceso entre elas |
 | `SH16_KF` | SH16, 18 | Claire, close de três quartos, em âmbar, olhando para baixo; os olhos começando a brilhar |
 | `SH21_KF` | SH21 | Close extremo da boca de Olivia, a pinta, a respiração, em âmbar |
@@ -135,7 +135,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH##_KF_V##.png
 | Escritório | `03_LOCATIONS/FABRICA_RESTAURACAO/` · prancha V73 · keyframes da SC003 e SC004 | Aprovados |
 | A tira e a foto | `S01E03_PROP_NEGATIVO-CLAIRE-DORMINDO_V01.png` (V81) · `S01E03_PROP_FOTO-CLAIRE-DORMINDO_V01.png` (V80) | Aprovados |
 | A caixa | `S01E03_PROP_PRANCHA-OBJETOS_V01.png` | Aprovada |
-| Keyframes da cena | 21 novos no ChatGPT + SH11 digital + INS-SLEEVE da SC003 | A gerar |
+| Keyframes da cena | 21 novos no ChatGPT + SH11 digital + INS-SLEEVE da SC003 | ✅ Aprovados (V135) |
 
 ## 8. Geração (direção neutra)
 - **Bloco de interpretação, Claire:** *Claire chose to stay after six and will not admit it. She never looks at Olivia while she asks. Her voice drops on "You could have woken me." When the tear comes she fights it, turns her face to the dark glass and wipes it with the back of her hand. When Olivia's hand covers hers, she does not pull away and does not respond: perfectly still, eyes on their hands, breath stopped.*
@@ -170,7 +170,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH##_KF_V##.png
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | ✅ pacote aprovado (N49); keyframes a gerar |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote (N49), 23 keyframes e animatic (V135) |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 

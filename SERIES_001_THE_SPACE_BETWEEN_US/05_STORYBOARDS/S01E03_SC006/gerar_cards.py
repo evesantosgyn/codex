@@ -3,7 +3,11 @@ ROOT='/home/user/codex'; SER=ROOT+'/SERIES_001_THE_SPACE_BETWEEN_US'
 OUT=SER+'/05_STORYBOARDS/S01E03_SC006/shots'; os.makedirs(OUT,exist_ok=True)
 schema=json.load(open(ROOT+'/templates/shot-card.schema.json'))
 IMG='06_GENERATED_ASSETS/IMAGES/'
-KF=lambda n: IMG+f'TSBU_S01E03_SC006_SH{n:02d}_KF_V01.png'
+import glob
+def KF(n):
+    v=sorted(glob.glob(SER+'/'+IMG+f'TSBU_S01E03_SC006_SH{n:02d}_KF_V*.png'))
+    assert v, f'keyframe SH{n:02d} não existe'
+    return v[-1][len(SER)+1:]  # a versão aprovada mais recente
 def h(f):
     q=SER+'/'+f
     return hashlib.sha256(open(q,'rb').read()).hexdigest() if os.path.exists(q) else None
@@ -69,7 +73,7 @@ card(32,2.5,32,'Olivia close','light handheld','85mm','The loss already in her f
 card(33,4,15,'= SH15','static','35mm','Neither speaks','Still','Apart','Nothing more can be said tonight','Static two-shot at table height: both in the same amber, silent; then cut.',[CL(['EXP-C-21']),OL(['EXP-O-19'])],sfx='Music out on the cut'),
 ]
 for c in S:
-    a=c['assets']; fs=a['character_refs']+a['voice_refs']+a['location_refs']
+    a=c['assets']; fs=[f for f in [a['first_frame'],a['last_frame']] if f]+a['character_refs']+a['voice_refs']+a['location_refs']
     a['asset_hashes']={f:h(f) for f in fs if h(f)}
     assert all(h(f) for f in fs), [f for f in fs if not h(f)]
     jsonschema.validate(c,schema)
