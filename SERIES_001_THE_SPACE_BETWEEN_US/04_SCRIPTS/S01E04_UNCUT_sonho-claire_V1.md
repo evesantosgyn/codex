@@ -1,6 +1,6 @@
 # Cena extra · O sonho de Claire, "Two Seconds" · V1
 
-> **Status:** PROPOSED. **Não foi pedido por Evelin:** escrevi por um mal-entendido (a direção da N57 era para "Eight Minutes"). Fica como proposta para o EP04; manter, mudar ou descartar fica a critério dela.
+> **Status:** a cena, com a cena de amor no sonho, foi **mantida por Evelin** (N58). O lugar onde entra e os detalhes (itens 1 a 4 abaixo) seguem como PROPOSED.
 > **Regras:** N53 (sonho com os visuais do presente; é desejo e não resolve a relação), N55 (beijo COMMON; R4 UNCUT_ONLY com ALT_ORIGINAL). Sem atos sexuais explícitos: a intimidade aparece em fragmentos, silhueta e elipse.
 
 | Campo | |
