@@ -41,7 +41,7 @@
 - **O último plano (proposta):** **de fora, pelo para-brisa molhado**: as duas no brilho do painel, a chuva escorrendo no vidro. É um ângulo novo na van, e fecha a cena com as duas juntas.
 
 ## 5. Continuidade
-- **Eixo:** June olha para a **direita** (para Olivia); Olivia, quando olha a caixa, olha **para baixo**. É o mesmo eixo da SC008 do EP02.
+- **Eixo:** June olha para a **direita** (para Olivia); Olivia, quando olha a caixa, olha **para baixo**. É o mesmo eixo da SC008 do EP02. **No SH12, visto de fora e de frente, os lados se invertem:** June fica à direita do quadro, Olivia à esquerda.
 - **Figurino:**
     - **Olivia L1** com o casaco longo de lã verde-oliva (o da SC007); o anel fino dourado; sem relógio; uma pinta, do lado esquerdo dela.
     - **June L5:** suéter bordô de tricô grosso, **o sobretudo caramelo da noite**, relógio de mostrador branco e pulseira escura no pulso esquerdo; cabelo escuro solto; **nunca verde-oliva**.
@@ -56,18 +56,18 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH##_KF_V##.png
 
 | Plano | Dur. | Enquadramento · lente | Câmera | Ação | Expressão | Fala | Keyframe |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SH01 | 4 s | Geral de trás dos bancos · 24 mm | Leve na mão | June ao volante, motor desligado; Olivia com a caixa no colo; pelo para-brisa, a rua escura e a fábrica | J-20, O-20 | (a chuva começando) | SH01 |
-| SH02 | 3 s | O para-brisa · 100 mm macro | Parada | As primeiras gotas no vidro; os postes desfocados | — | (gotas) | SH02 |
-| SH03 | 3 s | Olivia, close · 50 mm | Leve na mão | Olha a caixa no colo, as mãos na tampa; quieta | O-20 | — | SH03 |
-| SH04 | 3 s | June, close · 50 mm | Leve na mão | Os olhos na rua, as mãos no volante; não liga a van | J-20 | — | SH04 |
-| SH05 | 2 s | = SH04 | Leve na mão | Sem tirar os olhos da rua | J-07 | JUNE: "You left one." | SH04 |
-| SH06 | 2 s | = SH03 | Leve na mão | A pausa | O-20 | — | SH03 |
-| SH07 | 2 s | = SH03 | Leve na mão | Sem erguer os olhos da caixa | O-20 | OLIVIA: "I know." | SH03 |
-| SH08 | 3 s | June, close, virada para Olivia · 50 mm | Leve na mão | Vira a cabeça e olha a amiga | J-11 | — | SH08 |
-| SH09 | 3 s | Por cima do ombro de June · 50 mm | Leve na mão | Olivia olha a caixa: não triste; como quem pôs algo no chão. Um respiro longo | O-20 | — | SH09 |
-| SH10 | 2 s | = SH08 | Leve na mão | June entende: não foi por acaso. Um aceno mínimo | J-11 | — | SH08 |
-| SH11 | 2 s | A chave na ignição · 100 mm macro | Parada | A mão de June gira a chave; o painel acende | — | (o motor) | SH11 |
-| SH12 | 4 s | De fora, pelo para-brisa molhado · 35 mm | Parada | As duas no brilho quente do painel; a chuva escorre no vidro | J-11, O-20 | → CUT TO | SH12 |
+| SH01 | 4 s | Geral de trás dos bancos · 24 mm | Leve na mão | June ao volante, motor desligado; Olivia com a caixa no colo; pelo para-brisa, a rua escura e a fábrica | J-20, O-20 | (a chuva começando) | SH01 V02 |
+| SH02 | 3 s | O para-brisa · 100 mm macro | Parada | As primeiras gotas no vidro; os postes desfocados | — | (gotas) | SH02 V01 |
+| SH03 | 3 s | Olivia, close · 50 mm | Leve na mão | Olha a caixa no colo, as mãos na tampa; quieta | O-20 | — | SH03 V01 |
+| SH04 | 3 s | June, close · 50 mm | Leve na mão | Os olhos na rua, as mãos no volante; não liga a van | J-20 | — | SH04 V01 |
+| SH05 | 2 s | = SH04 | Leve na mão | Sem tirar os olhos da rua | J-07 | JUNE: "You left one." | SH04 V01 |
+| SH06 | 2 s | = SH03 | Leve na mão | A pausa | O-20 | — | SH03 V01 |
+| SH07 | 2 s | = SH03 | Leve na mão | Sem erguer os olhos da caixa | O-20 | OLIVIA: "I know." | SH03 V01 |
+| SH08 | 3 s | June, close, virada para Olivia · 50 mm | Leve na mão | Vira a cabeça e olha a amiga | J-11 | — | SH08 V02 |
+| SH09 | 3 s | Por cima do ombro de June · 50 mm | Leve na mão | Olivia olha a caixa: não triste; como quem pôs algo no chão. Um respiro longo | O-20 | — | SH09 V02 |
+| SH10 | 2 s | = SH08 | Leve na mão | June entende: não foi por acaso. Um aceno mínimo | J-11 | — | SH08 V02 |
+| SH11 | 2 s | A chave na ignição · 100 mm macro | Parada | A mão de June gira a chave; o painel acende | — | (o motor) | SH11 V02 |
+| SH12 | 4 s | De fora, pelo para-brisa molhado · 35 mm | Parada | As duas no brilho quente do painel; a chuva escorre no vidro | J-11, O-20 | → CUT TO | SH12 V02 |
 
 **Total ≈ 33 s** de planos. **Planos médios frontais:** 1 de 12 (SH12). **Uma personagem falando por geração.**
 
@@ -90,7 +90,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH##_KF_V##.png
 | Figurinos | `S01E03_LOOK_JUNE_V01.png` (L5) · `S01E03_LOOK_OLIVIA_V01.png` (L1) · o casaco verde-oliva: `TSBU_S01E03_SC007_SH04_KF_V02.png` | Aprovados |
 | A van | `03_LOCATIONS/VAN_PRODUCAO/van_prancha.png` (V56) · keyframes da SC008 do EP02 | Aprovados |
 | A caixa | `TSBU_S01E03_SC007_SH01_KF_V01.png` | Aprovada |
-| Keyframes da cena | 8 novos | A gerar |
+| Keyframes da cena | 8 novos | ✅ Aprovados (V137) |
 
 ## 8. Geração (direção neutra)
 - **Bloco de interpretação, June:** *June knew all along. She doesn't start the van. Eyes on the road, she names it quietly, without accusing: "You left one." Then she turns and looks at her friend, and understands it was on purpose. A rare warmth in her eyes, no joke, no smile. She turns the key.*
@@ -119,7 +119,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH##_KF_V##.png
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | ✅ pacote aprovado (N51); keyframes a gerar |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote (N51), 8 keyframes e animatic (V137) |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 
