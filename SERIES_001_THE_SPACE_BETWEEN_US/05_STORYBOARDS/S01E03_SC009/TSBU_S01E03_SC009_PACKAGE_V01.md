@@ -54,7 +54,7 @@
 - **Texto nas telas (em inglês, exato do roteiro, gerado na imagem, V87):**
     - no celular de Claire: o contato **"Olivia"**; **"You kept them."**; e, na resposta, **"So did you."**;
     - no celular de Olivia: **"Claire"**; **"You kept them."**; e **"So did you."** sendo digitado.
-    - **A última mensagem de sete anos atrás (N52, cânone):** de **Olivia**, num balão recebido à esquerda, **legível**: **"Love you too, baby. I'll be home in 8 minutes"**. A data fica pequena e só indica que é antiga. Foi a promessa que Olivia não cumpriu; depois dela, Olivia parou de responder. No celular de Olivia, a mesma mensagem aparece como enviada, à direita.
+    - **A última mensagem de sete anos atrás (N52, cânone):** de **Olivia**, num balão recebido à esquerda, **legível**: **"Love you too, baby. I'll be home in 8 minutes"**. A data fica pequena e só indica que é antiga. Era uma mensagem comum: naquela noite Olivia chegou em casa, e partiu na manhã seguinte (N56). Depois dela, a conversa escrita termina. No celular de Olivia, a mesma mensagem aparece como enviada, à direita.
 - **Cenas adjacentes:** a SC008 terminou com o motor ligado e o painel aceso; o EP04 começa na manhã seguinte.
 
 ## 6. Roteiro e decupagem
