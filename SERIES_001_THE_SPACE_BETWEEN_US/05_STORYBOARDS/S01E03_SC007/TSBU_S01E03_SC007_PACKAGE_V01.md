@@ -59,23 +59,23 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH##_KF_V##.png
 
 | Plano | Dur. | Enquadramento · lente | Câmera | Ação | Expressão | Fala | Keyframe |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SH01 | 3 s | Mãos de Olivia na caixa, de cima · 50 mm | Parada | Fecha a tampa da caixa de metal e prende a trava | — | (o clique da trava) | SH01 |
-| SH02 | 3 s | Olivia, médio, de pé junto à mesa · 50 mm | Leve na mão | Veste o casaco longo verde-oliva; os olhos baixos; não olha para Claire nem para a tira | O-19 | — | SH02 |
-| SH03 | 3 s | Claire, close · 85 mm | Parada | Imóvel, os olhos baixos na mesa, onde estavam as mãos | C-21 | — | SC006 SH29 V03 |
-| SH04 | 2 s | Olivia na porta de vidro, a caixa debaixo do braço · 50 mm | Leve na mão | Para na porta, a mão no batente | O-19 | — | SH04 |
-| SH05 | 3 s | = SH04 | Leve na mão | Vira o rosto por cima do ombro; uma respiração; baixo, com carinho | O-14 | OLIVIA: "Goodnight, Claire." | SH04 |
-| SH06 | 2 s | Claire, close, olhando para a porta · 85 mm | Parada | Ergue os olhos para a porta. Não responde | C-25 | — | SH06 |
-| SH07 | 4 s | Pela divisória, o ombro de Claire desfocado em primeiro plano · 35 mm | Parada | Olivia atravessa o salão escuro, pequena, até perto do refletor, e some | — | (passos sumindo) | SH07 |
-| SH08 | 3 s | Claire sozinha, na altura da mesa · 35 mm | Parada | A mesa ainda acesa; a cadeira vazia do outro lado | C-27 | — | SH08 |
-| SH09 | 3 s | A tira no vidro aceso, de cima · 100 mm macro | Parada | Onde estava a mão de Olivia: **a última tira**. Fora do envelope, fora da caixa | — | — | SH09 |
-| SH10 | 2 s | = SH06 | Parada | Claire olha a porta de novo | C-37 | — | SH06 |
-| SH11 | 2 s | Claire, close, olhando para a mesa · 85 mm | Parada | Olha a tira | C-20 | — | SH11 |
-| SH12 | 3 s | Mãos e tira · 100 mm macro | Parada | Os dedos de Claire pegam a tira **pelas bordas**, como Olivia ensinou | — | (uma respiração) | SH12 |
-| SH13 | 3 s | Claire, médio, de pé junto à cadeira · 50 mm | Parada | Tira o casaco cinza-chumbo da cadeira e o veste, a tira entre os dedos | C-06 | (a lã) | SH13 |
-| SH14 | 3 s | O peito, o forro do casaco · 100 mm macro | Parada | Abre um lado do casaco e desliza a tira no bolso interno do forro, junto ao peito | — | (o forro) | SH14 |
-| SH15 | 2 s | Mão no interruptor da mesa de luz · 100 mm macro | Parada | O dedo aperta o interruptor | — | (o clique; o zumbido para) | SH15 |
-| SH16 | 3 s | = SH11, no escuro | Parada | A luz de baixo apaga; o rosto some no azul fraco do salão | C-27 | (silêncio) | SH16 |
-| SH17 | 4 s | Do salão escuro, pelo vidro (= SC006 SH01) · 24 mm | Parada | A ilha de luz do escritório apaga. Resta o refletor de trabalho | — | → CUT TO | SH17 |
+| SH01 | 3 s | Mãos de Olivia na caixa, de cima · 50 mm | Parada | Fecha a tampa da caixa de metal e prende a trava | — | (o clique da trava) | SH01 V01 |
+| SH02 | 3 s | Olivia, médio, de pé junto à mesa · 50 mm | Leve na mão | Veste o casaco longo verde-oliva; os olhos baixos; não olha para Claire nem para a tira | O-19 | — | SH02 V02 |
+| SH03 | 3 s | Claire, close · 85 mm | Parada | Imóvel, os olhos baixos na mesa, onde estavam as mãos | C-21 | — | SH29 V03 (SC006) |
+| SH04 | 2 s | Olivia na porta de vidro, a caixa debaixo do braço · 50 mm | Leve na mão | Para na porta, a mão no batente | O-19 | — | SH04 V02 |
+| SH05 | 3 s | = SH04 | Leve na mão | Vira o rosto por cima do ombro; uma respiração; baixo, com carinho | O-14 | OLIVIA: "Goodnight, Claire." | SH04 V02 |
+| SH06 | 2 s | Claire, close, olhando para a porta · 85 mm | Parada | Ergue os olhos para a porta. Não responde | C-25 | — | SH06 V02 |
+| SH07 | 4 s | Pela divisória, o ombro de Claire desfocado em primeiro plano · 35 mm | Parada | Olivia atravessa o salão escuro, pequena, até perto do refletor, e some | — | (passos sumindo) | SH07 V02 |
+| SH08 | 3 s | Claire sozinha, na altura da mesa · 35 mm | Parada | A mesa ainda acesa; a cadeira vazia do outro lado | C-27 | — | SH08 V02 |
+| SH09 | 3 s | A tira no vidro aceso, de cima · 100 mm macro | Parada | Onde estava a mão de Olivia: **a última tira**. Fora do envelope, fora da caixa | — | — | SH09 V01 |
+| SH10 | 2 s | = SH06 | Parada | Claire olha a porta de novo | C-37 | — | SH06 V02 |
+| SH11 | 2 s | Claire, close, olhando para a mesa · 85 mm | Parada | Olha a tira | C-20 | — | SH11 V02 |
+| SH12 | 3 s | Mãos e tira · 100 mm macro | Parada | Os dedos de Claire pegam a tira **pelas bordas**, como Olivia ensinou | — | (uma respiração) | SH12 V02 |
+| SH13 | 3 s | Claire, médio, de pé junto à cadeira · 50 mm | Parada | Tira o casaco cinza-chumbo da cadeira e o veste, a tira entre os dedos | C-06 | (a lã) | SH13 V01 |
+| SH14 | 3 s | O peito, o forro do casaco · 100 mm macro | Parada | Abre um lado do casaco e desliza a tira no bolso interno do forro, junto ao peito | — | (o forro) | SH14 V02 |
+| SH15 | 2 s | Mão no interruptor da mesa de luz · 100 mm macro | Parada | O dedo aperta o interruptor | — | (o clique; o zumbido para) | SH15 V02 |
+| SH16 | 3 s | = SH11, no escuro | Parada | A luz de baixo apaga; o rosto some no azul fraco do salão | C-27 | (silêncio) | SH16 V01 |
+| SH17 | 4 s | Do salão escuro, pelo vidro (= SC006 SH01) · 24 mm | Parada | A ilha de luz do escritório apaga. Resta o refletor de trabalho | — | → CUT TO | SH17 V01 |
 
 **Total ≈ 48 s** de planos. **Planos médios frontais:** 2 de 17 (SH02 e SH13). **Uma personagem falando por geração**, e só uma fala na cena.
 
@@ -106,7 +106,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH##_KF_V##.png
 | Escritório | `03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png` (V73) · keyframes da SC006 | Aprovados |
 | A porta de vidro da divisória | Na divisória, ponta direita | **Aprovada (N50)** |
 | A tira, a caixa, o casaco na cadeira | SC006 SH27–SH31 · `S01E03_PROP_PRANCHA-OBJETOS_V01.png` · SC006 SH02 | Aprovados |
-| Keyframes da cena | 11 novos + 3 edições + 1 reaproveitado | A gerar |
+| Keyframes da cena | 11 novos + 3 edições + 1 reaproveitado | ✅ Aprovados (V136) |
 
 ## 8. Geração (direção neutra)
 - **Bloco de interpretação, Claire:** *Claire is still suspended after the touch. She does not answer Olivia's goodnight; she only lifts her eyes to the door. Alone, she looks at the door, then at the strip Olivia left on the glowing glass, and decides without a word. She takes it by the edges, the way Olivia taught her, puts on her coat and slides it into the inside pocket, over her heart. She switches off the light table and stays in the dark.*
@@ -139,7 +139,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH##_KF_V##.png
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | ✅ pacote aprovado (N50); keyframes a gerar |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote (N50), 15 keyframes e animatic (V136) |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 
