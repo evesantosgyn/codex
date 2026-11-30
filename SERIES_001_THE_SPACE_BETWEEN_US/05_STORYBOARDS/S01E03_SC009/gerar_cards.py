@@ -61,7 +61,7 @@ card(19,3,19,'Claire close, phone light','static','85mm','She reads it, almost w
 card(20,3,20,'Claire close, turning to the wall','static','85mm','She lifts her eyes to the photo wall','Hope','Left, to the wall','—','Static close-up: Claire lifts her eyes from the phone to the photo wall on her left.',[CL(['EXP-C-45'])]),
 card(21,4,21,'The photo wall','static','35mm','The empty space where the small frame hung: the pale rectangle and the nail','—','—','She leaves it empty','Static: the photo wall in half-darkness; low among the framed photographs, an empty pale rectangle and a nail where a small frame used to hang.',[]),
 card(22,3,20,'= SH20','static','85mm',"She doesn't put it back. She stays",'Hope','At the wall','The space stays open','Static close-up: Claire keeps looking at the empty space on the wall; she does not move.',[CL(['EXP-C-45'])]),
-card(23,3,'06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH20_KF_V01.png','Black','—','—','CUT TO BLACK. END OF EPISODE 03','—','—','End','Cut to black.',[],sfx='The closing music'),
+card(23,3,'06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH20_KF_V03.png','Black','—','—','CUT TO BLACK. END OF EPISODE 03','—','—','End','Cut to black.',[],sfx='The closing music'),
 ]
 for c in S:
     a=c['assets']; fs=a['character_refs']+a['voice_refs']+a['location_refs']
