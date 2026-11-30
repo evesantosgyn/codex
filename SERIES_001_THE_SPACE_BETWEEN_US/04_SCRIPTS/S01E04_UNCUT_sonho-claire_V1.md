@@ -1,12 +1,12 @@
-# Cena extra · O sonho de Claire, "Two Seconds" · V1
+# EP04 "Almost" · Cold open: o sonho de Claire, "Two Seconds" · V1
 
-> **Status:** a cena, com a cena de amor no sonho, foi **mantida por Evelin** (N58). O lugar onde entra e os detalhes (itens 1 a 4 abaixo) seguem como PROPOSED.
+> **Status:** **APROVADO** (N59, 2026-11-30): é o **cold open do EP04**, como está escrito. Versões: UNCUT com a cena de amor; ORIGINAL cortando no beijo (ALT 8A).
 > **Regras:** N53 (sonho com os visuais do presente; é desejo e não resolve a relação), N55 (beijo COMMON; R4 UNCUT_ONLY com ALT_ORIGINAL). Sem atos sexuais explícitos: a intimidade aparece em fragmentos, silhueta e elipse.
 
 | Campo | |
 |---|---|
-| **Episode** | S01E04 "Almost" (proposta: abre o episódio, antes do cold open, que ainda não foi escrito) |
-| **Scene ID** | S01E04_CO_UC01 |
+| **Episode** | S01E04 "Almost" |
+| **Scene ID** | S01E04_CO (o cold open do episódio) |
 | **Scene title** | Two Seconds |
 | **Distribution** | Mista: a aproximação e o beijo são COMMON; a cena de amor é UNCUT_ONLY; há um ALT_ORIGINAL |
 | **Romantic intensity** | R4 na UNCUT; R3 na ORIGINAL |
@@ -20,7 +20,7 @@
 | **Relationship state after** | Acordada, nada mudou. **Claire sabe o que quer e não vai dizer.** É o motor do EP04 |
 | **Continuity restrictions** | Começa **exatamente** como a SC006: as mesmas mãos e o mesmo brilho. A diferença: Olivia não retira a mão. Ao acordar, Claire está sozinha (o sonho não resolve nada). A tira do negativo (SC007) está no criado-mudo, ao lado dela, e mostra que foi a mesma noite |
 | **Consent and reciprocity** | A cena inverte o real. Na SC006 Claire não retribuiu; no sonho, **é ela quem entrelaça os dedos e quem puxa Olivia para perto**. Olivia espera a resposta antes de cada passo, e a resposta de Claire é sempre clara |
-| **Insertion point** | Proposta: **a abertura do EP04**, na manhã seguinte à noite do EP03. Alternativa: dentro do EP03, depois da SC009. Não recomendo, porque o EP03 já termina em "Eight Minutes" |
+| **Insertion point** | **O cold open do EP04** (N59): a manhã seguinte à noite do EP03. Depois dele, o título |
 | **Original version** | Os planos 1 a 7, o ALT 8A e os planos 15 a 17 |
 | **Uncut version** | Os planos 1 a 17, sem o 8A |
 
@@ -109,7 +109,9 @@ wrist.
 
 She closes her hand.
 
-                                                  [EP04 begins]
+                                                  CUT TO BLACK.
+
+                         TITLE: THE SPACE BETWEEN US
 ```
 
 > **Por que "Wake up, Claire":** é o avesso da SC006 ("If I'd woken you, I wouldn't have gone"). No sonho, Olivia a acorda. E acordar é perdê-la de novo. Na ORIGINAL a fala não existe, e o corte seco faz o mesmo papel.
@@ -179,9 +181,4 @@ She closes her hand.
 
 ## Approval status
 
-**PROPOSED.** Para aprovar:
-
-1. Onde entra: abrindo o EP04 (recomendado), ou depois da SC009 do EP03.
-2. A cena de amor como está: relógio, grampo, ombro, botões, silhueta, "depois".
-3. A fala "Wake up, Claire.", só na UNCUT.
-4. Acordar com a tira no criado-mudo e a mão espalmada na cama.
+**APROVADO** (N58, N59). É o cold open do EP04 como está escrito: o lugar, a cena de amor, a fala "Wake up, Claire." (só na UNCUT) e o despertar com a mão na cama e a tira no criado-mudo.
