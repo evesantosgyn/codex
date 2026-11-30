@@ -1,0 +1,110 @@
+{
+  "shot_id": "S01E03_SC007_SH10",
+  "scene_id": "S01E03_SC007",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N50"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "Was it on purpose?",
+    "action": "She looks at the door again",
+    "dialogue": [],
+    "emotion": "Doubt",
+    "tears_level": 0,
+    "gaze": "Right, toward the door",
+    "camera": "static",
+    "framing": "= SH06",
+    "lens_reference": "85mm",
+    "duration_s": 2,
+    "reaction_of": null,
+    "continuity": [
+      "Axis: Claire LEFT of the light table (back to the glass partition), Olivia RIGHT; the office door is a glass door in the partition, at the right end; Claire looks right and back to see it",
+      "Claire L7: dark-brown hair with curtain bangs (never copper), brown eyes, dark-red silk blouse, silver-case white-dial watch on her LEFT wrist, ONE dark-red pendant, NO rings; the charcoal wool coat is on the wooden chair until SH13, then she wears it"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "Office at night; the empty hall muffled beyond the glass; the light-table hum until SH15",
+      "sfx": "",
+      "music": ""
+    },
+    "neutral_prompt": "Static close-up: Claire looks toward the door again, a small frown of doubt. Night in the foreman's office, right after the touch: the sconce is OFF; the only light is the glowing light table from below, amber through the orange negative bases; beyond the black-framed glass partition the empty factory hall is dark blue with one work light on the floor. Until SH15 the light table is on; from SH16 it is off.",
+    "forbidden": [
+      "the sconce lit",
+      "music",
+      "Olivia looking at the strip"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-CLAIRE",
+        "look_id": "L7",
+        "expression_ids": [
+          "EXP-C-37"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH06_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH16_KF_V02.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH01_KF_V03.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH15_KF_V02.png"
+    ],
+    "asset_hashes": {
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp": "aefa60dd42cd85faf8a419433a662d347530ec0f9d823445824869b250da8a6b",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE_V01.png": "4738fee5774068764292ad9ae256c09424335a9251fd93821642c303306efe9f",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH16_KF_V02.png": "8ea942b2863d7fc18f27e247495205d4c90e28aa911ca50db1f8a2c3e596230d",
+      "03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png": "6e5f500d8dcee1659634325502a9c4a9f9af9af72b14f520b566a239cf00f4a1",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH01_KF_V03.png": "d196cef02a2085460e4dc9f2248870e089ca75dda2a798ffa9756e811627fbd5",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH15_KF_V02.png": "07f8cd4af75dd9d395ab423c5c2f9f243d62b6d0b321f9ea16c87d4ed454dc34"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

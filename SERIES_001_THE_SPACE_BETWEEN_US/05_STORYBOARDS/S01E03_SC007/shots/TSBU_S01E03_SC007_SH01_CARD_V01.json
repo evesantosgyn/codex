@@ -1,0 +1,110 @@
+{
+  "shot_id": "S01E03_SC007_SH01",
+  "scene_id": "S01E03_SC007",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N50"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "The work is over",
+    "action": "She closes the lid and fastens the latch",
+    "dialogue": [],
+    "emotion": "—",
+    "tears_level": 0,
+    "gaze": "—",
+    "camera": "static",
+    "framing": "Olivia's hands on the metal box, from above",
+    "lens_reference": "50mm",
+    "duration_s": 3,
+    "reaction_of": null,
+    "continuity": [
+      "Axis: Claire LEFT of the light table (back to the glass partition), Olivia RIGHT; the office door is a glass door in the partition, at the right end; Claire looks right and back to see it",
+      "Olivia L1: messy dark-blond bun, green-hazel eyes, olive shirt, ONE beauty mark below her lower lip on her left side, no watch, one thin gold ring on her right hand; she puts on the long olive-green wool coat (from the pilot) in SH02"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "Office at night; the empty hall muffled beyond the glass; the light-table hum until SH15",
+      "sfx": "The latch clicks",
+      "music": ""
+    },
+    "neutral_prompt": "Static top-down insert: Olivia's hands (thin gold ring, no watch, olive cuff) closing the lid of the worn metal box with luggage stickers and fastening the latch. Night in the foreman's office, right after the touch: the sconce is OFF; the only light is the glowing light table from below, amber through the orange negative bases; beyond the black-framed glass partition the empty factory hall is dark blue with one work light on the floor. Until SH15 the light table is on; from SH16 it is off.",
+    "forbidden": [
+      "the sconce lit",
+      "music",
+      "Olivia looking at the strip"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-OLIVIA",
+        "look_id": "L1",
+        "expression_ids": []
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH04_KF_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC003_KF-O1_V01.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH01_KF_V03.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH15_KF_V02.png"
+    ],
+    "asset_hashes": {
+      "02_CHARACTERS/OLIVIA_HAYES/olivia_ref-SC003_KF-O1.png": "56cff69589098f73be590ccbfb6eaa3fb5efa0220517b3d87be1d9fd7d475468",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png": "06afe521de855196e5afdb92352c1b5ffb4f6ef2bc4d479061eb90ca1564d63b",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH04_KF_V01.png": "72b98a47dd4f2cb4a435a98a19da2b17784794967763e19784fa227c3424a8f7",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC003_KF-O1_V01.png": "56cff69589098f73be590ccbfb6eaa3fb5efa0220517b3d87be1d9fd7d475468",
+      "03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png": "6e5f500d8dcee1659634325502a9c4a9f9af9af72b14f520b566a239cf00f4a1",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH01_KF_V03.png": "d196cef02a2085460e4dc9f2248870e089ca75dda2a798ffa9756e811627fbd5",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH15_KF_V02.png": "07f8cd4af75dd9d395ab423c5c2f9f243d62b6d0b321f9ea16c87d4ed454dc34"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

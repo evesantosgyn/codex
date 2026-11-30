@@ -1,0 +1,94 @@
+{
+  "shot_id": "S01E03_SC007_SH09",
+  "scene_id": "S01E03_SC007",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-11-30",
+      "decision": "N50"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "She left one",
+    "action": "Where Olivia's hand was: the last strip. Out of its sleeve, out of the box",
+    "dialogue": [],
+    "emotion": "—",
+    "tears_level": 0,
+    "gaze": "—",
+    "camera": "static",
+    "framing": "The strip on the glowing glass, from above",
+    "lens_reference": "100mm macro",
+    "duration_s": 3,
+    "reaction_of": null,
+    "continuity": [
+      "Axis: Claire LEFT of the light table (back to the glass partition), Olivia RIGHT; the office door is a glass door in the partition, at the right end; Claire looks right and back to see it"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "Office at night; the empty hall muffled beyond the glass; the light-table hum until SH15",
+      "sfx": "Only the hum",
+      "music": ""
+    },
+    "neutral_prompt": "Static top-down macro: the last strip alone on the glowing glass, no hands. The last strip: a 120 color negative, square frames, orange base, NO sprocket holes, dark unreadable frames (a head on a pillow), the same strip as SC006 SH27-SH31. Night in the foreman's office, right after the touch: the sconce is OFF; the only light is the glowing light table from below, amber through the orange negative bases; beyond the black-framed glass partition the empty factory hall is dark blue with one work light on the floor. Until SH15 the light table is on; from SH16 it is off.",
+    "forbidden": [
+      "the sconce lit",
+      "music",
+      "Olivia looking at the strip"
+    ],
+    "characters": []
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH09_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [],
+    "voice_refs": [],
+    "location_refs": [
+      "03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH01_KF_V03.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH15_KF_V02.png"
+    ],
+    "asset_hashes": {
+      "03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png": "6e5f500d8dcee1659634325502a9c4a9f9af9af72b14f520b566a239cf00f4a1",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH01_KF_V03.png": "d196cef02a2085460e4dc9f2248870e089ca75dda2a798ffa9756e811627fbd5",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH15_KF_V02.png": "07f8cd4af75dd9d395ab423c5c2f9f243d62b6d0b321f9ea16c87d4ed454dc34"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

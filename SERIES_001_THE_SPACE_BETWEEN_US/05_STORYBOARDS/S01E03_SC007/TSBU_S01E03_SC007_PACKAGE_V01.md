@@ -6,7 +6,7 @@
 | Campo | Valor |
 |---|---|
 | Série / episódio / cena | TSBU · S01E03 "The Things We Kept" · SC007 "Left Behind" |
-| Versão / status | V01 · 🟡 **PROPOSTO** (aguarda o G1) |
+| Versão / status | V01 · ✅ **APROVADO** (2026-11-30, N50) |
 | Roteiro de origem | `04_SCRIPTS/S01E03_THE-THINGS-WE-KEPT_V1.md`, Scene 007 (APROVADO, N42) |
 | Duração-alvo | **~48 s** de planos · **~1:00–1:10** com os silêncios (roteiro: 0:45) |
 | Planos / keyframes | **17 planos** · **15 keyframes** (11 novos, 3 por edição de imagens aprovadas, 1 reaproveitado da SC006) |
@@ -104,7 +104,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH##_KF_V##.png
 | Rostos e expressões | Pranchas de Claire e de Olivia; keyframes aprovados da SC006 | Aprovados |
 | Figurinos | `S01E03_LOOK_CLAIRE_V01.png` (L7) · `S01E03_LOOK_OLIVIA_V01.png` (L1) · o casaco verde-oliva: `S01E01_SC003_KF-O1_V01.png` | Aprovados |
 | Escritório | `03_LOCATIONS/FABRICA_RESTAURACAO/fabrica_ref-escritorio-capataz.png` (V73) · keyframes da SC006 | Aprovados |
-| A porta de vidro da divisória | — | **Proposta nesta cena** |
+| A porta de vidro da divisória | Na divisória, ponta direita | **Aprovada (N50)** |
 | A tira, a caixa, o casaco na cadeira | SC006 SH27–SH31 · `S01E03_PROP_PRANCHA-OBJETOS_V01.png` · SC006 SH02 | Aprovados |
 | Keyframes da cena | 11 novos + 3 edições + 1 reaproveitado | A gerar |
 
@@ -139,7 +139,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH##_KF_V##.png
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | 🟡 pacote proposto |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote aprovado (N50); keyframes a gerar |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 
