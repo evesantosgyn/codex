@@ -40,7 +40,7 @@
       "sfx": "",
       "music": ""
     },
-    "neutral_prompt": "Static close-up: Claire looks at the strip against the light, the cool light of the screen on her face, eyes soft and far away. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
+    "neutral_prompt": "Static close-up: Claire looks straight ahead at the strip held against the light, the cool light of the screen on her face; as she looks, her brow slowly releases and her eyes go soft and far away. Night. Study: the cool white light of the iMac screen and a warm desk lamp; the photo wall in half-darkness. Van: rain on the glass, the low warm dashboard glow, the cold light of a phone on Olivia's face. All on-screen text in English, exactly as written, generated in the image (V87). The old message is from OLIVIA, legible: 'Love you too, baby. I'll be home in 8 minutes' (N52).",
     "forbidden": [
       "spoken dialogue",
       "tears falling",
@@ -57,7 +57,7 @@
     ]
   },
   "assets": {
-    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH05_KF_V01.png",
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH05_KF_V04.png",
     "last_frame": null,
     "character_refs": [
       "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp",
@@ -73,6 +73,7 @@
       "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC008_SH01_KF_V02.png"
     ],
     "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_SH05_KF_V04.png": "8957256981a7d33ca2ccb00025550fedbca6f6d5317a9b1e957d8440e08fe8fc",
       "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp": "aefa60dd42cd85faf8a419433a662d347530ec0f9d823445824869b250da8a6b",
       "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE_V01.png": "4738fee5774068764292ad9ae256c09424335a9251fd93821642c303306efe9f",
       "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH16_KF_V02.png": "8ea942b2863d7fc18f27e247495205d4c90e28aa911ca50db1f8a2c3e596230d",
