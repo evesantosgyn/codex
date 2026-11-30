@@ -86,6 +86,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V145 | **Claire aos 28: referência de identidade APROVADA** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE-28_V01.png`): frente, três quartos e perfil; sem franja, testa à mostra; cabelo castanho-escuro uniforme; olhos castanho-escuros; batom vinho, argolas douradas; sem relógio, anel ou colar. Confere com a V55 e a V80. **Lição:** para sete anos atrás, a referência de rosto é a V55/V80, não o identity pack de hoje (a franja muda a leitura do rosto) | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V144 | **Linguagem visual das lembranças:** a cor e o grão das fotos de Olivia (V55, V80): mais quente, grão de filme, luz natural; o presente mantém as assinaturas atuais. Moldura: toda lembrança começa e termina num rosto do presente | APROVADO (2026-11-30) | N62 |
 | V143 | **Figurinos das cenas extras e do sonho APROVADOS:** **Claire, sete anos atrás:** pijama de seda preto com **conjunto de lingerie de renda preta** (sutiã e calcinha); a **camisa branca oversized** dela (Olivia a veste na manhã de "Morning Light"). **Olivia, sete anos atrás:** **jaqueta de lona clara**, camisa por baixo e **top de algodão cru**; a bolsa de câmera de lona verde (a mesma de hoje). **Claire no sonho (EP04 CO):** **combinação de seda preta** sob a blusa L7. Imagens de referência a gerar | APROVADO (2026-11-30) | N62 |
 | V142 | **P25 resolvida: a tatuagem de câmera de Olivia (V27) já existia há sete anos**; aparece nas lembranças | APROVADO (2026-11-30) | P25 |
@@ -265,6 +266,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-11-30 | Claire aos 28: referência de identidade aprovada (V145) | Showrunner GL AI |
 | 2026-11-30 | EP03: Morning Light e Eight Minutes aprovadas, com a lingerie; exceções de personagem nas lembranças (N62); figurinos (V143); cor das lembranças (V144) | Showrunner GL AI |
 | 2026-11-30 | Gemidos permitidos nas cenas de amor UNCUT (N61) | Showrunner GL AI |
 | 2026-11-30 | Padrão de cena de amor, com closes de corpo sem rosto como na referência (N60) | Showrunner GL AI |
