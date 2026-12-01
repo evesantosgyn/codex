@@ -6,3 +6,4 @@ Pacote: `TSBU_S01_APTO-7ANOS_CHATGPT_biblia-imagem_V01.md`. Ferramenta: ChatGPT 
 |---|---|---|---|---|
 | `06_GENERATED_ASSETS/IMAGES/S01_LOC_APTO-7ANOS_ENTRADA_V01.png` | 1 | 2026-12-01 | Nenhuma | `2fca2d9a9ee798453196ef474d03a009c96f0e8b2bab9e0f7b4218056a1e7817` |
 | `06_GENERATED_ASSETS/IMAGES/S01_LOC_APTO-7ANOS_HALL_V01.png` | 1 | 2026-12-01 | Nenhuma (a face interna da porta parece molhada; fica de lado e desfocada nos planos) | `b91e0787e0b279e51d0a6510dc852c60f8fa74e8ffff7b55273173618bc885ac` |
+| `06_GENERATED_ASSETS/IMAGES/S01_LOC_APTO-7ANOS_CORREDOR_V01.png` | 1 | 2026-12-01 | Três gerações: a 1ª saiu o hall do prédio com o número "4B" (não canônico); a 2ª com porta e batentes brancos; a 3ª com a madeira escura | `489e11a78ed72ff1044a88e6594185119a236d66cb5c18d38a8ef7842cc39cc2` |
