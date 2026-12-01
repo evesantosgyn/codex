@@ -16,7 +16,7 @@
 Claire mora aqui **há mais de sete anos**: é o apartamento que Olivia conheceu. O prédio tem portaria, e o porteiro antigo ainda reconhece Olivia, por isso ela chega direto à porta (SC003, cold open). A direção de arte deve sugerir camadas de tempo: objetos novos e impecáveis convivendo com poucos objetos antigos guardados.
 
 ## Sete anos atrás (V150, N63)
-Ver `mapa-hoje-e-sete-anos_V01.md`. A planta é a mesma. Depois da partida, Claire refez a sala e a entrada; o quarto ficou igual. Trocou o modelo da maçaneta (redonda de latão → alavanca de bronze), **não a fechadura**: a chave de Olivia ainda abre a porta, e ela não sabe.
+Ver `mapa-hoje-e-sete-anos_V01.md` e a **prancha de sete anos atrás** `S01_LOC_APTO-7ANOS_PRANCHA_V01.png` (V151). A planta é a mesma. Depois da partida, Claire refez a sala e a entrada; o quarto ficou igual. Trocou o modelo da maçaneta (redonda de latão → alavanca de bronze), **não a fechadura**: a chave de Olivia ainda abre a porta, e ela não sabe.
 
 ## Conceito de direção
 O apartamento é uma extensão de Claire: visualmente impecável, mas com pequenos elementos que revelam sua vida emocional. **Ideia narrativa registrada:** uma fotografia antiga guardada num lugar discreto pode se tornar elemento da trama (provavelmente ligada ao EP03, "The Things We Kept").

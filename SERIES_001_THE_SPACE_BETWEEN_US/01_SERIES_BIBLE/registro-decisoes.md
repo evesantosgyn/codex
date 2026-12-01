@@ -87,6 +87,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V151 | **Bíblia de imagem do apartamento de Claire sete anos atrás COMPLETA e APROVADA**: entrada, hall do prédio, corredor, sala, jantar, cozinha, ateliê (`06_GENERATED_ASSETS/IMAGES/S01_LOC_APTO-7ANOS_*_V01.png`), o quarto (`S01E03_LOC_QUARTO-CLAIRE_NOITE/AMANHECER_V01.png`, o mesmo de hoje) e a prancha (`03_LOCATIONS/APARTAMENTO_CLAIRE/S01_LOC_APTO-7ANOS_PRANCHA_V01.png`). Manifesto: `05_STORYBOARDS/S01_APTO-7ANOS/TSBU_S01_APTO-7ANOS_MANIFEST_V01.md`. **Referência obrigatória de toda lembrança no apartamento.** Detalhes que ficam: as câmeras de Olivia na estante; a poltrona caramelo, a única peça da sala que ficou; o jantar como mesa de trabalho das duas; o ateliê dividido, com a parede de fotos à esquerda, mais cheia, e a V55 numa moldura apoiada na mesa (Claire só a pendurou depois). **P27 resolvida:** a foto de duas pessoas do corredor (SH10) não precisa de definição; é de fundo, anônima | APROVADO (2026-12-01) | V150 |
 | V150 | **Mapa do apartamento de Claire, hoje × sete anos atrás, APROVADO** (`03_LOCATIONS/APARTAMENTO_CLAIRE/mapa-hoje-e-sete-anos_V01.md` e `APTO-CLAIRE_MAPA_HOJE-E-SETE-ANOS_V01.png`), a partir dos keyframes de "Eight Minutes". A planta é a mesma; **depois da partida, Claire refez a sala e a entrada; o quarto ela não mudou**. No hall do prédio, em frente à porta, há uma janela alta (a chuva vista pela porta). Jantar, cozinha e ateliê de sete anos atrás entram na bíblia de imagem | APROVADO (2026-12-01) | Keyframes SC009_UC01 |
 | V149 | **Figurinos íntimos e da manhã APROVADOS** (`06_GENERATED_ASSETS/IMAGES/S01E03_FIGURINO-PECAS_V01.png`, foto de produto): o conjunto de renda preta (sutiã sem aro e calcinha; **no corpo, com forro**, N60), a combinação de seda preta (EP04 CO), o top de algodão cru de Olivia e a camisa branca de Claire. Corrige a V147: a renda agora tem referência | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
 | V148 | **Olivia aos 26 com a camisa branca de Claire APROVADA** (`06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA-26_CAMISA_V01.png`): a camisa grande, mangas dobradas, a câmera de médio formato com visor por cima (bate com os negativos 120 quadrados). Referência de figurino: nos keyframes de "Morning Light", ela olha para a câmera no colo e a cama tem o edredom branco da V80 | APROVADO (2026-11-30) | Manifesto UNCUT_REFS |
@@ -272,6 +273,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-12-01 | Bíblia de imagem do apartamento sete anos atrás completa (V151); P27 resolvida | Showrunner GL AI |
 | 2026-12-01 | Mapa do apartamento hoje × sete anos atrás aprovado (V150); a chave de Olivia ainda abre a porta (N63) | Showrunner GL AI |
 | 2026-11-30 | Figurinos íntimos e da manhã aprovados (V149) | Showrunner GL AI |
 | 2026-11-30 | Olivia aos 26 com a camisa branca aprovada (V148) | Showrunner GL AI |
