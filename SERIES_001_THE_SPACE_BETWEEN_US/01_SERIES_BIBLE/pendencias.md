@@ -4,6 +4,15 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 ## Abertas
 
+### P26 — A maçaneta da porta de Claire: sete anos atrás × hoje (2026-12-01)
+- "Eight Minutes" (SH05, keyframe aprovado) mostra **maçaneta redonda de latão** com fechadura; o piloto (SC002, SC003) mostra **puxador de alavanca de bronze**.
+- Proposta: diferença de época. Leitura possível, ainda não cânone: Claire trocou a fechadura depois da partida, e Olivia ficou com uma chave que não abre mais nada.
+- Ver `03_LOCATIONS/APARTAMENTO_CLAIRE/mapa-hoje-e-sete-anos_V01.md` §4.
+
+### P27 — A foto de duas pessoas no corredor, sete anos atrás (2026-12-01)
+- No SH10 de "Eight Minutes", uma das fotos P&B do corredor mostra duas pessoas de cabelo escuro. Não está definido quem são.
+- Até decidir: a foto nunca aparece em close.
+
 ### P11 — Pipeline técnico (PARCIAL)
 - ✅ Vídeo: **MiniMax H3 (Hailuo 3)**. ✅ Consistência: **LoRA** por personagem (decisão de 2026-11-12; ver `00_ESTUDIO/04_manual-ferramentas.md`).
 - Falta: modelo-base das LoRAs e onde rodam; quais personagens já têm LoRA; ferramenta de imagem/keyframe; origem das vozes ✅ (áudio nativo do H3); montagem; legendas; workflows do ComfyUI; se o 3868×2160 do teste veio de upscale.
