@@ -4,11 +4,6 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 ## Abertas
 
-### P26 — A maçaneta da porta de Claire: sete anos atrás × hoje (2026-12-01)
-- "Eight Minutes" (SH05, keyframe aprovado) mostra **maçaneta redonda de latão** com fechadura; o piloto (SC002, SC003) mostra **puxador de alavanca de bronze**.
-- Proposta: diferença de época. Leitura possível, ainda não cânone: Claire trocou a fechadura depois da partida, e Olivia ficou com uma chave que não abre mais nada.
-- Ver `03_LOCATIONS/APARTAMENTO_CLAIRE/mapa-hoje-e-sete-anos_V01.md` §4.
-
 ### P27 — A foto de duas pessoas no corredor, sete anos atrás (2026-12-01)
 - No SH10 de "Eight Minutes", uma das fotos P&B do corredor mostra duas pessoas de cabelo escuro. Não está definido quem são.
 - Até decidir: a foto nunca aparece em close.
@@ -26,6 +21,11 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 - Voice Identity Packs: ferramenta definida (**áudio nativo do MiniMax H3**). ✅ Clipes de referência de **Claire** e **Maya** extraídos da SC001 (2026-11-12); ampliados na v02 (Claire 5,6 s; Maya 6,85 s). Falta definir as vozes de **Olivia** (SC003) e **June** (SC005).
 
 ## Resolvidas
+
+### P26 — A maçaneta da porta de Claire: sete anos atrás × hoje (2026-12-01) ✅ RESOLVIDA (N63: Claire trocou o modelo da maçaneta, não a fechadura; a chave de Olivia ainda abre a porta, e ela não sabe)
+- "Eight Minutes" (SH05, keyframe aprovado) mostra **maçaneta redonda de latão** com fechadura; o piloto (SC002, SC003) mostra **puxador de alavanca de bronze**.
+- Proposta: diferença de época. Leitura possível, ainda não cânone: Claire trocou a fechadura depois da partida, e Olivia ficou com uma chave que não abre mais nada.
+- Ver `03_LOCATIONS/APARTAMENTO_CLAIRE/mapa-hoje-e-sete-anos_V01.md` §4.
 
 ### P24 — Sete anos atrás: elas moravam juntas? (2026-11-30) ✅ RESOLVIDA (N54: moravam juntas, no apartamento de Claire)
 - A última mensagem diz "I'll be home in 8 minutes" (N52), e a foto de Claire dormindo é "the morning you left" (V80). Nenhum documento aprovado diz se "home" era o apartamento de Claire (o mesmo de hoje, P15) **dividido** pelas duas, ou se Olivia tinha a própria casa.

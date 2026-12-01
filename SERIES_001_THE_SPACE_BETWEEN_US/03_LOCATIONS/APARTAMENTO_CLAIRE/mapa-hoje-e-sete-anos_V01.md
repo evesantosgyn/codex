@@ -1,6 +1,6 @@
 # Apartamento de Claire · Mapa da locação: hoje × sete anos atrás · V01
 
-> **Status:** PROPOSED (aguardando aprovação de Evelin). Depois de aprovado, vale como referência obrigatória para **toda lembrança** passada no apartamento (N53).
+> **Status:** **APROVADO** (V150, 2026-12-01), com a leitura "a sala e a entrada mudaram; o quarto não" e a P26 resolvida (N63). Vale como referência obrigatória para **toda lembrança** passada no apartamento (N53).
 > **Imagem:** `APTO-CLAIRE_MAPA_HOJE-E-SETE-ANOS_V01.png` (esquema sem escala, norte para cima).
 > **Fontes:**
 > - **hoje:** a ficha (planta B corrigida), a prancha `apartamento_prancha.webp` e os keyframes do piloto (SC002 PLATE-N, PLATE-S, C01; SC003 C-DOOR, OPEN);
@@ -14,13 +14,13 @@
 |---|---|
 | A planta e a circulação · a porta de madeira escura · o piso de madeira escura · as janelas do piso ao teto · o corredor com fotos P&B e arandelas · **o quarto** (cama, quadro azul e dourado, oliveira, suíte) | **A sala:** mais vivida, com tecido, madeira, plantas e livros · **a entrada:** sem o espelho redondo, com outro aparador e outra maçaneta |
 
-**Proposta de leitura (a aprovar):** depois da partida, Claire refez a sala e a entrada, os lugares em que se recebe gente e onde a ausência aparece primeiro. **O quarto ela não mudou.** Isso dá peso ao cold open do EP04 (Claire acorda na mesma cama da última noite) e combina com o título do EP03, "The Things We Kept".
+**Leitura aprovada (V150):** depois da partida, Claire refez a sala e a entrada, os lugares em que se recebe gente e onde a ausência aparece primeiro. **O quarto ela não mudou.** Isso dá peso ao cold open do EP04 (Claire acorda na mesma cama da última noite) e combina com o título do EP03, "The Things We Kept".
 
 ## 2. Ambiente por ambiente
 
 | Nº | Ambiente | Hoje | Sete anos atrás | De onde vem (sete anos) | Regra para as próximas lembranças |
 |---|---|---|---|---|---|
-| 1 | **Entrada** (canto SO) | Porta de madeira escura, **puxador de alavanca de bronze**; **espelho redondo grande**; aparador com luminária, livros e vaso de galhos vermelhos; arandela vertical | A mesma porta escura, **maçaneta redonda de latão** com fechadura (SH05); **aparador pequeno com samambaia**, quadro emoldurado e arandela (SH09B); sem o espelho redondo | SH05, SH06, SH07, SH08, SH09A/B, SH30 | Sem espelho redondo; samambaia; maçaneta redonda (ver P26) |
+| 1 | **Entrada** (canto SO) | Porta de madeira escura, **puxador de alavanca de bronze**; **espelho redondo grande**; aparador com luminária, livros e vaso de galhos vermelhos; arandela vertical | A mesma porta escura, **maçaneta redonda de latão** com fechadura (SH05); **aparador pequeno com samambaia**, quadro emoldurado e arandela (SH09B); sem o espelho redondo | SH05, SH06, SH07, SH08, SH09A/B, SH30 | Sem espelho redondo; samambaia; maçaneta redonda de latão. **A fechadura é a mesma de hoje (N63)** |
 | — | **Do lado de fora da porta** | O hall do prédio: uma janela alta com a chuva atrás de Olivia (piloto, OPEN) | O mesmo: a chuva aparece pela porta aberta (SH06, SH09B) | SH06, SH09B | **Fica definido:** no hall, em frente à porta, há uma janela alta. A chuva vista pela porta vem dela; a porta **não** dá para a rua |
 | 2 | **Sala** (centro-oeste) | Sofá em L bege, manta de tricô; mesa cúbica de mármore escuro com lírios; poltrona de couro caramelo; luminária arco de bronze; **de costas para as janelas norte** | Sofá de **tecido taupe**, almofadas estampadas, manta; **mesa baixa de madeira** com desenhos, laptop e uma taça de vinho; **duas luminárias de piso** (uma de cúpula metálica escura, SH02; uma de cúpula de tecido clara, SH04); **estante com livros e uma jiboia**; o sofá também **de costas para as janelas** | SH02, SH03, SH04 | Manter a orientação: sofá de costas para o vidro; a porta fica à frente e à direita de quem está sentada (SH04 "olha a porta"). **As janelas são do piso ao teto:** o SH04 mostrou uma janela menor, com caixilho; nas próximas, não repetir |
 | 3 | Jantar (centro-norte) | Mesa oval, cadeiras, pendente dourado | **Ainda não visto** | — | Não inventar até ser necessário |
@@ -47,7 +47,7 @@
 
 | # | Onde | O que | Proposta |
 |---|---|---|---|
-| 1 | SH05 × piloto | A maçaneta **redonda** de latão (sete anos) × o puxador de **alavanca** de bronze (hoje) | **P26:** manter como diferença de época. Leitura possível: Claire trocou a fechadura depois da partida, e Olivia ficou com uma chave que não abre mais nada. **Não é cânone até você aprovar** |
+| 1 | SH05 × piloto | A maçaneta **redonda** de latão (sete anos) × o puxador de **alavanca** de bronze (hoje) | **Resolvida (N63):** Claire trocou **o modelo da maçaneta, não a fechadura**. A chave de Olivia ainda abre a porta, e Olivia não sabe disso |
 | 2 | SH02 × SH04 | Duas luminárias de piso diferentes na sala | Assumir que são duas (já está no mapa) |
 | 3 | SH04 | A janela atrás do sofá parece menor, com caixilho | Aceitar no SH04 (plano fechado). Nas próximas, janela do piso ao teto |
 | 4 | SH10 | Uma foto P&B de duas pessoas de cabelo escuro no corredor | **P27:** quem são? Até decidir, nunca em close |
@@ -56,6 +56,6 @@
 ## 5. Para fechar o mapa completo
 
 1. **Aprovar** este mapa e a leitura "a sala e a entrada mudaram; o quarto não".
-2. **Decidir P26** (a maçaneta) e **P27** (a foto do corredor).
-3. Quando uma lembrança precisar do **jantar, da cozinha ou do ateliê** de sete anos atrás, gerar primeiro uma referência de ambiente e acrescentá-la aqui.
+2. ~~P26~~ resolvida (N63). **Decidir P27** (a foto do corredor).
+3. **Jantar, cozinha e ateliê** de sete anos atrás entram agora, na bíblia de imagem (pacote `05_STORYBOARDS/S01_APTO-7ANOS/`).
 4. Gerar uma **prancha do apartamento de sete anos atrás** (sala, entrada e corredor, com a mesma luz de "Eight Minutes"), para ser a referência visual oficial ao lado da prancha de hoje.
