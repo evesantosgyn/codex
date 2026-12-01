@@ -1,6 +1,6 @@
 # S01E04 — ALMOST · Escaleta V1
 
-**Status:** PROPOSTA (aguardando aprovação de Evelin) · **Duração-alvo:** ~12:30 de cenas, ~14:00 com as pausas da §13 · cold open + 8 cenas · **mais 1 cena extra UNCUT** (N53)
+**Status:** ✅ APROVADA (2026-12-01, N64) · **Duração-alvo:** ~12:30 de cenas, ~14:00 com as pausas da §13 · cold open + 8 cenas · **mais 1 cena extra UNCUT** (N53)
 **Tempo da história:** **sábado da primeira semana**, o dia seguinte ao EP03. É fim de semana, e as regras de Claire ("no personal conversations during work hours") não têm horário para proteger ninguém.
 
 ## O que a bíblia pede (cânone)

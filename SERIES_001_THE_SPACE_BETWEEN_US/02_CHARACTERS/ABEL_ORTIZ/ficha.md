@@ -12,7 +12,7 @@
 | Necessidade interna | Ser ouvido: alguém registrar que ele e os vizinhos resistiram. |
 | Ferida emocional | Viu o prédio e a rua se esvaziarem "floor by floor". Manteve a loja aberta mais três anos **"out of spite"**. |
 | Contradição | Desconfia de câmeras e de documentários, mas aceita a entrevista porque quer deixar registro. |
-| Segredo | **A definir** (proposta para os próximos episódios: guardou cópias das "letters", as cartas de pressão aos moradores). Não é cânone até aprovação. |
+| Segredo | **Guardou as "letters", as cartas de pressão aos moradores (N64).** Entrega o envelope a Olivia no EP04 (SC003), "for your film". Mora em cima da antiga loja de ferragens, em frente à fábrica. |
 | Linguagem afetiva | Conserta coisas. Cuida dos outros com as mãos, não com palavras. |
 | Relação com as protagonistas | **Reconhece Olivia** de sete anos atrás ("the girl with the camera"): é a primeira testemunha externa do passado dela. Vê Claire como "a arquiteta do projeto", sem saber da história das duas. |
 | Arco (T1) | EP02: testemunha que planta a contradição. Proposta: pode voltar quando a investigação ganhar peso (EP04–EP05), sem virar detetive nem explicar o segredo por Olivia. |
