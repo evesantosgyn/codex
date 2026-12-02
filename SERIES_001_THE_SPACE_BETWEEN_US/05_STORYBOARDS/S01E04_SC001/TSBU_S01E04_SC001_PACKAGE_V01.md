@@ -73,7 +73,7 @@ Keyframes em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH##_KF_V##.png` (P-1
 | SH13 | 3 s | = SH09 | Leve na mão | — | M-06 | MAYA: *"Claire. It's Saturday. Nobody advises on a Saturday."* | SH09 |
 | SH14 | 4 s | As duas, a ilha entre elas · 50 mm | Parada | Claire apaga metade e lê o que sobrou | C-14, M-13 | CLAIRE: *"The commission wants the 1928 frames confirmed against a second source. Do you have one?"* | SH14 |
 | SH15 | 2 s | = SH09 | Leve na mão | — | M-05 | MAYA: *"Better. Still a cover letter."* | SH09 |
-| SH16 | 3 s | Insert: a tela, enviada · 100 mm macro | Parada | **"Delivered"** | — | (o som de envio) | **`S01E04_PROP_TELA-SC001_V01.png`** |
+| SH16 | 3 s | Insert: a tela, enviada · 100 mm macro | Parada | **"Delivered"** | — | (o som de envio) | **`TSBU_S01E04_SC001_SH16_KF_V01.png`** (editado do SH03; substitui a `S01E04_PROP_TELA-SC001_V01.png`, fora da continuidade da mesa) |
 | SH17 | 3 s | Insert: as mãos de Maya rasgando um bagel; o saco RIVERTON BAKERY · 100 mm macro | Parada | Dá metade a Claire | — | (o papel) | SH17 |
 | SH18 | 4 s | Maya, close · 85 mm | Parada | **Sem a piada na voz.** Uma pausa de verdade antes | M-14, M-20 | MAYA: *"Just don't disappear on me when she disappears on you."* | SH18 |
 | SH19 | 4 s | Claire, close · 85 mm | Parada | Olha Maya. Pausa. | C-06 | CLAIRE: *"She's not going anywhere. She has a film to finish."* | SH19 |
@@ -94,7 +94,7 @@ Keyframes em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH##_KF_V##.png` (P-1
 | `SH08_KF` | SH08, 10, 12 | Claire, close, seca, o celular na mão |
 | `SH09_KF` | SH09, 11, 13, 15 | Maya, close, sentada, o queixo na mão |
 | `SH14_KF` | SH14 | As duas, a ilha entre elas |
-| `S01E04_PROP_TELA-SC001_V01.png` | SH16 | **Já aprovada** |
+| `TSBU_S01E04_SC001_SH16_KF_V01.png` | SH16 | **Aprovado** (editado do SH03; a `TELA-SC001` fica como referência de texto) |
 | `SH17_KF` | SH17 | Macro: as mãos de Maya, o bagel, o saco RIVERTON BAKERY |
 | `SH18_KF` | SH18 | Maya, close, séria |
 | `SH19_KF` | SH19 | Claire, close, recolocando a máscara |
