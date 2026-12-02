@@ -553,7 +553,7 @@ Claire, still in her coat, takes the folded letter from the inside pocket. Lays 
 
 The two things Olivia left with her.
 
-She types a name.
+She opens her own laptop on the desk, beside the iMac. She types a name.
 
 **INSERT — THE SCREEN:** *Hollis Whitcombe.* Articles. A charity gala. Then an archive photo.
 
@@ -588,7 +588,7 @@ She doesn't open it.
   - a trena;
   - a câmera de médio formato (V148);
   - **a foto de arquivo do anúncio** (Hollis + Claire aos 28 diante de uma maquete; gerar);
-  - a tela de busca do laptop.
+  - a tela de busca **do laptop de Claire**, aberto na mesa do ateliê, ao lado do iMac (V153).
 - **Personagem em foto:** **Hollis Whitcombe** (N65), grisalho, sessentão na foto de sete anos atrás. Precisa de referência visual aprovada. **O rosto não pode reproduzir pessoa real.**
 - **Texto em tela (V152): gerado já no ChatGPT, com o texto exato**, conferido letra a letra na aprovação de cada keyframe (nada de composição na pós):
   - a conversa de ontem e a mensagem nova de Claire (SC001);
