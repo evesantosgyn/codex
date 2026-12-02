@@ -1,0 +1,8 @@
+# Manifesto de keyframes · S01E04 · Cold Open "Two Seconds" · V01
+
+Pacote: `TSBU_S01E04_CO_PACKAGE_V01.md` (N68). Ferramenta: ChatGPT (imagem), salvo os planos marcados para o Pedro. Aprovação: Evelin.
+
+| Arquivo | Plano | Versão | Aprovado | Edições | SHA-256 |
+|---|---|---|---|---|---|
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH27_KF_V01.png` | SH01 | COMMON | (EP03, V135) | Reaproveitado; escurecer o fundo na cor | — |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH02_KF_V01.png` | SH02 | COMMON | 2026-12-02 | Nenhuma. Enquadramento em diagonal; a borda da mesa e o canto superior direito a escurecer na cor | `aa8916cb2f6db3b938cdf4d4d19c7ca8418ab3f9705d5f83c9e6ccac179e5888` |
