@@ -45,7 +45,7 @@
 
 ## 5. Continuidade
 - **Claire:** o **pijama de seda preto** do cold open; cabelo solto com a franja, um pouco desarrumado; **sem batom**; argolas; **o relógio prateado no pulso esquerdo** (como no cold open); sem anéis; sem colar.
-- **Maya (V153):** a roupa de corrida intacta (legging preta, jaqueta verde-oliva sobre camiseta cinza, tênis brancos impecáveis), presilha no cabelo; argolas; relógio de mostrador branco com pulseira de couro no pulso esquerdo; **o saco da RIVERTON BAKERY**.
+- **Maya (V153):** a roupa de corrida intacta (legging preta, jaqueta verde-oliva sobre camiseta cinza, tênis brancos impecáveis), cabelo solto, sem presilha (V154); argolas; relógio de mostrador branco com pulseira de couro no pulso esquerdo; **o saco da RIVERTON BAKERY**.
 - **Objetos:** a caneca de café de Claire; **o celular** (a tela da SC001, V153); os bagels; as maçãs verdes na fruteira.
 - **As telas (V152, texto exato):**
     - antes de enviar: a conversa de ontem e o campo com o texto sendo digitado;

@@ -74,4 +74,4 @@ THE PLACE (R1, R2): Claire's kitchen (light marble island, dark cabinets, window
 | **SH21_KF** | SH14_KF | Same framing as SH14: the phone lying on the marble between them has just lit up and is buzzing; both women looking down at it at the same time; Claire caught, Maya surprised. |
 
 ## Autochecagem
-`[ID] · Claire: franja, sem batom, pijama preto, relógio prateado no pulso ESQUERDO, sem anéis ✔/✖ · Maya: cabelo no queixo com presilha, olhos verdes, jaqueta verde-oliva, tênis brancos ✔/✖ · RIVERTON BAKERY ✔/✖ · maçãs verdes ✔/✖ · pendentes apagados, luz fria de manhã ✔/✖ · Claire à esquerda, Maya à direita ✔/✖ · texto da tela exato ✔/✖`
+`[ID] · Claire: franja, sem batom, pijama preto, relógio prateado no pulso ESQUERDO, sem anéis ✔/✖ · Maya: cabelo no queixo, solto (sem presilha, V154), olhos verdes, jaqueta verde-oliva, tênis brancos ✔/✖ · RIVERTON BAKERY ✔/✖ · maçãs verdes ✔/✖ · pendentes apagados, luz fria de manhã ✔/✖ · Claire à esquerda, Maya à direita ✔/✖ · texto da tela exato ✔/✖`
