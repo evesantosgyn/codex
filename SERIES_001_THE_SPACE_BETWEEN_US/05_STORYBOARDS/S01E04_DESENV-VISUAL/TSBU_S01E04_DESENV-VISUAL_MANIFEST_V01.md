@@ -6,3 +6,4 @@ Pacote: `TSBU_S01E04_CHATGPT_desenvolvimento-visual_V01.md`. Ferramenta: ChatGPT
 |---|---|---|---|---|
 | `06_GENERATED_ASSETS/IMAGES/S01E04_LOC_APTO-ABEL_V01.png` | 1A | 2026-12-02 | Nenhuma. A janela dá para a fábrica (o ponto de onde Abel fotografava) | `f234e2d5cc43166c938dd242138a645fc9bd316e741f735728d9c67a063134a2` |
 | `06_GENERATED_ASSETS/IMAGES/S01E04_LOC_FABRICA-ANDAR-SUPERIOR_SOL_V01.png` | 1B | 2026-12-02 | Uma edição: a passarela subiu a um nível alto, com a escada do andaime até o piso; a janela ao lado com o arco de tijolo | `b69d3fc580a60aab1a28dbeb580539fd0c4a26d4ca68c82488db748fd5baeae1` |
+| `06_GENERATED_ASSETS/IMAGES/S01E04_LOC_FABRICA-ANDAR-SUPERIOR_AZUL_V01.png` | 1C | 2026-12-02 | Nenhuma. O mesmo enquadramento da 1B, no azul | `2dd04c897b862d273d880e3068da84d2c1baad5f85ded0ba542366a82b843d3e` |
