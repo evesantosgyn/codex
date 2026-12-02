@@ -107,7 +107,7 @@ O que acontece quando o que você quer chega um segundo antes do que você preci
 - OLIVIA, quase sem voz: *"If I tell her the rest, she loses more than me."* **Plantado para o EP05.**
 - **Função:** o custo do silêncio; Olivia sabe que há "o resto".
 
-### SC008 — Ribbon Cutting · 1:00 · INT. CLAIRE'S APARTMENT — STUDY — NIGHT
+### SC008 — The Announcement (era "Ribbon Cutting"; mudado na V1.1 do roteiro, N66) · 1:00 · INT. CLAIRE'S APARTMENT — STUDY — NIGHT
 - O ateliê. Claire tira do bolso **a carta dobrada** e a põe na mesa, ao lado da tira de negativo. As duas coisas que Olivia deixou com ela.
 - Ela digita o nome no laptop. Imagens, artigos. Uma foto de arquivo: **uma inauguração, sete anos atrás**. Ele, sorrindo, aperta a mão de uma arquiteta jovem, **Claire aos 28, sem franja**. A legenda: o primeiro grande projeto dela.
 - Claire olha a data. **Maio.** O mês em que Olivia foi embora.

@@ -6,7 +6,7 @@
 **Language:** English
 **Estimated runtime:** ~12:15 of scenes (ORIGINAL); ~14:00 with the silences (studio rule §13). The UNCUT edition adds the cold open's love scene (+1:35) and the extra scene "The Kitchen Table" (see `S01E04_UNCUT_cenas-extras_V1.md`).
 
-> **Status:** PROPOSTO (roteiro V1, aguardando aprovação de Evelin). Base: escaleta V1 aprovada (N64); cold open aprovado (N58, N59); Hollis Whitcombe (N65).
+> **Status:** SUBSTITUÍDO pela V1.1 (N66). Base: escaleta V1 aprovada (N64); cold open aprovado (N58, N59); Hollis Whitcombe (N65).
 >
 > **Regra de interpretação (§13, V70/V71), vale para toda fala entre Claire e Olivia:** ~2 palavras por segundo; pausa típica de 1,5–2 s entre as falas. As marcações *(a beat)* e *(a long beat)* são silêncios de verdade. Só Maya e June são rápidas, e só quando o assunto é leve.
 >

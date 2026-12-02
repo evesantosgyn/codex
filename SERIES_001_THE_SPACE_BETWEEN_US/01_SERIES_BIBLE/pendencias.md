@@ -4,6 +4,11 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 ## Abertas
 
+### P28 — Quem é o cliente do projeto atual da fábrica? (2026-12-02)
+- Se a **Whitcombe Development Group** (N65) é a dona do empreendimento de hoje, Claire já sabia que Hollis estava no bairro; se não é, quem contratou o estúdio dela para a fase cultural da fábrica?
+- Ligado a isso: **"Harlow Yards"** (EP04, SC008), o primeiro grande projeto de Claire, sete anos atrás, é ou não o mesmo empreendimento do bairro da fábrica?
+- Não muda o EP04. **Decidir antes do EP05** ("What You Didn't Know").
+
 ### P11 — Pipeline técnico (PARCIAL)
 - ✅ Vídeo: **MiniMax H3 (Hailuo 3)**. ✅ Consistência: **LoRA** por personagem (decisão de 2026-11-12; ver `00_ESTUDIO/04_manual-ferramentas.md`).
 - Falta: modelo-base das LoRAs e onde rodam; quais personagens já têm LoRA; ferramenta de imagem/keyframe; origem das vozes ✅ (áudio nativo do H3); montagem; legendas; workflows do ComfyUI; se o 3868×2160 do teste veio de upscale.

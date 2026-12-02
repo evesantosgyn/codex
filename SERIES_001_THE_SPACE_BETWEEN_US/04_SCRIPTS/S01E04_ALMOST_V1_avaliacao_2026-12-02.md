@@ -47,3 +47,8 @@ Com os itens 1–4 a nota estimada sobe para **~8,4**, sem mexer na estrutura ap
 1. Aplicar os ajustes 1–5 e gerar o **roteiro V1.1**.
 2. Registrar a **P28** (quem é o cliente do projeto atual da fábrica) para decidir antes do EP05.
 3. Item 8: manter ou trocar "the cantilever on Ninth".
+
+## Decisão (2026-12-02)
+- Ajustes 1–5 **aprovados** → roteiro **V1.1 APROVADO** (N66). Item 8: "the cantilever on Ninth" fica.
+- **Item 7 decidido de outro jeito (V152):** o texto em tela será **gerado já no ChatGPT**, com o texto exato, porque compor na pós dá muito trabalho. A conferência letra a letra entra na aprovação de cada keyframe.
+- **P28** registrada.

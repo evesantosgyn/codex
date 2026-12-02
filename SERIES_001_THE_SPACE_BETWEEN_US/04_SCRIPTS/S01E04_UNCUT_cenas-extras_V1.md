@@ -1,6 +1,6 @@
 # EP04 "Almost" · Cena extra (UNCUT) · V1
 
-> **Status:** PROPOSTO (roteiro). A cena foi aprovada na escaleta (N64).
+> **Status:** ✅ APROVADO (2026-12-02, N66). A cena foi aprovada na escaleta (N64); "the cantilever on Ninth" fica.
 > **Regras:** N53 (lembrança), N55 (beijo COMMON; R4 UNCUT_ONLY com ALT_ORIGINAL), N60 (padrão de cena de amor), N61 (gemidos), N62 (exceções de personagem nas lembranças: o riso aberto de Claire, Claire tomando a iniciativa), V151 (o apartamento de sete anos atrás).
 
 # S01E04_SC004_UC01 · "THE KITCHEN TABLE"
