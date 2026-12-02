@@ -46,6 +46,11 @@ Claire tinha **28** anos e Olivia **26**.
 
 **Ferida central do relacionamento:** não é só o abandono. É Olivia ter decidido pelas duas.
 
+## Quem está por trás da fábrica (N67)
+- A cliente atual do projeto da fábrica é uma **fundação cultural**; a **Whitcombe Development Group** (Hollis Whitcombe, padrinho de Claire, N65) segue no bairro como incorporadora dos quarteirões em volta e parceira só no papel.
+- O primeiro grande projeto de Claire, **Harlow Yards**, anunciado em maio, sete anos atrás, é **outro** projeto da Whitcombe, em outro bairro: a oportunidade "ligada ao mesmo círculo". Claire foi beneficiada sem saber.
+- **EP05:** Claire descobre que **Hollis indicou o estúdio dela à fundação**.
+
 ## Por que Olivia volta agora
 
 Sete anos depois, o empreendimento original entra numa nova fase: parte da estrutura vira um **espaço cultural e comunitário**. Olivia é convidada a produzir um documentário sobre a história do lugar (moradores, comerciantes, mudanças urbanas). Aceita porque considera importante concluir o trabalho que começou, e porque sabe que Claire continua em Manhattan.

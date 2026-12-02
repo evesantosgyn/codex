@@ -4,11 +4,6 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 ## Abertas
 
-### P28 — Quem é o cliente do projeto atual da fábrica? (2026-12-02)
-- Se a **Whitcombe Development Group** (N65) é a dona do empreendimento de hoje, Claire já sabia que Hollis estava no bairro; se não é, quem contratou o estúdio dela para a fase cultural da fábrica?
-- Ligado a isso: **"Harlow Yards"** (EP04, SC008), o primeiro grande projeto de Claire, sete anos atrás, é ou não o mesmo empreendimento do bairro da fábrica?
-- Não muda o EP04. **Decidir antes do EP05** ("What You Didn't Know").
-
 ### P11 — Pipeline técnico (PARCIAL)
 - ✅ Vídeo: **MiniMax H3 (Hailuo 3)**. ✅ Consistência: **LoRA** por personagem (decisão de 2026-11-12; ver `00_ESTUDIO/04_manual-ferramentas.md`).
 - Falta: modelo-base das LoRAs e onde rodam; quais personagens já têm LoRA; ferramenta de imagem/keyframe; origem das vozes ✅ (áudio nativo do H3); montagem; legendas; workflows do ComfyUI; se o 3868×2160 do teste veio de upscale.
@@ -22,6 +17,12 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 - Voice Identity Packs: ferramenta definida (**áudio nativo do MiniMax H3**). ✅ Clipes de referência de **Claire** e **Maya** extraídos da SC001 (2026-11-12); ampliados na v02 (Claire 5,6 s; Maya 6,85 s). Falta definir as vozes de **Olivia** (SC003) e **June** (SC005).
 
 ## Resolvidas
+
+### P28 — Quem é o cliente do projeto atual da fábrica? (2026-12-02) ✅ RESOLVIDA (N67: a cliente atual é uma fundação cultural; Harlow Yards é outro projeto da Whitcombe; no EP05, Claire descobre que Hollis indicou o estúdio dela)
+- Se a **Whitcombe Development Group** (N65) é a dona do empreendimento de hoje, Claire já sabia que Hollis estava no bairro; se não é, quem contratou o estúdio dela para a fase cultural da fábrica?
+- Ligado a isso: **"Harlow Yards"** (EP04, SC008), o primeiro grande projeto de Claire, sete anos atrás, é ou não o mesmo empreendimento do bairro da fábrica?
+- Não muda o EP04. **Decidir antes do EP05** ("What You Didn't Know").
+
 
 ### P27 — A foto de duas pessoas no corredor, sete anos atrás (2026-12-01) ✅ RESOLVIDA (V151: não precisa definir; a foto é de fundo, anônima)
 - No SH10 de "Eight Minutes", uma das fotos P&B do corredor mostra duas pessoas de cabelo escuro. Não está definido quem são.

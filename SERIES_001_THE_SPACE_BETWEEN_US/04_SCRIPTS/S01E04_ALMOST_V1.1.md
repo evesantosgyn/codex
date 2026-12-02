@@ -596,7 +596,7 @@ She doesn't open it.
   - o timbre e as frases da carta (SC006);
   - a busca, a legenda da foto e a data em maio (SC008);
   - o nome "Olivia" chegando (SC008).
-- **"Harlow Yards"** é nome provisório do primeiro grande projeto de Claire; se é ou não o mesmo empreendimento do bairro da fábrica fica para a **P28** (EP05).
+- **"Harlow Yards"** é o primeiro grande projeto de Claire, **outro** projeto da Whitcombe, em outro bairro (N67).
 - **Choro:** Claire nível 1 (SC006); Olivia nível 2, sozinha (SC007).
 - **Figurinos de sábado (a definir no desenvolvimento visual):**
   - **Claire:** fora da alfaiataria, com **o casaco cinza-chumbo** por cima (o bolso interno, SC006 e SC008);
