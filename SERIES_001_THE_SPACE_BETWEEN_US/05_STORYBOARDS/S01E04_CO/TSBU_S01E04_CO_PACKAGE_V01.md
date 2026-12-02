@@ -6,7 +6,7 @@
 | Campo | Valor |
 |---|---|
 | Série / episódio / cena | TSBU · S01E04 "Almost" · Cold Open "Two Seconds" |
-| Versão / status | V01 · **PROPOSTO** (aguardando aprovação de Evelin, G1) |
+| Versão / status | V01 · ✅ **APROVADO** (2026-12-02, N68) |
 | Roteiro de origem | `04_SCRIPTS/S01E04_ALMOST_V1.1.md`, Cold Open (APROVADO, N59, N66) · cena de amor no padrão N60/N61 |
 | Duração-alvo | **ORIGINAL ~35 s** de planos (~0:45 com as pausas) · **UNCUT ~1:43** (~2:20 com as pausas) |
 | Planos / keyframes | **23 planos** (10 COMMON · 12 UNCUT_ONLY · 1 ALT_ORIGINAL) · **21 keyframes** (1 reaproveitado da SC006 do EP03) |
@@ -140,7 +140,7 @@ Keyframes em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH##_KF_V##.png` (P-18).
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | Pacote em aprovação |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote (N68); keyframes a gerar |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 

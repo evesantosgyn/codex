@@ -6,7 +6,7 @@
 | Campo | Valor |
 |---|---|
 | Série / episódio / cena | TSBU · S01E04 "Almost" · SC001 "Saturday Rules" |
-| Versão / status | V01 · **PROPOSTO** (aguardando aprovação de Evelin, G1) |
+| Versão / status | V01 · ✅ **APROVADO** (2026-12-02, N69) |
 | Roteiro de origem | `04_SCRIPTS/S01E04_ALMOST_V1.1.md`, Scene 001 (APROVADO, N66) |
 | Duração-alvo | **~1:20** de planos · **~1:30** com as pausas (roteiro: 1:30) |
 | Planos / keyframes | **21 planos** · **15 keyframes** (14 novos + a tela enviada, já aprovada) |
@@ -147,7 +147,7 @@ Keyframes em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH##_KF_V##.png` (P-1
 
 | Gate | Responsável | Status |
 |---|---|---|
-| G1: pacote, keyframes, animatic | Evelin | Pacote em aprovação |
+| G1: pacote, keyframes, animatic | Evelin | ✅ pacote (N69); keyframes a gerar |
 | G2: takes | Evelin + Pedro | — |
 | G3: corte, som e cor | Evelin + Pedro | — |
 
