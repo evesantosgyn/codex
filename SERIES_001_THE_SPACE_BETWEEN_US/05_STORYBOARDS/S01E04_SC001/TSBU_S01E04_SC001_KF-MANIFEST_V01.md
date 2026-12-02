@@ -5,3 +5,4 @@ O SH16 é a tela aprovada no desenvolvimento visual (`S01E04_PROP_TELA-SC001_V01
 | Arquivo | Plano | Versão | Aprovado em | Correções | SHA-256 |
 |---|---|---|---|---|---|
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH01_KF_V01.png` | SH01 | COMMON | 2026-12-02 | Retoque local (cv2.inpaint): as chamas das velas da mesa de jantar, herdadas da prancha noturna, apagadas. Pose fora do prompt, mantida: o queixo apoiado na mão esquerda | `65039f2e6adfd9eb8b5331abfab5e44760d87087337b0c611076d85b8f2d73ec` |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH02_KF_V01.png` | SH02 | COMMON | 2026-12-02 | Nenhuma. Mão esquerda, relógio prateado, manga preta com vivo branco, sem anéis; a caneca creme do SH01 | `cae3053a770039981d276bdeba05b1a9419acc105b53c9d9bddb4a3e1b89c71c` |
