@@ -1,0 +1,122 @@
+{
+  "shot_id": "S01E04_SC000_SH19",
+  "scene_id": "S01E04_SC000",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-12-02",
+      "decision": "N68"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "The touch, answered",
+    "action": "Interlaced and pressed hard in the same place as the touch; neither lets go. The glow burns to white",
+    "dialogue": [],
+    "emotion": "—",
+    "tears_level": 0,
+    "gaze": "—",
+    "camera": "static",
+    "framing": "The hands on the glass, from above (= SH01)",
+    "lens_reference": "100mm macro",
+    "duration_s": 6,
+    "reaction_of": null,
+    "continuity": [
+      "VERSION: UNCUT_ONLY (N53, N55)",
+      "DREAM (N53, N62): only the light table exists, glowing amber from below; everything else pure black (no walls, no glass partition, no factory). Axis: Claire LEFT of the table, Olivia RIGHT",
+      "Claire L7 (dream): dark-red silk blouse over the black silk slip (V143); dark-brown hair with curtain bangs, never copper; brown eyes; wine lipstick; silver-case white-dial watch with black leather strap on her LEFT wrist until SH10 (then on the glass); ONE dark-red pendant; hoops; NO rings. In amber light the watch reads gold: it is SILVER",
+      "Olivia L1 (dream): dark-blond messy bun (loose from SH11); green-hazel eyes (amber light reads them gold: correct in color); ONE beauty mark below her lower lip on HER left; open olive utility shirt over a black top; ONE thin gold ring on her right hand; ONE camera tattoo on the inside of her LEFT forearm; no watch"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "Only the hum of the light table, fading toward silence",
+      "sfx": "",
+      "music": "At its peak; cut to silence on the white"
+    },
+    "neutral_prompt": "Static top-down macro, same framing as SH01: the two hands interlaced and pressed into the glowing glass, the watch lying beside them; the amber burns to white.",
+    "forbidden": [
+      "spoken dialogue",
+      "nudity",
+      "tears"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-CLAIRE",
+        "look_id": "L7",
+        "expression_ids": []
+      },
+      {
+        "character_id": "CHR-OLIVIA",
+        "look_id": "L1",
+        "expression_ids": []
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH19_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH16_KF_V02.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_FIGURINO-PECAS_V01.png",
+      "02_CHARACTERS/OLIVIA_HAYES/olivia-hayes_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH25_KF_V01.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH27_KF_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_PROP_PRANCHA-OBJETOS_V01.png"
+    ],
+    "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH19_KF_V01.png": "2f6ff36e70b94ec943ecf5cebceb0beebd5d084d64b48dce83d0ec14bac95557",
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp": "aefa60dd42cd85faf8a419433a662d347530ec0f9d823445824869b250da8a6b",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_CLAIRE_V01.png": "4738fee5774068764292ad9ae256c09424335a9251fd93821642c303306efe9f",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH16_KF_V02.png": "8ea942b2863d7fc18f27e247495205d4c90e28aa911ca50db1f8a2c3e596230d",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_FIGURINO-PECAS_V01.png": "177a683bdddf13e10735c75135d813558c8efc359821349b6b27ff239a06c460",
+      "02_CHARACTERS/OLIVIA_HAYES/olivia-hayes_identity-pack.webp": "c24396e05608844aaabdf480c26fbf580f4ed05726985301de7b514a983ad806",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png": "06afe521de855196e5afdb92352c1b5ffb4f6ef2bc4d479061eb90ca1564d63b",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH25_KF_V01.png": "3bcf712b019323983977d2ad8eb70807014659758250feb3ec08e8a4b520d8ad",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH27_KF_V01.png": "1cdf09418f77bc9e7f0f846802dfdfa76d333ec57b743467d32c437cff7c72de",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_PROP_PRANCHA-OBJETOS_V01.png": "9f466eff09274b92efb8385aa2d10988ef27dec3fc3696eefc93c17d30d76d58"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "shot_id": "S01E04_SC001_SH03",
+  "scene_id": "S01E04_SC001",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-12-02",
+      "decision": "N69"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "Pretending it is about work",
+    "action": "Yesterday's thread; she types, deletes, types",
+    "dialogue": [],
+    "emotion": "—",
+    "tears_level": 0,
+    "gaze": "—",
+    "camera": "static",
+    "framing": "Insert: the screen",
+    "lens_reference": "100mm macro",
+    "duration_s": 3,
+    "reaction_of": null,
+    "continuity": [
+      "VERSION: COMMON (N53)",
+      "Claire's kitchen, Saturday morning: cool clear light through the floor-to-ceiling windows, the HIGH-floor skyline; amber glass pendants OFF; no candles lit; the bowl of GREEN apples; Claire's cream mug. Axis: Claire LEFT of frame, Maya RIGHT, across the marble island",
+      "Claire L8: black silk pajamas with white piping; hair loose and a little messy with the curtain bangs, never copper; BROWN eyes; NO lipstick; hoops; silver-case white-dial watch with black leather strap on her LEFT wrist; NO rings, no necklace"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "The kitchen in the morning; the city far away through the windows",
+      "sfx": "Keyboard taps",
+      "music": "none (no music in this scene)"
+    },
+    "neutral_prompt": "Static macro of the phone on the marble: the thread with \"Olivia\" (received \"Love you too, baby. I'll be home in 8 minutes\"; sent \"You kept them.\"; received \"So did you.\"); in the text field: \"The commission wants\" and the cursor. On-screen text EXACT (V152); 10:27.",
+    "forbidden": [
+      "misspelled on-screen text",
+      "music",
+      "tears",
+      "Claire smiling openly"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-CLAIRE",
+        "look_id": "L8",
+        "expression_ids": []
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH03_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC004_KF-C1_V05.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH04_KF_V01.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-N_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-S_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH01_KF_V01.png"
+    ],
+    "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH03_KF_V01.png": "23e9413c31798643c37c3b0ab2a1410ce9f730fb54b83343671005a61eb73af3",
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp": "aefa60dd42cd85faf8a419433a662d347530ec0f9d823445824869b250da8a6b",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC004_KF-C1_V05.png": "8aa1d263d0946357851eaa5acc8ef27b4e1accb6fd2624285530fb86ba89332c",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH04_KF_V01.png": "bf09768c5e5b5899bb68ccdb9e3f94f4dfc61c42257ebe68995b90c9210d1b5d",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-N_V01.png": "c84e67b8fa5eb5bc4e70e4b1985a43ab3d927390535eeee7bb7ebf5c7987dc7d",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-S_V01.png": "68de4313870981fe6005986c92eaaa1449de60467b69f2fe99708282a739fdb6",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH01_KF_V01.png": "65039f2e6adfd9eb8b5331abfab5e44760d87087337b0c611076d85b8f2d73ec"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

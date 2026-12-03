@@ -1,0 +1,111 @@
+{
+  "shot_id": "S01E04_SC000_SH23",
+  "scene_id": "S01E04_SC000",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-12-02",
+      "decision": "N68"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "The only real thing left",
+    "action": "The strip of negative; her hand closes on the sheet. → TITLE",
+    "dialogue": [],
+    "emotion": "Vulnerable",
+    "tears_level": 0,
+    "gaze": "—",
+    "camera": "static",
+    "framing": "The nightstand, Claire out of focus behind",
+    "lens_reference": "50mm",
+    "duration_s": 4,
+    "reaction_of": null,
+    "continuity": [
+      "VERSION: COMMON (N53, N55)",
+      "WAKE-UP: Saturday morning, Claire alone in her bed; cold clear light through the window, no golden tones (the cut from amber to cold is the frame of the dream)",
+      "Claire L8 (awake): black silk pajamas with white piping; hair loose and messy with the curtain bangs; NO lipstick; hoops; silver watch on her LEFT wrist; NO rings, no necklace",
+      "The strip stays still and in focus; only the hand moves"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "The city far away, a quiet Saturday morning",
+      "sfx": "",
+      "music": ""
+    },
+    "neutral_prompt": "Static shallow focus: on the dark wooden nightstand, in focus, the strip of color negative (three square frames, orange base, no sprocket holes, Claire asleep in them); behind, out of focus, Claire in bed closing her hand on the sheet.",
+    "forbidden": [
+      "spoken dialogue",
+      "nudity",
+      "tears"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-CLAIRE",
+        "look_id": "L8",
+        "expression_ids": [
+          "EXP-C-41"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH23_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC004_KF-C1_V05.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH21_KF_V01.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOC_QUARTO-CLAIRE_AMANHECER_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH09_KF_V01.png"
+    ],
+    "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH23_KF_V01.png": "90b03e26c04f35777608cacb1d68b9b2194fb169aab8a01e4c3569ab62ebdaa4",
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp": "aefa60dd42cd85faf8a419433a662d347530ec0f9d823445824869b250da8a6b",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC004_KF-C1_V05.png": "8aa1d263d0946357851eaa5acc8ef27b4e1accb6fd2624285530fb86ba89332c",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH21_KF_V01.png": "39fb1bf6c815c44a0e24a221c0823adb512e289bd45842e4ce0f6e99cc6945af",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOC_QUARTO-CLAIRE_AMANHECER_V01.png": "0a94965032e0c515947663f38f21cf5b84b9d49cffc6ebaf09508a9c5a06e4dd",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH09_KF_V01.png": "535a09a60d814ac797dfc0da0eaa1baad0a0535f629d6e0afd84c398941459e2"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

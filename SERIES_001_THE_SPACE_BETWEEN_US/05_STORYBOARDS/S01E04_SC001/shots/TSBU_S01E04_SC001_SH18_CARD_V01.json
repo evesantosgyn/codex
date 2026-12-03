@@ -1,0 +1,126 @@
+{
+  "shot_id": "S01E04_SC001_SH18",
+  "scene_id": "S01E04_SC001",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-12-02",
+      "decision": "N69"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "The only serious sentence of the scene",
+    "action": "No joke in her voice. A real pause before",
+    "dialogue": [
+      {
+        "character": "MAYA",
+        "line": "Just don't disappear on me when she disappears on you.",
+        "delivery": "quiet, no joke, slow (~2 words/s)",
+        "pause_before_s": 2.0,
+        "on_screen": true
+      }
+    ],
+    "emotion": "Protective; serious",
+    "tears_level": 0,
+    "gaze": "Straight at Claire (left)",
+    "camera": "static",
+    "framing": "Maya close",
+    "lens_reference": "85mm",
+    "duration_s": 4,
+    "reaction_of": null,
+    "continuity": [
+      "VERSION: COMMON (N53)",
+      "Claire's kitchen, Saturday morning: cool clear light through the floor-to-ceiling windows, the HIGH-floor skyline; amber glass pendants OFF; no candles lit; the bowl of GREEN apples; Claire's cream mug. Axis: Claire LEFT of frame, Maya RIGHT, across the marble island",
+      "Maya L6: running clothes never run in (black leggings, olive running jacket over grey tee, spotless white shoes); curly chin-length hair loose, NO clip (V154); green eyes; freckles; hoops; white-dial watch with brown leather strap and a plain gold ring on her LEFT hand; the white RIVERTON BAKERY paper bag WITHOUT handles",
+      "The only shot of Maya with a locked-off camera (the joke dies, she stops moving)"
+    ],
+    "sound": {
+      "dialogue": "MAYA: Just don't disappear on me when she disappears on you.",
+      "ambience": "The kitchen in the morning; the city far away through the windows",
+      "sfx": "",
+      "music": "none (no music in this scene)"
+    },
+    "neutral_prompt": "Static close-up: Maya sitting up, forearms on the marble, the smile gone, looking straight at Claire (left of frame); serious, protective.",
+    "forbidden": [
+      "smiling",
+      "music",
+      "tears",
+      "Claire smiling openly"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-MAYA",
+        "look_id": "L6",
+        "expression_ids": [
+          "EXP-M-14",
+          "EXP-M-20"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH18_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/MAYA_REED/maya-reed_biblia-visual.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E04_LOOK_MAYA_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH09_KF_V01.png"
+    ],
+    "voice_refs": [
+      "06_GENERATED_ASSETS/VOICES/maya_reed_voice-ref_v02.wav"
+    ],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-N_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-S_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH01_KF_V01.png"
+    ],
+    "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH18_KF_V01.png": "e8f2a0b3949ad7029801d308224d67e9cfe1fbe5e44ee7cccea71dfded486127",
+      "02_CHARACTERS/MAYA_REED/maya-reed_biblia-visual.webp": "0f6dda188f9430f68c8d296b8429cb0c37a05cf2d5c6b86dc26b3f8d4b0b5890",
+      "06_GENERATED_ASSETS/IMAGES/S01E04_LOOK_MAYA_V01.png": "fbed8a171b44ee7f1073a4d86134e5cf659d55a831ad79b990e332f6cf4892d9",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH09_KF_V01.png": "5c080e0ecc3daa0997617ef15d3725ef76b7423246ff5d033554ea3e01b12a39",
+      "06_GENERATED_ASSETS/VOICES/maya_reed_voice-ref_v02.wav": "df855579a283122ad38952e87cfedbbe2e343c613b04ff40c5496546c34bd549",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-N_V01.png": "c84e67b8fa5eb5bc4e70e4b1985a43ab3d927390535eeee7bb7ebf5c7987dc7d",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC002_KF-PLATE-S_V01.png": "68de4313870981fe6005986c92eaaa1449de60467b69f2fe99708282a739fdb6",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH01_KF_V01.png": "65039f2e6adfd9eb8b5331abfab5e44760d87087337b0c611076d85b8f2d73ec"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

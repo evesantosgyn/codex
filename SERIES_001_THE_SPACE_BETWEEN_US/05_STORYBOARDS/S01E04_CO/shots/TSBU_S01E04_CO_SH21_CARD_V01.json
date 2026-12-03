@@ -1,0 +1,109 @@
+{
+  "shot_id": "S01E04_SC000_SH21",
+  "scene_id": "S01E04_SC000",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-12-02",
+      "decision": "N68"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "Waking up is losing it again",
+    "action": "HARD CUT. Her eyes open; the bangs; the cold morning",
+    "dialogue": [],
+    "emotion": "Still caught in the dream; vulnerable",
+    "tears_level": 0,
+    "gaze": "Up, unfocused",
+    "camera": "static",
+    "framing": "Claire close, on the pillow",
+    "lens_reference": "85mm",
+    "duration_s": 4,
+    "reaction_of": null,
+    "continuity": [
+      "VERSION: COMMON (N53, N55)",
+      "WAKE-UP: Saturday morning, Claire alone in her bed; cold clear light through the window, no golden tones (the cut from amber to cold is the frame of the dream)",
+      "Claire L8 (awake): black silk pajamas with white piping; hair loose and messy with the curtain bangs; NO lipstick; hoops; silver watch on her LEFT wrist; NO rings, no necklace"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "The city far away, a quiet Saturday morning",
+      "sfx": "",
+      "music": "STOPS DEAD on the cut"
+    },
+    "neutral_prompt": "Static close-up: Claire's face on the white pillow, her eyes just opened, bangs across her forehead, cold morning light on one side of her face; no smile.",
+    "forbidden": [
+      "spoken dialogue",
+      "nudity",
+      "tears"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-CLAIRE",
+        "look_id": "L8",
+        "expression_ids": [
+          "EXP-C-52"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH21_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC004_KF-C1_V05.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH21_KF_V01.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOC_QUARTO-CLAIRE_AMANHECER_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH09_KF_V01.png"
+    ],
+    "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH21_KF_V01.png": "39fb1bf6c815c44a0e24a221c0823adb512e289bd45842e4ce0f6e99cc6945af",
+      "02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp": "aefa60dd42cd85faf8a419433a662d347530ec0f9d823445824869b250da8a6b",
+      "06_GENERATED_ASSETS/IMAGES/S01E01_SC004_KF-C1_V05.png": "8aa1d263d0946357851eaa5acc8ef27b4e1accb6fd2624285530fb86ba89332c",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOC_QUARTO-CLAIRE_AMANHECER_V01.png": "0a94965032e0c515947663f38f21cf5b84b9d49cffc6ebaf09508a9c5a06e4dd",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH09_KF_V01.png": "535a09a60d814ac797dfc0da0eaa1baad0a0535f629d6e0afd84c398941459e2"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

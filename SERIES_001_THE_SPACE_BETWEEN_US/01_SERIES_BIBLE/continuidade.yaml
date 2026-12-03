@@ -41,6 +41,8 @@ personagens:
       L4: top e legging pretos, tênis (treino/casa)
       L5: camisa de seda preta, calça pantalona creme, cinto (dia a dia sofisticado)
       L6: gola alta preta fina, calça de alfaiataria taupe de pregas, cinto preto de fivela dourada, botas pretas de cano curto (obra; V54)
+      L8: pijama de seda preto (camisa de botões com vivo branco e calça), cabelo solto com franja, sem batom (casa/dormir; piloto SC004, EP04 CO e SC001; V155)
+      L9: suéter de cashmere marrom-chocolate, jeans preto reto, botas pretas de salto baixo, casaco longo cinza-chumbo de lã lisa (sábado do EP04; V153, V155)
       L7: blusa de seda vermelho-escura de gola alta mole, calça de alfaiataria preta, cinto preto, botas pretas de salto bloco, casaco longo de lã cinza-chumbo com bolso interno (obra/sexta; V75)
     figurinos_por_cena:
       SC001: "L1 blazer/terno preto, blusa preta (FINAL, vídeo aprovado). Sai SEM casaco, com bolsa preta grande e celular"
@@ -88,6 +90,7 @@ personagens:
       L3: vestido longo preto de alça com fenda, jaqueta de couro preta nos ombros, botas (noite)
       L4: suéter de tricô marrom ombro caído, jeans, coturno (casa/frio)
       L5: camisa creme, short jeans, tênis branco, óculos na camisa (verão)
+      L6: suéter creme de tricô grosso, jeans claro desbotado, botas marrons gastas, cabelo solto, a câmera de médio formato (sábado do EP04; V153, V155)
     figurinos_por_cena:
       COLD_OPEN: "mesmo look da SC003"
       SC003: "casaco longo de lã verde-oliva escuro, ombros molhados; suéter de tricô marrom; cabelo solto, pontas úmidas; maquiagem mínima; sem bolsa (V26)"
@@ -121,6 +124,7 @@ personagens:
       L3: Sofisticada e leve (camisa e calça creme), projetos e visitas
       L4: Casual polida (suéter verde-oliva, calça preta), rotina do escritório
       L5: Moderna e expressiva (terno bordô, gola alta preta), eventos e pós-trabalho
+      L6: Roupa de corrida intacta (legging preta, jaqueta verde-oliva, camiseta cinza, tênis brancos), cabelo solto (sábado do EP04; V153, V154, V155)
     figurinos_por_cena:
       SC001: "blazer escuro liso (marrom/grafite) + blusa preta (FINAL, vídeo aprovado; substitui o tweed L1 nesta cena)"
       SC006-SC009: "L2 Minimalista preta: camisa e calça pretas (V42)"

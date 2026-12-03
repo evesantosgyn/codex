@@ -1,0 +1,111 @@
+{
+  "shot_id": "S01E04_SC000_SH04",
+  "scene_id": "S01E04_SC000",
+  "revision": "V01",
+  "status": "approved",
+  "owner": {
+    "creative": "Evelin",
+    "technical": "Pedro"
+  },
+  "approval": {
+    "creative": {
+      "by": "Evelin",
+      "date": "2026-12-02",
+      "decision": "N68"
+    },
+    "technical": {
+      "by": null,
+      "date": null
+    }
+  },
+  "direction": {
+    "intent": "She waits for the answer before every step",
+    "action": "She waits; the question in her eyes",
+    "dialogue": [],
+    "emotion": "Asking without asking",
+    "tears_level": 0,
+    "gaze": "At Claire (left of frame)",
+    "camera": "static",
+    "framing": "Olivia close, in amber",
+    "lens_reference": "85mm",
+    "duration_s": 3,
+    "reaction_of": null,
+    "continuity": [
+      "VERSION: COMMON (N53, N55)",
+      "DREAM (N53, N62): only the light table exists, glowing amber from below; everything else pure black (no walls, no glass partition, no factory). Axis: Claire LEFT of the table, Olivia RIGHT",
+      "Olivia L1 (dream): dark-blond messy bun (loose from SH11); green-hazel eyes (amber light reads them gold: correct in color); ONE beauty mark below her lower lip on HER left; open olive utility shirt over a black top; ONE thin gold ring on her right hand; ONE camera tattoo on the inside of her LEFT forearm; no watch"
+    ],
+    "sound": {
+      "dialogue": "none",
+      "ambience": "Only the hum of the light table, fading toward silence",
+      "sfx": "",
+      "music": ""
+    },
+    "neutral_prompt": "Static close-up lit only from below in amber, black around: Olivia looks at Claire, waiting, a question in her eyes; still.",
+    "forbidden": [
+      "taking the initiative",
+      "spoken dialogue",
+      "nudity",
+      "tears"
+    ],
+    "characters": [
+      {
+        "character_id": "CHR-OLIVIA",
+        "look_id": "L1",
+        "expression_ids": [
+          "EXP-O-42"
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "first_frame": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH04_KF_V01.png",
+    "last_frame": null,
+    "character_refs": [
+      "02_CHARACTERS/OLIVIA_HAYES/olivia-hayes_identity-pack.webp",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH25_KF_V01.png"
+    ],
+    "voice_refs": [],
+    "location_refs": [
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH27_KF_V01.png",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_PROP_PRANCHA-OBJETOS_V01.png"
+    ],
+    "asset_hashes": {
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_CO_SH04_KF_V01.png": "02a1b3652f1972508df96c7a82e8297300ddc99c4cf2850d664d93fc7a96186e",
+      "02_CHARACTERS/OLIVIA_HAYES/olivia-hayes_identity-pack.webp": "c24396e05608844aaabdf480c26fbf580f4ed05726985301de7b514a983ad806",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_LOOK_OLIVIA_V01.png": "06afe521de855196e5afdb92352c1b5ffb4f6ef2bc4d479061eb90ca1564d63b",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH25_KF_V01.png": "3bcf712b019323983977d2ad8eb70807014659758250feb3ec08e8a4b520d8ad",
+      "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH27_KF_V01.png": "1cdf09418f77bc9e7f0f846802dfdfa76d333ec57b743467d32c437cff7c72de",
+      "06_GENERATED_ASSETS/IMAGES/S01E03_PROP_PRANCHA-OBJETOS_V01.png": "9f466eff09274b92efb8385aa2d10988ef27dec3fc3696eefc93c17d30d76d58"
+    }
+  },
+  "execution": {
+    "engine": null,
+    "checkpoint": null,
+    "precision": null,
+    "workflow_id": null,
+    "prompt": null,
+    "seed": null,
+    "fps": null,
+    "resolution": null,
+    "duration": null,
+    "take_id": null
+  },
+  "post": {
+    "restoration": null,
+    "color_transform": null,
+    "audio_stems": [],
+    "edit_in": null,
+    "edit_out": null
+  },
+  "audit": {
+    "license_id": null,
+    "gpu": null,
+    "runtime": null,
+    "cost": null,
+    "output_hash": null,
+    "qc_status": null,
+    "approval_date": null
+  }
+}

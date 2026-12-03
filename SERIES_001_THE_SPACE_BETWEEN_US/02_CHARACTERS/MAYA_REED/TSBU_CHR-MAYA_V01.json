@@ -4,7 +4,7 @@
   "name": "Maya Reed",
   "version": "V01",
   "status": "approved",
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "approval": {
     "bible": "V116",
     "catalog": "V116"
@@ -64,7 +64,8 @@
   },
   "looks": {
     "L1": "brown tweed blazer and trousers, black blouse, gold-buckle belt, brown ankle boots; white-dial watch with brown leather strap on the left wrist; hoops, gold necklace (EP03, V77)",
-    "L3": "cream shirt and trousers, caramel belt, brown ankle boots (EP02, V54)"
+    "L3": "cream shirt and trousers, caramel belt, brown ankle boots (EP02, V54)",
+    "L6": "running clothes never run in: black leggings, olive-green running jacket over a grey tee, spotless white running shoes; hair loose, no clip; hoops; white-dial watch with brown leather strap on the left wrist; plain gold ring; the white RIVERTON BAKERY paper bag (EP04 SC001; S01E04_LOOK_MAYA_V01, V153, V154, V155)"
   },
   "voice": {
     "reference": "06_GENERATED_ASSETS/VOICES/maya_reed_voice-ref_v02.wav",

@@ -4,7 +4,7 @@
   "name": "Claire Bennett",
   "version": "V01",
   "status": "approved",
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "approval": {
     "bible": "V93",
     "catalog": "V94"
@@ -74,7 +74,9 @@
   },
   "looks": {
     "L6": "black fine turtleneck, taupe pleated trousers, black belt with gold buckle, black ankle boots (EP02, V54)",
-    "L7": "dark-red silk blouse with soft high neck, black tailored trousers, black belt, black block-heel boots, long charcoal wool coat with inner pocket (EP03, V75)"
+    "L7": "dark-red silk blouse with soft high neck, black tailored trousers, black belt, black block-heel boots, long charcoal wool coat with inner pocket (EP03, V75)",
+    "L8": "black silk pajamas (button-up top with white piping, trousers), hair loose and slightly messy with the curtain bangs, NO lipstick, small gold hoops, no necklace; silver watch on the left wrist in EP04 (pilot SC004 without watch) (home/sleep; S01E01_SC004_KF-C1_V05, EP04 CO and SC001, V155)",
+    "L9": "chocolate-brown cashmere sweater, straight black jeans, low-heel black boots, the long charcoal plain-wool coat (inner pocket: the strip, later the letter); silver watch on the left wrist; one dark-red pendant; hoops; no rings (EP04 Saturday; S01E04_LOOK_CLAIRE_V01, V153, V155)"
   },
   "voice": {
     "reference": "06_GENERATED_ASSETS/VOICES/claire_bennett_voice-ref_v02.wav",
