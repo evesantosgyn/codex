@@ -1,6 +1,6 @@
 # Ficha de locação · Quarto de Olivia · TSBU
 
-> **Proposta V02 (2026-12-10), à espera de aprovação de Evelin.** Substitui a prancha V74 como referência de produção: a V74 continua aprovada como desenho, mas tem céu rosa e foi feita antes dos rostos realistas e do Flow. Planta: `TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png` (desenhada em código, `tools/planta_quarto_olivia.py`, sem IA, para não variar).
+> **Prancha: `TSBU_LOC_QUARTO-OLIVIA_PRANCHA_V02.jpg`. Proposta V02 (2026-12-10), à espera de aprovação de Evelin.** Substitui a prancha V74 como referência de produção: a V74 continua aprovada como desenho, mas tem céu rosa e foi feita antes dos rostos realistas e do Flow. Planta: `TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png` (desenhada em código, `tools/planta_quarto_olivia.py`, sem IA, para não variar).
 
 ## 1. O que é, na história
 
@@ -35,7 +35,7 @@ A · SH01, da porta para a janela · B · SH03, de baixo da cama para a sala · 
 
 **Vista lá fora:** nos planos de longe (SH01) a escada de incêndio aparece à direita da janela; nos planos junto à janela (SH06, foto JANELA) ela cruza o lado esquerdo, com o prédio de tijolo perto. Os planos próximos da janela seguem a foto JANELA.
 
-**Exceção aceita por custo (2026-12-10):** o SH11 do cold open mostra uma janela mais larga, de duas folhas. Fica como está no EP03. **Daqui em diante vale a janela desta ficha.**
+**Exceções aceitas por custo (2026-12-10):** o SH11 do cold open mostra uma janela mais larga, de duas folhas; o keyframe SH03 tem um vaso de planta desfocado no parapeito. Ficam como estão no EP03. **Daqui em diante vale a janela desta ficha.**
 
 ## 5. Fotos de locação (vazias) para o ChatGPT e o Flow
 
@@ -57,3 +57,4 @@ Nomes: `TSBU_LOC_QUARTO-OLIVIA_<VISTA>_AMANHECER_V01.png`. Prompts em `TSBU_LOC_
 | `TSBU_LOC_QUARTO-OLIVIA_JANELA_AMANHECER_V01.png` | JANELA | ChatGPT, nova com a mestra | Evelin, 2026-12-10 | `960d339d823e039c10fccdf459f6372608fee5d55ff82e6b99819dae96bbf0db` |
 | `TSBU_LOC_QUARTO-OLIVIA_PAREDE-DA-CAMA_AMANHECER_V01.png` | PAREDE-DA-CAMA | ChatGPT, nova com a mestra | Evelin, 2026-12-10 | `c523ee663ffb0391d74619e4743cd1f08f921102145e6501436428f8146c4634` |
 | `TSBU_LOC_QUARTO-OLIVIA_CONTRAPLANO_AMANHECER_V01.png` | CONTRAPLANO | ChatGPT, nova com a mestra + edição (corredor frio) | Evelin, 2026-12-10 | `ff9ee1bcc0e161b54c6f6ba983a2816c2f271f21e77809940f72458e6dff5ec5` |
+| `TSBU_LOC_QUARTO-OLIVIA_SOB-A-CAMA_AMANHECER_V01.png` | SOB-A-CAMA | ChatGPT, edição do CO-SH03 + retoque local (vaso de planta retirado) | Evelin, 2026-12-10 | `fc0f405f86f376ee6d171e7591904fe82649133caaf56cfb89850e2689251757` |
