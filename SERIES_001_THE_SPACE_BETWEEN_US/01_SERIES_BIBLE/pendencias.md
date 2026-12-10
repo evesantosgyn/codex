@@ -1,13 +1,50 @@
 # Pendências e contradições abertas
 
-O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do responsável e, depois, de registro em `registro-decisoes.md`. Quando um item for resolvido, mova-o para a seção "Resolvidas" com a decisão e a data. Novas pendências usam o próximo número livre (**P24**).
+O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do responsável e, depois, de registro em `registro-decisoes.md`. Quando um item for resolvido, mova-o para a seção "Resolvidas" com a decisão e a data. Novas pendências usam o próximo número livre (**P36**).
 
 ## Abertas
+
+> **P29–P35 nascem da adaptação ao Google Flow** (`flow-adaptacao-TSBU_V01.md`, 2026-12-10). A bíblia do Flow (`00_ESTUDIO/10_FLOW-1.0_biblia-producao-google-flow.md`) foi aprovada por Evelin para o estúdio; estas são as decisões que faltam para aplicá-la à TSBU sem contradizer o cânone.
+
+### P29 — Papéis no Flow × HPS (2026-12-10)
+- **FLOW §1:** Claude escreve os prompts, aprova cada take (G2) e mantém o Continuity Log; Pedro cuida da conta do Flow, dos créditos, da entrega e do master.
+- **HPS / P-17:** Pedro escolhe o motor, escreve os adaptadores técnicos e cuida de vídeo, vozes, lip sync, restauração, SFX e cor.
+- **Pergunta:** os papéis do FLOW valem para a TSBU? Pedro concorda? Quem gera no Flow: Pedro ou Evelin?
+
+### P30 — Vozes: voz do Flow × V115 e as referências aprovadas (2026-12-10)
+- **FLOW:** a voz é escolhida na personagem do Flow, e o Omni fala no take (lip sync nativo).
+- **TSBU:** V115 (Pedro faz as vozes, por conversão); referências aprovadas de Claire e Maya (v02, 2026-11-12); o EP01 já está montado com essas vozes.
+- **Risco:** com a voz pronta do Flow, Claire e Maya soam diferentes do EP01.
+- **Recomendação:** escolher no Flow a voz mais próxima de cada referência, para o lip sync e a interpretação, e manter a conversão para a voz aprovada na pós (Pedro). Assim a série continua com a mesma voz e o Omni continua atuando a fala.
+
+### P31 — O papel dos keyframes aprovados no Flow (2026-12-10)
+- **FLOW:** não usa primeiro quadro; anexa a personagem e a foto de locação ou o frame REF.
+- **TSBU:** keyframes aprovados do EP02, do EP03 e do EP04 (CO e SC001).
+- **Proposta (adaptação §7):** os keyframes viram a direção visual que o prompt reproduz e o G2 confere, e a fonte das fotos de locação (keyframe sem as pessoas). Também serão o primeiro quadro, se o Flow aceitar isso com o Omni, mas essa capacidade não foi verificada e precisa de teste.
+
+### P32 — Duração: take de 8 s × duração do card e planos de 6 a 12 s (2026-12-10)
+- **FLOW:** todo take tem exactly 8 s, cortado pela janela "usar".
+- **TSBU:** o card define 2–12 s; a N60 prevê planos de 6 a 12 s nas cenas de amor.
+- **Proposta (adaptação §8):** o card passa a definir a janela "usar"; planos acima de 8 s são divididos em A e B; um take pode cobrir dois planos do mesmo setup com a fala contínua (SC001 SH10 + SH12).
+
+### P33 — UNCUT no Omni (2026-12-10)
+- A política do Google Flow para as cenas de amor (R0–R4, closes de corpo sem rosto, roupa íntima opaca, gemidos) não foi testada.
+- **Pergunta:** testar com um plano COMMON do sonho do CO do EP04 antes de qualquer UNCUT_ONLY? Se o Omni recusar, para qual motor vão esses planos? Contornar a recusa não é opção.
+
+### P34 — Calendário e clima da série (2026-12-10)
+- **FLOW L12:** cada cena precisa de data, hora, temperatura e céu.
+- **TSBU:** não há calendário canônico. Só Manhattan, a chuva e os casacos de lã do EP03–EP04.
+- **Proposta (adaptação §11):** o EP04 se passa no fim de outubro, cerca de 10 °C, com céu claro e frio no sábado de manhã. Falta aprovar e estender ao resto da temporada; nada será inventado como cânone.
+
+### P35 — Nomes: REF e LOC (2026-12-10)
+- **FLOW:** `REF_<cena>_<eixo>.png` e `LOC<nº>_<LUGAR>_<LUZ>`.
+- **Proposta (adaptação §12):** `TSBU_S01E04_SC001_REF_A.png` (com o episódio no nome, para não colidir entre episódios); fotos `LOC01_…`, com a numeração da adaptação §6.
 
 ### P11 — Pipeline técnico (PARCIAL)
 - ✅ Vídeo: **MiniMax H3 (Hailuo 3)**. ✅ Consistência: **LoRA** por personagem (decisão de 2026-11-12; ver `00_ESTUDIO/04_manual-ferramentas.md`).
 - Falta: modelo-base das LoRAs e onde rodam; quais personagens já têm LoRA; ferramenta de imagem/keyframe; origem das vozes ✅ (áudio nativo do H3); montagem; legendas; workflows do ComfyUI; se o 3868×2160 do teste veio de upscale.
 - Frameworks e prompts de execução existentes: **aguardando envio**.
+- **2026-12-10:** o motor proposto passa a ser o **Google Flow (Omni 1.2 Flash)**, pela bíblia FLOW 1.0. O H3 e as LoRAs ficam como histórico. Ver P29–P35.
 
 ### P12 — Materiais e referências ainda não recebidos
 - ~~Os 18 keyframes travados da Cena 003~~: **dispensados** (N18: a produção da SC003 será refeita). Pinta, tatuagem e casaco da Olivia **definidos** (V26, V27).
