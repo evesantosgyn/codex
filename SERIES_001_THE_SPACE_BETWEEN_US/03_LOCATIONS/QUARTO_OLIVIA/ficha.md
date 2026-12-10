@@ -1,18 +1,48 @@
-# O quarto alugado de Olivia — Cenário secundário
+# Ficha de locação · Quarto de Olivia · TSBU
 
-**Status:** locação APROVADA na escaleta do EP03 (N41) · **visual APROVADO (V74)**
-**Prancha:** `quarto-olivia_prancha.png` · **Cenas:** EP03 cold open
+> **Proposta V02 (2026-12-10), à espera de aprovação de Evelin.** Substitui a prancha V74 como referência de produção: a V74 continua aprovada como desenho, mas tem céu rosa e foi feita antes dos rostos realistas e do Flow. Planta: `TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png` (desenhada em código, `tools/planta_quarto_olivia.py`, sem IA, para não variar).
 
-## Ficha
-- **O quê:** um quarto pequeno alugado num prédio antigo de Nova York (walk-up), onde Olivia está há uma semana.
-- **Interior:** paredes lisas e **vazias**; uma janela alta com persiana de rolo meio levantada e, lá fora, tijolo e escada de incêndio; aquecedor de ferro sob a janela; cama de solteiro de ferro, com lençóis brancos e uma manta cinza; cadeira de madeira com a jaqueta verde-oliva de Olivia; **duas malas abertas no chão, cheias de roupas dobradas**; a bolsa de câmera de lona verde com couro junto à porta.
-- **Função dramática:** Olivia **nunca desfaz as malas**. É o tema da temporada: aprender a ficar. A caixa de negativos fica **embaixo da cama**.
+## 1. O que é, na história
 
-## Planta (painel 1 da prancha é o oficial)
-Da porta (à esquerda): a cadeira e a bolsa à esquerda, a janela no fundo, o aquecedor sob ela, **a cama encostada na parede da direita**, as malas no chão entre a cadeira e a cama. O painel 2 vale só como referência de luz e textura (a cama ali parece mais larga).
+O quarto que Olivia alugou quando voltou para Nova York, semanas antes do EP01. **Ela nunca desfez as malas.** O quarto é a prova de que ela ainda não decidiu ficar: nada é dela nas paredes, tudo cabe em duas malas abertas. Cada objeto que entrar no quarto em episódios futuros é uma decisão de roteiro (ela ficando), não de cenografia.
 
-## Iluminação
-Amanhecer: luz azul fria pela janela, o céu começando a clarear atrás dos prédios. Nenhuma luz acesa.
+## 2. Espaço (planta oficial)
 
-## Pendências
-Nenhuma.
+- Quarto alugado num prédio antigo de Nova York (walk-up), andar alto o bastante para a escada de incêndio passar na janela.
+- **3,2 m × 3,8 m**, pé-direito 2,7 m.
+- **Porta** na parede de baixo da planta, na metade esquerda; abre para dentro, contra a parede da esquerda. Porta de madeira pintada de branco-acinzentado, maçaneta redonda de latão.
+- **Janela única** na parede oposta à porta, um pouco à esquerda do centro: **de guilhotina, estreita (1,0 m), moldura pintada quase de preto**, persiana de rolo branca baixada até a metade. Lá fora, perto: a **escada de incêndio de ferro preto** e a **parede de tijolo vermelho** do prédio vizinho; acima, um pedaço de céu.
+- **Aquecedor** de ferro fundido cinza, antigo, sob a janela.
+- **Cama de solteiro** de ferro preto na parede da direita, cabeceira junto à parede da janela; lençol e fronha brancos; manta de tricô bege dobrada nos pés.
+- **Cadeira** de madeira simples no canto esquerdo, junto à janela; a jaqueta verde-oliva no encosto, a câmera preta no assento.
+- **Duas malas** de couro marrom-escuro, **abertas e cheias** de roupas dobradas, no chão, entre a porta e a cama.
+- **Bolsa de câmera** de lona verde-oliva com alças de couro marrom, no chão, junto à porta.
+- **Paredes** de reboco liso cinza-azulado claro, **vazias**: nenhum quadro, cartaz, prateleira, livro, planta ou espelho.
+- **Piso** de tábuas de madeira escura, gastas, com riscos.
+- **Nunca há:** mesa, escrivaninha, armário, TV, abajur aceso, tapete, cortina de tecido, persiana de lâminas, plantas, livros.
+
+## 3. Luz
+
+| Hora | Luz | Usado em |
+|---|---|---|
+| Amanhecer encoberto (EP03 CO: sexta, 24 out., ~6h50, 11 °C) | Céu cinza-esbranquiçado, seco; luz fria azul-acinzentada só pela janela; cantos em sombra azul; nenhuma lâmpada | CO do EP03 |
+| Âmbar da tira | Só quando Olivia ergue o negativo contra a janela; a única cor quente do quarto | CO-SH06–SH08 |
+| Outras horas | **A definir** quando o quarto voltar num roteiro | — |
+
+## 4. Câmeras do cold open (planta)
+
+A · SH01, da porta para a janela · B · SH03, de baixo da cama para a sala · C · SH06, junto à janela por cima do ombro · D · SH02, as malas à altura do joelho · E · SH11, Olivia de perfil para a janela · F · contraplano, da janela para a porta.
+
+**Exceção aceita por custo (2026-12-10):** o SH11 do cold open mostra uma janela mais larga, de duas folhas. Fica como está no EP03. **Daqui em diante vale a janela desta ficha.**
+
+## 5. Fotos de locação (vazias) para o ChatGPT e o Flow
+
+Nomes: `TSBU_LOC_QUARTO-OLIVIA_<VISTA>_AMANHECER_V01.png`. Prompts em `TSBU_LOC_QUARTO-OLIVIA_PROMPTS-CHATGPT_V01.md`.
+
+| Vista | Câmera | Base |
+|---|---|---|
+| DA-PORTA | A | Edição do keyframe CO-SH01 sem Olivia (**a mestra**) |
+| JANELA | C | Nova, com a mestra anexada |
+| PAREDE-DA-CAMA | — (da parede da esquerda para a cama) | Nova, com a mestra anexada |
+| CONTRAPLANO | F | Nova, com a mestra anexada |
+| SOB-A-CAMA | B | Edição do keyframe CO-SH03 sem Olivia |
