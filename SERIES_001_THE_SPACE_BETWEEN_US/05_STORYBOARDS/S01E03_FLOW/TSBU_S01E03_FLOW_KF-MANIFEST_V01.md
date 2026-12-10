@@ -9,6 +9,7 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH03_KF_V01.png` | CO-SH03 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: antebraço esquerdo fino e sem a tatuagem no lado visível (a tatuagem é no lado interno, virado para o chão) | `897af6bbba19f0c4ed3381c415f66c9c4ff26ffa9b9e808ac93c06a54d2cf2bd` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH04_KF_V01.png` | CO-SH04 (fechada) | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Nenhuma. **Referência da tampa da caixa daqui em diante** (igual à O01) | `fc07ea0e8d6ed43ca568f18ca5ddb435ed64e2cbbe4557016b7a5ff33826b365` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH04B_KF_V01.png` | CO-SH04B (aberta; volta no SH09 e no SH10) | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: filme 120 (quadros quadrados, sem furos, base laranja) no lugar de 35 mm; envelopes em pé com abas em branco | `5b3e2f12910a12b1d7f747ff94902ddb03a4ffda7cb60b58c6173f51e60a7729` |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH05_KF_V01.png` | CO-SH05 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: mão mais fina e jovem (polegar ainda um pouco largo, aceito) | `d72a3a18ce245cdc3cc86f41a696fb41e636c66fe0185b70255d5fe54b9a2c04` |
 
 ## Placar do teste de ferramentas (ChatGPT × Gemini)
 
@@ -19,3 +20,4 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | CO-SH03 | 1 geração + 1 edição; braço grosso (erro dele) e tatuagem visível (erro do prompt); aprovado | pendente |
 | CO-SH04 | 1 geração; 10/10; aprovado | pendente |
 | CO-SH04B | 1 edição + 1 correção; o filme saiu 35 mm na primeira; aprovado | pendente |
+| CO-SH05 | 1 edição + 1 correção; mão grossa e envelhecida na primeira; aprovado | pendente |
