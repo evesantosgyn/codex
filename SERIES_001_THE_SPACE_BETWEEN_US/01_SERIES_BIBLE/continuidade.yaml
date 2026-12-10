@@ -219,7 +219,8 @@ locacoes:
     construida: 1928
     fixos: [janelas altas em arco, caixa d'água de madeira no telhado, marquise de carga de ferro, loja de velas em frente (antiga loja de ferragens de Abel)]
     cenas: [EP02_SC001, EP02_SC002, EP02_SC003, EP02_SC004, EP02_SC005, EP02_SC006, EP02_SC007]
-    pendencias: ["geografia interna a definir na decupagem do EP02"]
+    salao_EP03: {status: "vistas APROVADAS (V161, V162); prancha V02 proposta", referencia: 03_LOCATIONS/FABRICA_RESTAURACAO/TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg, planta: 03_LOCATIONS/FABRICA_RESTAURACAO/TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png, fixos: "16 x 36 m; janelas em arco só na parede da esquerda e no fundo; direita tapada com tábuas e andaime; cavalete com a foto de 1928 à esquerda perto da entrada; caixas pretas encostadas na parede da direita com a lâmpada de tungstênio acesa; Claire e Olivia a ~5 m; EP03 encoberto, sem feixes"}
+    pendencias: ["posição do escritório do capataz no prédio (EP03 SC003+)"]
   quarto_olivia:
     status: "APROVADO (V74, 2026-11-22); referência de produção V02 (V160, 2026-12-10)"
     referencia: 03_LOCATIONS/QUARTO_OLIVIA/TSBU_LOC_QUARTO-OLIVIA_PRANCHA_V02.jpg

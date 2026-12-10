@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V162 | **Salão da fábrica: as quatro vistas vazias APROVADAS** (2026-12-10). A ficha e a prancha V02 que as reúnem são **proposta**, à espera de aprovação como referência de produção do salão no EP03: planta oficial em código (`tools/planta_fabrica_salao.py`), quatro vistas vazias na manhã encoberta (GERAL mestra, CAVALETE, CAIXAS, CHÃO) e a foto de 1928 limpa (`TSBU_PROP_FOTO-1928_V01.png`, recorte da imagem aprovada do piloto). Sem feixes de sol; a lâmpada de tungstênio de Olivia é a única luz quente. Cópia no Drive: 02_CENARIOS/FABRICA_SALAO. | APROVADO | Evelin |
 | V161 | **Salão da fábrica: a arrumação das imagens prevalece (P37, opção a)** (2026-12-10): o cavalete com a foto de 1928 junto à parede da esquerda; as caixas de equipamento encostadas na parede da direita, com a lâmpada de tungstênio acesa à frente delas; Claire e Olivia a ~5 m. O "ten feet" do roteiro (travado, sem mudança) é a piada seca de Maya, um número redondo. Planta `03_LOCATIONS/FABRICA_RESTAURACAO/TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png` corrigida. Vistas aprovadas: GERAL (mestra), CAVALETE e CAIXAS, manhã encoberta. | APROVADO | Evelin |
 | V160 | **Quarto de Olivia: ficha V02 e prancha de locação V02 APROVADAS** (2026-12-10) como a referência de produção do quarto, substituindo a prancha V74: planta oficial desenhada em código (`03_LOCATIONS/QUARTO_OLIVIA/TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png`), cinco fotos de locação vazias no amanhecer encoberto (DA-PORTA mestra, JANELA, PAREDE-DA-CAMA, CONTRAPLANO, SOB-A-CAMA), ficha `03_LOCATIONS/QUARTO_OLIVIA/ficha.md`; janela única estreita de guilhotina, paredes vazias, nunca plantas; exceções do EP03 aceitas por custo (janela larga no SH11, vaso no keyframe SH03). Cópia no Drive: 02_CENARIOS/QUARTO_OLIVIA. | APROVADO | Evelin |
 | V159 | **EP03, cold open "Unpacked" no Google Flow APROVADO para o Pedro** (2026-12-10): 10 keyframes realistas aprovados (SH01–SH09, SH04B, SH11; o SH10 vai do SH04B ao SH04; manifesto `05_STORYBOARDS/S01E03_FLOW/TSBU_S01E03_FLOW_KF-MANIFEST_V01.md`), todos feitos no ChatGPT; **durações recalculadas pela emoção (P-23)**: SH01 6 s, SH02 3, SH03 3, SH04 4, SH05 3, SH06 4, SH07 6, SH08 3, SH09 2,5, SH10 2,5, SH11 5, + 1 s de preto e a cartela de 3 s (0:46); prompts do Flow, animatic, storyboard e entrega em `05_STORYBOARDS/S01E03_FLOW/CO/`. Pedro editando. A foto de locação vazia (LOC01) e o teste do primeiro quadro (SH02) ficam com ele. | APROVADO | Evelin |
@@ -296,6 +297,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-12-10 | Vistas vazias do salão aprovadas; ficha e prancha V02 propostas (V162) | Showrunner GL AI |
 | 2026-12-10 | Salão da fábrica: arrumação das imagens, Claire e Olivia a ~5 m (V161, P37) | Showrunner GL AI |
 | 2026-12-10 | Ficha e prancha V02 do quarto de Olivia aprovadas (V160) | Showrunner GL AI |
 | 2026-12-10 | Prompt literal com detalhe absoluto (P-28); prompts do cold open reescritos (V02) | Showrunner GL AI |

@@ -50,7 +50,7 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 
 ## Salão principal · referência de produção do EP03 (V02)
 
-**Proposta (2026-12-10), à espera de aprovação de Evelin.** Resolve a pendência "geografia interna a definir" para o salão.
+**Vistas aprovadas (V161, V162); ficha e prancha propostas, à espera de aprovação.** Prancha: `TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg`. Resolve a pendência "geografia interna a definir" para o salão.
 
 - **Planta oficial:** `TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png`, desenhada em código (`tools/planta_fabrica_salao.py`).
 - **Medidas:** 16 m × 36 m, pé-direito 7 m; duas fileiras de colunas de ferro a cada 4,5 m.
@@ -65,3 +65,17 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 - **Vistas aprovadas:** GERAL (mestra) `TSBU_LOC_FABRICA-SALAO_GERAL_MANHA-ENCOBERTA_V01.png`; CAVALETE `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` (a anotação a lápis no rodapé da foto é ilegível e pode ficar); CAIXAS `TSBU_LOC_FABRICA-SALAO_CAIXAS_MANHA-ENCOBERTA_V01.png`.
 - **Fora desta planta:** o escritório do capataz (SC003+), cuja posição no prédio ainda será definida.
 - **Vistas vazias:** prompts em `TSBU_LOC_FABRICA-SALAO_PROMPTS-CHATGPT_V01.md` (GERAL, CAVALETE, CAIXAS, CHÃO).
+
+### Fotos aprovadas (SHA-256)
+
+| Arquivo | SHA-256 |
+|---|---|
+| `TSBU_LOC_FABRICA-SALAO_GERAL_MANHA-ENCOBERTA_V01.png` | `1f74bf20c960857a6a81b13001eb654482e7d1e782073c12d2304c20551ff86d` |
+| `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` | `4bff842fa933661ba8d17680f9e89d31a3f4aa00f232d812d02c44f898ff1d57` |
+| `TSBU_LOC_FABRICA-SALAO_CAIXAS_MANHA-ENCOBERTA_V01.png` | `d2a8027fe7cb7cd4db5b543892a2e0dbc17afdc8bbab70a27a3030472f9c0db3` |
+| `TSBU_LOC_FABRICA-SALAO_CHAO_MANHA-ENCOBERTA_V01.png` | `40a455602ba4730e101325aa8ebe89363dd41a09d736ad2a842515da6810ebcb` |
+| `TSBU_PROP_FOTO-1928_V01.png` | `9991652cf53f82b78f7c0f711ac8c922cf4c1a58d29bb501ad4233424e02a5a3` |
+| `TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png` | `c2d5134ea23eb8d19d88f9409df1e665498ad8df32ed88d5cf7f6e173c78dcc2` |
+| `TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg` | `6371879dc5c13a1e34e9ea4951dd0f09379accf0117033b81274b90c357dddab` |
+
+Uso: a GERAL nos planos gerais (SH01, SH23); a CAVALETE atrás de Claire e Maya; a CAIXAS atrás de Olivia e no plano por cima do ombro de Claire; a CHÃO no SH02. No Flow, cada vista vira a foto de locação do ângulo correspondente.
