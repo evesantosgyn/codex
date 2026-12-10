@@ -49,6 +49,10 @@ AVOID: <this shot's likely errors>; any camera, tripod, microphone, light stand,
 
 Todo plano é gerado com 8 s. O pacote de prompts diz qual janela entra no corte (ex.: `usar 1,5–5,5 s`). A duração do card HPS (`direction.duration_s`) é a duração da janela "usar", não a da geração.
 
+## Rosto que muda no plano (P-27)
+
+Se o rosto muda de posição no plano (levanta, vira, sai da sombra), anexe o keyframe de fim (`_KF-END_`) como último quadro. Se não muda, trave em PERFORMANCE e em AVOID: "Her head stays <lowered/in profile> for the whole shot; she never turns her face toward the camera." No G2, compare o último quadro com o retrato.
+
 ## Teste final antes de gerar
 
 Leia o prompt como se você fosse o Omni e não conhecesse a história. Troque toda palavra que poderia virar algo errado na tela e preencha todo lugar vazio que poderia ser inventado.

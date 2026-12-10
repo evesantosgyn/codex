@@ -16,7 +16,7 @@ Fábrica, salão principal, sexta, 24 de outubro, **cerca de 9h30**, céu encobe
 | 0d | **June D1** (retrato e corpo, L5 bordô, nada verde-oliva) | June em 2 planos | Prompt abaixo |
 | 0e | Olivia | Já está pronta (CO). Na fábrica: **coque bagunçado**, não solto | — |
 
-## 3. Os keyframes (26)
+## 3. Os keyframes (28)
 
 A regra (P-22): planos que repetem o enquadramento usam o mesmo keyframe, **a não ser que a expressão mude**. Quando muda, é outro keyframe (sufixo B).
 
@@ -32,11 +32,13 @@ A regra (P-22): planos que repetem o enquadramento usam o mesmo keyframe, **a n�
 | SH09 | SH09 | June desfocada em primeiro plano com dois cafés; Claire e Maya nítidas | C-01, M-03 | Três |
 | SH10 | SH10 | Close extremo dos olhos de Claire | C-23 | Claire |
 | SH11 | SH11 | As mãos de Olivia param no cabo, macro | — | Olivia |
-| SH12 | SH12 | Olivia entre as caixas, primeiro plano tapando, 85 mm | O-24 | Olivia |
+| SH12 | SH12 | Olivia entre as caixas, primeiro plano tapando, 85 mm, olhos baixos | O-24 | Olivia |
+| SH12-END | SH12 | **Keyframe de fim (P-27):** Olivia já ergueu os olhos | O-24 | Olivia |
 | SH12B | SH12B | Claire, plano próximo, atingida, olha para a direita e baixa os olhos | C-23 | Claire |
 | SH13 | SH13, SH34 | Por cima do ombro de Claire: Olivia pequena lá longe | C-09 | Duas |
 | SH16 | SH16 | Tablet: o e-mail formal; o dedo em Send | — | Fábrica |
-| SH17 | SH17, SH19, SH29 | Olivia com o celular, 85 mm, ergue os olhos para Claire | O-11 | Olivia |
+| SH17 | SH17, SH19, SH29 | Olivia com o celular, 85 mm, lendo, olhos baixos | O-11 | Olivia |
+| SH17-END | SH17 | **Keyframe de fim (P-27):** Olivia ergue os olhos para Claire, à esquerda | O-11 | Olivia |
 | SH20 | SH20 | Tablet: "Which windows?" | — | Fábrica |
 | SH22 | SH22 | Tablet: "All of them." / "Then yes." | — | Fábrica |
 | SH23 | SH23 | Geral de lado: Claire à esquerda, Olivia à direita, Maya no meio | M-08 | Três |
@@ -47,6 +49,8 @@ A regra (P-22): planos que repetem o enquadramento usam o mesmo keyframe, **a n�
 | SH31 | SH31 | = SH12B, a armadura racha | C-24 | Claire |
 | SH32 | SH32 | Os dedos de Claire no relógio do pulso esquerdo, macro | — | Claire |
 | SH34B | SH34 | = SH13, Claire ergue os olhos para Olivia | C-15 | Duas |
+
+**Rosto que muda (P-27):** o SH12 e o SH17 levam keyframe de começo e de fim. Nos outros planos o rosto não muda de posição, e o prompt trava isso (ex.: no SH03, Maya lê por cima do ombro de Claire e não ergue o rosto).
 
 Para a geração no Flow, quem fala no plano é quem importa: os planos de fala usam o keyframe do enquadramento, e a fala entra pelo prompt.
 

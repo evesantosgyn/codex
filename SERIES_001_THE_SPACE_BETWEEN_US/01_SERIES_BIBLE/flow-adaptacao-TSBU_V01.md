@@ -149,6 +149,16 @@ O método FLOW não usa primeiro quadro: o Omni gera do texto, com a personagem 
 3. **Storyboard e animatic:** continuam a referência do ritmo e do corte (G3).
 4. **Primeiro quadro, se o Flow aceitar:** se o Flow aceitar uma imagem como quadro inicial com o Omni, o keyframe pode voltar a ser primeiro quadro. **Capacidade não verificada:** testar num plano antes de assumir.
 
+### 7.1 Regra do keyframe de fim (P-27)
+
+O gerador só segura o rosto que vê no primeiro quadro; o que aparece depois, ele deduz. No SH03 do cold open do EP03, Olivia começava de cabeça baixa, ergueu o rosto e virou outra mulher.
+
+- **O rosto vai mudar no plano** (levantar, virar, sair da sombra ou do desfoque): dois keyframes, começo `TSBU_S01E03_SC###_SH##_KF_V##.png` e fim `TSBU_S01E03_SC###_SH##_KF-END_V##.png`, o fim aprovado contra o retrato realista. Gerar com primeiro e último quadro (**a testar no Omni**).
+- **O rosto não precisa mudar:** travar no prompt, em PERFORMANCE e em AVOID (ex.: "Her head stays lowered for the whole shot; she never raises her face toward the camera").
+- **Personagem do Flow anexada** em todo plano com rosto, junto com o keyframe.
+- **Janela "usar"** antes da mudança, quando der.
+- **G2:** comparar também o **último quadro** do take com o retrato.
+
 ## 8. Duração e corte (P32)
 
 - Todo take é gerado com **exactly 8 seconds**. O `duration_s` do card passa a ser a **janela "usar"**, e o pacote de prompts ganha a coluna "usar" (ex.: `usar 2,0–6,0 s`).
