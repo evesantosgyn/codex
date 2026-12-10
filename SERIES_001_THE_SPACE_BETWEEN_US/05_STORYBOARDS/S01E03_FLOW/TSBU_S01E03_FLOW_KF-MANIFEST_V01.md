@@ -15,6 +15,7 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH08_KF_V01.png` | CO-SH08 | COMMON | ChatGPT (agente TSBU · Keyframes), mesmo chat do SH07 | 2026-12-10 | Nenhuma (pálpebras abertas: o piscar fica no vídeo; cílios um pouco carregados, aceito) | `53bce9eed842c89806758eb8a94a081b71b89c5407f9e4bf7da1442774f2dc58` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH09_KF_V01.png` | CO-SH09 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Segunda tentativa, editando o SH04B com "EDIT THIS EXACT IMAGE" e um só anexo (a primeira criou outra caixa e outro lugar) | `a93082f36fe2404eba0f6f889abf38dd08e8282d3d13cff3fdb203cef0a646c8` |
 | — | CO-SH10 | COMMON | — | 2026-12-10 | Sem keyframe próprio: começa no SH04B e termina no SH04 (a caixa fechada) | — |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH11_KF_V01.png` | CO-SH11 | COMMON | ChatGPT (agente TSBU · Keyframes), chat novo | 2026-12-10 | Terceira geração + 1 edição (a 1ª tinha chuva e outro cenário; a 2ª, adesivos ilegíveis, batom e sem aquecedor) + retoque local: "MANLA" → "MANILA" | `a31f7878faae6dda8e39a236738271bbdabb9c4f7a96eda7b42688eee22af3d0` |
 
 ## Placar do teste de ferramentas (ChatGPT × Gemini)
 
@@ -30,5 +31,8 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | CO-SH07 | 2 gerações; a primeira perdeu a identidade; acertou em chat novo só com o retrato; aprovado | pendente |
 | CO-SH08 | 1 edição a partir do SH07; 10/10; aprovado | pendente |
 | CO-SH09 | 2 tentativas; a primeira criou outra cena; aprovado | pendente |
+| CO-SH11 | 2 gerações + 1 edição + retoque local do texto; aprovado | pendente |
+
+**Cold open completo (2026-12-10):** 10 keyframes (SH01–SH09, SH04B, SH11); SH10 usa SH04B → SH04.
 
 **Lição:** closes de rosto sempre em chat novo, só com o retrato anexado. Edições de objeto: "EDIT THIS EXACT IMAGE" e um só anexo.
