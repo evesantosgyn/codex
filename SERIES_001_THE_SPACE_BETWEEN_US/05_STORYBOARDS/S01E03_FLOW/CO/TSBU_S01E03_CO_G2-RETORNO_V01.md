@@ -8,11 +8,15 @@
 |---|---|---|
 | **SH03** | Ao erguer a cabeça, Olivia vira outra mulher (mais velha, testa franzida, outro nariz e boca). O keyframe mostrava o rosto de cima, e o Flow inventou o resto | **Regra P-27.** Ver em que segundo o rosto muda: depois de 5,5 s, salva-se no corte (usar 2,5–5,5 s). Antes disso, regerar com o movimento travado (abaixo) |
 | **SH04, SH09, SH10** | Tatuagem inventada: desenho grande de pássaro e flores no lado **de fora** do antebraço esquerdo, e outra marca no braço direito. O cânone é uma câmera pequena, de traço fino, no lado **de dentro** do antebraço esquerdo | Conferir as imagens da OLIVIA no Flow e trocar a que tiver tatuagem; acrescentar o AVOID abaixo; regerar |
-| **SH11** | A janela virou outra, larga e moderna; a caixa ficou mais clara e menor | Anexar o keyframe SH11 e o SH01 como referência; acrescentar o SETTING abaixo; regerar |
-| **SH07** | Ela segura a tira ao lado do rosto, não contra a janela; o âmbar quase não bate no rosto | Acrescentar a linha abaixo; regerar se o âmbar não aparecer |
+| **SH11** | **Correção desta avaliação:** o Flow seguiu o keyframe aprovado. A janela larga já está no keyframe SH11 e não bate com a janela estreita do SH01; o erro foi na aprovação do keyframe, não no Flow | Decidir com Evelin: aceitar (o perfil é outro ângulo do quarto) ou refazer o keyframe com a janela do SH01. Não regerar antes |
+| **SH07** | **Correção desta avaliação:** o Flow seguiu o keyframe aprovado, em que ela já segura a tira ao lado do rosto | Aceitar; o âmbar no rosto vem na cor (Pedro) |
 | **Som** | O arquivo não tem som | Confirmar se é só o corte de avaliação; as camadas estão na entrega (§6) |
 
-## Linhas a acrescentar aos prompts
+## Prompts
+
+**Use a V02 dos prompts (`TSBU_S01E03_CO_FLOW-PROMPTS_V02.md`)**, reescrita no padrão literal (P-28). As linhas abaixo já estão dentro dela.
+
+## Linhas a acrescentar aos prompts (já incluídas na V02)
 
 **SH03, em PERFORMANCE e AVOID:**
 ```

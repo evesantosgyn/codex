@@ -282,6 +282,7 @@ Legenda de status:
 | P-25 | **O EP03 recomeça na lógica do Flow** (keyframes perfeitos, prompts FLOW, calendário N70). O roteiro, as decupagens e as decisões criativas do EP03 continuam valendo; os keyframes e pacotes antigos ficam como referência | APROVADO (2026-12-10) · P34 |
 | P-26 | **O EP02 não será refeito.** A pré-produção aprovada do EP02 (rostos antigos, pacotes H3, decupagens V133) fica como está; a lógica do Flow e as versões realistas começam no **EP03** | APROVADO (2026-12-10) |
 | P-27 | **Regra do keyframe de fim** (Evelin, 2026-12-10, a partir do SH03 do cold open do EP03, em que o Flow trocou o rosto de Olivia quando ela ergueu a cabeça): o gerador só segura o rosto que vê no primeiro quadro. (1) Se o rosto muda de posição no plano (levanta, vira, sai da sombra ou do desfoque), o plano leva **dois keyframes**, começo e fim (`_KF_` e `_KF-END_`), e o fim é aprovado contra o retrato realista; gera-se com primeiro e último quadro (**capacidade do Omni a testar**). (2) Quando o rosto não precisa mudar, o prompt **trava o movimento** ("her head stays lowered for the whole shot…"). (3) A personagem do Flow vai anexada em todo plano com rosto, junto com o keyframe. (4) A janela "usar" corta antes da mudança quando der. (5) No G2, o **último quadro** também é comparado com o retrato. | APROVADO | Evelin |
+| P-28 | **Prompt literal** (Evelin, 2026-12-10): o Omni executa o que está escrito e inventa o que falta, então todo prompt do Flow é escrito com detalhe absoluto. Além dos blocos do modelo, cada prompt traz: lente, altura, distância, foco e movimento da câmera; a COMPOSIÇÃO com a posição de cada pessoa e objeto na tela (esquerda e direita do quadro); a VISIBILIDADE DO ROSTO e o ângulo travado; o PRIMEIRO e o ÚLTIMO QUADRO; a cabeça, os olhos e as mãos em cada faixa de segundos; O QUE NUNCA ACONTECE no plano; o rosto, o corpo, as mãos, a tatuagem e o figurino descritos por inteiro em todo plano; os objetos com medidas e posições. Primeira aplicação: prompts V02 do cold open do EP03. | APROVADO | Evelin |
 
 ## Distribuição
 
@@ -293,6 +294,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-12-10 | Prompt literal com detalhe absoluto (P-28); prompts do cold open reescritos (V02) | Showrunner GL AI |
 | 2026-12-10 | Regra do keyframe de fim aprovada (P-27), depois do rosto trocado no SH03 do cold open | Showrunner GL AI |
 | 2026-12-10 | EP03: cold open no Flow aprovado e entregue ao Pedro, com as durações recalculadas pela emoção (V159) | Showrunner GL AI |
 | 2026-12-10 | Versões realistas aprovadas a partir do EP03 (V158); EP02 não será refeito (P-26); UNCUT mantém a lógica N53–N61 (P-24) | Showrunner GL AI |

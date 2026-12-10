@@ -49,6 +49,21 @@ AVOID: <this shot's likely errors>; any camera, tripod, microphone, light stand,
 
 Todo plano é gerado com 8 s. O pacote de prompts diz qual janela entra no corte (ex.: `usar 1,5–5,5 s`). A duração do card HPS (`direction.duration_s`) é a duração da janela "usar", não a da geração.
 
+## Prompt literal (P-28): blocos obrigatórios a mais
+
+O Omni executa o que está escrito e inventa o que falta. Depois de SHOT, acrescente sempre:
+
+- **Câmera:** lente, altura, distância, foco (o que fica nítido) e movimento ("completely still… no pan, no tilt, no zoom").
+- **COMPOSITION:** a posição de cada pessoa e de cada objeto na tela (left/right/center **of the frame**); a mão de cada personagem pelo lado dela (her LEFT hand).
+- **FACE VISIBILITY:** como o rosto aparece e que **fica assim o plano inteiro**, ou, se muda, o keyframe de fim (P-27). Plano sem rosto: "NO face is in the frame at any moment".
+- **FIRST FRAME** e **LAST FRAME.**
+- **PERFORMANCE** com cabeça, olhos, boca e mãos em cada faixa de segundos.
+- **WHAT NEVER HAPPENS IN THIS SHOT.**
+- O rosto, o corpo, as mãos, as marcas (tatuagem, pinta), as joias e o figurino **por inteiro em todo plano**, mesmo nos planos sem rosto.
+- Objetos com medidas, posições e o texto legível exato.
+
+Exemplo completo: `SERIES_001_THE_SPACE_BETWEEN_US/05_STORYBOARDS/S01E03_FLOW/CO/TSBU_S01E03_CO_FLOW-PROMPTS_V02.md`.
+
 ## Rosto que muda no plano (P-27)
 
 Se o rosto muda de posição no plano (levanta, vira, sai da sombra), anexe o keyframe de fim (`_KF-END_`) como último quadro. Se não muda, trave em PERFORMANCE e em AVOID: "Her head stays <lowered/in profile> for the whole shot; she never turns her face toward the camera." No G2, compare o último quadro com o retrato.
