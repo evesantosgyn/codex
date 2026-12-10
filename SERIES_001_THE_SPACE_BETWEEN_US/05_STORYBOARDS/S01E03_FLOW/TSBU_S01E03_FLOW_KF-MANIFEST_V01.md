@@ -11,6 +11,7 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH04B_KF_V01.png` | CO-SH04B (aberta; volta no SH09 e no SH10) | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: filme 120 (quadros quadrados, sem furos, base laranja) no lugar de 35 mm; envelopes em pé com abas em branco | `5b3e2f12910a12b1d7f747ff94902ddb03a4ffda7cb60b58c6173f51e60a7729` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH05_KF_V01.png` | CO-SH05 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: mão mais fina e jovem (polegar ainda um pouco largo, aceito) | `d72a3a18ce245cdc3cc86f41a696fb41e636c66fe0185b70255d5fe54b9a2c04` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH06_KF_V01.png` | CO-SH06 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Duas edições: tira solta (sem envelope), a janela do quarto (guilhotina, persiana de rolo, escada de incêndio, moldura escura), manga verde-oliva, mãos finas | `1dda4b2974ac8d80196da731556a0dcbd8dffcf1837c0a3d8d0fdec01cae197b` |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH07_KF_V01.png` | CO-SH07 | COMMON | ChatGPT (agente TSBU · Keyframes), chat novo só com o P03 | 2026-12-10 | Regerado: a primeira versão tinha o rosto de outra mulher (mais velha, olhos castanhos, sem pinta) | `035ea8ffbd126dc2f07e0c30607cc5794bdabb6a0b415f103e13a4a5cb0f6598` |
 
 ## Placar do teste de ferramentas (ChatGPT × Gemini)
 
@@ -23,3 +24,6 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | CO-SH04B | 1 edição + 1 correção; o filme saiu 35 mm na primeira; aprovado | pendente |
 | CO-SH05 | 1 edição + 1 correção; mão grossa e envelhecida na primeira; aprovado | pendente |
 | CO-SH06 | 1 geração + 2 edições; janela de outro quarto, envelope em vez da tira, mãos envelhecidas; aprovado | pendente |
+| CO-SH07 | 2 gerações; a primeira perdeu a identidade; acertou em chat novo só com o retrato; aprovado | pendente |
+
+**Lição:** closes de rosto sempre em chat novo, só com o retrato anexado.
