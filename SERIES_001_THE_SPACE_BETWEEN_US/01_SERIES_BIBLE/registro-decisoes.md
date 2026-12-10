@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V161 | **Salão da fábrica: a arrumação das imagens prevalece (P37, opção a)** (2026-12-10): o cavalete com a foto de 1928 junto à parede da esquerda; as caixas de equipamento encostadas na parede da direita, com a lâmpada de tungstênio acesa à frente delas; Claire e Olivia a ~5 m. O "ten feet" do roteiro (travado, sem mudança) é a piada seca de Maya, um número redondo. Planta `03_LOCATIONS/FABRICA_RESTAURACAO/TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png` corrigida. Vistas aprovadas: GERAL (mestra), CAVALETE e CAIXAS, manhã encoberta. | APROVADO | Evelin |
 | V160 | **Quarto de Olivia: ficha V02 e prancha de locação V02 APROVADAS** (2026-12-10) como a referência de produção do quarto, substituindo a prancha V74: planta oficial desenhada em código (`03_LOCATIONS/QUARTO_OLIVIA/TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png`), cinco fotos de locação vazias no amanhecer encoberto (DA-PORTA mestra, JANELA, PAREDE-DA-CAMA, CONTRAPLANO, SOB-A-CAMA), ficha `03_LOCATIONS/QUARTO_OLIVIA/ficha.md`; janela única estreita de guilhotina, paredes vazias, nunca plantas; exceções do EP03 aceitas por custo (janela larga no SH11, vaso no keyframe SH03). Cópia no Drive: 02_CENARIOS/QUARTO_OLIVIA. | APROVADO | Evelin |
 | V159 | **EP03, cold open "Unpacked" no Google Flow APROVADO para o Pedro** (2026-12-10): 10 keyframes realistas aprovados (SH01–SH09, SH04B, SH11; o SH10 vai do SH04B ao SH04; manifesto `05_STORYBOARDS/S01E03_FLOW/TSBU_S01E03_FLOW_KF-MANIFEST_V01.md`), todos feitos no ChatGPT; **durações recalculadas pela emoção (P-23)**: SH01 6 s, SH02 3, SH03 3, SH04 4, SH05 3, SH06 4, SH07 6, SH08 3, SH09 2,5, SH10 2,5, SH11 5, + 1 s de preto e a cartela de 3 s (0:46); prompts do Flow, animatic, storyboard e entrega em `05_STORYBOARDS/S01E03_FLOW/CO/`. Pedro editando. A foto de locação vazia (LOC01) e o teste do primeiro quadro (SH02) ficam com ele. | APROVADO | Evelin |
 | V158 | **Versões realistas das quatro personagens principais APROVADAS** como as novas referências de rosto (`02_CHARACTERS/<NOME>/*_REALISTA_*_V01.jpg`, avaliação `02_CHARACTERS/REALISTAS_avaliacao_V01.md`). Substituem os rostos de V04 e V05 **a partir do EP03**; o EP01 e o EP02 ficam com os rostos antigos (P-26). Antes de travar, passam pelas correções de `02_CHARACTERS/REALISTAS_prompts-correcao_V01.md` (Claire: cabelo sem mechas, um colar só, corpo inteiro; Olivia: o mesmo rosto no corpo inteiro; June: sem verde-oliva; Maya: anel e relógio); o pacote corrigido de cada uma é aprovado imagem a imagem | APROVADO (2026-12-10) | P36 |
@@ -295,6 +296,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-12-10 | Salão da fábrica: arrumação das imagens, Claire e Olivia a ~5 m (V161, P37) | Showrunner GL AI |
 | 2026-12-10 | Ficha e prancha V02 do quarto de Olivia aprovadas (V160) | Showrunner GL AI |
 | 2026-12-10 | Prompt literal com detalhe absoluto (P-28); prompts do cold open reescritos (V02) | Showrunner GL AI |
 | 2026-12-10 | Regra do keyframe de fim aprovada (P-27), depois do rosto trocado no SH03 do cold open | Showrunner GL AI |

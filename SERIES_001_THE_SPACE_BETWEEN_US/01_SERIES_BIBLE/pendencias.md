@@ -23,7 +23,7 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 - Equipe de redevelopment da SC006: 2 figurantes sem referência visual.
 - Voice Identity Packs: ferramenta definida (**áudio nativo do MiniMax H3**). ✅ Clipes de referência de **Claire** e **Maya** extraídos da SC001 (2026-11-12); ampliados na v02 (Claire 5,6 s; Maya 6,85 s). Falta definir as vozes de **Olivia** (SC003) e **June** (SC005).
 
-### P37 — A distância entre Claire e Olivia no salão: "ten feet" × a arrumação das imagens (2026-12-10)
+### P37 — A distância entre Claire e Olivia no salão: "ten feet" × a arrumação das imagens (2026-12-10) ✅ RESOLVIDA (2026-12-10, V161: opção a)
 - **O roteiro travado** diz "ten feet" (~3 m): Olivia "looks up at Claire, ten feet away"; Maya: "You're ten feet apart." A decupagem aprovada repete "a três metros".
 - **As imagens aprovadas** põem o cavalete junto à parede da esquerda e as caixas com a lâmpada junto à parede da direita, do outro lado do salão: os keyframes antigos (HALL-WS, WS-DISTANCE, V85) e as vistas novas GERAL e CAIXAS (EP03 no Flow). Assim, Claire e Olivia ficam bem mais longe que 3 m.
 - **Opções:**

@@ -57,11 +57,11 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 - **Janelas:** em arco, **só na parede da esquerda (8) e no fundo (3)**. Na parede da direita, **tapadas com tábuas**, com o andaime ao longo dela. Isso explica de onde vem a luz: sempre da esquerda e do fundo.
 - **Zona da SC001**, perto da entrada:
   - à esquerda, o **cavalete com a foto de 1928** (`TSBU_PROP_FOTO-1928_V01.png`, recorte da imagem aprovada do piloto) junto a uma janela, e os cavaletes com plantas;
-  - à direita, a ~3 m, as **quatro caixas pretas** com capacetes brancos; **à direita delas**, a **lâmpada de tungstênio acesa** em tripé amarelo, virada para Olivia (como nos keyframes aprovados do EP03);
-  - Claire e Maya diante do cavalete (Maya à direita de Claire); Olivia junto às caixas. **~3 m entre Claire e Olivia**, como no roteiro ("ten feet").
+  - do outro lado, **encostadas na parede da direita**, as **caixas pretas** de equipamento com capacetes brancos e, à frente delas, a **lâmpada de tungstênio acesa** em tripé amarelo, virada para Olivia (como nos keyframes aprovados do EP03);
+  - Claire e Maya um pouco à frente do cavalete (Maya à direita de Claire); Olivia mais perto das caixas, na luz da lâmpada. **~5 m entre Claire e Olivia (P37, opção a):** o "ten feet" é a piada seca de Maya, um número redondo.
 - **Luz da SC001:** sexta, 24 de outubro, ~9h30, 11 °C, céu encoberto, branco e seco. Luz difusa e fria só pelas janelas: **sem feixes, sem sol, sem sombra dura**. A única luz quente é a da lâmpada de Olivia. Luminárias do teto apagadas.
 - **Os keyframes antigos e o L05/L06 têm feixes de sol** (EP02, terça clara). Para o EP03, valem pelo espaço, nunca pela luz.
 - **Obra em andamento:** a última janela da parede da direita, no fundo, ainda está sem tábuas (aparece na GERAL, a ~30 m).
-- **Vistas aprovadas:** GERAL (mestra) `TSBU_LOC_FABRICA-SALAO_GERAL_MANHA-ENCOBERTA_V01.png`; CAVALETE `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` (a anotação a lápis no rodapé da foto é ilegível e pode ficar).
+- **Vistas aprovadas:** GERAL (mestra) `TSBU_LOC_FABRICA-SALAO_GERAL_MANHA-ENCOBERTA_V01.png`; CAVALETE `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` (a anotação a lápis no rodapé da foto é ilegível e pode ficar); CAIXAS `TSBU_LOC_FABRICA-SALAO_CAIXAS_MANHA-ENCOBERTA_V01.png`.
 - **Fora desta planta:** o escritório do capataz (SC003+), cuja posição no prédio ainda será definida.
 - **Vistas vazias:** prompts em `TSBU_LOC_FABRICA-SALAO_PROMPTS-CHATGPT_V01.md` (GERAL, CAVALETE, CAIXAS, CHÃO).
