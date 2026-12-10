@@ -46,3 +46,9 @@ Nomes: `TSBU_LOC_QUARTO-OLIVIA_<VISTA>_AMANHECER_V01.png`. Prompts em `TSBU_LOC_
 | PAREDE-DA-CAMA | — (da parede da esquerda para a cama) | Nova, com a mestra anexada |
 | CONTRAPLANO | F | Nova, com a mestra anexada |
 | SOB-A-CAMA | B | Edição do keyframe CO-SH03 sem Olivia |
+
+## 6. Fotos de locação aprovadas
+
+| Arquivo | Vista | Ferramenta | Aprovação | SHA-256 |
+|---|---|---|---|---|
+| `TSBU_LOC_QUARTO-OLIVIA_DA-PORTA_AMANHECER_V01.png` | DA-PORTA (mestra) | ChatGPT, edição do CO-SH01 | Evelin, 2026-12-10 | `8f5363374bdda81f7ee6b908ae4e07d02f1a0e7a148ee3eac238c693afb7ab0a` |
