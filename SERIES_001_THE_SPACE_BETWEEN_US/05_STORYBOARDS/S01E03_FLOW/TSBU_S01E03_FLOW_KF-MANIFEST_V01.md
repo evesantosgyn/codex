@@ -7,6 +7,7 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH01_KF_V01.png` | CO-SH01 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: céu encoberto sem rosa (N70) e bolsa de lona verde-oliva | `fef0eb485c5795c33917604b347241557a708aa06b4e9381264ef24f0ab43e7b` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH02_KF_V01.png` | CO-SH02 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Nenhuma (coturnos um pouco nítidos; foco ajustável no vídeo) | `7dcac3c85f95153c4940c74737d6b939fd1a79de81a0b07464c1190e05441ad1` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH03_KF_V01.png` | CO-SH03 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: antebraço esquerdo fino e sem a tatuagem no lado visível (a tatuagem é no lado interno, virado para o chão) | `897af6bbba19f0c4ed3381c415f66c9c4ff26ffa9b9e808ac93c06a54d2cf2bd` |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH04_KF_V01.png` | CO-SH04 (fechada) | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Nenhuma. **Referência da tampa da caixa daqui em diante** (igual à O01) | `fc07ea0e8d6ed43ca568f18ca5ddb435ed64e2cbbe4557016b7a5ff33826b365` |
 
 ## Placar do teste de ferramentas (ChatGPT × Gemini)
 
@@ -15,3 +16,4 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | CO-SH01 | 1 geração + 1 edição; 8/10 na primeira, 10/10 depois; aprovado | pendente |
 | CO-SH02 | 1 geração; 10/10; aprovado | pendente |
 | CO-SH03 | 1 geração + 1 edição; braço grosso (erro dele) e tatuagem visível (erro do prompt); aprovado | pendente |
+| CO-SH04 | 1 geração; 10/10; aprovado | pendente |
