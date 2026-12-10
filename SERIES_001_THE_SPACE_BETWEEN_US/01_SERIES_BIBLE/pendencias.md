@@ -1,40 +1,23 @@
 # Pendências e contradições abertas
 
-O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do responsável e, depois, de registro em `registro-decisoes.md`. Quando um item for resolvido, mova-o para a seção "Resolvidas" com a decisão e a data. Novas pendências usam o próximo número livre (**P36**).
+O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do responsável e, depois, de registro em `registro-decisoes.md`. Quando um item for resolvido, mova-o para a seção "Resolvidas" com a decisão e a data. Novas pendências usam o próximo número livre (**P37**).
 
 ## Abertas
 
 > **P29–P35 nascem da adaptação ao Google Flow** (`flow-adaptacao-TSBU_V01.md`, 2026-12-10). A bíblia do Flow (`00_ESTUDIO/10_FLOW-1.0_biblia-producao-google-flow.md`) foi aprovada por Evelin para o estúdio; estas são as decisões que faltam para aplicá-la à TSBU sem contradizer o cânone.
 
-### P29 — Papéis no Flow × HPS (2026-12-10)
-- **FLOW §1:** Claude escreve os prompts, aprova cada take (G2) e mantém o Continuity Log; Pedro cuida da conta do Flow, dos créditos, da entrega e do master.
-- **HPS / P-17:** Pedro escolhe o motor, escreve os adaptadores técnicos e cuida de vídeo, vozes, lip sync, restauração, SFX e cor.
-- **Pergunta:** os papéis do FLOW valem para a TSBU? Pedro concorda? Quem gera no Flow: Pedro ou Evelin?
-
-### P30 — Vozes: voz do Flow × V115 e as referências aprovadas (2026-12-10)
-- **FLOW:** a voz é escolhida na personagem do Flow, e o Omni fala no take (lip sync nativo).
-- **TSBU:** V115 (Pedro faz as vozes, por conversão); referências aprovadas de Claire e Maya (v02, 2026-11-12); o EP01 já está montado com essas vozes.
-- **Risco:** com a voz pronta do Flow, Claire e Maya soam diferentes do EP01.
-- **Recomendação:** escolher no Flow a voz mais próxima de cada referência, para o lip sync e a interpretação, e manter a conversão para a voz aprovada na pós (Pedro). Assim a série continua com a mesma voz e o Omni continua atuando a fala.
-
-### P31 — O papel dos keyframes aprovados no Flow (2026-12-10)
-- **FLOW:** não usa primeiro quadro; anexa a personagem e a foto de locação ou o frame REF.
-- **TSBU:** keyframes aprovados do EP02, do EP03 e do EP04 (CO e SC001).
-- **Proposta (adaptação §7):** os keyframes viram a direção visual que o prompt reproduz e o G2 confere, e a fonte das fotos de locação (keyframe sem as pessoas). Também serão o primeiro quadro, se o Flow aceitar isso com o Omni, mas essa capacidade não foi verificada e precisa de teste.
-
-### P32 — Duração: take de 8 s × duração do card e planos de 6 a 12 s (2026-12-10)
-- **FLOW:** todo take tem exactly 8 s, cortado pela janela "usar".
-- **TSBU:** o card define 2–12 s; a N60 prevê planos de 6 a 12 s nas cenas de amor.
-- **Proposta (adaptação §8):** o card passa a definir a janela "usar"; planos acima de 8 s são divididos em A e B; um take pode cobrir dois planos do mesmo setup com a fala contínua (SC001 SH10 + SH12).
-
-### P33 — UNCUT no Omni (2026-12-10)
-- A política do Google Flow para as cenas de amor (R0–R4, closes de corpo sem rosto, roupa íntima opaca, gemidos) não foi testada.
-- **Pergunta:** testar com um plano COMMON do sonho do CO do EP04 antes de qualquer UNCUT_ONLY? Se o Omni recusar, para qual motor vão esses planos? Contornar a recusa não é opção.
-
-### P34 — Calendário e clima da série (2026-12-10)
-- **FLOW L12:** cada cena precisa de data, hora, temperatura e céu.
-- **TSBU:** não há calendário canônico. Só Manhattan, a chuva e os casacos de lã do EP03–EP04.
-- **Proposta (adaptação §11):** o EP04 se passa no fim de outubro, cerca de 10 °C, com céu claro e frio no sábado de manhã. Falta aprovar e estender ao resto da temporada; nada será inventado como cânone.
+### P36 — Versões realistas das personagens principais (2026-12-10)
+- Evelin mandou novas imagens, mais realistas, de Claire, Olivia, Maya e June (Drive; cópias em `02_CHARACTERS/<NOME>/*_REALISTA_*_V01.jpg`). Avaliação em `02_CHARACTERS/REALISTAS_avaliacao_V01.md`.
+- **Mudam rostos TRAVADOS** (V04, V05), então a troca precisa de aprovação explícita e registro.
+- **Consequências:**
+  - o EP01 montado (V70, não será refeito) fica com os rostos antigos;
+  - os keyframes aprovados do EP02 ao EP04 precisam ser refeitos com os rostos novos (já previsto em P-22 e P-25);
+  - a semelhança com pessoas reais (P09) precisa ser verificada de novo, porque o realismo aumenta a semelhança.
+- **Ajustes antes de travar:**
+  - cabelo de Claire com pontas claras;
+  - June de verde-oliva;
+  - o rosto de Olivia no corpo inteiro é de outra mulher;
+  - Claire com dois colares.
 
 ### P35 — Nomes: REF e LOC (2026-12-10)
 - **FLOW:** `REF_<cena>_<eixo>.png` e `LOC<nº>_<LUGAR>_<LUZ>`.
@@ -54,6 +37,37 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 - Voice Identity Packs: ferramenta definida (**áudio nativo do MiniMax H3**). ✅ Clipes de referência de **Claire** e **Maya** extraídos da SC001 (2026-11-12); ampliados na v02 (Claire 5,6 s; Maya 6,85 s). Falta definir as vozes de **Olivia** (SC003) e **June** (SC005).
 
 ## Resolvidas
+
+### P29 — Papéis no Flow × HPS (2026-12-10) ✅ RESOLVIDA (2026-12-10, P-20: papéis da FLOW adotados)
+- **FLOW §1:** Claude escreve os prompts, aprova cada take (G2) e mantém o Continuity Log; Pedro cuida da conta do Flow, dos créditos, da entrega e do master.
+- **HPS / P-17:** Pedro escolhe o motor, escreve os adaptadores técnicos e cuida de vídeo, vozes, lip sync, restauração, SFX e cor.
+- **Pergunta:** os papéis do FLOW valem para a TSBU? Pedro concorda? Quem gera no Flow: Pedro ou Evelin?
+
+### P30 — Vozes: voz do Flow × V115 e as referências aprovadas (2026-12-10) ✅ RESOLVIDA (2026-12-10, P-21: as vozes já escolhidas são mantidas)
+- **FLOW:** a voz é escolhida na personagem do Flow, e o Omni fala no take (lip sync nativo).
+- **TSBU:** V115 (Pedro faz as vozes, por conversão); referências aprovadas de Claire e Maya (v02, 2026-11-12); o EP01 já está montado com essas vozes.
+- **Risco:** com a voz pronta do Flow, Claire e Maya soam diferentes do EP01.
+- **Recomendação:** escolher no Flow a voz mais próxima de cada referência, para o lip sync e a interpretação, e manter a conversão para a voz aprovada na pós (Pedro). Assim a série continua com a mesma voz e o Omni continua atuando a fala.
+
+### P31 — O papel dos keyframes aprovados no Flow (2026-12-10) ✅ RESOLVIDA (2026-12-10, P-22: keyframes perfeitos para todos os planos; os detalhes são aprovados no keyframe)
+- **FLOW:** não usa primeiro quadro; anexa a personagem e a foto de locação ou o frame REF.
+- **TSBU:** keyframes aprovados do EP02, do EP03 e do EP04 (CO e SC001).
+- **Proposta (adaptação §7):** os keyframes viram a direção visual que o prompt reproduz e o G2 confere, e a fonte das fotos de locação (keyframe sem as pessoas). Também serão o primeiro quadro, se o Flow aceitar isso com o Omni, mas essa capacidade não foi verificada e precisa de teste.
+
+### P32 — Duração: take de 8 s × duração do card e planos de 6 a 12 s (2026-12-10) ✅ RESOLVIDA (2026-12-10, P-23: duração pela lógica das emoções, calculada keyframe a keyframe)
+- **FLOW:** todo take tem exactly 8 s, cortado pela janela "usar".
+- **TSBU:** o card define 2–12 s; a N60 prevê planos de 6 a 12 s nas cenas de amor.
+- **Proposta (adaptação §8):** o card passa a definir a janela "usar"; planos acima de 8 s são divididos em A e B; um take pode cobrir dois planos do mesmo setup com a fala contínua (SC001 SH10 + SH12).
+
+### P33 — UNCUT no Omni (2026-12-10) ✅ RESOLVIDA (2026-12-10, P-24: UNCUT a cargo do Pedro, pela plataforma possível)
+- A política do Google Flow para as cenas de amor (R0–R4, closes de corpo sem rosto, roupa íntima opaca, gemidos) não foi testada.
+- **Pergunta:** testar com um plano COMMON do sonho do CO do EP04 antes de qualquer UNCUT_ONLY? Se o Omni recusar, para qual motor vão esses planos? Contornar a recusa não é opção.
+
+### P34 — Calendário e clima da série (2026-12-10) ✅ RESOLVIDA (2026-12-10, N70 e P-25: calendário aprovado; o EP03 recomeça no Flow)
+- **FLOW L12:** cada cena precisa de data, hora, temperatura e céu.
+- **TSBU:** não há calendário canônico. Só Manhattan, a chuva e os casacos de lã do EP03–EP04.
+- **Proposta (adaptação §11):** o EP04 se passa no fim de outubro, cerca de 10 °C, com céu claro e frio no sábado de manhã. Falta aprovar e estender ao resto da temporada; nada será inventado como cânone.
+
 
 ### P28 — Quem é o cliente do projeto atual da fábrica? (2026-12-02) ✅ RESOLVIDA (N67: a cliente atual é uma fundação cultural; Harlow Yards é outro projeto da Whitcombe; no EP05, Claire descobre que Hollis indicou o estúdio dela)
 - Se a **Whitcombe Development Group** (N65) é a dona do empreendimento de hoje, Claire já sabia que Hollis estava no bairro; se não é, quem contratou o estúdio dela para a fase cultural da fábrica?

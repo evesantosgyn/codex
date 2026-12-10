@@ -1,6 +1,14 @@
 # The Space Between Us no Google Flow: adaptação à FLOW 1.0
 
-> **Status:** PROPOSTA (2026-12-10), aguardando a aprovação de Evelin. Nada aqui vale como decisão antes de entrar em `registro-decisoes.md`.
+> **Status:** APROVADA com as decisões de Evelin de 2026-12-10, que **prevalecem** sobre o texto original abaixo onde diferirem.
+> - **P-20:** Flow adotado, com os papéis da FLOW.
+> - **P-21:** as vozes já escolhidas são mantidas.
+> - **P-22:** keyframes perfeitos para todos os planos, com os detalhes aprovados no keyframe.
+> - **P-23:** duração pela lógica das emoções, calculada keyframe a keyframe.
+> - **P-24:** a UNCUT fica com o Pedro, que escolhe a plataforma.
+> - **N70:** calendário da T1.
+> - **P-25:** o EP03 recomeça no Flow.
+> - **Em aberto:** P35 (nomes REF e LOC) e P36 (rostos realistas).
 > **Padrão de origem:** `00_ESTUDIO/10_FLOW-1.0_biblia-producao-google-flow.md` (a bíblia da The Long Harvest, transcrita).
 > **Modelo de prompt:** `templates/prompt-flow-omni.md` · **Continuity Log da série:** `01_SERIES_BIBLE/continuity-log-flow.md` · **Pendências abertas por esta adaptação:** P29–P35 em `pendencias.md`.
 
@@ -152,7 +160,16 @@ O método FLOW não usa primeiro quadro: o Omni gera do texto, com a personagem 
 
 O FLOW proíbe gerar texto no Omni. O V152 manda gerar a tela com o texto exato no ChatGPT, sem composição de texto na pós. **Os dois cabem juntos:** a imagem da tela aprovada no ChatGPT (ex.: `TSBU_S01E04_SC001_SH03_KF_V01.png` e `SH16`) entra **na montagem como insert**, com um leve movimento na pós. Não se compõe texto e não se pede tela ao Omni. Nos planos de vídeo em que o celular aparece, ele fica **com a tela apagada ou virada para baixo**, e o AVOID leva "readable text on the phone screen".
 
-## 10. UNCUT no Omni (P33)
+## 10. UNCUT no Omni (P33 → P-24: decisão do Pedro)
+
+**Sugestões para o Pedro (2026-12-10).** São hipóteses a testar, nenhuma é capacidade verificada.
+1. **Escrever cada plano no nível mais baixo da escala que ainda conta a cena.** O padrão N60 já se apoia em fragmentos, como mãos, tecido, respiração, nuca, costas e o preto. A maior parte dos planos R1–R2 é romance comum e tende a passar em plataformas de uso geral. Teste primeiro no próprio Flow, do mais leve para o mais forte, e anote onde ele para.
+2. **Dividir a cena por plano, não por cena inteira.** Cada plano vai para a plataforma que o aceita: o beijo e as mãos no Flow, e os closes de corpo sem rosto onde passarem. O keyframe aprovado (P-22) garante que tudo corte junto, venha de onde vier.
+3. **Modelos abertos rodando na própria GPU** (ComfyUI no RunPod, que o HPS já prevê sob demanda). Neles, a regra de conteúdo é a do estúdio, que já proíbe nudez e ato sexual. Vale testar os candidatos que o HPS listava (o LTX, por exemplo) e outros modelos abertos de image-to-video, sempre partindo do keyframe aprovado.
+4. **Verificar a licença comercial** de cada modelo e as regras de publicação de cada plataforma antes da UNCUT ir ao ar (idade mínima, monetização).
+5. **Nada de contornar recusa** (prompt disfarçado, conta alternativa): plano recusado muda de plataforma ou sai da UNCUT.
+
+### Texto original da proposta
 
 A política de conteúdo do Google Flow para as cenas de amor (escala R0–R4, closes de corpo sem rosto, roupa íntima opaca, gemidos na UNCUT) **não foi testada**. Regras:
 - Nada de contornar recusa: plano recusado no Omni vai para outro motor ou sai da UNCUT, por decisão de Evelin.
