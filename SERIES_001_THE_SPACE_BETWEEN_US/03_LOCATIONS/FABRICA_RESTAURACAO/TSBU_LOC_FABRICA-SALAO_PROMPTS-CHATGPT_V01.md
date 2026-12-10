@@ -66,11 +66,13 @@ New photograph of the same hall (attached master view), same overcast light. Cam
 
 ## 3 · CAIXAS (o fundo de Olivia) · câmeras F e G
 
+Anexe a GERAL aprovada. **A lâmpada fica à DIREITA das caixas**, como na GERAL (corrigido depois da aprovação da mestra).
+
 ```
-New photograph of the same hall, same overcast light. Camera at standing eye level (1.60 m), standing beside the easel, looking toward the RIGHT side of the hall, 50mm lens. In the frame, 3 m away: the four black road cases stacked two by two, white hard hats on top; the tungsten work lamp on its yellow tripod at their LEFT, switched ON, its warm pool of light on the floorboards and on the side of the cases; a black cast-iron column just left of the lamp. Behind them, deeper in the hall and soft: the silver scaffolding along the right brick wall and the boarded-up windows. The rest of the hall stays cool grey-white; the lamp is the only warm light. No people.
+New photograph of the same hall (attached master view), same overcast light. Camera at standing eye level (1.60 m), standing beside the easel, looking toward the RIGHT side of the hall, 50mm lens. In the frame, 3 to 4 m away: the four black road cases with metal corners stacked two by two, two white hard hats on top, exactly as in the master view; the tungsten work lamp on its yellow tripod at the RIGHT of the cases, switched ON, aimed toward the LEFT, making a warm pool of light on the floorboards in front of the cases; a black cast-iron column at the LEFT of the cases. Behind them, deeper in the hall and soft: the brick right wall with its boarded-up windows and the silver scaffolding. The rest of the hall stays cool grey-white; the lamp is the only warm light. No people.
 ```
 
-**Conferir:** a lâmpada acesa à esquerda das caixas; o andaime e as janelas tapadas ao fundo; o calor só em volta da lâmpada.
+**Conferir:** a lâmpada à direita das caixas, acesa e virada para a esquerda; o calor só no chão em frente às caixas; o andaime e as janelas tapadas ao fundo.
 
 ## 4 · CHÃO (as botas e os inserts) · câmera B
 
