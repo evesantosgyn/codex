@@ -33,6 +33,8 @@ O quarto que Olivia alugou quando voltou para Nova York, semanas antes do EP01. 
 
 A · SH01, da porta para a janela · B · SH03, de baixo da cama para a sala · C · SH06, junto à janela por cima do ombro · D · SH02, as malas à altura do joelho · E · SH11, Olivia de perfil para a janela · F · contraplano, da janela para a porta.
 
+**Vista lá fora:** nos planos de longe (SH01) a escada de incêndio aparece à direita da janela; nos planos junto à janela (SH06, foto JANELA) ela cruza o lado esquerdo, com o prédio de tijolo perto. Os planos próximos da janela seguem a foto JANELA.
+
 **Exceção aceita por custo (2026-12-10):** o SH11 do cold open mostra uma janela mais larga, de duas folhas. Fica como está no EP03. **Daqui em diante vale a janela desta ficha.**
 
 ## 5. Fotos de locação (vazias) para o ChatGPT e o Flow
@@ -52,3 +54,4 @@ Nomes: `TSBU_LOC_QUARTO-OLIVIA_<VISTA>_AMANHECER_V01.png`. Prompts em `TSBU_LOC_
 | Arquivo | Vista | Ferramenta | Aprovação | SHA-256 |
 |---|---|---|---|---|
 | `TSBU_LOC_QUARTO-OLIVIA_DA-PORTA_AMANHECER_V01.png` | DA-PORTA (mestra) | ChatGPT, edição do CO-SH01 | Evelin, 2026-12-10 | `8f5363374bdda81f7ee6b908ae4e07d02f1a0e7a148ee3eac238c693afb7ab0a` |
+| `TSBU_LOC_QUARTO-OLIVIA_JANELA_AMANHECER_V01.png` | JANELA | ChatGPT, nova com a mestra | Evelin, 2026-12-10 | `960d339d823e039c10fccdf459f6372608fee5d55ff82e6b99819dae96bbf0db` |
