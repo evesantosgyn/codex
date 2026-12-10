@@ -45,3 +45,21 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 
 ## Pendências
 - A geografia interna (onde fica o set em relação à escada e à mesa de café) será definida na decupagem do EP02, a partir da prancha aprovada.
+
+---
+
+## Salão principal · referência de produção do EP03 (V02)
+
+**Proposta (2026-12-10), à espera de aprovação de Evelin.** Resolve a pendência "geografia interna a definir" para o salão.
+
+- **Planta oficial:** `TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png`, desenhada em código (`tools/planta_fabrica_salao.py`).
+- **Medidas:** 16 m × 36 m, pé-direito 7 m; duas fileiras de colunas de ferro a cada 4,5 m.
+- **Janelas:** em arco, **só na parede da esquerda (8) e no fundo (3)**. Na parede da direita, **tapadas com tábuas**, com o andaime ao longo dela. Isso explica de onde vem a luz: sempre da esquerda e do fundo.
+- **Zona da SC001**, perto da entrada:
+  - à esquerda, o **cavalete com a foto de 1928** (`TSBU_PROP_FOTO-1928_V01.png`, recorte da imagem aprovada do piloto) junto a uma janela, e os cavaletes com plantas;
+  - à direita, a ~3 m, as **quatro caixas pretas** com capacetes brancos e a **lâmpada de tungstênio acesa** em tripé amarelo, junto a uma coluna;
+  - Claire e Maya diante do cavalete (Maya à direita de Claire); Olivia junto às caixas. **~3 m entre Claire e Olivia**, como no roteiro ("ten feet").
+- **Luz da SC001:** sexta, 24 de outubro, ~9h30, 11 °C, céu encoberto, branco e seco. Luz difusa e fria só pelas janelas: **sem feixes, sem sol, sem sombra dura**. A única luz quente é a da lâmpada de Olivia. Luminárias do teto apagadas.
+- **Os keyframes antigos e o L05/L06 têm feixes de sol** (EP02, terça clara). Para o EP03, valem pelo espaço, nunca pela luz.
+- **Fora desta planta:** o escritório do capataz (SC003+), cuja posição no prédio ainda será definida.
+- **Vistas vazias:** prompts em `TSBU_LOC_FABRICA-SALAO_PROMPTS-CHATGPT_V01.md` (GERAL, CAVALETE, CAIXAS, CHÃO).
