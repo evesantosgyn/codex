@@ -4,7 +4,7 @@
 
 ## 1. A cena em uma linha
 
-Fábrica, salão principal, sexta, 24 de outubro, **cerca de 9h30**, céu encoberto e seco, 11 °C. Claire e Olivia trocam e-mails a três metros uma da outra; Maya assiste; June solta "seven years ago" e segue andando. Comédia com uma ferida embaixo.
+Fábrica, salão principal, sexta, 24 de outubro, **cerca de 9h30**, céu encoberto e seco, 11 °C. Claire e Olivia trocam e-mails a ~5 m uma da outra (V161: o "ten feet" é a piada de Maya); Maya assiste; June solta "seven years ago" e segue andando. Comédia com uma ferida embaixo.
 
 ## 2. Antes dos rostos: o que precisa estar pronto
 
