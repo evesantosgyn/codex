@@ -12,6 +12,8 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH05_KF_V01.png` | CO-SH05 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Uma edição: mão mais fina e jovem (polegar ainda um pouco largo, aceito) | `d72a3a18ce245cdc3cc86f41a696fb41e636c66fe0185b70255d5fe54b9a2c04` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH06_KF_V01.png` | CO-SH06 | COMMON | ChatGPT (agente TSBU · Keyframes) | 2026-12-10 | Duas edições: tira solta (sem envelope), a janela do quarto (guilhotina, persiana de rolo, escada de incêndio, moldura escura), manga verde-oliva, mãos finas | `1dda4b2974ac8d80196da731556a0dcbd8dffcf1837c0a3d8d0fdec01cae197b` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH07_KF_V01.png` | CO-SH07 | COMMON | ChatGPT (agente TSBU · Keyframes), chat novo só com o P03 | 2026-12-10 | Regerado: a primeira versão tinha o rosto de outra mulher (mais velha, olhos castanhos, sem pinta) | `035ea8ffbd126dc2f07e0c30607cc5794bdabb6a0b415f103e13a4a5cb0f6598` |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH08_KF_V01.png` | CO-SH08 | COMMON | ChatGPT (agente TSBU · Keyframes), mesmo chat do SH07 | 2026-12-10 | Nenhuma (pálpebras abertas: o piscar fica no vídeo; cílios um pouco carregados, aceito) | `53bce9eed842c89806758eb8a94a081b71b89c5407f9e4bf7da1442774f2dc58` |
+| — | CO-SH10 | COMMON | — | 2026-12-10 | Sem keyframe próprio: começa no SH04B e termina no SH04 (a caixa fechada) | — |
 
 ## Placar do teste de ferramentas (ChatGPT × Gemini)
 
@@ -25,5 +27,6 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | CO-SH05 | 1 edição + 1 correção; mão grossa e envelhecida na primeira; aprovado | pendente |
 | CO-SH06 | 1 geração + 2 edições; janela de outro quarto, envelope em vez da tira, mãos envelhecidas; aprovado | pendente |
 | CO-SH07 | 2 gerações; a primeira perdeu a identidade; acertou em chat novo só com o retrato; aprovado | pendente |
+| CO-SH08 | 1 edição a partir do SH07; 10/10; aprovado | pendente |
 
 **Lição:** closes de rosto sempre em chat novo, só com o retrato anexado.
