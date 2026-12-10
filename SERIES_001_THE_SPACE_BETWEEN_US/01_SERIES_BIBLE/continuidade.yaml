@@ -221,8 +221,10 @@ locacoes:
     cenas: [EP02_SC001, EP02_SC002, EP02_SC003, EP02_SC004, EP02_SC005, EP02_SC006, EP02_SC007]
     pendencias: ["geografia interna a definir na decupagem do EP02"]
   quarto_olivia:
-    status: "APROVADO (V74, 2026-11-22)"
-    referencia: 03_LOCATIONS/QUARTO_OLIVIA/quarto-olivia_prancha.png
+    status: "APROVADO (V74, 2026-11-22); referência de produção V02 (V160, 2026-12-10)"
+    referencia: 03_LOCATIONS/QUARTO_OLIVIA/TSBU_LOC_QUARTO-OLIVIA_PRANCHA_V02.jpg
+    planta: 03_LOCATIONS/QUARTO_OLIVIA/TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png
+    fixos: "3,2 x 3,8 m; janela única estreita de guilhotina, moldura quase preta, persiana de rolo branca, escada de incêndio e tijolo lá fora; aquecedor sob a janela; cama de ferro preto na parede da direita; paredes vazias; nunca plantas, mesa, abajur aceso, persiana de lâminas"
     ficha: 03_LOCATIONS/QUARTO_OLIVIA/ficha.md
     cenas: [EP03_COLD_OPEN]
     pendencias: []

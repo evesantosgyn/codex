@@ -1,6 +1,6 @@
 # Ficha de locação · Quarto de Olivia · TSBU
 
-> **Prancha: `TSBU_LOC_QUARTO-OLIVIA_PRANCHA_V02.jpg`. Proposta V02 (2026-12-10), à espera de aprovação de Evelin.** Substitui a prancha V74 como referência de produção: a V74 continua aprovada como desenho, mas tem céu rosa e foi feita antes dos rostos realistas e do Flow. Planta: `TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png` (desenhada em código, `tools/planta_quarto_olivia.py`, sem IA, para não variar).
+> **Prancha: `TSBU_LOC_QUARTO-OLIVIA_PRANCHA_V02.jpg`. APROVADA (V160, 2026-12-10).** Substitui a prancha V74 como referência de produção: a V74 continua aprovada como desenho, mas tem céu rosa e foi feita antes dos rostos realistas e do Flow. Planta: `TSBU_LOC_QUARTO-OLIVIA_PLANTA_V01.png` (desenhada em código, `tools/planta_quarto_olivia.py`, sem IA, para não variar).
 
 ## 1. O que é, na história
 
