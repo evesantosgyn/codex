@@ -6,19 +6,6 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 > **P29–P35 nascem da adaptação ao Google Flow** (`flow-adaptacao-TSBU_V01.md`, 2026-12-10). A bíblia do Flow (`00_ESTUDIO/10_FLOW-1.0_biblia-producao-google-flow.md`) foi aprovada por Evelin para o estúdio; estas são as decisões que faltam para aplicá-la à TSBU sem contradizer o cânone.
 
-### P36 — Versões realistas das personagens principais (2026-12-10)
-- Evelin mandou novas imagens, mais realistas, de Claire, Olivia, Maya e June (Drive; cópias em `02_CHARACTERS/<NOME>/*_REALISTA_*_V01.jpg`). Avaliação em `02_CHARACTERS/REALISTAS_avaliacao_V01.md`.
-- **Mudam rostos TRAVADOS** (V04, V05), então a troca precisa de aprovação explícita e registro.
-- **Consequências:**
-  - o EP01 montado (V70, não será refeito) fica com os rostos antigos;
-  - os keyframes aprovados do EP02 ao EP04 precisam ser refeitos com os rostos novos (já previsto em P-22 e P-25);
-  - a semelhança com pessoas reais (P09) precisa ser verificada de novo, porque o realismo aumenta a semelhança.
-- **Ajustes antes de travar:**
-  - cabelo de Claire com pontas claras;
-  - June de verde-oliva;
-  - o rosto de Olivia no corpo inteiro é de outra mulher;
-  - Claire com dois colares.
-
 ### P35 — Nomes: REF e LOC (2026-12-10)
 - **FLOW:** `REF_<cena>_<eixo>.png` e `LOC<nº>_<LUGAR>_<LUZ>`.
 - **Proposta (adaptação §12):** `TSBU_S01E04_SC001_REF_A.png` (com o episódio no nome, para não colidir entre episódios); fotos `LOC01_…`, com a numeração da adaptação §6.
@@ -37,6 +24,19 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 - Voice Identity Packs: ferramenta definida (**áudio nativo do MiniMax H3**). ✅ Clipes de referência de **Claire** e **Maya** extraídos da SC001 (2026-11-12); ampliados na v02 (Claire 5,6 s; Maya 6,85 s). Falta definir as vozes de **Olivia** (SC003) e **June** (SC005).
 
 ## Resolvidas
+
+### P36 — Versões realistas das personagens principais (2026-12-10) ✅ RESOLVIDA (V158: aprovadas a partir do EP03, com correções; o EP02 não será refeito, P-26)
+- Evelin mandou novas imagens, mais realistas, de Claire, Olivia, Maya e June (Drive; cópias em `02_CHARACTERS/<NOME>/*_REALISTA_*_V01.jpg`). Avaliação em `02_CHARACTERS/REALISTAS_avaliacao_V01.md`.
+- **Mudam rostos TRAVADOS** (V04, V05), então a troca precisa de aprovação explícita e registro.
+- **Consequências:**
+  - o EP01 montado (V70, não será refeito) fica com os rostos antigos;
+  - os keyframes aprovados do EP02 ao EP04 precisam ser refeitos com os rostos novos (já previsto em P-22 e P-25);
+  - a semelhança com pessoas reais (P09) precisa ser verificada de novo, porque o realismo aumenta a semelhança.
+- **Ajustes antes de travar:**
+  - cabelo de Claire com pontas claras;
+  - June de verde-oliva;
+  - o rosto de Olivia no corpo inteiro é de outra mulher;
+  - Claire com dois colares.
 
 ### P29 — Papéis no Flow × HPS (2026-12-10) ✅ RESOLVIDA (2026-12-10, P-20: papéis da FLOW adotados)
 - **FLOW §1:** Claude escreve os prompts, aprova cada take (G2) e mantém o Continuity Log; Pedro cuida da conta do Flow, dos créditos, da entrega e do master.

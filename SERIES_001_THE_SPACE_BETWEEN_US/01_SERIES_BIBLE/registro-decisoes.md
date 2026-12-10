@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V158 | **Versões realistas das quatro personagens principais APROVADAS** como as novas referências de rosto (`02_CHARACTERS/<NOME>/*_REALISTA_*_V01.jpg`, avaliação `02_CHARACTERS/REALISTAS_avaliacao_V01.md`). Substituem os rostos de V04 e V05 **a partir do EP03**; o EP01 e o EP02 ficam com os rostos antigos (P-26). Antes de travar, passam pelas correções de `02_CHARACTERS/REALISTAS_prompts-correcao_V01.md` (Claire: cabelo sem mechas, um colar só, corpo inteiro; Olivia: o mesmo rosto no corpo inteiro; June: sem verde-oliva; Maya: anel e relógio); o pacote corrigido de cada uma é aprovado imagem a imagem | APROVADO (2026-12-10) | P36 |
 | V153 | **EP04: desenvolvimento visual COMPLETO e APROVADO (15 imagens)** (`05_STORYBOARDS/S01E04_DESENV-VISUAL/TSBU_S01E04_DESENV-VISUAL_MANIFEST_V01.md`): **locações** — o apartamento de Abel (a janela dá para a fábrica), o andar de cima da fábrica no pôr do sol e no azul (passarela alta, escada do andaime, janela em arco, suporte de capacetes); **Hollis Whitcombe** (rosto original); **looks de sábado** de Claire (cashmere marrom, casaco cinza-chumbo de lã lisa, sem anéis), Olivia (suéter creme, cabelo solto, a câmera de médio formato, um anel), Maya (roupa de corrida, o saco RIVERTON BAKERY) e June (moletom e o sobretudo caramelo); **objetos** — o envelope com as cartas, a carta em close (texto exato), o álbum "Spring 1986"; **telas** — os celulares da SC001 e da SC002, a foto do anúncio (Hollis + Claire aos 28 diante da maquete de Harlow Yards) e a busca da SC008 ("May 6"). Na SC008, a busca é no **laptop de Claire**, aberto na mesa do ateliê, ao lado do iMac | APROVADO (2026-12-02) | Manifesto EP04 |
 | V154 | **EP04 SC001: Maya sem presilha no cabelo.** O look aprovado (`S01E04_LOOK_MAYA_V01.png`) e o keyframe SH05 mostram o cabelo solto; o texto do cânone, que falava em presilha, foi alinhado à imagem. O anel dourado liso da assinatura de Maya continua | APROVADO (2026-12-02) | `continuidade.yaml` (maya_reed.ep04), pacote da SC001 |
 | V152 | **Texto em tela gerado direto no ChatGPT**, com o texto exato do roteiro, a partir do EP04: nada de composição de texto na pós (dá muito trabalho). A conferência letra a letra (datas, nomes, pontuação, sem ano inventado) faz parte da aprovação de cada keyframe; se o texto vier errado, edita-se no ChatGPT | APROVADO (2026-12-02) | Avaliação EP04, item 7 |
@@ -276,8 +277,9 @@ Legenda de status:
 | P-21 | **As vozes já escolhidas são mantidas** (referências aprovadas de Claire e Maya; as de Olivia e June conforme V115). A voz da série não muda com o motor | APROVADO (2026-12-10) · P30 |
 | P-22 | **Keyframes perfeitos para todos os planos.** Como o Flow pede prompts mais completos, cada plano necessário ganha um keyframe aprovado. Detalhes de rosto, figurino, objetos, luz, fundo e posição são aprovados **no keyframe**, antes do vídeo. O prompt do Flow descreve o keyframe aprovado e o G2 confere o take contra ele | APROVADO (2026-12-10) · P31 |
 | P-23 | **Duração pela lógica das emoções.** A duração de cada plano obedece à lógica emocional do roteiro e da decupagem (§13, V70, V71) e é calculada **individualmente, keyframe a keyframe**. A geração segue o que o Flow permite; a janela "usar" é a duração calculada | APROVADO (2026-12-10) · P32 |
-| P-24 | **Cenas UNCUT ficam a cargo do Pedro**, que escolhe a plataforma em que cada plano é possível. As regras criativas N53–N61 continuam valendo; recusa de plataforma não se contorna | APROVADO (2026-12-10) · P33 |
+| P-24 | **Cenas UNCUT: a lógica criativa continua a mesma** (N53–N61 e o padrão de cena de amor `00_ESTUDIO/09_referencia-cenas-de-amor_V01.md`): cenas profundas como a referência, com os cinco tempos, planos de 6 a 12 s, roupa íntima opaca, closes de corpo sem rosto e gemidos na UNCUT. Cada plano UNCUT é **explicado por inteiro** no pacote (intenção, o que se vê, o que não se vê, classificação), como antes. **Pedro escolhe a plataforma** em que cada plano é possível; recusa não se contorna | APROVADO (2026-12-10) · P33 |
 | P-25 | **O EP03 recomeça na lógica do Flow** (keyframes perfeitos, prompts FLOW, calendário N70). O roteiro, as decupagens e as decisões criativas do EP03 continuam valendo; os keyframes e pacotes antigos ficam como referência | APROVADO (2026-12-10) · P34 |
+| P-26 | **O EP02 não será refeito.** A pré-produção aprovada do EP02 (rostos antigos, pacotes H3, decupagens V133) fica como está; a lógica do Flow e as versões realistas começam no **EP03** | APROVADO (2026-12-10) |
 
 ## Distribuição
 
@@ -289,6 +291,7 @@ Legenda de status:
 
 | Data | Decisão | Registrado por |
 |---|---|---|
+| 2026-12-10 | Versões realistas aprovadas a partir do EP03 (V158); EP02 não será refeito (P-26); UNCUT mantém a lógica N53–N61 (P-24) | Showrunner GL AI |
 | 2026-12-10 | Google Flow adotado (P-20); vozes mantidas (P-21); keyframes perfeitos (P-22); duração por emoção (P-23); UNCUT com Pedro (P-24); EP03 recomeça no Flow (P-25); calendário da T1 (N70) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
