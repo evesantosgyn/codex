@@ -50,7 +50,7 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 
 ## Salão principal · referência de produção do EP03 (V02)
 
-**Vistas aprovadas (V161, V162); ficha e prancha propostas, à espera de aprovação.** Prancha: `TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg`. Resolve a pendência "geografia interna a definir" para o salão.
+**APROVADA (V161, V162, 2026-12-10).** Prancha: `TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg`. Resolve a pendência "geografia interna a definir" para o salão.
 
 - **Planta oficial:** `TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png`, desenhada em código (`tools/planta_fabrica_salao.py`).
 - **Medidas:** 16 m × 36 m, pé-direito 7 m; duas fileiras de colunas de ferro a cada 4,5 m.
