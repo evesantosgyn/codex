@@ -1,0 +1,13 @@
+[
+ {"sh":"SH01","kf":["TSBU_S01E03_CO_SH01_KF_V01.png"],"dur":6.0,"usar":"1,0–7,0 s","cap":"Pelo batente: Olivia na beira da cama, as malas abertas entre nós e ela","exp":"EXP-O-31 · 1","cam":"Na mão, leve · 35 mm","som":"A cidade acordando ao longe; o aquecedor estala; a respiração longa dela"},
+ {"sh":"SH02","kf":["TSBU_S01E03_CO_SH02_KF_V01.png"],"dur":3.0,"usar":"2,0–5,0 s","cap":"A mala cheia, nada desfeito; os coturnos ao fundo","exp":"—","cam":"Parada · 50 mm","som":"Silêncio do quarto; o aquecedor"},
+ {"sh":"SH03","kf":["TSBU_S01E03_CO_SH03_KF_V01.png"],"dur":3.0,"usar":"2,5–5,5 s","cap":"De baixo da cama: ela puxa a caixa","exp":"EXP-O-32 · 1","cam":"Parada · 24 mm","som":"O metal arrastando no assoalho"},
+ {"sh":"SH04","kf":["TSBU_S01E03_CO_SH04_KF_V01.png","TSBU_S01E03_CO_SH04B_KF_V01.png"],"dur":4.0,"usar":"2,0–6,0 s","cap":"Os adesivos; ela abre a trava e a tampa","exp":"—","cam":"Parada · 50 mm, de cima","som":"A trava de latão; a tampa rangendo"},
+ {"sh":"SH05","kf":["TSBU_S01E03_CO_SH05_KF_V01.png"],"dur":3.0,"usar":"2,0–5,0 s","cap":"Os dedos andam pelos envelopes e param num","exp":"—","cam":"Parada · 100 mm macro","som":"O papel dos envelopes"},
+ {"sh":"SH06","kf":["TSBU_S01E03_CO_SH06_KF_V01.png"],"dur":4.0,"usar":"2,0–6,0 s","cap":"Ela ergue a tira contra a janela: só o brilho âmbar","exp":"EXP-O-49 · 2","cam":"Na mão, leve · 50 mm","som":"O papel; a cidade lá fora"},
+ {"sh":"SH07","kf":["TSBU_S01E03_CO_SH07_KF_V01.png"],"dur":6.0,"usar":"1,0–7,0 s","cap":"A luz âmbar no rosto; ela olha um segundo a mais; os olhos enchem","exp":"EXP-O-49 · 2","cam":"Na mão, leve · 85 mm","som":"A respiração que muda"},
+ {"sh":"SH08","kf":["TSBU_S01E03_CO_SH08_KF_V01.png"],"dur":3.0,"usar":"3,0–6,0 s","cap":"Os olhos marejados; um piscar lento","exp":"EXP-O-29 · 1","cam":"Parada · 100 mm macro","som":"Quase silêncio"},
+ {"sh":"SH09","kf":["TSBU_S01E03_CO_SH09_KF_V01.png"],"dur":2.5,"usar":"2,5–5,0 s","cap":"A tira volta ao envelope","exp":"—","cam":"Parada · 50 mm, de cima","som":"O papel"},
+ {"sh":"SH10","kf":["TSBU_S01E03_CO_SH04B_KF_V01.png","TSBU_S01E03_CO_SH04_KF_V01.png"],"dur":2.5,"usar":"2,5–5,0 s","cap":"Ela fecha a tampa","exp":"—","cam":"Parada · 50 mm, de cima","som":"A tampa e a trava"},
+ {"sh":"SH11","kf":["TSBU_S01E03_CO_SH11_KF_V01.png"],"dur":5.0,"usar":"1,5–6,5 s","cap":"De perfil contra a janela: as mãos espalmadas na tampa, a cabeça baixa","exp":"EXP-O-31 · 1","cam":"Parada · 50 mm","som":"A respiração longa; a cidade"}
+]
