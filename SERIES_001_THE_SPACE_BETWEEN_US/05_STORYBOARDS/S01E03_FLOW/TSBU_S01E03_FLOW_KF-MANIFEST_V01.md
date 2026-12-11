@@ -46,3 +46,4 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | SC001-SH20 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH20_KF_V01.png` | COMMON | 2026-12-11 | ChatGPT, edição do SH16 aprovado; 1 geração | `e0c40e136507d69355e23e8eee7ff53c8b79188f221e653ac296a3b04cd6fdf0` |
 | SC001-SH22 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH22_KF_V01.png` | COMMON | 2026-12-11 | ChatGPT, edição do SH20; 1 geração | `4d4daad67283a840dc82b9c85a146ac7ac3fe482aef95f8dcc4d3824f2cfbd6c` |
 | SC001-SH30 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH30_KF_V01.png` | COMMON | 2026-12-11 | ChatGPT, edição do SH22; 1 geração | `4247fdad291b07d6b9f8b1eaa500c8384208d2cd5e19d7dfeecad03c0eaa3164` |
+| SC001-SH11 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH11_KF_V01.png` | COMMON | 2026-12-11 | ChatGPT, 1 geração; tatuagem no lado interno do antebraço esquerdo (referência para o Flow) | `0596348784b5fab894a02541132247e2bf82e3a554b5cdb1330a551224c332e1` |
