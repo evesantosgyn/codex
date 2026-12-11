@@ -11,6 +11,7 @@ personagens:
   claire_bennett:
     status_visual: "ROSTO TRAVADO (2026-11-12); figurinos e looks APROVADOS como referência"
     referencia: 02_CHARACTERS/CLAIRE_BENNETT/claire-bennett_identity-pack.webp
+    referencia_realista_EP03: 02_CHARACTERS/CLAIRE_BENNETT/claire_REALISTA_retrato_V02.png  # A1 aprovado (V163): rosto de Claire a partir do EP03
     idade: 35
     idade_ha_sete_anos: 28
     profissao: Arquiteta, titular do Claire Bennett Architecture Studio
