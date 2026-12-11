@@ -42,3 +42,4 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | Keyframe | Arquivo | Classe | Aprovado | Origem | SHA-256 |
 |---|---|---|---|---|---|
 | SC001-SH02 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH02_KF_V01.png` | COMMON | 2026-12-11 | ChatGPT, edição da vista CHÃO (V162); 1 geração | `c444e790c87c64933cd305e3a7e3d746e64b717717f75eced80f423ea9b2270e` |
+| SC001-SH16 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH16_KF_V01.png` | COMMON | 2026-12-11 | ChatGPT, 1 geração + 1 edição (relógio prateado, sem teclado); foto de 1928 recolocada por retoque local | `8afa79dd1a365b3a8d0261ea25a6d4fa78b978e2d920a7483061ddfccf3408d0` |
