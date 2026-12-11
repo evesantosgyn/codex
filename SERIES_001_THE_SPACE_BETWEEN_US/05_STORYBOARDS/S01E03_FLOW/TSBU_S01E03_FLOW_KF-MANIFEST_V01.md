@@ -36,3 +36,9 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 **Cold open completo (2026-12-10):** 10 keyframes (SH01–SH09, SH04B, SH11); SH10 usa SH04B → SH04.
 
 **Lição:** closes de rosto sempre em chat novo, só com o retrato anexado. Edições de objeto: "EDIT THIS EXACT IMAGE" e um só anexo.
+
+## SC001 "The Gap" (pacote ChatGPT V01)
+
+| Keyframe | Arquivo | Classe | Aprovado | Origem | SHA-256 |
+|---|---|---|---|---|---|
+| SC001-SH02 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH02_KF_V01.png` | COMMON | 2026-12-11 | ChatGPT, edição da vista CHÃO (V162); 1 geração | `c444e790c87c64933cd305e3a7e3d746e64b717717f75eced80f423ea9b2270e` |
