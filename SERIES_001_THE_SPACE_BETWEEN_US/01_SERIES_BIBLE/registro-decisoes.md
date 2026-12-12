@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V167 | **June: corpo inteiro realista no look de sexta do EP03 (D1) APROVADO** (2026-12-12): `02_CHARACTERS/JUNE_PARK/june_REALISTA_corpo_V01.png` (SHA-256 `4b6a6dabc1bdc4e045a5b90cd9306e4c860f35e8d2efdaa92a22a8b101654dcb`). Rosto do D0 (V166); L5: suéter bordô de tricô grosso, calça preta, cinto de couro com fivela dourada, tênis claros, crachá sem texto no cordão preto, prancheta na mão direita; relógio de mostrador branco e pulseira escura no pulso ESQUERDO; nada verde-oliva. Referência de corpo de June a partir do EP03. | APROVADO |
 | V166 | **June: retrato realista sem verde-oliva (D0) APROVADO** (2026-12-12): `02_CHARACTERS/JUNE_PARK/june_REALISTA_retrato_V02.png` (SHA-256 `a9207723c6f8187f9b50b503fd9c8b3758a1a4c8f24233fa89191a1fc58b4e15`). Edição do P07: rosto, cabelo e luz idênticos; a jaqueta verde-oliva trocada por suéter bordô de tricô grosso (o verde-oliva é a cor de Olivia). Substitui o `june_REALISTA_retrato_V01.jpg` como rosto de June a partir do EP03. | APROVADO |
 | V165 | **Maya: corpo inteiro realista no look de sexta do EP03 (C1) APROVADO** (2026-12-12): `02_CHARACTERS/MAYA_REED/maya_REALISTA_corpo_V01.png` (SHA-256 `702e1b2d5eb7317322c0f3501a82575d4ca970bb69d766c4097932023f6c5ddf`). Rosto do P05 (olhos verde-oliva, sardas, linhas leves na testa), cachos acobreados na mandíbula sem presilha; L1: terno de tweed marrom, blusa preta, cinto de fivela dourada, botas marrons; relógio de couro marrom e anel liso no pulso/mão ESQUERDA; sem cachecol nem bolsa. Referência de corpo de Maya a partir do EP03. | APROVADO |
 | V164 | **Claire: corpo inteiro realista no look de sexta do EP03 (A3) APROVADO** (2026-12-11): `02_CHARACTERS/CLAIRE_BENNETT/claire_REALISTA_corpo_V02.png` (SHA-256 `ff4e11d055c82c51718f365a8a1b250c5f97090a665e318a036ef00ab6a31203`). O rosto do A1 (V163) com o L7 (F01, V75): blusa de seda vermelho-escura de gola alta mole, calça preta de alfaiataria, cinto preto, botas pretas de salto bloco, casaco longo cinza-chumbo aberto; argolas; um colar com o pingente vermelho-escuro em gota; relógio de caixa PRATEADA, mostrador branco e pulseira de couro preta no pulso esquerdo; sem anéis. | APROVADO |
@@ -313,6 +314,7 @@ Legenda de status:
 | 2026-12-11 | Claire: corpo inteiro realista no look de sexta (A3) aprovado (V164) | Showrunner GL AI |
 | 2026-12-12 | Maya: corpo inteiro realista no look de sexta (C1) aprovado (V165) | Showrunner GL AI |
 | 2026-12-12 | June: retrato realista sem verde-oliva (D0) aprovado (V166) | Showrunner GL AI |
+| 2026-12-12 | June: corpo inteiro realista no look de sexta (D1) aprovado (V167) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
