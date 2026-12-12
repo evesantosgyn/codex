@@ -1,0 +1,610 @@
+[
+ {
+  "sh": "SH01",
+  "kf": [
+   "TSBU_S01E03_SC001_SH01_KF_V01.png"
+  ],
+  "dur": 4.0,
+  "usar": "2,0–6,0 s",
+  "cap": "Geral do salão: Claire e Maya no cavalete, Olivia nas caixas, na luz quente",
+  "exp": "—",
+  "cam": "Static · 24mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "CLAIRE",
+   "MAYA",
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The big hall: pigeons in the roof beams, a soft echo, a metal clink of scaffolding far away, distant traffic; near Olivia the faint hum of the work lamp."
+ },
+ {
+  "sh": "SH02",
+  "kf": [
+   "TSBU_S01E03_SC001_SH02_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "1,0–3,0 s",
+  "cap": "As botas de Claire chegam ao cavalete",
+  "exp": "—",
+  "cam": "Static · 50mm",
+  "loc": "REF_CHAO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Two firm heel steps on old wood, the hall echo."
+ },
+ {
+  "sh": "SH03",
+  "kf": [
+   "TSBU_S01E03_SC001_SH03_KF_V01.png"
+  ],
+  "dur": 7.0,
+  "usar": "0,5–7,5 s",
+  "cap": "CLAIRE: \"The commission wants the original frames documented…\"",
+  "exp": "EXP-C-01 · EXP-M-01",
+  "cam": "Static · 35mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE",
+   "MAYA"
+  ],
+  "fala": "CLAIRE: The commission wants the original frames documented before we replace a single window.",
+  "som": "Claire's voice close; the hall echo; a pigeon flutters high up."
+ },
+ {
+  "sh": "SH04",
+  "kf": [
+   "TSBU_S01E03_SC001_SH04_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,3–2,3 s",
+  "cap": "MAYA: \"Then document them.\"",
+  "exp": "EXP-C-01 · EXP-M-05",
+  "cam": "Static · 35mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE",
+   "MAYA"
+  ],
+  "fala": "MAYA: Then document them.",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH05",
+  "kf": [
+   "TSBU_S01E03_SC001_SH05_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,3–3,3 s",
+  "cap": "CLAIRE: \"From what? This is 1928.\"",
+  "exp": "EXP-C-07",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "CLAIRE: From what? This is 1928.",
+  "som": "Claire's voice; the hall echo."
+ },
+ {
+  "sh": "SH06",
+  "kf": [
+   "TSBU_S01E03_SC001_SH06_KF_V01.png"
+  ],
+  "dur": 5.0,
+  "usar": "0,3–5,3 s",
+  "cap": "CLAIRE: \"And this is today. In between, the city archive has nothing.\"",
+  "exp": "EXP-C-02",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "CLAIRE: And this is today. In between, the city archive has nothing.",
+  "som": "Claire's voice; a soft tap on glass."
+ },
+ {
+  "sh": "SH07",
+  "kf": [
+   "TSBU_S01E03_SC001_SH07_KF_V01.png"
+  ],
+  "dur": 1.5,
+  "usar": "0,2–1,7 s",
+  "cap": "MAYA: \"Nothing?\"",
+  "exp": "EXP-M-10",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: Nothing?",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH08",
+  "kf": [
+   "TSBU_S01E03_SC001_SH05_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,3–3,3 s",
+  "cap": "CLAIRE: \"Almost a hundred years of nothing.\"",
+  "exp": "EXP-C-07",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "CLAIRE: Almost a hundred years of nothing.",
+  "som": "Claire's voice; the hall."
+ },
+ {
+  "sh": "SH09",
+  "kf": [
+   "TSBU_S01E03_SC001_SH09_KF_V01.png"
+  ],
+  "dur": 5.0,
+  "usar": "0,5–5,5 s",
+  "cap": "JUNE (passando): \"Olivia shot every window in this building. Seven years ago.\"",
+  "exp": "EXP-C-01 · EXP-M-03",
+  "cam": "Static · 35mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE",
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "JUNE: Olivia shot every window in this building. Seven years ago.",
+  "som": "June's voice passing close to the mic, two paper cups, her sneakers; then the hall goes quiet."
+ },
+ {
+  "sh": "SH10",
+  "kf": [
+   "TSBU_S01E03_SC001_SH10_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "2,0–4,0 s",
+  "cap": "Os olhos de Claire param",
+  "exp": "EXP-C-23",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Almost silence: the hall tone drops away."
+ },
+ {
+  "sh": "SH11",
+  "kf": [
+   "TSBU_S01E03_SC001_SH11_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,5–2,5 s",
+  "cap": "As mãos de Olivia param no cabo",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The rubber cable sliding, then stopping; the lamp hum."
+ },
+ {
+  "sh": "SH12",
+  "kf": [
+   "TSBU_S01E03_SC001_SH12_KF_V01.png",
+   "TSBU_S01E03_SC001_SH12_KF-END_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "1,5–4,5 s",
+  "cap": "Olivia não levanta os olhos logo; depois olha para Claire",
+  "exp": "EXP-O-24",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The lamp hum; her breath."
+ },
+ {
+  "sh": "SH12B",
+  "kf": [
+   "TSBU_S01E03_SC001_SH12B_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,5–2,5 s",
+  "cap": "Claire, atingida, olha para Olivia e baixa os olhos",
+  "exp": "EXP-C-23",
+  "cam": "Static · 85mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Almost silence."
+ },
+ {
+  "sh": "SH13",
+  "kf": [
+   "TSBU_S01E03_SC001_SH13_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "1,0–4,0 s",
+  "cap": "Por cima do ombro de Claire: Olivia lá longe",
+  "exp": "—",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "CLAIRE",
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The hall; the far lamp hum."
+ },
+ {
+  "sh": "SH14",
+  "kf": [
+   "TSBU_S01E03_SC001_SH14_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "MAYA: \"What are you doing?\"",
+  "exp": "EXP-M-02",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: What are you doing?",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH15",
+  "kf": [
+   "TSBU_S01E03_SC001_SH15_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "CLAIRE: \"Making a request.\"",
+  "exp": "EXP-C-05",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "CLAIRE: Making a request.",
+  "som": "Claire's voice; soft taps on glass."
+ },
+ {
+  "sh": "SH16",
+  "kf": [
+   "TSBU_S01E03_SC001_SH16_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,5–3,5 s",
+  "cap": "O e-mail formal; o dedo toca Send",
+  "exp": "—",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "A soft tap; the sent 'whoosh' of the tablet."
+ },
+ {
+  "sh": "SH17",
+  "kf": [
+   "TSBU_S01E03_SC001_SH17_KF_V01.png",
+   "TSBU_S01E03_SC001_SH17_KF-END_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "O celular vibra; Olivia lê e ergue os olhos para Claire",
+  "exp": "EXP-O-11",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "One phone buzz; the lamp hum."
+ },
+ {
+  "sh": "SH18",
+  "kf": [
+   "TSBU_S01E03_SC001_SH06_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "1,0–3,0 s",
+  "cap": "Claire, ocupadíssima, não olha",
+  "exp": "EXP-C-02",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Quick taps on glass."
+ },
+ {
+  "sh": "SH19",
+  "kf": [
+   "TSBU_S01E03_SC001_SH19_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "1,0–3,0 s",
+  "cap": "Olivia digita a resposta",
+  "exp": "EXP-O-07",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Thumbs on glass; the lamp hum."
+ },
+ {
+  "sh": "SH20",
+  "kf": [
+   "TSBU_S01E03_SC001_SH20_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "1,0–3,0 s",
+  "cap": "Tablet: \"Which windows?\"",
+  "exp": "—",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "A soft incoming-message tone."
+ },
+ {
+  "sh": "SH21",
+  "kf": [
+   "TSBU_S01E03_SC001_SH06_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "1,0–3,0 s",
+  "cap": "Claire digita, rápida",
+  "exp": "EXP-C-02",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Fast taps; the send sound."
+ },
+ {
+  "sh": "SH22",
+  "kf": [
+   "TSBU_S01E03_SC001_SH22_KF_V01.png"
+  ],
+  "dur": 2.5,
+  "usar": "1,0–3,5 s",
+  "cap": "Tablet: \"All of them.\" / \"Then yes.\"",
+  "exp": "—",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Send sound, then an incoming tone."
+ },
+ {
+  "sh": "SH23",
+  "kf": [
+   "TSBU_S01E03_SC001_SH23_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,3–3,3 s",
+  "cap": "MAYA: \"You're ten feet apart.\"",
+  "exp": "EXP-M-08",
+  "cam": "Static · 35mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "CLAIRE",
+   "MAYA",
+   "OLIVIA"
+  ],
+  "fala": "MAYA: You're ten feet apart.",
+  "som": "Maya's voice in the big room; two sets of taps on glass; the lamp hum."
+ },
+ {
+  "sh": "SH24",
+  "kf": [
+   "TSBU_S01E03_SC001_SH15_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "CLAIRE: \"It's for the record.\"",
+  "exp": "EXP-C-07",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "CLAIRE: It's for the record.",
+  "som": "Claire's voice; taps on glass."
+ },
+ {
+  "sh": "SH25",
+  "kf": [
+   "TSBU_S01E03_SC001_SH06_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,5–2,5 s",
+  "cap": "Claire digita \"When?\"",
+  "exp": "EXP-C-02",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Four taps; the send sound."
+ },
+ {
+  "sh": "SH26",
+  "kf": [
+   "TSBU_S01E03_SC001_SH26_KF_V01.png"
+  ],
+  "dur": 4.0,
+  "usar": "2,0–6,0 s",
+  "cap": "O polegar de Olivia parado sobre a tela",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Almost silence; the lamp hum."
+ },
+ {
+  "sh": "SH27",
+  "kf": [
+   "TSBU_S01E03_SC001_SH27_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "2,0–5,0 s",
+  "cap": "Ela sabe o que tem na caixa: os olhos brilham",
+  "exp": "EXP-O-29",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Her breath; the lamp hum."
+ },
+ {
+  "sh": "SH28",
+  "kf": [
+   "TSBU_S01E03_SC001_SH28_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,5–2,5 s",
+  "cap": "June vê a amiga parada e segue",
+  "exp": "EXP-J-01",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "Her sneakers on wood; the hall."
+ },
+ {
+  "sh": "SH29",
+  "kf": [
+   "TSBU_S01E03_SC001_SH29_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,5–2,5 s",
+  "cap": "Ela digita e envia",
+  "exp": "EXP-O-23",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Thumbs on glass; the send sound."
+ },
+ {
+  "sh": "SH30",
+  "kf": [
+   "TSBU_S01E03_SC001_SH30_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "1,0–4,0 s",
+  "cap": "Tablet: \"When?\" / \"They're in a box. I'll bring it this afternoon.\"",
+  "exp": "—",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "An incoming tone."
+ },
+ {
+  "sh": "SH31",
+  "kf": [
+   "TSBU_S01E03_SC001_SH31_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,5–3,5 s",
+  "cap": "Claire lê duas vezes; a armadura racha",
+  "exp": "EXP-C-24",
+  "cam": "Static · 85mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Almost silence."
+ },
+ {
+  "sh": "SH32",
+  "kf": [
+   "TSBU_S01E03_SC001_SH32_KF_V01.png"
+  ],
+  "dur": 1.5,
+  "usar": "0,0–1,5 s",
+  "cap": "Os dedos de Claire vão ao relógio",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The tick of the watch, close."
+ },
+ {
+  "sh": "SH33",
+  "kf": [
+   "TSBU_S01E03_SC001_SH33_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "MAYA: \"What kind of box?\"",
+  "exp": "EXP-M-03",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_CAVALETE",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: What kind of box?",
+  "som": "Maya's voice, quieter; the hall."
+ },
+ {
+  "sh": "SH34",
+  "kf": [
+   "TSBU_S01E03_SC001_SH13_KF_V01.png",
+   "TSBU_S01E03_SC001_SH34B_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "1,0–4,0 s",
+  "cap": "Claire não responde; ergue os olhos para Olivia. CORTA.",
+  "exp": "EXP-C-15 · EXP-O-24",
+  "cam": "Static · 50mm",
+  "loc": "REF_CAIXAS",
+  "chars": [
+   "CLAIRE",
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The hall tone; the lamp hum; silence before the cut."
+ }
+]
