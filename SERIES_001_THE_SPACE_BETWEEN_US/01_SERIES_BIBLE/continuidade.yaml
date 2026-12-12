@@ -142,6 +142,7 @@ personagens:
     interpretacao: "Character Bible V01 (V116): fala com o timing e cala com o corpo; na comédia a cara fica séria; no assunto sério para de se mexer e a piada morre na boca; nunca ri aberto na T1; chora só pela amiga, nível 1 no máximo"
 
   june_park:
+    referencia_realista_EP03: 02_CHARACTERS/JUNE_PARK/june_REALISTA_retrato_V02.png  # D0 aprovado (V166): rosto de June a partir do EP03, sem verde-oliva
     status_visual: PROPOSTO
     referencia: 02_CHARACTERS/JUNE_PARK/june-park_identity-pack.webp
     idade: 34
