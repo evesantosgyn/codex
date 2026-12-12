@@ -54,5 +54,6 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | SC001-SH15 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH15_KF_V01.png` | COMMON | 2026-12-12 | ChatGPT, edição do SH06; 1 geração | `09ea484cc47d018948a59bb84f506c33c1e32e940e86a68b4da84f9a78ed645e` |
 | SC001-SH10 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH10_KF_V01.png` | COMMON | 2026-12-12 | ChatGPT, 1 geração; olhos castanhos, olhar para a direita | `3b3c719b67267aaa9358a7571651a16860b9f22ee753dbd354acf29e3f9b8d0e` |
 | SC001-SH12B | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH12B_KF_V01.png` | COMMON | 2026-12-12 | ChatGPT, 1 geração; Claire no terço esquerdo, olhar para a direita | `11d596f56080843028211aaac340138cc866a8b770c00134462c800c07affa6d` |
+| SC001-SH31 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH31_KF_V01.png` | COMMON | 2026-12-12 | ChatGPT, edição do SH12B; olhos baixos, a armadura racha | `71d88966a9a8104e0c9151dd75365a6a6ee510e5ed63ae5d97638cf1ed7a749c` |
 
 > **Regra de trabalho da SC001 (aprovada por Evelin em 2026-12-11):** o ChatGPT erra a foto de 1928 em todo plano com o cavalete. Não se gastam tentativas com ela: a foto aprovada (`TSBU_PROP_FOTO-1928_V01.png`) é recolocada por retoque local (perspectiva, foco e tom do quadro), sem mexer no resto da imagem. Planos afetados: SH03, SH04, SH05, SH06, SH09, SH15, SH16 e derivados.
