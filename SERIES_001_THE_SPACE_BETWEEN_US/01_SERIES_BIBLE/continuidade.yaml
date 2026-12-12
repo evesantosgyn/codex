@@ -108,6 +108,8 @@ personagens:
     formacao: "fotojornalismo; autodidata no documentário (V105)"
 
   maya_reed:
+    referencia_realista_EP03: 02_CHARACTERS/MAYA_REED/maya_REALISTA_retrato_V01.jpg  # P05: rosto de Maya a partir do EP03 (V158)
+    referencia_realista_corpo_EP03: 02_CHARACTERS/MAYA_REED/maya_REALISTA_corpo_V01.png  # C1 aprovado (V165): corpo inteiro no L1
     status_visual: APROVADO (prancha; P03 resolvida)
     referencia: 02_CHARACTERS/MAYA_REED/maya-reed_biblia-visual.webp
     idade: 34

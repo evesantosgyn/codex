@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V165 | **Maya: corpo inteiro realista no look de sexta do EP03 (C1) APROVADO** (2026-12-12): `02_CHARACTERS/MAYA_REED/maya_REALISTA_corpo_V01.png` (SHA-256 `702e1b2d5eb7317322c0f3501a82575d4ca970bb69d766c4097932023f6c5ddf`). Rosto do P05 (olhos verde-oliva, sardas, linhas leves na testa), cachos acobreados na mandíbula sem presilha; L1: terno de tweed marrom, blusa preta, cinto de fivela dourada, botas marrons; relógio de couro marrom e anel liso no pulso/mão ESQUERDA; sem cachecol nem bolsa. Referência de corpo de Maya a partir do EP03. | APROVADO |
 | V164 | **Claire: corpo inteiro realista no look de sexta do EP03 (A3) APROVADO** (2026-12-11): `02_CHARACTERS/CLAIRE_BENNETT/claire_REALISTA_corpo_V02.png` (SHA-256 `ff4e11d055c82c51718f365a8a1b250c5f97090a665e318a036ef00ab6a31203`). O rosto do A1 (V163) com o L7 (F01, V75): blusa de seda vermelho-escura de gola alta mole, calça preta de alfaiataria, cinto preto, botas pretas de salto bloco, casaco longo cinza-chumbo aberto; argolas; um colar com o pingente vermelho-escuro em gota; relógio de caixa PRATEADA, mostrador branco e pulseira de couro preta no pulso esquerdo; sem anéis. | APROVADO |
 | V163 | **Claire: retrato realista corrigido (A1) APROVADO** (2026-12-11) como o rosto de Claire a partir do EP03: `02_CHARACTERS/CLAIRE_BENNETT/claire_REALISTA_retrato_V02.png` (SHA-256 `3fb8cfaa0be5b1c0d60771f585461152b4a615f42d580a34bb4ebb28e6303d3c`). Corrigido a partir do P01 (V158): cabelo castanho-escuro uniforme até as pontas, sem mechas caramelo ou acobreadas; um só colar, corrente fina dourada com o pingente vermelho-escuro em gota. Rosto, franja, batom vinho, argolas e fundo inalterados. | APROVADO |
 | V162 | **Salão da fábrica: as quatro vistas vazias, a ficha e a prancha V02 APROVADAS** (2026-12-10) como referência de produção do salão no EP03: planta oficial em código (`tools/planta_fabrica_salao.py`), quatro vistas vazias na manhã encoberta (GERAL mestra, CAVALETE, CAIXAS, CHÃO) e a foto de 1928 limpa (`TSBU_PROP_FOTO-1928_V01.png`, recorte da imagem aprovada do piloto). Sem feixes de sol; a lâmpada de tungstênio de Olivia é a única luz quente. Cópia no Drive: 02_CENARIOS/FABRICA_SALAO. | APROVADO | Evelin |
@@ -309,6 +310,7 @@ Legenda de status:
 | 2026-12-10 | Google Flow adotado (P-20); vozes mantidas (P-21); keyframes perfeitos (P-22); duração por emoção (P-23); UNCUT com Pedro (P-24); EP03 recomeça no Flow (P-25); calendário da T1 (N70) | Showrunner GL AI |
 | 2026-12-11 | Claire: retrato realista corrigido (A1) aprovado (V163) | Showrunner GL AI |
 | 2026-12-11 | Claire: corpo inteiro realista no look de sexta (A3) aprovado (V164) | Showrunner GL AI |
+| 2026-12-12 | Maya: corpo inteiro realista no look de sexta (C1) aprovado (V165) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
