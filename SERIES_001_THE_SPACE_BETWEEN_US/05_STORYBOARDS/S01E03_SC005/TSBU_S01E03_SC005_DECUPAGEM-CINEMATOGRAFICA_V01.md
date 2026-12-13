@@ -2,6 +2,8 @@
 
 2026-11-27 · Evelin · ✅ aprovada (V128) · Claude Doc: https://claude.ai/artifact/SefwhZAitJzwhLaCw7MDXZ
 
+> **Alteração V180 (2026-12-13):** no SH13 (de dentro do escritório), Maya fica à direita e June à esquerda do quadro, espelho da vista do salão.
+
 ## A cena
 
 A dupla de comédia da série fica séria pela primeira vez: nenhum sorriso em 15 planos, ~37 s de imagem e ~55 s–1:00 com as pausas. Pacote aprovado (N48), keyframes aprovados (V92), formato HPS.

@@ -124,10 +124,10 @@ Ao conferir: os olhos **baixos**; o ombro de tweed desfocado à esquerda; nada v
 
 ## Chat 3 · De dentro do escritório
 
-### SH13 · Maya e June pelo vidro (correção de eixo, a confirmar)
+### SH13 · Maya e June pelo vidro (correção de eixo aprovada, V180)
 **Anexar, nessa ordem:** `TSBU_S01E03_SC005_SH13_KF_V01.png` (keyframe antigo), o **SH02 aprovado** (Maya), o **SH05 aprovado** (June).
 
-> **Correção de eixo:** de dentro do escritório, olhando para o salão, quem está à esquerda do lado de fora aparece à **direita**. No keyframe antigo, Maya estava à esquerda; aqui ela passa para a **direita** e June para a **esquerda**. Só aprove se a Evelin confirmar.
+> **Correção de eixo:** de dentro do escritório, olhando para o salão, quem está à esquerda do lado de fora aparece à **direita**. No keyframe antigo, Maya estava à esquerda; aqui ela passa para a **direita** e June para a **esquerda**. Aprovado pela Evelin (V180).
 
 ```
 Recreate the composition of the FIRST image (a 35mm view from inside a small brick office, through a black-steel glass partition, toward the factory hall), but with the two women swapped:

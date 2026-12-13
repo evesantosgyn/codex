@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V180 | 2026-12-13 | **SC005 do EP03, SH13 (correção de eixo):** no único plano de dentro do escritório, olhando para o salão, **Maya fica à direita e June à esquerda** do quadro (espelho da vista do salão, em que Maya está à esquerda). O keyframe antigo (V92) tinha o lado trocado. A história e os planos não mudam. Os keyframes realistas da SC005 saem como `_V04` e os antigos ficam como histórico. | APROVADO |
 | V179 | 2026-12-13 | **Pacote do Flow da SC004 "Three Frames" do EP03 aprovado:** 17 prompts literais (P-28), 10 keyframes (8 novos: SH02 e SH03 no ChatGPT; SH05, SH07, SH09, SH10, SH14 e SH17 no **Gemini**, adotado quando os créditos do ChatGPT acabaram; 2 reaproveitados da SC003), SH17 por cima do ombro de Maya (V178), duração no corte de **45,5 s** pela decupagem V132, documento de entrega ao Pedro (~408 créditos por rodada). Arquivos em `05_STORYBOARDS/S01E03_FLOW/SC004/`; o ZIP fica fora do git. | APROVADO |
 | V178 | 2026-12-13 | **SC004 do EP03, SH17:** o plano final passa a ser **por cima do ombro de Maya, do salão**: o ombro e o capacete branco de Maya desfocados em primeiro plano, à esquerda; pelo vidro, Claire e Olivia debruçadas na mesa de luz, sem se olhar. Resolve a contradição com a geografia aprovada na SC003 (as duas de frente para o vidro, SH01). A intenção da decupagem V132 não muda. | APROVADO |
 | V177 | 2026-12-13 | **Pacote do Flow da SC003 "Light Table" do EP03 aprovado:** 30 prompts literais (P-28), 23 keyframes (19 do ChatGPT e 4 montados digitalmente), quadros de fim no SH11 e no SH28, duração no corte de **83,5 s (1:23)** pela decupagem V131, documento de entrega ao Pedro (ordem de geração com os insertes de mão primeiro, checklist do G2, notas de cor, som sem música, ~720 créditos por rodada). As vistas pela lupa e a foto no laptop (SH06, SH16, SH20, SH23) podem ser feitas na edição. Arquivos em `05_STORYBOARDS/S01E03_FLOW/SC003/`; o ZIP fica fora do git. | APROVADO |
@@ -339,6 +340,7 @@ Legenda de status:
 | 2026-12-13 | Pacote do Flow da SC003 do EP03 aprovado (V177) | Showrunner GL AI |
 | 2026-12-13 | SC004 do EP03: SH17 por cima do ombro de Maya (V178) | Showrunner GL AI |
 | 2026-12-13 | Pacote do Flow da SC004 do EP03 aprovado (V179) | Showrunner GL AI |
+| 2026-12-13 | SC005 do EP03: SH13 com Maya à direita e June à esquerda (V180) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
