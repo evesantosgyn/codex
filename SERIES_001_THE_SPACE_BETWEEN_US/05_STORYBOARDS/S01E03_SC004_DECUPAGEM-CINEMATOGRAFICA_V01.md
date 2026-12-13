@@ -2,6 +2,8 @@
 
 2026-11-27 · Evelin · ✅ aprovada (V132) · modelo: SC005 (V128) · base: decupagem aprovada (N47) e keyframes aprovados (V89, mais três da SC003, V88). **Nada muda nos planos, falas ou imagens**: esta versão acrescenta a lente, a câmera e o ID de expressão das bíblias.
 
+> **Alteração V178 (2026-12-13):** o SH17 passa a ser por cima do ombro de Maya, do salão (o capacete e o ombro dela desfocados à esquerda; as duas pelo vidro). A intenção não muda.
+
 ## A cena
 
 A contradição do episódio em uma frase e um insert: 17 planos, ~46 s de imagem, ~1:05–1:15 com os silêncios, 9 keyframes (6 novos e 3 da SC003).
