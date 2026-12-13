@@ -1,0 +1,293 @@
+[
+ {
+  "sh": "SH01",
+  "kf": [
+   "TSBU_S01E03_SC003_SH05_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Claire trabalha em outro envelope",
+  "exp": "EXP-C-02",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The hum of the light table."
+ },
+ {
+  "sh": "SH02",
+  "kf": [
+   "TSBU_S01E03_SC004_SH02_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "O vão de três quadros",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_MESA-DE-LUZ",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The loupe stopping on the glass; the hum."
+ },
+ {
+  "sh": "SH03",
+  "kf": [
+   "TSBU_S01E03_SC004_SH03_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Claire olha o vão, imóvel",
+  "exp": "EXP-C-37",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The hum; her breath held."
+ },
+ {
+  "sh": "SH04",
+  "kf": [
+   "TSBU_S01E03_SC004_SH03_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "CLAIRE: \"What was here?\"",
+  "exp": "EXP-C-37",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "CLAIRE: What was here?",
+  "som": "Claire's voice, low; the hum."
+ },
+ {
+  "sh": "SH05",
+  "kf": [
+   "TSBU_S01E03_SC004_SH05_KF_V01.png"
+  ],
+  "dur": 2.5,
+  "usar": "0,0–2,5 s",
+  "cap": "Olivia olha o vão; ela já sabia",
+  "exp": "EXP-O-21",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The hum."
+ },
+ {
+  "sh": "SH06",
+  "kf": [
+   "TSBU_S01E03_SC004_SH05_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,3–3,3 s",
+  "cap": "OLIVIA: \"Those weren't mine to keep.\"",
+  "exp": "EXP-O-21",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "OLIVIA: Those weren't mine to keep.",
+  "som": "Olivia's voice, low; the hum."
+ },
+ {
+  "sh": "SH07",
+  "kf": [
+   "TSBU_S01E03_SC004_SH07_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "CLAIRE: \"Whose were they?\"",
+  "exp": "EXP-C-25",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "CLAIRE: Whose were they?",
+  "som": "Claire's voice; the hum."
+ },
+ {
+  "sh": "SH08",
+  "kf": [
+   "TSBU_S01E03_SC004_SH05_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "A pausa longa; os olhos não sobem",
+  "exp": "EXP-O-23",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The hum; one breath."
+ },
+ {
+  "sh": "SH09",
+  "kf": [
+   "TSBU_S01E03_SC004_SH09_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,3–3,3 s",
+  "cap": "OLIVIA: \"Someone who trusted me.\"",
+  "exp": "EXP-O-24",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "OLIVIA: Someone who trusted me.",
+  "som": "Olivia's voice, very low; the hum."
+ },
+ {
+  "sh": "SH10",
+  "kf": [
+   "TSBU_S01E03_SC004_SH10_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "A boca de Olivia: a respiração antes",
+  "exp": "EXP-O-23",
+  "cam": "Static, completely still · 100mm macro",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Olivia's breath, close."
+ },
+ {
+  "sh": "SH11",
+  "kf": [
+   "TSBU_S01E03_SC004_SH09_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,3–3,3 s",
+  "cap": "OLIVIA: \"I didn't take care of that.\"",
+  "exp": "EXP-O-24",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "OLIVIA: I didn't take care of that.",
+  "som": "Olivia's voice, very low; the hum."
+ },
+ {
+  "sh": "SH12",
+  "kf": [
+   "TSBU_S01E03_SC004_SH07_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Claire espera; o silêncio pede o resto",
+  "exp": "EXP-C-25",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Only the hum."
+ },
+ {
+  "sh": "SH13",
+  "kf": [
+   "TSBU_S01E03_SC003_SH02_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Olivia deita o envelope seguinte",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_MESA-DE-LUZ",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The rustle of the sleeve; the hum."
+ },
+ {
+  "sh": "SH14",
+  "kf": [
+   "TSBU_S01E03_SC004_SH14_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,2–3,2 s",
+  "cap": "OLIVIA: \"The west side. You'll want these for the cornice.\"",
+  "exp": "EXP-O-25",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "OLIVIA: The west side. You'll want these for the cornice.",
+  "som": "Olivia's voice; the hum."
+ },
+ {
+  "sh": "SH15",
+  "kf": [
+   "TSBU_S01E03_SC004_SH07_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Claire observa Olivia mais um instante",
+  "exp": "EXP-C-24",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The hum."
+ },
+ {
+  "sh": "SH16",
+  "kf": [
+   "TSBU_S01E03_SC003_SH05_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Claire volta à lupa",
+  "exp": "EXP-C-06",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The loupe touching the sleeve; the hum."
+ },
+ {
+  "sh": "SH17",
+  "kf": [
+   "TSBU_S01E03_SC004_SH17_KF_V01.png"
+  ],
+  "dur": 4.0,
+  "usar": "0,0–4,0 s",
+  "cap": "Pelo ombro de Maya: as duas pelo vidro",
+  "exp": "EXP-C-02 · EXP-O-03 · EXP-M-03",
+  "cam": "Static, completely still · 35mm",
+  "loc": "REF_PELO-VIDRO",
+  "chars": [
+   "CLAIRE",
+   "OLIVIA",
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "The hall: a faint echo; the hum of the office muffled by the glass. CUT TO."
+ }
+]
