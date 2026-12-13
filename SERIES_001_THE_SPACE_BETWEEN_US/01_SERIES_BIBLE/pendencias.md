@@ -4,7 +4,6 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 ## Abertas
 
-> **P29–P35 nascem da adaptação ao Google Flow** (`flow-adaptacao-TSBU_V01.md`, 2026-12-10). A bíblia do Flow (`00_ESTUDIO/10_FLOW-1.0_biblia-producao-google-flow.md`) foi aprovada por Evelin para o estúdio; estas são as decisões que faltam para aplicá-la à TSBU sem contradizer o cânone.
 
 ### P35 — Nomes: REF e LOC (2026-12-10)
 - **FLOW:** `REF_<cena>_<eixo>.png` e `LOC<nº>_<LUGAR>_<LUZ>`.
@@ -32,6 +31,17 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 - **Recomendação:** (a). A distância maior já estava nos keyframes aprovados do EP03 (V85) e a piada funciona igual.
 
 ## Resolvidas
+
+### P38 — A foto de Claire aos 28 rindo (V55) × as personagens realistas (V158) (2026-12-13) ✅ RESOLVIDA (2026-12-13, V173: refazer a foto com a Claire de 28 realista)
+- **V55 / V81:** a foto antiga de Claire rindo, sem franja, e o negativo dela foram feitos com o rosto antigo (não realista). Ela aparece pequena na parede do ateliê no EP02 (que não será refeito, P-26).
+- **SC003 do EP03 no Flow:** a mesma foto aparece em tela cheia no laptop (SH23), em negativo pela lupa (SH20) e na conversa central ("I have this one."), ao lado da Claire realista de 35 anos.
+- **O conflito:** com o rosto antigo, a Claire de 28 não é a mesma mulher da Claire realista; com um rosto novo, a foto do EP03 fica diferente da parede do EP02.
+- **Ligado a:** o A4 de `02_CHARACTERS/REALISTAS_prompts-correcao_V01.md` (Claire aos 28 realista) ainda não foi feito.
+- **Decisão:** V173.
+
+
+> **P29–P35 nascem da adaptação ao Google Flow** (`flow-adaptacao-TSBU_V01.md`, 2026-12-10). A bíblia do Flow (`00_ESTUDIO/10_FLOW-1.0_biblia-producao-google-flow.md`) foi aprovada por Evelin para o estúdio; estas são as decisões que faltam para aplicá-la à TSBU sem contradizer o cânone.
+
 
 ### P36 — Versões realistas das personagens principais (2026-12-10) ✅ RESOLVIDA (V158: aprovadas a partir do EP03, com correções; o EP02 não será refeito, P-26)
 - Evelin mandou novas imagens, mais realistas, de Claire, Olivia, Maya e June (Drive; cópias em `02_CHARACTERS/<NOME>/*_REALISTA_*_V01.jpg`). Avaliação em `02_CHARACTERS/REALISTAS_avaliacao_V01.md`.

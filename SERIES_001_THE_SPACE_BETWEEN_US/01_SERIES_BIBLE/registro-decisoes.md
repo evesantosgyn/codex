@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V173 | **A foto de Claire aos 28 rindo é refeita com o rosto realista** (P38, 2026-12-13): primeiro a Claire de 28 realista (A4, a partir do A1 V02: sem franja, testa à mostra); depois a foto na mesma pose e composição da V55 (cabeça inclinada, rindo, regata preta, argolas, textura de foto gasta com borda de papel); o negativo 120 é refeito por inversão digital, como na V81. Vale para o EP03 em diante; a parede do EP02 (P-26, não será refeito) fica como está | APROVADO | Evelin, 2026-12-13 |
 | V172 | **Escritório do capataz: cinco vistas vazias APROVADAS** (2026-12-13): DENTRO, PELO VIDRO e MESA DE LUZ na tarde encoberta (luz branca pelo vidro, só a arandela quente, chão do salão de tábuas, parede do fundo de tijolo fechado) e DENTRO e PELO VIDRO à noite (arandela apagada, mesa de luz como luz principal, salão azul-escuro com uma lâmpada ao longe). SHA-256 na ficha da fábrica. Nota: a lâmpada ao longe saiu pendurada; os prompts pedem a lâmpada em tripé | APROVADO | Evelin, 2026-12-13 |
 | V171 | **Escritório do capataz: posição na fábrica APROVADA** (2026-12-13): no fundo do salão, encostado na parede da direita (janelas tapadas), entre o fim do andaime e a última janela sem tábuas; divisória de vidro voltada para o salão (de dentro se veem as janelas em arco da esquerda, como na prancha V73); porta de vidro na ponta do lado da entrada (N50); June leva a caixa para lá no SH21 da SC002. Luz do EP03 pelo calendário: tarde encoberta (sem luz dourada), noite com a mesa de luz. Planta oficial V02 (`tools/planta_fabrica_salao.py`) com a mesa de café e o escritório; pendência fechada | APROVADO | Evelin, 2026-12-13 |
 | V170 | **Mesa de café da fábrica (EP03) registrada** (2026-12-13): as três vistas aprovadas (GERAL, TAMPO, CONTRAPLANO, meio-dia encoberto) entram na ficha da fábrica (zona da SC002, ordem dos objetos, SHA-256) e no `continuidade.yaml` (`mesa_cafe_EP03`), com a caixa de metal do CO-SH04 como cânone | APROVADO | Evelin, 2026-12-13 |
@@ -325,6 +326,7 @@ Legenda de status:
 | 2026-12-13 | Mesa de café da fábrica registrada na ficha e na continuidade (V170) | Showrunner GL AI |
 | 2026-12-13 | Posição do escritório do capataz aprovada; planta da fábrica V02 (V171) | Showrunner GL AI |
 | 2026-12-13 | Cinco vistas vazias do escritório do capataz aprovadas (V172) | Showrunner GL AI |
+| 2026-12-13 | Foto de Claire aos 28 refeita com o rosto realista (V173, P38) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
