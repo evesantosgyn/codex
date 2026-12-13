@@ -1,0 +1,404 @@
+[
+ {
+  "sh": "SH01",
+  "kf": [
+   "TSBU_S01E03_SC002_SH01_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Maya enche o copo; June chega com a caixa",
+  "exp": "EXP-M-01 · EXP-J-04",
+  "cam": "Handheld, very slight · 35mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "The pump of the coffee urn, coffee pouring into paper; June's sneakers on old wood; the hall at noon: echo, pigeons, a scaffold clink far away."
+ },
+ {
+  "sh": "SH02",
+  "kf": [
+   "TSBU_S01E03_SC002_SH02_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "A mão de June pousa a caixa ao lado do açucareiro",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_TAMPO",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "The metal box set on the wooden tabletop: one soft knock; the hall."
+ },
+ {
+  "sh": "SH03",
+  "kf": [
+   "TSBU_S01E03_SC002_SH03_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Maya percebe a caixa e inclina a cabeça",
+  "exp": "EXP-M-03",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "The hall; the cup in her hand."
+ },
+ {
+  "sh": "SH04",
+  "kf": [
+   "TSBU_S01E03_SC002_SH04_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "1,0–4,0 s",
+  "cap": "MAYA (O.S.): \"Lisbon. Detroit. Manila.\"",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_TAMPO",
+  "chars": [],
+  "fala": "MAYA (off screen): Lisbon. Detroit. Manila.",
+  "som": "Maya's voice off screen, close; the hall."
+ },
+ {
+  "sh": "SH05",
+  "kf": [
+   "TSBU_S01E03_SC002_SH05_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,2–3,2 s",
+  "cap": "MAYA: \"This box has more airport stickers than I do.\"",
+  "exp": "EXP-M-05",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: This box has more airport stickers than I do.",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH06",
+  "kf": [
+   "TSBU_S01E03_SC002_SH06_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "JUNE: \"It's been busy.\"",
+  "exp": "EXP-J-05",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "JUNE: It's been busy.",
+  "som": "June's voice; the hall."
+ },
+ {
+  "sh": "SH07",
+  "kf": [
+   "TSBU_S01E03_SC002_SH07_KF_V01.png",
+   "TSBU_S01E03_SC002_SH07_KF-END_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "A mão de Maya vai à trava; a de June pousa antes",
+  "exp": "EXP-J-10",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_TAMPO",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "A soft, muffled pat of a palm on metal."
+ },
+ {
+  "sh": "SH08",
+  "kf": [
+   "TSBU_S01E03_SC002_SH08_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "MAYA: \"What's in it?\"",
+  "exp": "EXP-M-12 · EXP-J-09",
+  "cam": "Handheld, very slight · 35mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "MAYA: What's in it?",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH09",
+  "kf": [
+   "TSBU_S01E03_SC002_SH09_KF_V01.png"
+  ],
+  "dur": 2.5,
+  "usar": "0,0–2,5 s",
+  "cap": "JUNE: \"Seven years.\"",
+  "exp": "EXP-J-16",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "JUNE: Seven years.",
+  "som": "June's voice; near-silence around it."
+ },
+ {
+  "sh": "SH10",
+  "kf": [
+   "TSBU_S01E03_SC002_SH07_KF-END_V01.png"
+  ],
+  "dur": 1.5,
+  "usar": "0,0–1,5 s",
+  "cap": "A mão de Maya recua da trava; 1 s de silêncio",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_TAMPO",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "Silence; only the hall tone."
+ },
+ {
+  "sh": "SH11",
+  "kf": [
+   "TSBU_S01E03_SC002_SH11_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "MAYA: \"That's not an answer.\"",
+  "exp": "EXP-M-11",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "MAYA: That's not an answer.",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH12",
+  "kf": [
+   "TSBU_S01E03_SC002_SH12_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,2–2,2 s",
+  "cap": "JUNE: \"It's the only one I have.\"",
+  "exp": "EXP-J-09",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "JUNE: It's the only one I have.",
+  "som": "June's voice; the hall."
+ },
+ {
+  "sh": "SH13",
+  "kf": [
+   "TSBU_S01E03_SC002_SH13_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,2–3,2 s",
+  "cap": "MAYA: \"You always have more than one answer…\"",
+  "exp": "EXP-M-11",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: You always have more than one answer. I've watched you for a week.",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH14",
+  "kf": [
+   "TSBU_S01E03_SC002_SH14_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,2–3,2 s",
+  "cap": "JUNE: \"Then you know I'm not going to give you the other one.\"",
+  "exp": "EXP-J-06",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "JUNE: Then you know I'm not going to give you the other one.",
+  "som": "June's voice; the hall."
+ },
+ {
+  "sh": "SH15",
+  "kf": [
+   "TSBU_S01E03_SC002_SH15_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "A pausa da comédia",
+  "exp": "EXP-M-12 · EXP-J-09",
+  "cam": "Handheld, very slight · 35mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "The hall; a pigeon high up."
+ },
+ {
+  "sh": "SH16",
+  "kf": [
+   "TSBU_S01E03_SC002_SH11_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,2–3,2 s",
+  "cap": "MAYA: \"Our deal was to keep them apart during the breaks.\"",
+  "exp": "EXP-M-02",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "MAYA: Our deal was to keep them apart during the breaks.",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH17",
+  "kf": [
+   "TSBU_S01E03_SC002_SH12_KF_V01.png"
+  ],
+  "dur": 1.5,
+  "usar": "0,2–1,7 s",
+  "cap": "JUNE: \"It was.\"",
+  "exp": "EXP-J-07",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "JUNE: It was.",
+  "som": "June's voice; the hall."
+ },
+ {
+  "sh": "SH18",
+  "kf": [
+   "TSBU_S01E03_SC002_SH18_KF_V01.png"
+  ],
+  "dur": 3.5,
+  "usar": "0,2–3,7 s",
+  "cap": "MAYA: \"…a box called 'seven years.'\"",
+  "exp": "EXP-M-18",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: And you're about to put them in a small room with a box called 'seven years.'",
+  "som": "Maya's voice; the hall."
+ },
+ {
+  "sh": "SH19",
+  "kf": [
+   "TSBU_S01E03_SC002_SH08_KF_V01.png",
+   "TSBU_S01E03_SC002_SH19_KF-END_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "June pega a caixa",
+  "exp": "EXP-J-04 · EXP-M-12",
+  "cam": "Handheld, very slight · 35mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "The box lifted off wood; sweater fabric."
+ },
+ {
+  "sh": "SH20",
+  "kf": [
+   "TSBU_S01E03_SC002_SH20_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,2–3,2 s",
+  "cap": "JUNE: \"…Your boss asked for it. In writing.\"",
+  "exp": "EXP-J-05",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "JUNE: I'm not putting them anywhere. Your boss asked for it. In writing.",
+  "som": "June's voice; the hall."
+ },
+ {
+  "sh": "SH21",
+  "kf": [
+   "TSBU_S01E03_SC002_SH21_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "June se afasta; Maya aperta a garrafa sem olhar",
+  "exp": "—",
+  "cam": "Handheld, very slight · 35mm",
+  "loc": "REF_CONTRAPLANO",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "The urn pump; coffee running; June's sneakers on wood, fading."
+ },
+ {
+  "sh": "SH22",
+  "kf": [
+   "TSBU_S01E03_SC002_SH22_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "O copo transborda",
+  "exp": "—",
+  "cam": "Static · 100mm macro",
+  "loc": "REF_TAMPO",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "Liquid overflowing; a single drop hitting the floor."
+ },
+ {
+  "sh": "SH23",
+  "kf": [
+   "TSBU_S01E03_SC002_SH23_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Maya olha para onde June foi; não percebe o café",
+  "exp": "EXP-M-25",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_GERAL",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "The coffee still running off screen; the hall. CUT TO."
+ }
+]
