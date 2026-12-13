@@ -63,6 +63,10 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 - **Os keyframes antigos e o L05/L06 têm feixes de sol** (EP02, terça clara). Para o EP03, valem pelo espaço, nunca pela luz.
 - **Obra em andamento:** a última janela da parede da direita, no fundo, ainda está sem tábuas (aparece na GERAL, a ~30 m).
 - **Vistas aprovadas:** GERAL (mestra) `TSBU_LOC_FABRICA-SALAO_GERAL_MANHA-ENCOBERTA_V01.png`; CAVALETE `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` (a anotação a lápis no rodapé da foto é ilegível e pode ficar); CAIXAS `TSBU_LOC_FABRICA-SALAO_CAIXAS_MANHA-ENCOBERTA_V01.png`.
+- **Zona da SC002 (mesa de café, V170):** junto à parede das janelas, **à esquerda**, mais para o fundo do salão que o cavalete; uma **coluna de ferro na ponta esquerda** da mesa. Mesa dobrável comprida, tampo **branco gasto e lascado**. Da esquerda para a direita: duas **garrafas térmicas de aço** com torneira preta, pilhas de copos de papel pardos e brancos, palitos de madeira, **flores amarelas** num vaso, tigela de madeira com **maçãs vermelhas**, **açucareiro de vidro** com tampa, caixa de doces de papelão aberta e **três capacetes brancos** pousados na ponta direita. **Ninguém usa capacete na mesa.** Nos planos a duas aparecem dois tampos (a caixa na frente, garrafas e capacetes num balcão ao fundo): ressalva aceita (V86).
+- **Luz da SC002:** sexta, 24 de outubro, ~12h, 11 °C, encoberto e seco; luz branca e difusa pela esquerda, **sem feixes nem sombra de janela** (os keyframes antigos da SC002 tinham sol: valem só pelo espaço).
+- **Vistas aprovadas da mesa:** GERAL (mestra) `TSBU_LOC_FABRICA-MESA-CAFE_GERAL_MEIO-DIA-ENCOBERTO_V01.png`; TAMPO (o espaço vazio entre o açucareiro e a caixa de doces, onde June pousa a caixa) `TSBU_LOC_FABRICA-MESA-CAFE_TAMPO_MEIO-DIA-ENCOBERTO_V01.png`; CONTRAPLANO (da ponta das garrafas para o fundo do salão) `TSBU_LOC_FABRICA-MESA-CAFE_CONTRAPLANO_MEIO-DIA-ENCOBERTO_V01.png`.
+- **A caixa de metal** (cânone: `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH04_KF_V01.png`): cinza-escura, chata, cantos arredondados, **sem alça**, trava de latão; bonde, LISBON, prédio com palmeira, oval azul DETROIT, avião, MANILA.
 - **Fora desta planta:** o escritório do capataz (SC003+), cuja posição no prédio ainda será definida.
 - **Vistas vazias:** prompts em `TSBU_LOC_FABRICA-SALAO_PROMPTS-CHATGPT_V01.md` (GERAL, CAVALETE, CAIXAS, CHÃO).
 
@@ -74,6 +78,9 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 | `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` | `4bff842fa933661ba8d17680f9e89d31a3f4aa00f232d812d02c44f898ff1d57` |
 | `TSBU_LOC_FABRICA-SALAO_CAIXAS_MANHA-ENCOBERTA_V01.png` | `d2a8027fe7cb7cd4db5b543892a2e0dbc17afdc8bbab70a27a3030472f9c0db3` |
 | `TSBU_LOC_FABRICA-SALAO_CHAO_MANHA-ENCOBERTA_V01.png` | `40a455602ba4730e101325aa8ebe89363dd41a09d736ad2a842515da6810ebcb` |
+| `TSBU_LOC_FABRICA-MESA-CAFE_GERAL_MEIO-DIA-ENCOBERTO_V01.png` | `06285ed4eb929c144bb45a5771b5099b6843675f6ea1ba34b40556515938e733` |
+| `TSBU_LOC_FABRICA-MESA-CAFE_TAMPO_MEIO-DIA-ENCOBERTO_V01.png` | `6f5826d0bb627bce94c798a46a9c7c057c2fa28f5e77028308df63691e8df46b` |
+| `TSBU_LOC_FABRICA-MESA-CAFE_CONTRAPLANO_MEIO-DIA-ENCOBERTO_V01.png` | `9c1b454f0670cd4544e7af0a3cddcb90ad516e81cf786d712e2c1c1ebf86018b` |
 | `TSBU_PROP_FOTO-1928_V01.png` | `9991652cf53f82b78f7c0f711ac8c922cf4c1a58d29bb501ad4233424e02a5a3` |
 | `TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png` | `c2d5134ea23eb8d19d88f9409df1e665498ad8df32ed88d5cf7f6e173c78dcc2` |
 | `TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg` | `6371879dc5c13a1e34e9ea4951dd0f09379accf0117033b81274b90c357dddab` |
