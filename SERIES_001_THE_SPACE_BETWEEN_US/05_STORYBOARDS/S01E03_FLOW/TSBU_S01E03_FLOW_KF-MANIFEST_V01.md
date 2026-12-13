@@ -83,3 +83,4 @@ Mesa de café, sexta ~12h, encoberto (N70). Vistas vazias: MESA-GERAL, MESA-TAMP
 | Plano | Arquivo | Classe | Aprovado em | Nota | SHA-256 |
 |---|---|---|---|---|---|
 | SC002-SH02 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC002_SH02_KF_V01.png` | COMMON | 2026-12-13 | A mão direita de June (manga bordô, sem anel nem relógio) pousa a caixa do CO ao lado do açucareiro | `28fcec97858b0ce58e863561eb4ba64cdefda75dd6415d574ad0b285bde208a1` |
+| SC002-SH04 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC002_SH04_KF_V01.png` | COMMON | 2026-12-13 | Os adesivos da tampa vistos por Maya (LISBON, DETROIT, MANILA); recortado de 3:2 para 16:9 | `399b8e83167577c5d9b43367ff432ea552d8c70262ee2f2537360db2951fb0ba` |
