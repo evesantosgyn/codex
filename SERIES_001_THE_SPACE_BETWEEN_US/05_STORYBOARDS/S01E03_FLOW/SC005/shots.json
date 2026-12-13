@@ -1,0 +1,263 @@
+[
+ {
+  "sh": "SH01",
+  "kf": [
+   "TSBU_S01E03_SC004_SH17_KF_V01.png"
+  ],
+  "dur": 4.0,
+  "usar": "0,0–4,0 s",
+  "cap": "Pelo ombro de Maya: as duas pelo vidro",
+  "exp": "EXP-C-02 · EXP-O-03 · EXP-M-19",
+  "cam": "Static, completely still · 35mm",
+  "loc": "REF_PELO-VIDRO",
+  "chars": [
+   "CLAIRE",
+   "OLIVIA",
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "The hall: a big empty echo, pigeons in the beams; the hum of the light table muffled by the glass."
+ },
+ {
+  "sh": "SH02",
+  "kf": [
+   "TSBU_S01E03_SC005_SH02_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Maya de braços cruzados, olhando o vidro",
+  "exp": "EXP-M-19",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "The hall echo; the faint rustle of tweed as her arms settle."
+ },
+ {
+  "sh": "SH03",
+  "kf": [
+   "TSBU_S01E03_SC005_SH03_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "June chega enrolando o cabo",
+  "exp": "EXP-J-01",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "June's footsteps on the wooden floor arriving; the cable sliding on her forearm; the hall echo."
+ },
+ {
+  "sh": "SH04",
+  "kf": [
+   "TSBU_S01E03_SC005_SH02_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,3–2,3 s",
+  "cap": "MAYA: \"What did she do?\"",
+  "exp": "EXP-M-19",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: What did she do?",
+  "som": "Maya's voice; the hall echo."
+ },
+ {
+  "sh": "SH05",
+  "kf": [
+   "TSBU_S01E03_SC005_SH05_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,3–2,3 s",
+  "cap": "JUNE: \"Not my story.\"",
+  "exp": "EXP-J-16",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "JUNE: Not my story.",
+  "som": "June's voice; the cable on her forearm; the hall echo."
+ },
+ {
+  "sh": "SH06",
+  "kf": [
+   "TSBU_S01E03_SC005_SH02_KF_V04.png"
+  ],
+  "dur": 1.5,
+  "usar": "0,2–1,7 s",
+  "cap": "MAYA: \"Then whose?\"",
+  "exp": "EXP-M-17",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: Then whose?",
+  "som": "Maya's voice; the hall echo."
+ },
+ {
+  "sh": "SH07",
+  "kf": [
+   "TSBU_S01E03_SC005_SH05_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "June olha Olivia pelo vidro",
+  "exp": "EXP-J-11",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "The cable sliding, slower; the hall echo."
+ },
+ {
+  "sh": "SH08",
+  "kf": [
+   "TSBU_S01E03_SC005_SH05_KF_V04.png"
+  ],
+  "dur": 4.0,
+  "usar": "0,2–4,2 s",
+  "cap": "JUNE: \"Hers. She's going to tell it. Give her time.\"",
+  "exp": "EXP-J-12",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "JUNE: Hers. She's going to tell it. ... Give her time.",
+  "som": "June's voice, low; the hall echo."
+ },
+ {
+  "sh": "SH09",
+  "kf": [
+   "TSBU_S01E03_SC005_SH09_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Maya vira para June; o silêncio antes",
+  "exp": "EXP-M-18",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "Only the hall: silence, a pigeon's wings far away."
+ },
+ {
+  "sh": "SH10",
+  "kf": [
+   "TSBU_S01E03_SC005_SH09_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,3–3,3 s",
+  "cap": "MAYA: \"She gave her seven years.\"",
+  "exp": "EXP-M-21",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "MAYA: She gave her seven years.",
+  "som": "Maya's voice, low; then silence."
+ },
+ {
+  "sh": "SH11",
+  "kf": [
+   "TSBU_S01E03_SC005_SH11_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "As mãos de June param no cabo",
+  "exp": "—",
+  "cam": "Static, completely still · 100mm macro",
+  "loc": "REF_SALAO",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "The cable sliding, then stopping; silence."
+ },
+ {
+  "sh": "SH12",
+  "kf": [
+   "TSBU_S01E03_SC005_SH12_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "June sem resposta; os olhos baixam",
+  "exp": "EXP-J-18",
+  "cam": "Handheld, very slight · 85mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "Silence; June's long breath; the hall echo."
+ },
+ {
+  "sh": "SH13",
+  "kf": [
+   "TSBU_S01E03_SC005_SH13_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "De dentro: as duas pelo vidro",
+  "exp": "EXP-M-19 · EXP-J-22",
+  "cam": "Static, completely still · 35mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "MAYA",
+   "JUNE"
+  ],
+  "fala": "",
+  "som": "Inside the office: the hum of the light table; the hall muffled behind the glass."
+ },
+ {
+  "sh": "SH14",
+  "kf": [
+   "TSBU_S01E03_SC005_SH02_KF_V04.png"
+  ],
+  "dur": 1.5,
+  "usar": "0,0–1,5 s",
+  "cap": "Maya volta a olhar o vidro",
+  "exp": "EXP-M-19",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_SALAO",
+  "chars": [
+   "MAYA"
+  ],
+  "fala": "",
+  "som": "The hall echo."
+ },
+ {
+  "sh": "SH15",
+  "kf": [
+   "TSBU_S01E03_SC005_SH15_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Claire confere o relógio; Olivia não percebe",
+  "exp": "EXP-C-04 · EXP-O-03",
+  "cam": "Static, completely still · 35mm",
+  "loc": "REF_PELO-VIDRO",
+  "chars": [
+   "CLAIRE",
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Through the glass: the muffled hum of the light table; the hall echo. CUT TO."
+ }
+]
