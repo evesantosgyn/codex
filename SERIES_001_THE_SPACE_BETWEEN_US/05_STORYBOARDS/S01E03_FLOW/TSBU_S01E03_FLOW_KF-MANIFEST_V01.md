@@ -75,3 +75,11 @@ Base: P-22 (keyframes perfeitos), P-25 (o EP03 recomeça no Flow), V158 (versõe
 | SC001-SH23 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC001_SH23_KF_V01.png` | COMMON | 2026-12-12 | ChatGPT, 1 geração (SH04 + SH17 + SH01); Maya com olhar de canto em vez do piscar lento; rostos pequenos: no Flow, os personagens seguram a identidade | `0abf5114574a7f65e4586473075a2eb7b214c6e5a33105cdd4ed6ff7d54d3fef` |
 
 > **Regra de trabalho da SC001 (aprovada por Evelin em 2026-12-11):** o ChatGPT erra a foto de 1928 em todo plano com o cavalete. Não se gastam tentativas com ela: a foto aprovada (`TSBU_PROP_FOTO-1928_V01.png`) é recolocada por retoque local (perspectiva, foco e tom do quadro), sem mexer no resto da imagem. Planos afetados: SH03, SH04, SH05, SH06, SH09, SH15, SH16 e derivados.
+
+## SC002 "The Box"
+
+Mesa de café, sexta ~12h, encoberto (N70). Vistas vazias: MESA-GERAL, MESA-TAMPO, MESA-CONTRAPLANO em `03_LOCATIONS/FABRICA_RESTAURACAO/`. A caixa é a do CO-SH04 (adesivos LISBON, DETROIT, MANILA).
+
+| Plano | Arquivo | Classe | Aprovado em | Nota | SHA-256 |
+|---|---|---|---|---|---|
+| SC002-SH02 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC002_SH02_KF_V01.png` | COMMON | 2026-12-13 | A mão direita de June (manga bordô, sem anel nem relógio) pousa a caixa do CO ao lado do açucareiro | `28fcec97858b0ce58e863561eb4ba64cdefda75dd6415d574ad0b285bde208a1` |
