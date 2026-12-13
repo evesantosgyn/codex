@@ -4,6 +4,11 @@ O agente **não resolve estes itens sozinho**. Cada um precisa de decisão do re
 
 ## Abertas
 
+### P39 — Fundo da foto de Claire aos 28: roteiro × V175 (2026-12-13)
+- **Roteiro do EP03 (SC003):** a foto mostra "a kitchen table. A window."
+- **Foto aprovada (V175):** fundo de bar à noite.
+- **Impacto hoje:** nenhum; nenhuma fala cita o lugar. Decidir antes de qualquer cena que mencione onde a foto foi tirada (lembrança ou diálogo).
+
 
 ### P35 — Nomes: REF e LOC (2026-12-10)
 - **FLOW:** `REF_<cena>_<eixo>.png` e `LOC<nº>_<LUGAR>_<LUZ>`.
