@@ -6,7 +6,7 @@
 
 1. **Um rosto por chat.** Siga a ordem dos chats.
 2. Anexe **exatamente** as imagens pedidas, **na ordem**, e cole o prompt inteiro.
-3. Quando o prompt diz "the composition of the FIRST image", a primeira imagem é o **keyframe antigo**: o Gemini copia o enquadramento, a pose e o lugar, e troca a pessoa e a luz.
+3. **Nunca anexe um keyframe antigo com rosto** (V92): o Gemini mantém o rosto antigo e ignora a correção (aconteceu no SH02). O rosto vem sempre de um keyframe **realista já aprovado** (Maya e June da SC002) e o lugar vem da vista vazia do salão. Keyframes antigos só sem rosto (o SH11, das mãos).
 4. Se errar, corrija no mesmo chat com uma frase só. Se ele não mudar nada, abra um **chat novo**.
 5. Mande cada imagem para o Claude conferir **antes** de aprovar.
 
@@ -43,13 +43,16 @@ Nomes ao aprovar: `TSBU_S01E03_SC005_SH##_KF_V04.png` (V04, para não confundir 
 ## Chat 1 · Maya
 
 ### SH02 · Maya de braços cruzados
-**Anexar, nessa ordem:** `TSBU_S01E03_SC005_SH02_KF_V01.png` (keyframe antigo), `maya_REALISTA_retrato_V01.jpg`, `maya_REALISTA_corpo_V01.png`.
+**Anexar, nessa ordem:** `TSBU_S01E03_SC002_SH05_KF_V01.png` (Maya aprovada), `maya_REALISTA_corpo_V01.png`, `TSBU_LOC_FABRICA-SALAO_GERAL_MANHA-ENCOBERTA_V01.png`.
 
 ```
-Recreate the composition of the FIRST image exactly: the same camera, framing (waist up, frontal, 50mm), pose (arms crossed, looking slightly off camera toward a glass office), hard hat and factory hall background with arched windows, iron columns and silver scaffolding.
-Replace the woman with the woman of the SECOND and THIRD images: her face and identity exactly, short chin-length curly copper-auburn hair, green eyes, light freckles; a brown tweed blazer over a black blouse; a plain WHITE hard hat with no text or logo; on her LEFT wrist a white-dial watch with a BROWN leather strap and one plain gold ring on her left hand.
-Expression: protective and serious, watching through the glass; jaw set; absolutely no smile, not even in the eyes.
-Change the light: an overcast late afternoon; soft, cool, white diffuse daylight from the tall windows; NO sunbeams, NO golden light, no hard shadows. Photorealistic, 35mm film look, fine grain, 16:9.
+Create a new photorealistic film still, 16:9, of the woman in the FIRST image, with her face exactly as in the FIRST image: a soft, rounder face with full cheeks, green eyes, natural eyebrows, light freckles, short chin-length curly copper-auburn hair. Her body and clothes as in the SECOND image: a brown tweed blazer over a black blouse.
+She stands inside the factory hall of the THIRD image (tall black-iron arched windows, brick, black iron columns, silver scaffolding), softly out of focus behind her.
+Framing: waist up, frontal, 50mm lens, camera at chest height; she stands slightly right of center.
+Pose: arms crossed; her LEFT hand rests on top of her right arm, showing a white-dial watch with a BROWN leather strap and one plain gold ring on that LEFT hand.
+She wears a plain WHITE hard hat with no text or logo.
+She looks slightly to the left of the camera, at a glass office off screen. Expression: serious and protective, jaw set, absolutely no smile, not even in the eyes.
+Light: an overcast late afternoon; soft, cool, white diffuse daylight from the tall windows; NO sunbeams, NO golden light, no hard shadows. 35mm film look, fine grain.
 Do not add any text.
 ```
 
@@ -72,25 +75,28 @@ Ao conferir: olhando **para a direita**; **sem sorriso**; olhos verdes; o mesmo 
 ## Chat 2 · June
 
 ### SH05 · June de perfil, olhando Olivia
-**Anexar, nessa ordem:** `TSBU_S01E03_SC005_SH05_KF_V01.png` (keyframe antigo), `june_REALISTA_retrato_V02.png`, `june_REALISTA_corpo_V01.png`.
+**Anexar, nessa ordem:** `TSBU_S01E03_SC002_SH06_KF_V01.png` (June aprovada), `june_REALISTA_corpo_V01.png`, o **SH02 aprovado** (para o salão e a luz).
 
 ```
-Recreate the composition of the FIRST image exactly: the same camera, framing (close-up in profile, 85mm), pose (looking toward the LEFT of the frame, through a glass partition), hard hat, the black cable in her hands at the bottom edge and the factory hall background.
-Replace the woman with the woman of the SECOND and THIRD images: her face and identity exactly, dark-brown-to-black straight hair at collarbone length, dark brown eyes, subtle freckles; a chunky BURGUNDY knit sweater (nothing green anywhere); a production badge with NO text on a black lanyard; a plain WHITE hard hat with no text or logo; NO ring.
+Create a new photorealistic film still, 16:9, of the woman in the FIRST image, with her face exactly as in the FIRST image: dark-brown-to-black straight hair at collarbone length, dark brown eyes, subtle freckles, a strong jawline. Her clothes as in the FIRST and SECOND images: a chunky BURGUNDY knit sweater (nothing green anywhere) and a production badge with NO text on a black lanyard.
+She wears a plain WHITE hard hat with no text or logo.
+Framing: a close-up in profile from the shoulders up, 85mm, handheld feel; she is in the RIGHT half of the frame, looking toward the LEFT of the frame, through a glass office partition (off screen). At the bottom edge, her hands hold a coil of black cable.
+Background, softly out of focus: the same factory hall and overcast light as the THIRD image; equipment cases and a small tungsten work lamp on a yellow tripod far behind.
 Expression: a closed, calm face that gives nothing away; she will not lie and she will not tell.
-Change the light: an overcast late afternoon; soft, cool, white diffuse daylight; NO sunbeams, NO golden light, NO lens flare; a small tungsten work lamp may glow far in the background. Photorealistic, 35mm film look, fine grain, 16:9.
+Light: overcast late afternoon, soft cool white daylight; NO sunbeams, NO golden light, NO lens flare. 35mm film look, fine grain.
 Do not add any text.
 ```
 
 Ao conferir: o rosto **igual ao retrato de June**; olhando **para a esquerda**; suéter bordô, **nada verde**; crachá **sem texto**; sem feixes de sol.
 
 ### SH03 · June chega enrolando o cabo
-**Anexar, nessa ordem:** `TSBU_S01E03_SC005_SH03_KF_V01.png` (keyframe antigo), o **SH05 aprovado**, o **SH02 aprovado** (Maya).
+**Anexar, nessa ordem:** o **SH05 aprovado** (June), o **SH02 aprovado** (Maya).
 
 ```
-Recreate the composition of the FIRST image exactly: the same camera and framing; at the LEFT edge, out of focus, the back of a woman's shoulder in a brown tweed blazer with short copper-auburn curls under a white hard hat (the woman of the THIRD image, seen from behind, her face not visible); at the RIGHT, the woman of the SECOND image walking in, in profile, looking toward the LEFT, winding a black cable around her forearm.
-Keep her face, hair, burgundy sweater, badge with no text and white hard hat exactly as in the SECOND image. Her watch is on her LEFT wrist only; no ring.
-Overcast light, NO sunbeams, NO golden light, NO lens flare. Factory hall background with equipment cases and a tungsten work lamp on a yellow tripod, softly out of focus. Photorealistic, 16:9.
+Create a new photorealistic film still, 16:9, in the same factory hall and overcast light as both images.
+- At the LEFT edge, very close to the camera and out of focus: the woman of the SECOND image seen from behind over her shoulder: the brown tweed blazer, short copper-auburn curls under a white hard hat; her face not visible.
+- At the RIGHT, sharp, a little farther: the woman of the FIRST image (her face, dark straight hair, burgundy sweater, badge with no text, white hard hat exactly as in the FIRST image), walking in, in profile, looking toward the LEFT, winding a black cable around her forearm. Her watch is on her LEFT wrist only; no ring.
+Background: equipment cases and a tungsten work lamp on a yellow tripod, softly out of focus. NO sunbeams, NO golden light, NO lens flare. 85mm, 35mm film look.
 Do not add any text.
 ```
 
@@ -125,15 +131,16 @@ Ao conferir: os olhos **baixos**; o ombro de tweed desfocado à esquerda; nada v
 ## Chat 3 · De dentro do escritório
 
 ### SH13 · Maya e June pelo vidro (correção de eixo aprovada, V180)
-**Anexar, nessa ordem:** `TSBU_S01E03_SC005_SH13_KF_V01.png` (keyframe antigo), o **SH02 aprovado** (Maya), o **SH05 aprovado** (June).
+**Anexar, nessa ordem:** o **SH02 aprovado** (Maya), o **SH05 aprovado** (June), `TSBU_LOC_FABRICA-ESCRITORIO_DENTRO_TARDE-ENCOBERTA_V01.png` (o escritório visto de dentro).
 
-> **Correção de eixo:** de dentro do escritório, olhando para o salão, quem está à esquerda do lado de fora aparece à **direita**. No keyframe antigo, Maya estava à esquerda; aqui ela passa para a **direita** e June para a **esquerda**. Aprovado pela Evelin (V180).
+> De dentro do escritório, olhando para o salão, Maya fica à **direita** e June à **esquerda** (V180).
 
 ```
-Recreate the composition of the FIRST image (a 35mm view from inside a small brick office, through a black-steel glass partition, toward the factory hall), but with the two women swapped:
-- At the RIGHT, behind the glass: the woman of the SECOND image (short copper-auburn curls, white hard hat, brown tweed blazer), arms crossed, looking in through the glass, serious, no smile.
-- At the LEFT, behind the glass: the woman of the THIRD image (dark straight hair, white hard hat, burgundy sweater, badge with no text), holding a coil of black cable, looking in through the glass, eyes heavy.
-In the foreground at the bottom edge, inside the office, the edge of the glowing light table, soft. Overcast light in the hall, NO sunbeams, NO golden light. Photorealistic, 16:9.
+Create a new photorealistic film still, 16:9, from INSIDE the small brick office of the THIRD image, looking out through its black-steel glass partition into the factory hall (35mm, static).
+Behind the glass, in the hall, standing side by side and looking in through the glass, waist up:
+- At the RIGHT: the woman of the FIRST image (her face exactly; short copper-auburn curls, white hard hat, brown tweed blazer), arms crossed, serious, no smile.
+- At the LEFT: the woman of the SECOND image (her face exactly; dark straight hair, white hard hat, burgundy sweater, badge with no text), holding a coil of black cable, eyes heavy.
+In the foreground at the bottom edge, inside the office, the edge of the glowing light table, soft. Overcast light in the hall, NO sunbeams, NO golden light.
 Do not add any text.
 ```
 
