@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V176 | **O negativo da foto de Claire aos 28, realista, APROVADO** (2026-12-13): `06_GENERATED_ASSETS/IMAGES/S01E03_PROP_NEGATIVO-CLAIRE-28-RINDO_V01.png` (SHA-256 `8826f7259d1723bde645469cd1fa9f422ebb6bf9dffa6b727e2c6b2996b3340b`), inversão digital da V175 no padrão da V81 (base laranja do 120 colorido, margem lisa, borda de papel cortada). Substitui o negativo da V81 (foto antiga) a partir do EP03 | APROVADO | Evelin, 2026-12-13 |
 | V175 | **A foto de Claire aos 28 rindo, realista, APROVADA** (V173, 2026-12-13): `06_GENERATED_ASSETS/IMAGES/S01E03_PROP_FOTO-CLAIRE-28-RINDO_V01.png` (SHA-256 `e7a63e813d3f17898b79c11150f9b9710da4ab6d1d74538b0f315ab03a16157f`): o rosto do A4 (V174), a pose e a composição da V55 (cabeça inclinada para trás, riso aberto, regata preta, argolas, duas correntes finas), foto quadrada de papel gasto; sardas atenuadas por retoque local (Claire não tem sardas). Substitui a V55 a partir do EP03 (SC003 SH20 e SH23; a parede do ateliê nas cenas futuras) | APROVADO | Evelin, 2026-12-13 |
 | V174 | **Claire aos 28, realista, APROVADA** (A4, 2026-12-13): `02_CHARACTERS/CLAIRE_BENNETT/claire_REALISTA_28-anos_V01.png` (SHA-256 `549facf03b29e974a0b3bd274ddf7efd6d48a909400a58043fb74c0dbb9d1a86`), gerada como foto nova a partir do A1 V02: o mesmo rosto, mais jovem (pele lisa, rosto mais suave), **sem franja**, testa à mostra, cabelo castanho-escuro jogado para trás, argolas, sem colar, relógio ou anel. Passa a ser a referência de rosto de Claire em todas as lembranças de sete anos atrás (substitui o rosto da V145 a partir do EP03 no Flow). A diferença de idade é moderada, de propósito, para não perder a identidade | APROVADO | Evelin, 2026-12-13 |
 | V173 | **A foto de Claire aos 28 rindo é refeita com o rosto realista** (P38, 2026-12-13): primeiro a Claire de 28 realista (A4, a partir do A1 V02: sem franja, testa à mostra); depois a foto na mesma pose e composição da V55 (cabeça inclinada, rindo, regata preta, argolas, textura de foto gasta com borda de papel); o negativo 120 é refeito por inversão digital, como na V81. Vale para o EP03 em diante; a parede do EP02 (P-26, não será refeito) fica como está | APROVADO | Evelin, 2026-12-13 |
@@ -331,6 +332,7 @@ Legenda de status:
 | 2026-12-13 | Foto de Claire aos 28 refeita com o rosto realista (V173, P38) | Showrunner GL AI |
 | 2026-12-13 | Claire aos 28 realista aprovada (V174) | Showrunner GL AI |
 | 2026-12-13 | Foto de Claire aos 28 rindo, realista, aprovada (V175) | Showrunner GL AI |
+| 2026-12-13 | Negativo da foto de Claire aos 28 aprovado (V176) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
