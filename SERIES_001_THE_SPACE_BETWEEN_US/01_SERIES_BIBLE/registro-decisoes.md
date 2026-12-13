@@ -94,6 +94,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V171 | **Escritório do capataz: posição na fábrica APROVADA** (2026-12-13): no fundo do salão, encostado na parede da direita (janelas tapadas), entre o fim do andaime e a última janela sem tábuas; divisória de vidro voltada para o salão (de dentro se veem as janelas em arco da esquerda, como na prancha V73); porta de vidro na ponta do lado da entrada (N50); June leva a caixa para lá no SH21 da SC002. Luz do EP03 pelo calendário: tarde encoberta (sem luz dourada), noite com a mesa de luz. Planta oficial V02 (`tools/planta_fabrica_salao.py`) com a mesa de café e o escritório; pendência fechada | APROVADO | Evelin, 2026-12-13 |
 | V170 | **Mesa de café da fábrica (EP03) registrada** (2026-12-13): as três vistas aprovadas (GERAL, TAMPO, CONTRAPLANO, meio-dia encoberto) entram na ficha da fábrica (zona da SC002, ordem dos objetos, SHA-256) e no `continuidade.yaml` (`mesa_cafe_EP03`), com a caixa de metal do CO-SH04 como cânone | APROVADO | Evelin, 2026-12-13 |
 | V169 | **SC002 do EP03: pacote do Flow APROVADO** (2026-12-13): 21 keyframes realistas aprovados (meio-dia encoberto, sem sol; a caixa canônica do CO-SH04, sem alça), três vistas da mesa de café (GERAL, TAMPO, CONTRAPLANO), 23 prompts literais, keyframe de fim no SH07 e no SH19, animatic e storyboard; **55 s no corte** (réplicas coladas; 1 s de silêncio antes de "Seven years."); SH04 com a fala de Maya gravada à parte; sem música. Pasta `05_STORYBOARDS/S01E03_FLOW/SC002/` | APROVADO | Evelin, 2026-12-13 |
 | V168 | **SC001 do EP03: pacote do Flow APROVADO** (2026-12-12): 35 planos, 32 keyframes (3 de fim: SH12, SH17, SH34B), corte de 1:35 com as durações pela emoção (P-23): comédia rápida até o SH25, devagar do SH26 ao fim. SH08 usa o keyframe do SH05; SH18, SH21 e SH25 o do SH06; SH24 o do SH15. Música: só uma nota grave do SH26 ao SH28. Prompts literais (P-28), documento de entrega, animatic e storyboard em `05_STORYBOARDS/S01E03_FLOW/SC001/`. | APROVADO | Evelin, 2026-12-12 |
@@ -321,6 +322,7 @@ Legenda de status:
 | 2026-12-12 | SC001 do EP03: pacote do Flow para o Pedro aprovado (V168) | Showrunner GL AI |
 | 2026-12-13 | SC002 do EP03: pacote do Flow para o Pedro aprovado (V169) | Showrunner GL AI |
 | 2026-12-13 | Mesa de café da fábrica registrada na ficha e na continuidade (V170) | Showrunner GL AI |
+| 2026-12-13 | Posição do escritório do capataz aprovada; planta da fábrica V02 (V171) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |

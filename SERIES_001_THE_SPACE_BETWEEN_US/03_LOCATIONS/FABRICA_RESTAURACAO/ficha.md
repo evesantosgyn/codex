@@ -52,7 +52,7 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 
 **APROVADA (V161, V162, 2026-12-10).** Prancha: `TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg`. Resolve a pendência "geografia interna a definir" para o salão.
 
-- **Planta oficial:** `TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png`, desenhada em código (`tools/planta_fabrica_salao.py`).
+- **Planta oficial:** `TSBU_LOC_FABRICA-SALAO_PLANTA_V02.png` (V171, com a mesa de café e o escritório; a V01 fica como histórico), desenhada em código (`tools/planta_fabrica_salao.py`).
 - **Medidas:** 16 m × 36 m, pé-direito 7 m; duas fileiras de colunas de ferro a cada 4,5 m.
 - **Janelas:** em arco, **só na parede da esquerda (8) e no fundo (3)**. Na parede da direita, **tapadas com tábuas**, com o andaime ao longo dela. Isso explica de onde vem a luz: sempre da esquerda e do fundo.
 - **Zona da SC001**, perto da entrada:
@@ -67,7 +67,8 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 - **Luz da SC002:** sexta, 24 de outubro, ~12h, 11 °C, encoberto e seco; luz branca e difusa pela esquerda, **sem feixes nem sombra de janela** (os keyframes antigos da SC002 tinham sol: valem só pelo espaço).
 - **Vistas aprovadas da mesa:** GERAL (mestra) `TSBU_LOC_FABRICA-MESA-CAFE_GERAL_MEIO-DIA-ENCOBERTO_V01.png`; TAMPO (o espaço vazio entre o açucareiro e a caixa de doces, onde June pousa a caixa) `TSBU_LOC_FABRICA-MESA-CAFE_TAMPO_MEIO-DIA-ENCOBERTO_V01.png`; CONTRAPLANO (da ponta das garrafas para o fundo do salão) `TSBU_LOC_FABRICA-MESA-CAFE_CONTRAPLANO_MEIO-DIA-ENCOBERTO_V01.png`.
 - **A caixa de metal** (cânone: `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_CO_SH04_KF_V01.png`): cinza-escura, chata, cantos arredondados, **sem alça**, trava de latão; bonde, LISBON, prédio com palmeira, oval azul DETROIT, avião, MANILA.
-- **Fora desta planta:** o escritório do capataz (SC003+), cuja posição no prédio ainda será definida.
+- **Escritório do capataz (SC003+, V171):** no **fundo do salão, encostado na parede da direita** (a das janelas tapadas), a ~28–32 m da entrada, entre o fim do andaime e a última janela sem tábuas; ~4,5 m × 4,3 m. A **divisória de vidro de caixilho preto** fica voltada para o salão: de dentro se veem as **janelas em arco da parede da esquerda**, as colunas e o andaime; **porta de vidro na ponta da divisória do lado da entrada** (à direita de quem olha do salão; N50). Visto do salão: Claire à esquerda, Olivia à direita, com a arandela e os arquivos verdes na parede de tijolo atrás dela. É para lá que June leva a caixa no SH21 da SC002. Planta: `TSBU_LOC_FABRICA-SALAO_PLANTA_V02.png`.
+- **Luz do escritório no EP03 (N70):** **tarde (SC003–SC004):** encoberta; pelo vidro, luz branca e fria do salão; a arandela acesa é a única luz quente; nada de luz dourada nas janelas (a prancha V73 vale pelo espaço). **Noite (SC006–SC007):** arandela apagada, a mesa de luz é a luz principal; salão azul-escuro com uma lâmpada de trabalho ao longe.
 - **Vistas vazias:** prompts em `TSBU_LOC_FABRICA-SALAO_PROMPTS-CHATGPT_V01.md` (GERAL, CAVALETE, CAIXAS, CHÃO).
 
 ### Fotos aprovadas (SHA-256)
@@ -82,6 +83,7 @@ Tijolo vermelho e terracota, ferro fundido pintado de preto, madeira gasta, poei
 | `TSBU_LOC_FABRICA-MESA-CAFE_TAMPO_MEIO-DIA-ENCOBERTO_V01.png` | `6f5826d0bb627bce94c798a46a9c7c057c2fa28f5e77028308df63691e8df46b` |
 | `TSBU_LOC_FABRICA-MESA-CAFE_CONTRAPLANO_MEIO-DIA-ENCOBERTO_V01.png` | `9c1b454f0670cd4544e7af0a3cddcb90ad516e81cf786d712e2c1c1ebf86018b` |
 | `TSBU_PROP_FOTO-1928_V01.png` | `9991652cf53f82b78f7c0f711ac8c922cf4c1a58d29bb501ad4233424e02a5a3` |
+| `TSBU_LOC_FABRICA-SALAO_PLANTA_V02.png` | `2d76f3928506191f28873de602b28441851eeab79d04af467d31c655d32ff863` |
 | `TSBU_LOC_FABRICA-SALAO_PLANTA_V01.png` | `c2d5134ea23eb8d19d88f9409df1e665498ad8df32ed88d5cf7f6e173c78dcc2` |
 | `TSBU_LOC_FABRICA-SALAO_PRANCHA_V02.jpg` | `6371879dc5c13a1e34e9ea4951dd0f09379accf0117033b81274b90c357dddab` |
 
