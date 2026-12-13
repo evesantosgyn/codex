@@ -131,12 +131,11 @@ NEVER IN THIS FRAME: rings, nail polish, the watch on the right wrist, a gold wa
 
 - **Anexar:** SH09 aprovado
 - **Salvar como:** `TSBU_S01E03_SC003_SH19_KF_V01.png`
-- **Conferir:** o X vermelho continua no envelope; a mão de Claire na lupa, sem anel
+- **Conferir:** o X vermelho continua no envelope; a mão de cima segura a lupa; a mão espalmada de baixo continua **sem relógio**; nenhum anel
 
 ```
-EDIT THIS EXACT IMAGE (the only image attached). Keep the camera, the light table, the sleeve, the small red X and the light EXACTLY the same.
-Change only Claire's hands: her RIGHT hand has put the pencil down (the red pencil lies on the glass at the left) and now holds the small round loupe pressed on the sleeve, over the THIRD frame, sliding it along the strip toward the right. Her LEFT hand still rests flat on the glass with the silver watch and black strap on that wrist.
-CLAIRE'S HANDS: slim and smooth, short natural nails with no polish, NO rings; the cuffs of a dark-red silk blouse at the wrists; on her LEFT wrist a watch with a polished SILVER case, a white dial with no numbers or brand, and a BLACK leather strap; nothing on her right wrist.
+EDIT THIS EXACT IMAGE (the only image attached). Keep the camera, the light table, the sleeve, the small red X, the light, and the hand resting flat at the bottom (its dark-red silk cuff, its BARE wrist with NO watch) EXACTLY the same.
+Change only the hand at the TOP: it has put the pencil down (the red pencil now lies on the glass near the top edge) and now holds the small round black loupe pressed on the sleeve, over the THIRD frame, sliding it along the strip toward the right. Same hand, same dark-red silk cuff, short natural nails with no polish, NO rings, NO watch.
 No text anywhere.
 ```
 
@@ -186,12 +185,11 @@ No text anywhere, no logo on the laptop, nothing on the screen.
 
 - **Anexar:** SH19 aprovado
 - **Salvar como:** `TSBU_S01E03_SC003_SH30_KF_V01.png`
-- **Conferir:** um envelope novo, sem X; a mão de Claire sem anel, com o relógio prateado; a mão não pousa firme
+- **Conferir:** um envelope novo, sem X; só a mão de cima, sem anel e sem relógio; a mão não pousa firme
 
 ```
 EDIT THIS EXACT IMAGE (the only image attached). Keep the camera, the light table and the light EXACTLY the same.
-Change: the sleeve on the glass is now a DIFFERENT translucent negative sleeve, with NO red mark on it. Claire's RIGHT hand sets the small round loupe down on its first frame; the fingers are not quite steady, the loupe slightly tilted, about to touch the sleeve. Her LEFT hand is out of frame. The red pencil lies on the glass.
-CLAIRE'S HANDS: slim and smooth, short natural nails with no polish, NO rings; the cuffs of a dark-red silk blouse at the wrists; on her LEFT wrist a watch with a polished SILVER case, a white dial with no numbers or brand, and a BLACK leather strap; nothing on her right wrist.
+Change: the sleeve on the glass is now a DIFFERENT translucent negative sleeve, with NO red mark on it. The hand at the bottom is gone (out of frame). The hand at the TOP, with its dark-red silk cuff, sets the small round loupe down on the first frame; the fingers are not quite steady, the loupe slightly tilted, about to touch the sleeve. Short natural nails with no polish, NO rings, NO watch. The red pencil lies on the glass.
 No text anywhere.
 ```
 
