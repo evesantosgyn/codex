@@ -95,6 +95,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V186 | 2026-12-15 | **SC007 do EP03 no Flow (pacote do Pedro):** 17 planos, **48 s** no corte (decupagem V136, geografia V182, refletor apagado V185), 15 keyframes (14 novos V04 do Gemini, com retoques anotados no manifesto: aro tirado da mão esquerda no SH02, relógio tirado do pulso direito no SH08, borda da tira limpa no SH13, SH14 e SH15 espelhados, Olivia espelhada no SH07, caixa tirada da mesa no SH17; e o SH29 da SC006 no SH03); prompts literais, storyboard, animatic e documento de entrega em `05_STORYBOARDS/S01E03_FLOW/SC007/`. Estimativa: 408 créditos por rodada, cerca de 650 com regenerações. | APROVADO |
 | V185 | 2026-12-15 | **SC007 do EP03, luz do salão:** o **refletor de obra fica apagado**, como na SC006 refeita (a cena é contínua). No SH07, Olivia some no salão escuro, contra o azul das janelas; no SH17, o escritório apaga e só resta o azul fraco das janelas. Substitui o "resta o refletor de trabalho" da decupagem antiga. | APROVADO |
 | V184 | 2026-12-14 | **SC006 do EP03 no Flow (pacote do Pedro):** 33 planos, **93,5 s** (1:34) no corte, 23 keyframes V04 (Gemini nos closes de Olivia, ChatGPT no resto, retoques anotados no manifesto), a foto e o negativo da V183; prompts literais, storyboard, animatic e documento de entrega em `05_STORYBOARDS/S01E03_FLOW/SC006/`. Estimativa: 792 créditos por rodada, cerca de 1.250 com regenerações. Aprovado no Projeto do Claude; registrado aqui em 2026-12-15 a partir do pacote. | APROVADO |
 | V183 | 2026-12-13 | **Foto de Claire aos 28 dormindo, refeita no realista** (`S01E03_PROP_FOTO-CLAIRE-28-DORMINDO_V01.png`), com o negativo por inversão digital (`S01E03_PROP_NEGATIVO-CLAIRE-28-DORMINDO_V01.png`), pelo método da V174 (foto de Claire aos 28 rindo). Substitui a foto antiga de Claire dormindo no EP03; a antiga fica como histórico. Aprovado no Projeto do Claude; registrado aqui em 2026-12-15. | APROVADO |
@@ -351,6 +352,7 @@ Legenda de status:
 | 2026-12-15 | EP03: "Morning Light" e "Eight Minutes" entram no episódio original, só com o corte ORIGINAL; os planos UNCUT_ONLY ficam para depois (N71) | Showrunner GL AI |
 | 2026-12-15 | SC007 do EP03: o refletor do salão fica apagado, como na SC006 (V185) | Showrunner GL AI |
 | 2026-12-15 | SC006 do EP03 trazida do Projeto do Claude: 23 keyframes V04, foto e negativo de Claire aos 28 dormindo, pacote do Pedro; registradas a V182 (geografia da noite), a V183 (a foto) e a V184 (o pacote) | Showrunner GL AI |
+| 2026-12-15 | SC007 do EP03: 14 keyframes V04 no Gemini e pacote do Flow para o Pedro aprovados (V186) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
