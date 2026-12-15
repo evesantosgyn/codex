@@ -28,7 +28,7 @@ O registro de todos os keyframes, com SHA-256, está em `05_STORYBOARDS/S01E03_F
 2. **SC007** (17 planos, N50, a porta de vidro do escritório).
 3. **SC008** (12 planos, N51).
 4. **SC009** (23 planos, N52, a última mensagem de Olivia sete anos atrás: lembrança).
-5. **Cenas extras UNCUT** "Morning Light" e "Eight Minutes" (N62), com figurinos (V143) e cor das lembranças (V144).
+5. **Cenas extras** "Morning Light" (depois da SC007) e "Eight Minutes" (depois da SC009): entram no episódio original **só no corte ORIGINAL** (N71); os planos UNCUT_ONLY ficam para depois. Figurinos (V143) e cor das lembranças (V144).
 
 As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_SC006/` a `S01E03_SC009/` e `S01E03_UNCUT/`. Os keyframes antigos dessas cenas têm os **rostos antigos**: servem só como guia de composição, nunca como referência de rosto.
 

@@ -1,5 +1,7 @@
 # S01E03 SC007_UC01 "Morning Light" — Decupagem cinematográfica
 
+> **N71 (2026-12-15):** esta cena entra no episódio original e é produzida agora **só no corte ORIGINAL** (planos COMMON e ALT_ORIGINAL). Os planos UNCUT_ONLY continuam aprovados, mas não serão gerados por enquanto.
+
 2026-11-30 · Evelin · ✅ base aprovada: roteiro das cenas extras (N62), regra UNCUT (N53–N61), figurinos (V143, V148), cor das lembranças (V144), referências de sete anos atrás (V145–V148) · modelo: SC009 (V140)
 
 > **Cena extra UNCUT.** Entra **entre a SC007 e a SC008**. Não muda nenhuma cena aprovada.

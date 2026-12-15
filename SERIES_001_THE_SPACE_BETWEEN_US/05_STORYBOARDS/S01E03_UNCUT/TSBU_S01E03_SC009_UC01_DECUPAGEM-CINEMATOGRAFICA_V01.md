@@ -1,5 +1,7 @@
 # S01E03 SC009_UC01 "Eight Minutes" — Decupagem cinematográfica
 
+> **N71 (2026-12-15):** esta cena entra no episódio original e é produzida agora **só no corte ORIGINAL** (planos COMMON e ALT_ORIGINAL). Os planos UNCUT_ONLY continuam aprovados, mas não serão gerados por enquanto.
+
 2026-11-30 · Evelin · ✅ base aprovada: roteiro das cenas extras (N62), a última noite (N56), moravam juntas (N54), regra UNCUT e padrão de cena de amor (N53, N57, N60, N61), figurinos (V143), cor das lembranças (V144), referências de sete anos atrás (V145–V148) · modelo: SC009 (V140)
 
 > **Cena extra UNCUT.** Entra **depois da SC009**; o "END OF EPISODE 03" passa para o fim desta cena. Não muda nenhuma cena aprovada.
