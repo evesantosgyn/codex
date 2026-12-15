@@ -1,0 +1,65 @@
+{
+  "format": "HERFRAME editorial 1.0",
+  "scene": "S01E03_SC003",
+  "block": "SH05–SH10",
+  "scope": "SH08–SH10 only • study, approved footage exists",
+  "engine": "h3max",
+  "aspect_ratio": "16:9",
+  "resolution": "768p",
+  "duration_s": 12,
+  "audio_mode": "on-camera",
+  "intent": "A familiar pencil mark turns a work conversation into private recognition.",
+  "continuity": "Claire screen left in burgundy. Olivia screen right in olive, looking screen left. Soft overcast daylight and warm light table.",
+  "references": [
+    {
+      "id": "O",
+      "file": "TSBU_S01E03_SC003_SH03_KF_V01.png",
+      "purpose": "Olivia presenter for SH08"
+    },
+    {
+      "id": "X",
+      "file": "TSBU_S01E03_SC003_SH09_KF_V01.png",
+      "purpose": "Claire's pencil grip and film sleeve"
+    },
+    {
+      "id": "R",
+      "file": "TSBU_S01E03_SC003_SH10_KF_V01.png",
+      "purpose": "Olivia reaction framing"
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH08",
+      "ref": "O",
+      "start_s": 0,
+      "end_s": 5,
+      "direction": "Locked medium close-up. Olivia studies the negatives, speaking softly with a warm, slightly grainy voice. Her gaze settles on the pencil.",
+      "speaker": "Olivia",
+      "dialogue": "Before they boarded up the second floor.",
+      "speech_window_s": [
+        0.4,
+        4.3
+      ]
+    },
+    {
+      "id": "SH09",
+      "ref": "X",
+      "start_s": 5,
+      "end_s": 8,
+      "direction": "Locked overhead detail. Claire steadies the sleeve and completes one small red X with two deliberate strokes. Pencil lifts clear.",
+      "speaker": null,
+      "dialogue": ""
+    },
+    {
+      "id": "SH10",
+      "ref": "R",
+      "start_s": 8,
+      "end_s": 12,
+      "direction": "Locked close-up. Olivia recognizes the mark. Her eyes lift screen left to Claire. Hold eye contact for a beat. A small smile appears as she lowers her gaze.",
+      "speaker": null,
+      "dialogue": ""
+    }
+  ],
+  "sound": "Quiet room tone, light table hum, two pencil scratches. No music.",
+  "exit": "Preserve the glance and smile before cutting to Claire in SH11."
+}

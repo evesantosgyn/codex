@@ -1,0 +1,51 @@
+{
+  "format": "HERFRAME editorial 1.0",
+  "scene": "S01E03_SC007",
+  "block": "B01",
+  "take": "B01-T02",
+  "scope": "SH03 + SH06",
+  "engine": "h3max",
+  "aspect_ratio": "16:9",
+  "resolution": "768p",
+  "duration_s": 5,
+  "audio_mode": "none",
+  "intent": "Claire holds still and does not stop her; when Olivia reaches the door, Claire looks up and does not answer.",
+  "continuity": "Claire sits at screen LEFT of the desk facing the glass; the glass door is behind the camera at screen right; amber light from below.",
+  "references": [
+    {
+      "id": "C",
+      "role": "presenter",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH06_KF_V04.png",
+      "purpose": "Claire face, blouse, watch"
+    },
+    {
+      "id": "WIDE",
+      "role": "scene",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC006_SH29_KF_V04.png",
+      "purpose": "Claire at the desk, wider framing"
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH03",
+      "ref": "C,WIDE",
+      "start_s": 0,
+      "end_s": 3,
+      "direction": "Static medium shot, 50mm, at her chest height. Claire (C) sits still at the light table, eyes on the glowing glass, hands resting. EXP-C-27: alone, shoulders a little lower. End: she has not moved.",
+      "speaker": null,
+      "dialogue": ""
+    },
+    {
+      "id": "SH06",
+      "ref": "C,WIDE",
+      "start_s": 3,
+      "end_s": 5,
+      "direction": "Static close-up, 85mm, slightly below her eye line. Claire (C) lifts her head a little and her eyes go up and to the RIGHT of frame, toward the glass door off screen. EXP-C-25: a firm face, a thin wet shine on the lower lids, NO tear, lips closed. End: she holds the look and says nothing.",
+      "speaker": null,
+      "dialogue": ""
+    }
+  ],
+  "sound": "Room tone of the empty factory at night and the low electric hum of the light table, steady. No music.",
+  "edit_note": "Claire looking toward the door, silent; in the edit SH06 follows SH05.",
+  "prompt": "Scene S01E03_SC007, block B01, take B01-T02. 5 seconds, landscape 16:9.\nEmotional turn: Claire holds still and does not stop her; when Olivia reaches the door, Claire looks up and does not answer.\nReferences: C (presenter) = Claire face, blouse, watch; WIDE (scene) = Claire at the desk, wider framing.\nIdentity: Claire (35): deep warm BROWN eyes, strong dark straight eyebrows, curtain bangs, long dark-brown waves, fair skin with NO freckles, wine-red lipstick, small gold hoops, one thin chain with a small dark-red teardrop pendant, dark-red silk blouse; a watch with a polished SILVER case, white dial and black leather strap on her LEFT wrist ONLY; NO rings. Identical in every frame and after every cut.\nPlace and light: Night inside a small brick office walled by a black-steel glass partition, in a restored factory hall. The only warm light is the amber glow of a light table from below; the wall sconce is OFF; beyond the glass the hall is dark and blue, lit only by its tall arched windows; the yellow work lamp in the hall is OFF. Photographic, cinematic, quiet; shallow depth of field; no sunbeams.\nContinuity: Claire sits at screen LEFT of the desk facing the glass; the glass door is behind the camera at screen right; amber light from below.\n0–3 s SH03. Static medium shot, 50mm, at her chest height. Claire (C) sits still at the light table, eyes on the glowing glass, hands resting. EXP-C-27: alone, shoulders a little lower. End: she has not moved.\n3–5 s SH06. Static close-up, 85mm, slightly below her eye line. Claire (C) lifts her head a little and her eyes go up and to the RIGHT of frame, toward the glass door off screen. EXP-C-25: a firm face, a thin wet shine on the lower lids, NO tear, lips closed. End: she holds the look and says nothing.\nSpeech: nobody speaks; no voice-over, no dialogue, no whispered words.\nSound: Room tone of the empty factory at night and the low electric hum of the light table, steady. No music.\nExit: she holds the look and says nothing.\nNo captions, subtitles, titles, watermarks or lettering anywhere in the frame."
+}

@@ -1,0 +1,51 @@
+{
+  "format": "HERFRAME editorial 1.0",
+  "scene": "S01E03_SC007",
+  "block": "B03",
+  "take": "B03-T01",
+  "scope": "SH16 + SH17",
+  "engine": "h3max",
+  "aspect_ratio": "16:9",
+  "resolution": "768p",
+  "duration_s": 7,
+  "audio_mode": "none",
+  "intent": "The dark. Claire stays a moment longer; from the hall, the office is a dark box with one silhouette.",
+  "continuity": "The light table is OFF for the whole take: no amber anywhere; only the faint blue of the hall windows. The work lamp stays OFF.",
+  "references": [
+    {
+      "id": "C",
+      "role": "presenter",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH16_KF_V04.png",
+      "purpose": "Claire in the dark, faint blue light"
+    },
+    {
+      "id": "OUT",
+      "role": "scene",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH17_KF_V04.png",
+      "purpose": "the dark office seen from the hall"
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH16",
+      "ref": "C,OUT",
+      "start_s": 0,
+      "end_s": 3,
+      "direction": "Static close-up, 85mm, very low key. Claire (C), lit only by a faint cool blue glow through the glass in front of her, half of her face in darkness; eyes low; lips closed; she breathes once. End: stillness.",
+      "speaker": null,
+      "dialogue": ""
+    },
+    {
+      "id": "SH17",
+      "ref": "C,OUT",
+      "start_s": 3,
+      "end_s": 7,
+      "direction": "Static wide shot from the dark hall, outside the office: the brick knee wall, the black-steel glass partition, the dark office; Claire a faint silhouette standing by the desk in her long coat; nothing moves. End: held frame.",
+      "speaker": null,
+      "dialogue": ""
+    }
+  ],
+  "sound": "After the click, silence: only the faint room tone of the empty factory at night; the hum of the light table is gone. No music.",
+  "edit_note": "End of the scene; the rain begins only in SC008.",
+  "prompt": "Scene S01E03_SC007, block B03, take B03-T01. 7 seconds, landscape 16:9.\nEmotional turn: The dark. Claire stays a moment longer; from the hall, the office is a dark box with one silhouette.\nReferences: C (presenter) = Claire in the dark, faint blue light; OUT (scene) = the dark office seen from the hall.\nIdentity: Claire (35): deep warm BROWN eyes, strong dark straight eyebrows, curtain bangs, long dark-brown waves, fair skin with NO freckles, wine-red lipstick, small gold hoops, one thin chain with a small dark-red teardrop pendant, dark-red silk blouse; a watch with a polished SILVER case, white dial and black leather strap on her LEFT wrist ONLY; NO rings. Identical in every frame and after every cut.\nPlace and light: Night inside a small brick office walled by a black-steel glass partition, in a restored factory hall. The only warm light is the amber glow of a light table from below; the wall sconce is OFF; beyond the glass the hall is dark and blue, lit only by its tall arched windows; the yellow work lamp in the hall is OFF. Photographic, cinematic, quiet; shallow depth of field; no sunbeams.\nContinuity: The light table is OFF for the whole take: no amber anywhere; only the faint blue of the hall windows. The work lamp stays OFF.\n0–3 s SH16. Static close-up, 85mm, very low key. Claire (C), lit only by a faint cool blue glow through the glass in front of her, half of her face in darkness; eyes low; lips closed; she breathes once. End: stillness.\n3–7 s SH17. Static wide shot from the dark hall, outside the office: the brick knee wall, the black-steel glass partition, the dark office; Claire a faint silhouette standing by the desk in her long coat; nothing moves. End: held frame.\nSpeech: nobody speaks; no voice-over, no dialogue, no whispered words.\nSound: After the click, silence: only the faint room tone of the empty factory at night; the hum of the light table is gone. No music.\nExit: held frame.\nNo captions, subtitles, titles, watermarks or lettering anywhere in the frame."
+}

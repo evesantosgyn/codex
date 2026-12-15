@@ -1,0 +1,51 @@
+{
+  "format": "HERFRAME editorial 1.0",
+  "scene": "S01E03_SC007",
+  "block": "B02",
+  "take": "B02-T04",
+  "scope": "SH14 + SH15",
+  "engine": "h3max",
+  "aspect_ratio": "16:9",
+  "resolution": "768p",
+  "duration_s": 5,
+  "audio_mode": "none",
+  "intent": "She keeps it close to her chest and ends the night.",
+  "continuity": "No face in either shot. Silver watch on the LEFT wrist only; no rings; the coat already on.",
+  "references": [
+    {
+      "id": "POCKET",
+      "role": "detail",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH14_KF_V04.png",
+      "purpose": "the inner pocket of the lining"
+    },
+    {
+      "id": "SWITCH",
+      "role": "detail",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH15_KF_V04.png",
+      "purpose": "the round black switch, her LEFT hand"
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH14",
+      "ref": "POCKET,SWITCH",
+      "start_s": 0,
+      "end_s": 3,
+      "direction": "Static macro insert, 100mm, her chest only, no face. Her RIGHT hand holds the left side of the coat open, showing the dark satin lining and its inner pocket; her LEFT hand, with the silver watch, slides the strip down into the inner pocket. There is no outer breast pocket. End: the strip inside, the coat closing.",
+      "speaker": null,
+      "dialogue": ""
+    },
+    {
+      "id": "SH15",
+      "ref": "POCKET,SWITCH",
+      "start_s": 3,
+      "end_s": 5,
+      "direction": "Static macro insert, 100mm, the corner of the light table. The index finger of her LEFT hand, in the charcoal-grey wool sleeve, presses the small round black switch on the side of the frame. End: the click; the table still glowing at the last frame.",
+      "speaker": null,
+      "dialogue": ""
+    }
+  ],
+  "sound": "Room tone of the empty factory at night and the low electric hum of the light table, steady. No music. The click of the switch at 4.7 s.",
+  "edit_note": "The light goes out on the cut to SH16.",
+  "prompt": "Scene S01E03_SC007, block B02, take B02-T04. 5 seconds, landscape 16:9.\nEmotional turn: She keeps it close to her chest and ends the night.\nReferences: POCKET (detail) = the inner pocket of the lining; SWITCH (detail) = the round black switch, her LEFT hand.\nIdentity: NO face appears in this take: only Claire's hands, sleeves and chest; the watch with a polished SILVER case, white dial and black strap on her LEFT wrist ONLY; NO rings. Identical in every frame and after every cut.\nPlace and light: Night inside a small brick office walled by a black-steel glass partition, in a restored factory hall. The only warm light is the amber glow of a light table from below; the wall sconce is OFF; beyond the glass the hall is dark and blue, lit only by its tall arched windows; the yellow work lamp in the hall is OFF. Photographic, cinematic, quiet; shallow depth of field; no sunbeams.\nContinuity: No face in either shot. Silver watch on the LEFT wrist only; no rings; the coat already on.\n0–3 s SH14. Static macro insert, 100mm, her chest only, no face. Her RIGHT hand holds the left side of the coat open, showing the dark satin lining and its inner pocket; her LEFT hand, with the silver watch, slides the strip down into the inner pocket. There is no outer breast pocket. End: the strip inside, the coat closing.\n3–5 s SH15. Static macro insert, 100mm, the corner of the light table. The index finger of her LEFT hand, in the charcoal-grey wool sleeve, presses the small round black switch on the side of the frame. End: the click; the table still glowing at the last frame.\nSpeech: nobody speaks; no voice-over, no dialogue, no whispered words.\nSound: Room tone of the empty factory at night and the low electric hum of the light table, steady. No music. The click of the switch at 4.7 s.\nExit: the click; the table still glowing at the last frame.\nNo captions, subtitles, titles, watermarks or lettering anywhere in the frame."
+}

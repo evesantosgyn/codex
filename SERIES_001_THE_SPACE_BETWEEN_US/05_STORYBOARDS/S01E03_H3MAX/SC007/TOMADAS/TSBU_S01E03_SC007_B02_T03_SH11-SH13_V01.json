@@ -1,0 +1,51 @@
+{
+  "format": "HERFRAME editorial 1.0",
+  "scene": "S01E03_SC007",
+  "block": "B02",
+  "take": "B02-T03",
+  "scope": "SH11 + SH13",
+  "engine": "h3max",
+  "aspect_ratio": "16:9",
+  "resolution": "768p",
+  "duration_s": 5,
+  "audio_mode": "none",
+  "intent": "Longing, then the mask back on: she looks at the strip, then puts on her coat with it in her hand.",
+  "continuity": "Claire at screen LEFT of the desk; the coat is long, charcoal-grey wool; the strip in her LEFT hand, the hand with the watch.",
+  "references": [
+    {
+      "id": "C",
+      "role": "presenter",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH11_KF_V04.png",
+      "purpose": "Claire face, close"
+    },
+    {
+      "id": "COAT",
+      "role": "detail",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH13_KF_V04.png",
+      "purpose": "the long charcoal-grey wool coat, the strip in her LEFT hand"
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH11",
+      "ref": "C,COAT",
+      "start_s": 0,
+      "end_s": 2,
+      "direction": "Static close-up, 85mm. Claire (C) looks down at the strip on the table, out of frame. EXP-C-20: longing, forehead relaxed, eyes soft, the faintest pain at the mouth; no tear. End: the look holds.",
+      "speaker": null,
+      "dialogue": ""
+    },
+    {
+      "id": "SH13",
+      "ref": "C,COAT",
+      "start_s": 2,
+      "end_s": 5,
+      "direction": "Static medium shot, 50mm, at her chest height. Claire (C) stands beside the leather chair and puts on the long charcoal-grey wool coat, her RIGHT arm in the sleeve, the strip held by its edge in her LEFT hand; she looks at it once. EXP-C-06: she resets her face, the mask slides back on. End: the coat on, the strip still in her left hand.",
+      "speaker": null,
+      "dialogue": ""
+    }
+  ],
+  "sound": "Room tone of the empty factory at night and the low electric hum of the light table, steady. No music. The rustle of wool.",
+  "edit_note": "SH12 sits between SH11 and SH13 in the edit.",
+  "prompt": "Scene S01E03_SC007, block B02, take B02-T03. 5 seconds, landscape 16:9.\nEmotional turn: Longing, then the mask back on: she looks at the strip, then puts on her coat with it in her hand.\nReferences: C (presenter) = Claire face, close; COAT (detail) = the long charcoal-grey wool coat, the strip in her LEFT hand.\nIdentity: Claire (35): deep warm BROWN eyes, strong dark straight eyebrows, curtain bangs, long dark-brown waves, fair skin with NO freckles, wine-red lipstick, small gold hoops, one thin chain with a small dark-red teardrop pendant, dark-red silk blouse; a watch with a polished SILVER case, white dial and black leather strap on her LEFT wrist ONLY; NO rings. Identical in every frame and after every cut.\nPlace and light: Night inside a small brick office walled by a black-steel glass partition, in a restored factory hall. The only warm light is the amber glow of a light table from below; the wall sconce is OFF; beyond the glass the hall is dark and blue, lit only by its tall arched windows; the yellow work lamp in the hall is OFF. Photographic, cinematic, quiet; shallow depth of field; no sunbeams.\nContinuity: Claire at screen LEFT of the desk; the coat is long, charcoal-grey wool; the strip in her LEFT hand, the hand with the watch.\n0–2 s SH11. Static close-up, 85mm. Claire (C) looks down at the strip on the table, out of frame. EXP-C-20: longing, forehead relaxed, eyes soft, the faintest pain at the mouth; no tear. End: the look holds.\n2–5 s SH13. Static medium shot, 50mm, at her chest height. Claire (C) stands beside the leather chair and puts on the long charcoal-grey wool coat, her RIGHT arm in the sleeve, the strip held by its edge in her LEFT hand; she looks at it once. EXP-C-06: she resets her face, the mask slides back on. End: the coat on, the strip still in her left hand.\nSpeech: nobody speaks; no voice-over, no dialogue, no whispered words.\nSound: Room tone of the empty factory at night and the low electric hum of the light table, steady. No music. The rustle of wool.\nExit: the coat on, the strip still in her left hand.\nNo captions, subtitles, titles, watermarks or lettering anywhere in the frame."
+}

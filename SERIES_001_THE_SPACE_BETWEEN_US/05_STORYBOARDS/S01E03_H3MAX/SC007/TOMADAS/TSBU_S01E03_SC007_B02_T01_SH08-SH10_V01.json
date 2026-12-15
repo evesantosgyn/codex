@@ -1,0 +1,51 @@
+{
+  "format": "HERFRAME editorial 1.0",
+  "scene": "S01E03_SC007",
+  "block": "B02",
+  "take": "B02-T01",
+  "scope": "SH08 + SH10",
+  "engine": "h3max",
+  "aspect_ratio": "16:9",
+  "resolution": "768p",
+  "duration_s": 5,
+  "audio_mode": "none",
+  "intent": "Alone. The place across the table is empty; Claire looks at the door again.",
+  "continuity": "Claire at screen LEFT; the empty place at screen RIGHT; one strip of orange film (three square frames, no sprocket holes) on the glass in front of the empty place.",
+  "references": [
+    {
+      "id": "C",
+      "role": "presenter",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH06_KF_V04.png",
+      "purpose": "Claire face"
+    },
+    {
+      "id": "ALONE",
+      "role": "scene",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH08_KF_V04.png",
+      "purpose": "Claire alone at the desk, empty place, strip on the glass"
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH08",
+      "ref": "C,ALONE",
+      "start_s": 0,
+      "end_s": 3,
+      "direction": "Static medium-wide shot, 35mm. Claire (C) sits alone; the place across from her is empty; one short strip of orange film lies on the glowing glass there. EXP-C-27. End: she looks at the empty place.",
+      "speaker": null,
+      "dialogue": ""
+    },
+    {
+      "id": "SH10",
+      "ref": "C,ALONE",
+      "start_s": 3,
+      "end_s": 5,
+      "direction": "Static close-up, 85mm, slightly below her eye line. Claire (C) looks up and to the RIGHT of frame, toward the door, again; eyes dry; lips closed. End: the look holds.",
+      "speaker": null,
+      "dialogue": ""
+    }
+  ],
+  "sound": "Room tone of the empty factory at night and the low electric hum of the light table, steady. No music.",
+  "edit_note": "In the edit SH09 sits between SH08 and SH10.",
+  "prompt": "Scene S01E03_SC007, block B02, take B02-T01. 5 seconds, landscape 16:9.\nEmotional turn: Alone. The place across the table is empty; Claire looks at the door again.\nReferences: C (presenter) = Claire face; ALONE (scene) = Claire alone at the desk, empty place, strip on the glass.\nIdentity: Claire (35): deep warm BROWN eyes, strong dark straight eyebrows, curtain bangs, long dark-brown waves, fair skin with NO freckles, wine-red lipstick, small gold hoops, one thin chain with a small dark-red teardrop pendant, dark-red silk blouse; a watch with a polished SILVER case, white dial and black leather strap on her LEFT wrist ONLY; NO rings. Identical in every frame and after every cut.\nPlace and light: Night inside a small brick office walled by a black-steel glass partition, in a restored factory hall. The only warm light is the amber glow of a light table from below; the wall sconce is OFF; beyond the glass the hall is dark and blue, lit only by its tall arched windows; the yellow work lamp in the hall is OFF. Photographic, cinematic, quiet; shallow depth of field; no sunbeams.\nContinuity: Claire at screen LEFT; the empty place at screen RIGHT; one strip of orange film (three square frames, no sprocket holes) on the glass in front of the empty place.\n0–3 s SH08. Static medium-wide shot, 35mm. Claire (C) sits alone; the place across from her is empty; one short strip of orange film lies on the glowing glass there. EXP-C-27. End: she looks at the empty place.\n3–5 s SH10. Static close-up, 85mm, slightly below her eye line. Claire (C) looks up and to the RIGHT of frame, toward the door, again; eyes dry; lips closed. End: the look holds.\nSpeech: nobody speaks; no voice-over, no dialogue, no whispered words.\nSound: Room tone of the empty factory at night and the low electric hum of the light table, steady. No music.\nExit: the look holds.\nNo captions, subtitles, titles, watermarks or lettering anywhere in the frame."
+}

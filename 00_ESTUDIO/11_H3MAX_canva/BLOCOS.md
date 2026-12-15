@@ -1,0 +1,12 @@
+# [Cena e versão] • [Título]
+Entrada da cena • [o que aconteceu antes]
+Saída • [o que deve permanecer em aberto]
+
+## [B01] • [SH inicial a final]
+- Intenção e subtexto • [o que cada pessoa tenta proteger]
+- Estímulo → gesto → reação → estado final • [sinais visíveis]
+- Continuidade • [eixo, luz, olhares, mãos, objeto e figurino]
+- Tomadas • [IDs, planos, segundos, falante e referências por tomada]
+- Montagem local • [inserts, textos literais, efeitos e pausas]
+- Emenda • [último gesto e primeira reação do próximo bloco]
+- Pendências • [materiais ou conflitos a resolver]

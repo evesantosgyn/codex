@@ -1,0 +1,57 @@
+{
+  "format": "HERFRAME editorial 1.0",
+  "scene": "S01E03_SC007",
+  "block": "B01",
+  "take": "B01-T01",
+  "scope": "SH01 + SH02",
+  "engine": "h3max",
+  "aspect_ratio": "16:9",
+  "resolution": "768p",
+  "duration_s": 6,
+  "audio_mode": "none",
+  "intent": "Olivia ends the night without a word: the box closes, the coat goes on; she does not look at the strip.",
+  "continuity": "Olivia stands at screen RIGHT of the desk, facing screen left; the light table glows below her at screen left; the box closes with its stickers on top.",
+  "references": [
+    {
+      "id": "O",
+      "role": "presenter",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH02_KF_V04.png",
+      "purpose": "Olivia face, coat and bag"
+    },
+    {
+      "id": "BOX",
+      "role": "detail",
+      "file": "06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC007_SH01_KF_V04.png",
+      "purpose": "the metal box with stickers, her hands on its latch"
+    },
+    {
+      "id": "LOC",
+      "role": "scene",
+      "file": "03_LOCATIONS/FABRICA_RESTAURACAO/TSBU_LOC_FABRICA-ESCRITORIO_DENTRO_NOITE_V01.png",
+      "purpose": "the office at night"
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH01",
+      "ref": "O,BOX,LOC",
+      "start_s": 0,
+      "end_s": 3,
+      "direction": "Static close detail, 50mm, on the desk. Olivia's hands press the lid of the flat metal box (O, BOX) shut and the latch clicks. Her RIGHT hand keeps the thin gold ring; her left hand has no ring. End: the box closed, her hands lifting off it.",
+      "speaker": null,
+      "dialogue": ""
+    },
+    {
+      "id": "SH02",
+      "ref": "O,BOX,LOC",
+      "start_s": 3,
+      "end_s": 6,
+      "direction": "Medium shot, 50mm, handheld very slight, at her chest height. Olivia (O) pulls the long olive-green wool coat onto her shoulder, one arm already in the sleeve; her eyes stay low, away from the table. EXP-O-19: quiet loss, no tears, lips closed. End: the coat on.",
+      "speaker": null,
+      "dialogue": ""
+    }
+  ],
+  "sound": "Room tone of the empty factory at night and the low electric hum of the light table, steady. No music. The click of the latch at 2.5 s; the rustle of wool.",
+  "edit_note": "Olivia in her coat, eyes low; cut to Claire (B01-T02 SH03).",
+  "prompt": "Scene S01E03_SC007, block B01, take B01-T01. 6 seconds, landscape 16:9.\nEmotional turn: Olivia ends the night without a word: the box closes, the coat goes on; she does not look at the strip.\nReferences: O (presenter) = Olivia face, coat and bag; BOX (detail) = the metal box with stickers, her hands on its latch; LOC (scene) = the office at night.\nIdentity: Olivia (33): hazel-green eyes, light freckles, a small mole below her lower lip, messy honey-blond bun, no lipstick, dark olive-green shirt open over a black tank top, a long dark olive-green wool coat, a canvas bag strap across her body; a thin gold ring on her RIGHT hand ONLY; NO watch. Identical in every frame and after every cut.\nPlace and light: Night inside a small brick office walled by a black-steel glass partition, in a restored factory hall. The only warm light is the amber glow of a light table from below; the wall sconce is OFF; beyond the glass the hall is dark and blue, lit only by its tall arched windows; the yellow work lamp in the hall is OFF. Photographic, cinematic, quiet; shallow depth of field; no sunbeams.\nContinuity: Olivia stands at screen RIGHT of the desk, facing screen left; the light table glows below her at screen left; the box closes with its stickers on top.\n0–3 s SH01. Static close detail, 50mm, on the desk. Olivia's hands press the lid of the flat metal box (O, BOX) shut and the latch clicks. Her RIGHT hand keeps the thin gold ring; her left hand has no ring. End: the box closed, her hands lifting off it.\n3–6 s SH02. Medium shot, 50mm, handheld very slight, at her chest height. Olivia (O) pulls the long olive-green wool coat onto her shoulder, one arm already in the sleeve; her eyes stay low, away from the table. EXP-O-19: quiet loss, no tears, lips closed. End: the coat on.\nSpeech: nobody speaks; no voice-over, no dialogue, no whispered words.\nSound: Room tone of the empty factory at night and the low electric hum of the light table, steady. No music. The click of the latch at 2.5 s; the rustle of wool.\nExit: the coat on.\nNo captions, subtitles, titles, watermarks or lettering anywhere in the frame."
+}

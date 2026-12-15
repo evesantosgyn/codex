@@ -1,0 +1,18 @@
+Cena;Bloco;Plano;Arquivo;Versão;Duração prevista;Duração real;Reutilizar ou remontar ou gerar;Voz;Mãos;Emoção;Emenda;Status;Aprovado por;Observações
+SC007;B01;SH01;TSBU_S01E03_SC007_B01_T01_SH01-SH02_V01;V01;3,0;;gerar;—;anel só na direita;—;Olivia in her coat, eyes low; cut to Claire (B01-T02 SH03).;planejado;;tomada B01-T01
+SC007;B01;SH02;TSBU_S01E03_SC007_B01_T01_SH01-SH02_V01;V01;3,0;;gerar;—;anel só na direita;EXP-O-19;Olivia in her coat, eyes low; cut to Claire (B01-T02 SH03).;planejado;;tomada B01-T01
+SC007;B01;SH03;TSBU_S01E03_SC007_B01_T02_SH03-SH06_V01;V01;3,0;;gerar;—;—;EXP-C-21;Claire looking toward the door, silent; in the edit SH06 follows SH05.;planejado;;tomada B01-T02
+SC007;B01;SH04;TSBU_S01E03_SC007_B01_T03_SH04-SH05_V01;V01;2,0;;gerar;—;mão direita no batente; caixa no braço esquerdo;EXP-O-19;Use 0–5 s in the cut (SH04 2 s + SH05 3 s); 5–8 s is a handle (the line must end 3 s before the end).;planejado;;tomada B01-T03
+SC007;B01;SH05;TSBU_S01E03_SC007_B01_T03_SH04-SH05_V01;V01;3,0;;gerar;Olivia: "Goodnight, Claire." (on-camera; voz V115 na pós);—;EXP-O-14;Use 0–5 s in the cut (SH04 2 s + SH05 3 s); 5–8 s is a handle (the line must end 3 s before the end).;planejado;;tomada B01-T03
+SC007;B01;SH06;TSBU_S01E03_SC007_B01_T02_SH03-SH06_V01;V01;2,0;;gerar;—;—;EXP-C-25;Claire looking toward the door, silent; in the edit SH06 follows SH05.;planejado;;tomada B01-T02
+SC007;B01;SH07;TSBU_S01E03_SC007_B01_T04_SH07_V01;V01;4,0;;gerar;—;—;—;Use about 4 s; the empty hall is the cut to SH08.;planejado;;tomada B01-T04
+SC007;B02;SH08;TSBU_S01E03_SC007_B02_T01_SH08-SH10_V01;V01;3,0;;gerar;—;—;EXP-C-27;In the edit SH09 sits between SH08 and SH10.;planejado;;tomada B02-T01
+SC007;B02;SH09;TSBU_S01E03_SC007_B02_T02_SH09-SH12_V01;V01;3,0;;gerar;—;relógio no pulso esquerdo (esquerda da imagem);—;Cut at 3 s: 0–3 s is SH09, 3–6 s is SH12.;planejado;;tomada B02-T02
+SC007;B02;SH10;TSBU_S01E03_SC007_B02_T01_SH08-SH10_V01;V01;2,0;;gerar;—;—;EXP-C-37;In the edit SH09 sits between SH08 and SH10.;planejado;;tomada B02-T01
+SC007;B02;SH11;TSBU_S01E03_SC007_B02_T03_SH11-SH13_V01;V01;2,0;;gerar;—;—;EXP-C-20;SH12 sits between SH11 and SH13 in the edit.;planejado;;tomada B02-T03
+SC007;B02;SH12;TSBU_S01E03_SC007_B02_T02_SH09-SH12_V01;V01;3,0;;gerar;—;relógio no pulso esquerdo; só as bordas;—;Cut at 3 s: 0–3 s is SH09, 3–6 s is SH12.;planejado;;tomada B02-T02
+SC007;B02;SH13;TSBU_S01E03_SC007_B02_T03_SH11-SH13_V01;V01;3,0;;gerar;—;tira na mão esquerda;EXP-C-06;SH12 sits between SH11 and SH13 in the edit.;planejado;;tomada B02-T03
+SC007;B02;SH14;TSBU_S01E03_SC007_B02_T04_SH14-SH15_V01;V01;3,0;;gerar;—;relógio no pulso esquerdo;—;The light goes out on the cut to SH16.;planejado;;tomada B02-T04
+SC007;B02;SH15;TSBU_S01E03_SC007_B02_T04_SH14-SH15_V01;V01;2,0;;gerar;—;dedo da mão esquerda;—;The light goes out on the cut to SH16.;planejado;;tomada B02-T04
+SC007;B03;SH16;TSBU_S01E03_SC007_B03_T01_SH16-SH17_V01;V01;3,0;;gerar;—;—;EXP-C-27;End of the scene; the rain begins only in SC008.;planejado;;tomada B03-T01
+SC007;B03;SH17;TSBU_S01E03_SC007_B03_T01_SH16-SH17_V01;V01;4,0;;gerar;—;—;—;End of the scene; the rain begins only in SC008.;planejado;;tomada B03-T01
