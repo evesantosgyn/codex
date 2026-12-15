@@ -1,0 +1,570 @@
+[
+    {
+        "sh":  "SH01",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH01_KF_V04.png"
+               ],
+        "dur":  4,
+        "usar":  "0,0–4,0 s",
+        "cap":  "Do salão escuro, pelo vidro",
+        "exp":  "EXP-C-02 · EXP-O-03",
+        "cam":  "Static, completely still · 24mm",
+        "loc":  "REF_PELO-VIDRO",
+        "chars":  [
+                      "CLAIRE",
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The empty hall at night, a big muffled echo; the hum of the light table through the glass."
+    },
+    {
+        "sh":  "SH02",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH02_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "Insert: o casaco na cadeira",
+        "exp":  "—",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+
+                  ],
+        "fala":  "",
+        "som":  "The hum of the light table."
+    },
+    {
+        "sh":  "SH03",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH03_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "Mãos de Olivia arquivam um envelope",
+        "exp":  "—",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "Paper sleeve sliding into the metal box; the hum of the light table."
+    },
+    {
+        "sh":  "SH04",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH04_KF_V04.png"
+               ],
+        "dur":  2.5,
+        "usar":  "0,5–3,0 s",
+        "cap":  "Olivia: \"It\u0027s after six.\"",
+        "exp":  "EXP-O-14",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "OLIVIA: \"It\u0027s after six.\"",
+        "som":  "The hum of the light table; her quiet voice close."
+    },
+    {
+        "sh":  "SH05",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH05_KF_V04.png"
+               ],
+        "dur":  2.5,
+        "usar":  "0,0–2,5 s",
+        "cap":  "Claire na lupa: \"I know what time it is.\"",
+        "exp":  "EXP-C-07",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "CLAIRE: \"I know what time it is.\"",
+        "som":  "The hum of the light table; the loupe touching the glass."
+    },
+    {
+        "sh":  "SH06",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH04_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "1,0–3,0 s",
+        "cap":  "Olivia olha para ela (sem fala)",
+        "exp":  "EXP-O-05",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The hum of the light table."
+    },
+    {
+        "sh":  "SH07",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH07_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "O último envelope na caixa",
+        "exp":  "—",
+        "cam":  "Static, completely still · 100mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "Silence and the hum; her hand settling on the paper."
+    },
+    {
+        "sh":  "SH08",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH08_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "Olivia: a pausa (ela sabe o que tem nele)",
+        "exp":  "EXP-O-23",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The hum of the light table."
+    },
+    {
+        "sh":  "SH09",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH09_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "A tira no vidro",
+        "exp":  "—",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The soft tap of the strip on the glass; the hum."
+    },
+    {
+        "sh":  "SH10",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH05_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "Claire se inclina para a lupa",
+        "exp":  "EXP-C-02",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "",
+        "som":  "The loupe sliding a centimeter on the glass; the hum."
+    },
+    {
+        "sh":  "SH11",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH11_KF_V04.png"
+               ],
+        "dur":  4,
+        "usar":  "0,0–4,0 s",
+        "cap":  "Pela lupa: Claire dormindo, em negativo",
+        "exp":  "—",
+        "cam":  "Static, completely still · ",
+        "loc":  "",
+        "chars":  [
+
+                  ],
+        "fala":  "",
+        "som":  "Near silence; the hum, very low."
+    },
+    {
+        "sh":  "SH12",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH05_KF_V04.png"
+               ],
+        "dur":  4,
+        "usar":  "0,5–4,5 s",
+        "cap":  "Claire fica muito tempo na lupa",
+        "exp":  "EXP-C-23",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "",
+        "som":  "The hum of the light table, nothing else."
+    },
+    {
+        "sh":  "SH13",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH13_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "0,0–3,0 s",
+        "cap":  "Olivia passa a tira no scanner",
+        "exp":  "—",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The click and the motor of the scanner."
+    },
+    {
+        "sh":  "SH14",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH14_KF_V04.png"
+               ],
+        "dur":  4,
+        "usar":  "0,0–4,0 s",
+        "cap":  "No laptop: Claire aos 28, dormindo",
+        "exp":  "—",
+        "cam":  "Static, completely still · 50mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+
+                  ],
+        "fala":  "",
+        "som":  "The hum; the faint fan of the laptop."
+    },
+    {
+        "sh":  "SH15",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH15_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "1,0–4,0 s",
+        "cap":  "As duas na altura da mesa",
+        "exp":  "EXP-C-24 · EXP-O-49",
+        "cam":  "Static, completely still · 35mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE",
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The hum of the light table."
+    },
+    {
+        "sh":  "SH16",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH16_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "0,5–3,5 s",
+        "cap":  "Claire: \"You took this the morning you left.\"",
+        "exp":  "EXP-C-24",
+        "cam":  "Static, completely still · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "CLAIRE: \"You took this the morning you left.\"",
+        "som":  "The hum; her voice close and quiet."
+    },
+    {
+        "sh":  "SH17",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH08_KF_V04.png"
+               ],
+        "dur":  3.5,
+        "usar":  "0,5–4,0 s",
+        "cap":  "Olivia: \"Yes.\"",
+        "exp":  "EXP-O-29",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "OLIVIA: \"Yes.\"",
+        "som":  "The hum."
+    },
+    {
+        "sh":  "SH18",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH16_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "0,5–3,5 s",
+        "cap":  "Claire: \"You could have woken me.\"",
+        "exp":  "EXP-C-25",
+        "cam":  "Static, completely still · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "CLAIRE: \"You could have woken me.\"",
+        "som":  "The hum."
+    },
+    {
+        "sh":  "SH19",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH15_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "2,0–5,0 s",
+        "cap":  "Silêncio longo (a mesa zumbe)",
+        "exp":  "EXP-C-25 · EXP-O-49",
+        "cam":  "Static, completely still · 35mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE",
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "Only the hum of the light table, 3 seconds."
+    },
+    {
+        "sh":  "SH20",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH08_KF_V04.png"
+               ],
+        "dur":  2.5,
+        "usar":  "0,0–2,5 s",
+        "cap":  "Olivia: \"If I\u0027d woken you...\"",
+        "exp":  "EXP-O-49",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "OLIVIA: \"If I\u0027d woken you...\"",
+        "som":  "The hum."
+    },
+    {
+        "sh":  "SH21",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH21_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "Close extremo: a respiração",
+        "exp":  "EXP-O-23",
+        "cam":  "Static, completely still · 100mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "Her breath, close."
+    },
+    {
+        "sh":  "SH22",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH08_KF_V04.png"
+               ],
+        "dur":  2.5,
+        "usar":  "0,0–2,5 s",
+        "cap":  "Olivia: \"...I wouldn\u0027t have gone.\"",
+        "exp":  "EXP-O-27",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "OLIVIA: \"...I wouldn\u0027t have gone.\"",
+        "som":  "The hum."
+    },
+    {
+        "sh":  "SH23",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH23_KF_V04.png"
+               ],
+        "dur":  2.5,
+        "usar":  "0,0–2,5 s",
+        "cap":  "Claire fecha os olhos",
+        "exp":  "EXP-C-25",
+        "cam":  "Static, completely still · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "",
+        "som":  "The hum; the first note of music enters here, low and sustained."
+    },
+    {
+        "sh":  "SH24",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH24_KF_V04.png"
+               ],
+        "dur":  5,
+        "usar":  "0,0–5,0 s",
+        "cap":  "A lágrima",
+        "exp":  "EXP-C-26",
+        "cam":  "Static, completely still · 85mm",
+        "loc":  "REF_PELO-VIDRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "",
+        "som":  "The music note sustained; the soft rustle of her silk sleeve."
+    },
+    {
+        "sh":  "SH25",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH25_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "0,0–3,0 s",
+        "cap":  "Olivia vê a lágrima",
+        "exp":  "EXP-O-13",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The music note; the hum."
+    },
+    {
+        "sh":  "SH26",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH25_KF_V04.png"
+               ],
+        "dur":  4,
+        "usar":  "0,0–4,0 s",
+        "cap":  "Olivia: \"I\u0027ve looked at it every year since.\"",
+        "exp":  "EXP-O-39",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "OLIVIA: \"I\u0027ve looked at it every year since.\"",
+        "som":  "The music drops under her voice."
+    },
+    {
+        "sh":  "SH27",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH27_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "A mão de Claire vai à tira",
+        "exp":  "—",
+        "cam":  "Static, completely still · 100mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "",
+        "som":  "A deep breath; a fingertip on the glass."
+    },
+    {
+        "sh":  "SH28",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH28_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "0,0–3,0 s",
+        "cap":  "O toque (avanço lento)",
+        "exp":  "EXP-O-18",
+        "cam":  "Very slow push-in · 100mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE",
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The music returns; the hum."
+    },
+    {
+        "sh":  "SH29",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH29_KF_V04.png"
+               ],
+        "dur":  3,
+        "usar":  "0,0–3,0 s",
+        "cap":  "Claire, tocada",
+        "exp":  "EXP-C-21",
+        "cam":  "Static, completely still · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE"
+                  ],
+        "fala":  "",
+        "som":  "The music; no hum change."
+    },
+    {
+        "sh":  "SH30",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH30_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "0,0–2,0 s",
+        "cap":  "Olivia olha as duas mãos",
+        "exp":  "EXP-O-18",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The music."
+    },
+    {
+        "sh":  "SH31",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH28_KF_V04.png",
+                   "TSBU_S01E03_SC006_SH31_KF_V04.png"
+               ],
+        "dur":  2,
+        "usar":  "6,0–8,0 s",
+        "cap":  "Olivia solta primeiro",
+        "exp":  "—",
+        "cam":  "Static, completely still · 100mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE",
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The music."
+    },
+    {
+        "sh":  "SH32",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH32_KF_V04.png"
+               ],
+        "dur":  2.5,
+        "usar":  "0,0–2,5 s",
+        "cap":  "Olivia: a perda já no rosto",
+        "exp":  "EXP-O-19",
+        "cam":  "Light handheld · 85mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The music."
+    },
+    {
+        "sh":  "SH33",
+        "kf":  [
+                   "TSBU_S01E03_SC006_SH15_KF_V04.png"
+               ],
+        "dur":  4,
+        "usar":  "3,0–7,0 s",
+        "cap":  "As duas na luz da mesa (CUT TO)",
+        "exp":  "EXP-C-21 · EXP-O-19",
+        "cam":  "Static, completely still · 35mm",
+        "loc":  "REF_DENTRO",
+        "chars":  [
+                      "CLAIRE",
+                      "OLIVIA"
+                  ],
+        "fala":  "",
+        "som":  "The music to the cut."
+    }
+]
