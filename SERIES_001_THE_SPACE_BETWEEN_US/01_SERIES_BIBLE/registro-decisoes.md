@@ -95,6 +95,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V188 | 2026-12-15 | **Olivia aos 26, realista, APROVADA**: `02_CHARACTERS/OLIVIA_HAYES/olivia_REALISTA_26-anos_V01.png` (SHA-256 `f6ead2f3a2d7a08ad786c8f870506845077c1c05395d0f3b8baff258b633e23c`), gerada como foto nova a partir do A1 (`olivia_REALISTA_retrato_V01.jpg`): o mesmo rosto, de frente, cabelo loiro-escuro **longo e solto** até o meio das costas, sardas, **a pinta abaixo do lábio do lado esquerdo dela (direito da imagem)**, argolas, colares finos, sem relógio nem anel. Passa a ser a referência de rosto de Olivia em todas as lembranças de sete anos atrás (substitui o rosto da V147 a partir do EP03 no Flow). Diferença de idade moderada, como na V174 | APROVADO |
 | V187 | 2026-12-15 | O Google Flow continua como motor de vídeo da série (P-20). O Canva H3 Max (via Codex) foi avaliado e **não foi adotado**: sem primeiro quadro, ele trata os keyframes só como referência, aceita um rosto principal por geração e gera voz própria. Isso traz mais risco à série que o Flow. O adaptador `templates/prompt-h3max-canva.md`, o guia `00_ESTUDIO/11_H3MAX_canva/` e o piloto `05_STORYBOARDS/S01E03_H3MAX/SC007/` ficam arquivados como referência, sem uso na produção. | APROVADO |
 | V186 | 2026-12-15 | **SC007 do EP03 no Flow (pacote do Pedro):** 17 planos, **48 s** no corte (decupagem V136, geografia V182, refletor apagado V185), 15 keyframes (14 novos V04 do Gemini, com retoques anotados no manifesto: aro tirado da mão esquerda no SH02, relógio tirado do pulso direito no SH08, borda da tira limpa no SH13, SH14 e SH15 espelhados, Olivia espelhada no SH07, caixa tirada da mesa no SH17; e o SH29 da SC006 no SH03); prompts literais, storyboard, animatic e documento de entrega em `05_STORYBOARDS/S01E03_FLOW/SC007/`. Estimativa: 408 créditos por rodada, cerca de 650 com regenerações. | APROVADO |
 | V185 | 2026-12-15 | **SC007 do EP03, luz do salão:** o **refletor de obra fica apagado**, como na SC006 refeita (a cena é contínua). No SH07, Olivia some no salão escuro, contra o azul das janelas; no SH17, o escritório apaga e só resta o azul fraco das janelas. Substitui o "resta o refletor de trabalho" da decupagem antiga. | APROVADO |
@@ -355,6 +356,7 @@ Legenda de status:
 | 2026-12-15 | SC006 do EP03 trazida do Projeto do Claude: 23 keyframes V04, foto e negativo de Claire aos 28 dormindo, pacote do Pedro; registradas a V182 (geografia da noite), a V183 (a foto) e a V184 (o pacote) | Showrunner GL AI |
 | 2026-12-15 | SC007 do EP03: 14 keyframes V04 no Gemini e pacote do Flow para o Pedro aprovados (V186) | Showrunner GL AI |
 | 2026-12-15 | Flow mantido como motor; H3 Max avaliado e arquivado, não adotado (V187) | Showrunner GL AI |
+| 2026-12-15 | Olivia aos 26 realista aprovada, rosto das lembranças (V188) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
