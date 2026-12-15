@@ -1,0 +1,290 @@
+[
+ {
+  "sh": "SH01",
+  "kf": [
+   "TSBU_S01E03_SC007_SH01_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Olivia fecha a caixa",
+  "exp": "—",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The click of the latch; the hum of the light table."
+ },
+ {
+  "sh": "SH02",
+  "kf": [
+   "TSBU_S01E03_SC007_SH02_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Olivia veste o casaco",
+  "exp": "EXP-O-19",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "The heavy wool of the coat; the camera bag strap; the hum of the light table."
+ },
+ {
+  "sh": "SH03",
+  "kf": [
+   "TSBU_S01E03_SC006_SH29_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Claire imóvel, os olhos na mesa",
+  "exp": "EXP-C-21",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Only the hum of the light table and Olivia's coat rustling off screen."
+ },
+ {
+  "sh": "SH04",
+  "kf": [
+   "TSBU_S01E03_SC007_SH04_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Olivia para na porta de vidro",
+  "exp": "EXP-O-19",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Night hall air through the open door; the hum of the light table behind the camera."
+ },
+ {
+  "sh": "SH05",
+  "kf": [
+   "TSBU_S01E03_SC007_SH04_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "OLIVIA: \"Goodnight, Claire.\"",
+  "exp": "EXP-O-14",
+  "cam": "Handheld, very slight · 50mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "OLIVIA: Goodnight, Claire.",
+  "som": "Olivia's voice, low; the night hall through the door; the hum of the light table."
+ },
+ {
+  "sh": "SH06",
+  "kf": [
+   "TSBU_S01E03_SC007_SH06_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Claire olha a porta e não responde",
+  "exp": "EXP-C-25",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Silence; the hum of the light table; far away, the glass door closing."
+ },
+ {
+  "sh": "SH07",
+  "kf": [
+   "TSBU_S01E03_SC007_SH07_KF_V04.png"
+  ],
+  "dur": 4.0,
+  "usar": "0,0–4,0 s",
+  "cap": "Olivia some no salão escuro",
+  "exp": "—",
+  "cam": "Static, completely still · 35mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE",
+   "OLIVIA"
+  ],
+  "fala": "",
+  "som": "Olivia's footsteps on the wooden floor fading away; the big empty echo of the hall muffled by the glass; the hum of the light table."
+ },
+ {
+  "sh": "SH08",
+  "kf": [
+   "TSBU_S01E03_SC007_SH08_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Claire sozinha na mesa",
+  "exp": "EXP-C-27",
+  "cam": "Static, completely still · 35mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The hum of the light table; Claire's long breath; silence."
+ },
+ {
+  "sh": "SH09",
+  "kf": [
+   "TSBU_S01E03_SC007_SH09_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "A tira sozinha no vidro",
+  "exp": "—",
+  "cam": "Static, completely still · 100mm macro",
+  "loc": "REF_DENTRO",
+  "chars": [],
+  "fala": "",
+  "som": "Only the hum of the light table."
+ },
+ {
+  "sh": "SH10",
+  "kf": [
+   "TSBU_S01E03_SC007_SH06_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Claire olha a porta de novo",
+  "exp": "EXP-C-37",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The hum of the light table; silence."
+ },
+ {
+  "sh": "SH11",
+  "kf": [
+   "TSBU_S01E03_SC007_SH11_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "Claire olha a tira",
+  "exp": "EXP-C-20",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The hum of the light table."
+ },
+ {
+  "sh": "SH12",
+  "kf": [
+   "TSBU_S01E03_SC007_SH12_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Os dedos pegam a tira pelas bordas",
+  "exp": "—",
+  "cam": "Static, completely still · 100mm macro",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "A breath; the faint crackle of film; the hum of the light table."
+ },
+ {
+  "sh": "SH13",
+  "kf": [
+   "TSBU_S01E03_SC007_SH13_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Claire veste o casaco com a tira",
+  "exp": "EXP-C-06",
+  "cam": "Static, completely still · 50mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The heavy wool of the coat; the hum of the light table."
+ },
+ {
+  "sh": "SH14",
+  "kf": [
+   "TSBU_S01E03_SC007_SH14_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "A tira entra no bolso interno do forro",
+  "exp": "—",
+  "cam": "Static, completely still · 100mm macro",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The soft slide of satin lining; the wool closing."
+ },
+ {
+  "sh": "SH15",
+  "kf": [
+   "TSBU_S01E03_SC007_SH15_KF_V04.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "O dedo no interruptor",
+  "exp": "—",
+  "cam": "Static, completely still · 100mm macro",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "The click of the switch; the hum of the light table STOPS; then silence."
+ },
+ {
+  "sh": "SH16",
+  "kf": [
+   "TSBU_S01E03_SC007_SH16_KF_V04.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "O mesmo close, no escuro",
+  "exp": "EXP-C-27",
+  "cam": "Static, completely still · 85mm",
+  "loc": "REF_DENTRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Silence. Only the faint hall echo."
+ },
+ {
+  "sh": "SH17",
+  "kf": [
+   "TSBU_S01E03_SC007_SH17_KF_V04.png"
+  ],
+  "dur": 4.0,
+  "usar": "0,0–4,0 s",
+  "cap": "Do salão: o escritório apagado",
+  "exp": "—",
+  "cam": "Static, completely still · 24mm",
+  "loc": "REF_PELO-VIDRO",
+  "chars": [
+   "CLAIRE"
+  ],
+  "fala": "",
+  "som": "Silence; the big empty echo of the hall. CUT TO."
+ }
+]
