@@ -1,5 +1,8 @@
 # S01E03 · SC007 V01 (porta de vidro) • Blocos para o H3 Max
 
+> **ARQUIVADO, NÃO ADOTADO (V187, 2026-12-15).** O motor da série continua sendo o Google Flow. Este material é só referência.
+
+
 > **PROPOSTA, não é decisão.** É o piloto do guia HERFRAME H3 Max V1, seção 08. Usa a decupagem e as durações aprovadas (V136, V186) e os 15 keyframes aprovados. Nenhum plano foi cortado, e a única fala continua literal. Ainda não foi gerado nenhum vídeo.
 
 Entrada da cena • SC006: a noite no escritório; Claire mostrou a foto dela aos 28, dormindo; o silêncio entre as duas ficou pesado.

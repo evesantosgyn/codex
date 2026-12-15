@@ -1,5 +1,8 @@
 # Adaptador de prompt • Canva H3 Max (via Codex) • V01
 
+> **ARQUIVADO, NÃO ADOTADO (V187, 2026-12-15).** O motor da série continua sendo o Google Flow. Este material é só referência.
+
+
 > **PROPOSTA, não é decisão.** Pelo HPS, os adaptadores por motor são do Pedro. Este fica ao lado de `prompt-flow-omni.md` e não muda o documento criativo neutro: a decupagem, os cards, os keyframes e as durações aprovadas continuam os mesmos.
 > Fonte: o guia `00_ESTUDIO/11_H3MAX_canva/GUIA_HERFRAME_H3_MAX.md`, conferido em 2026-12-15 contra o guia que o Canva publica (`get-video-production-guide`, generic/h3max, revisão eb3579efe49e8db0de21d7fd). Reconsultar antes de cada cena.
 
