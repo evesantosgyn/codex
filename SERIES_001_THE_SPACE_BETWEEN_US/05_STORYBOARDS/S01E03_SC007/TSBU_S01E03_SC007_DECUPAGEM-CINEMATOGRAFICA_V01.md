@@ -2,6 +2,8 @@
 
 2026-11-30 · Evelin · ✅ base aprovada: pacote de cena (N50) e 15 keyframes (V136) · modelo: SC005 (V128)
 
+> **Alterações (2026-12-15):** a geografia da noite segue a **V182** (as duas de frente para o vidro), e a cadeira do casaco é a de couro marrom das vistas aprovadas. O **refletor de obra fica apagado** (V185): no SH07 Olivia some no salão escuro, contra o azul das janelas; no SH17 resta só esse azul.
+
 ## A cena
 
 O silêncio depois do pico: 17 planos, ~48 s de imagem, ~1:00–1:10 com os silêncios. Uma fala só.
