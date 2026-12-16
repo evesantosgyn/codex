@@ -22,16 +22,16 @@
 | SC006 "The Last Strip" | 23 V04 (Gemini e ChatGPT, feitos no Projeto) + foto e negativo de Claire aos 28 dormindo (V183) | 33 planos, 93,5 s | V182, V184 |
 | SC007 "Left Behind" | 15 (14 novos V04 do Gemini + SH29 da SC006) | 17 planos, 48 s | V185, V186 |
 | SC007_UC01 "Morning Light" (corte ORIGINAL) | 8 V01 (Gemini; SH09 montado com a V183) | 8 planos, 36 s | V188, V189 |
+| SC008 "You Left One" | 8 V04 (Gemini e ChatGPT, com retoques) | 12 planos, 33 s, 8 gerações | V190 |
 
 O registro de todos os keyframes, com SHA-256, está em `05_STORYBOARDS/S01E03_FLOW/TSBU_S01E03_FLOW_KF-MANIFEST_V01.md`. Os pacotes de cada cena ficam em `05_STORYBOARDS/S01E03_FLOW/SC00X/`.
 
 ## O que falta no EP03
 
-1. **SC008** (12 planos, N51).
-2. **SC009** (23 planos, N52, a última mensagem de Olivia sete anos atrás: lembrança).
-3. **Cena extra** "Eight Minutes" (depois da SC009; "Morning Light" já está pronta, V189): entram no episódio original **só no corte ORIGINAL** (N71); os planos UNCUT_ONLY ficam para depois. Figurinos (V143) e cor das lembranças (V144).
+1. **SC009** (23 planos, N52, a última mensagem de Olivia sete anos atrás: lembrança).
+2. **Cena extra** "Eight Minutes" (depois da SC009; "Morning Light" já está pronta, V189): entram no episódio original **só no corte ORIGINAL** (N71); os planos UNCUT_ONLY ficam para depois. Figurinos (V143) e cor das lembranças (V144).
 
-As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_SC008/` a `S01E03_SC009/` e `S01E03_UNCUT/`. Os keyframes antigos dessas cenas têm os **rostos antigos**: servem só como guia de composição, nunca como referência de rosto.
+As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_SC009/` e `S01E03_UNCUT/`. Os keyframes antigos dessas cenas têm os **rostos antigos**: servem só como guia de composição, nunca como referência de rosto.
 
 ## Como trabalhamos (resumo prático)
 
@@ -44,4 +44,4 @@ As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_SC008/` a 
 
 ## Próximo passo combinado
 
-A cena extra **"Morning Light"** (a lembrança de Olivia, entre a SC007 e a SC008), só no corte ORIGINAL (N71): 8 planos, cerca de 36 s. Depois, a SC008.
+A **SC009** (23 planos, N52): a última mensagem de Olivia, com lembrança. Depois, a cena extra "Eight Minutes" no corte ORIGINAL.
