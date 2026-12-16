@@ -21,6 +21,7 @@
 | SC005 "Whose Story" | 9 (8 novos V04 do Gemini + SH17 da SC004) | 15 planos, 37 s | V181 |
 | SC006 "The Last Strip" | 23 V04 (Gemini e ChatGPT, feitos no Projeto) + foto e negativo de Claire aos 28 dormindo (V183) | 33 planos, 93,5 s | V182, V184 |
 | SC007 "Left Behind" | 15 (14 novos V04 do Gemini + SH29 da SC006) | 17 planos, 48 s | V185, V186 |
+| SC007_UC01 "Morning Light" (corte ORIGINAL) | 8 V01 (Gemini; SH09 montado com a V183) | 8 planos, 36 s | V188, V189 |
 
 O registro de todos os keyframes, com SHA-256, está em `05_STORYBOARDS/S01E03_FLOW/TSBU_S01E03_FLOW_KF-MANIFEST_V01.md`. Os pacotes de cada cena ficam em `05_STORYBOARDS/S01E03_FLOW/SC00X/`.
 
@@ -28,14 +29,14 @@ O registro de todos os keyframes, com SHA-256, está em `05_STORYBOARDS/S01E03_F
 
 1. **SC008** (12 planos, N51).
 2. **SC009** (23 planos, N52, a última mensagem de Olivia sete anos atrás: lembrança).
-3. **Cenas extras** "Morning Light" (depois da SC007) e "Eight Minutes" (depois da SC009): entram no episódio original **só no corte ORIGINAL** (N71); os planos UNCUT_ONLY ficam para depois. Figurinos (V143) e cor das lembranças (V144).
+3. **Cena extra** "Eight Minutes" (depois da SC009; "Morning Light" já está pronta, V189): entram no episódio original **só no corte ORIGINAL** (N71); os planos UNCUT_ONLY ficam para depois. Figurinos (V143) e cor das lembranças (V144).
 
 As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_SC008/` a `S01E03_SC009/` e `S01E03_UNCUT/`. Os keyframes antigos dessas cenas têm os **rostos antigos**: servem só como guia de composição, nunca como referência de rosto.
 
 ## Como trabalhamos (resumo prático)
 
 - **Gerador de imagens:** **Gemini** (os créditos do ChatGPT acabaram). Um rosto por chat. Chat novo quando ele ignorar uma correção.
-- **Referências de rosto que funcionam no Gemini:** os retratos realistas e os keyframes realistas já aprovados (Maya: `TSBU_S01E03_SC002_SH05_KF_V01.png`; June: `TSBU_S01E03_SC002_SH06_KF_V01.png`; Claire e Olivia: os closes aprovados da SC003, como `TSBU_S01E03_SC003_SH05_KF_V01.png`, `SH11`, `SH03`, `SH10` e `SH26`).
+- **Referências de rosto que funcionam no Gemini:** os retratos realistas e os keyframes realistas já aprovados (Maya: `TSBU_S01E03_SC002_SH05_KF_V01.png`; June: `TSBU_S01E03_SC002_SH06_KF_V01.png`; Claire e Olivia: os closes aprovados da SC003, como `TSBU_S01E03_SC003_SH05_KF_V01.png`, `SH11`, `SH03`, `SH10` e `SH26`). **Lembranças:** Olivia aos 26 = `olivia_REALISTA_26-anos_V01.png` (V188); Claire aos 28 = `claire_REALISTA_28-anos_V01.png` (V174).
 - **Nome dos novos keyframes realistas** de cenas que já tinham keyframes antigos: `_V04` (como na SC005).
 - **Retoques comuns:** recortar para 16:9, desfocar quem está em primeiro plano, atenuar sardas em Claire, corrigir íris de Claire para castanho, corrigir a cor da pulseira de relógio.
 - **Decisões de eixo recentes:** V171 (escritório), V182 (o escritório à noite, as duas de frente para o vidro), V185 (o refletor do salão apagado na SC007), V178 (SC004 SH17 por cima do ombro de Maya), V180 (SC005 SH13 espelhado).
