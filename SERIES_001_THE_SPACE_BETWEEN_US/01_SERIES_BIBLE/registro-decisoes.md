@@ -367,6 +367,7 @@ Legenda de status:
 | 2026-12-16 | Aprova a SC009 do EP03 no Flow (V191): 19 keyframes, 23 planos, 71 s, pacote do Pedro | Showrunner GL AI |
 | 2026-12-16 | "Eight Minutes" passa a ser produzida integralmente, com a UNCUT (N72): Evelin gera os keyframes até o limite das ferramentas; o Pedro assume o resto | Showrunner GL AI |
 | 2026-12-16 | "Morning Light" também ganha a UNCUT (N73): os planos SH03–SH06 entram na produção | Showrunner GL AI |
+| 2026-12-16 | Eight Minutes SH22: o plano médio de Claire de lingerie na porta do banheiro foi recusado pelo Gemini; Evelin muda o enquadramento para close 85 mm dos ombros para cima (a intenção, "sem medo de ser olhada", fica no rosto). Keyframe aprovado com retoque de pele e olhos | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |

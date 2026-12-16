@@ -1224,7 +1224,7 @@ Keyframes **a gerar**: `06_GENERATED_ASSETS/IMAGES/TSBU_S01E03_SC009_UC01_SH##_K
 
 | Plano | Versão | Dur. | Enquadramento · lente | Câmera | Ação | Expressão | Som / fala | Keyframe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SH22 | UNCUT_ONLY | 7 s | A porta do banheiro · 50 mm | Parada | Abre, luz quente atrás: **Claire de lingerie de renda preta** (forrada, V143), cabelo solto nas costas, sem franja, batom vinho. Por um segundo, a mulher da foto da parede: **sem medo de ser olhada** | C-18 | — | a gerar (SH22; ref. FIGURINO-PECAS) |
+| SH22 | UNCUT_ONLY | 7 s | A porta do banheiro, **close dos ombros para cima · 85 mm** (2026-12-16: o plano médio foi recusado pela ferramenta; decisão de Evelin) | Parada | Abre, luz quente atrás: **Claire de lingerie de renda preta** (forrada, V143), cabelo solto nas costas, sem franja, batom vinho. Por um segundo, a mulher da foto da parede: **sem medo de ser olhada** | C-18 | — | a gerar (SH22; ref. FIGURINO-PECAS) |
 | SH23 | UNCUT_ONLY | 5 s | Olivia na cama, close · 85 mm | Parada | Apoiada no cotovelo, de top de algodão; **esquece de respirar**. *"...Hi."* | O-16 | OLIVIA: *"...Hi."* (quase sem voz) | a gerar (SH23) |
 | SH24 | UNCUT_ONLY | 8 s | Claire atravessa o quarto · 35 mm | Acompanha devagar | Devagar, sem responder; **a sombra da chuva escorrendo na pele** | C-18 | Os pés no piso de madeira | a gerar (SH24) |
 | SH25 | UNCUT_ONLY | 8 s | Na janela, as duas de pé · 50 mm | Parada | Olivia vem até ela. O beijo, mais lento; as mãos de Claire no cabelo de Olivia; **a cidade borrada** atrás do vidro molhado | C-22 · O-16 | — | a gerar (SH25) |
