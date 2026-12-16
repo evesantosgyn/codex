@@ -1,0 +1,176 @@
+[
+ {
+  "geracao": "G1",
+  "kf": "TSBU_S01E03_SC008_SH01_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH01",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "Geral de trás dos bancos: as duas paradas, motor desligado"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA",
+   "JUNE"
+  ],
+  "fala": null,
+  "som": "The first drops of rain on the roof and the windshield; the muffled street; the faint hum of the laptop.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G2",
+  "kf": "TSBU_S01E03_SC008_SH02_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH02",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "As primeiras gotas no para-brisa"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [],
+  "fala": null,
+  "som": "Each drop ticking on the glass; the rain starting on the roof.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G3",
+  "kf": "TSBU_S01E03_SC008_SH03_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH03",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Olivia olha a caixa; quieta"
+   },
+   {
+    "sh": "SH06",
+    "dur": 2.0,
+    "usar": "3,0–5,0 s",
+    "cap": "A pausa"
+   },
+   {
+    "sh": "SH07",
+    "dur": 2.0,
+    "usar": "5,0–7,0 s",
+    "cap": "OLIVIA: \"I know.\""
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": "OLIVIA, at 5.0-6.2 s, low, simple, without defense, eyes down: \"I know.\"",
+  "som": "The rain growing on the roof and the window; the leather of the seat; her thumb on the metal lid.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G4",
+  "kf": "TSBU_S01E03_SC008_SH04_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH04",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "June, os olhos na rua"
+   },
+   {
+    "sh": "SH05",
+    "dur": 2.0,
+    "usar": "3,0–5,0 s",
+    "cap": "JUNE: \"You left one.\""
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": "JUNE, at 3.0-4.3 s, low, plain, no irony, eyes on the street: \"You left one.\"",
+  "som": "The rain on the windshield; the leather of the steering wheel under her hands.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G5",
+  "kf": "TSBU_S01E03_SC008_SH08_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH08",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "June olha a amiga"
+   },
+   {
+    "sh": "SH10",
+    "dur": 2.0,
+    "usar": "3,0–5,0 s",
+    "cap": "June entende: um aceno mínimo"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "JUNE"
+  ],
+  "fala": null,
+  "som": "The rain on the roof; a breath.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G6",
+  "kf": "TSBU_S01E03_SC008_SH09_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH09",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Por cima do ombro de June: Olivia, um respiro longo"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA"
+  ],
+  "fala": null,
+  "som": "Olivia's long breath out; the rain on the roof.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G7",
+  "kf": "TSBU_S01E03_SC008_SH11_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH11",
+    "dur": 2.0,
+    "usar": "0,0–2,0 s",
+    "cap": "A chave: o painel acende"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [],
+  "fala": null,
+  "som": "The key; THE ENGINE STARTING and settling into a low rumble.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G8",
+  "kf": "TSBU_S01E03_SC008_SH12_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH12",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "De fora, pelo para-brisa: as duas no brilho do painel"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA",
+   "JUNE"
+  ],
+  "fala": null,
+  "som": "The engine idling low; the rain on the windshield and the roof. → CUT TO.",
+  "classe": "COMMON"
+ }
+]
