@@ -29,7 +29,7 @@ O registro de todos os keyframes, com SHA-256, está em `05_STORYBOARDS/S01E03_F
 
 ## O que falta no EP03
 
-1. **Cena extra** "Eight Minutes" (depois da SC009; "Morning Light" já está pronta, V189): entram no episódio original **só no corte ORIGINAL** (N71); os planos UNCUT_ONLY ficam para depois. Figurinos (V143) e cor das lembranças (V144).
+1. **Os 4 planos UNCUT de "Morning Light"** (SH03–SH06, N73): as duas na cama com o lençol entre elas, a mecha tirada do rosto de Claire (com a tatuagem), o beijo no ombro de Claire dormindo e Claire em sono profundo; depois, o pacote UNCUT da cena (12 planos, ~58 s). "Eight Minutes" está pronta, integral com a UNCUT (V192). Figurinos (V143) e cor das lembranças (V144).
 
 As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_UNCUT/`. Os keyframes antigos dessas cenas têm os **rostos antigos**: servem só como guia de composição, nunca como referência de rosto.
 
@@ -44,4 +44,4 @@ As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_UNCUT/`. O
 
 ## Próximo passo combinado
 
-A cena extra **"Eight Minutes"** (SC009_UC01), agora **integral, com a UNCUT** (N72): keyframes até o limite das ferramentas, o Pedro assume o resto. Depois, os 4 planos UNCUT de **"Morning Light"** (SH03–SH06, N73). Com ela, o EP03 inteiro fica com pacote do Flow.
+"Eight Minutes" (SC009_UC01) está pronta e aprovada (V192): pacote do Flow em `05_STORYBOARDS/S01E03_FLOW/SC009_UC01/`, UNCUT 219,5 s e ORIGINAL 75,0 s. Agora, os 4 planos UNCUT de **"Morning Light"** (SH03–SH06, N73), até o limite das ferramentas, e o pacote UNCUT da cena. Com ela, o EP03 inteiro fica com pacote do Flow.
