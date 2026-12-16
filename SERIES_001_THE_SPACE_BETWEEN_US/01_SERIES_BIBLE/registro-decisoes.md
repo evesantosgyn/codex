@@ -98,6 +98,7 @@ Legenda de status:
 
 | # | Decisão | Status | Origem |
 |---|---|---|---|
+| V197 | 2026-12-16 | **Hollis Whitcombe: a imagem da V153 vale como referência realista**, sem gerar de novo (já é foto realista e bate com o cânone). Recortes: `02_CHARACTERS/HOLLIS_WHITCOMBE/hollis_REALISTA_retrato_V01.png` (SHA-256 `bb5932abb78efa9acd59b9dbdb4019ac93dbddec8a366a0c15f3d5faad5420d8`) e `hollis_REALISTA_corpo_V01.png` (SHA-256 `04091c472c9e589c0f9c07e5438627bef35ba65c7ac29d5a7ad240c1c8f2f211`), com o anel de sinete dourado na mão direita. Hollis só aparece na foto do anúncio da SC008, com ~61 anos | Evelin |
 | V196 | 2026-12-16 | **Abel Ortiz realista: corpo inteiro APROVADO** (`02_CHARACTERS/ABEL_ORTIZ/abel_REALISTA_corpo_V01.png`, SHA-256 `018a91763c8d617703111b5ced2b3f5bb0c18f529d8be2d82bc0639be2e0e507`): o rosto do retrato (V195), porte médio, ombros um pouco curvados; cardigã verde-escuro abotoado, camisa azul-clara com os óculos no bolso, cinto marrom, calça cinza de lã, sapatos marrons gastos. A cicatriz do polegar vai no prompt de cada close de mão | Evelin |
 | V195 | 2026-12-16 | **Abel Ortiz realista: retrato APROVADO** (`02_CHARACTERS/ABEL_ORTIZ/abel_REALISTA_retrato_V01.png`, SHA-256 `f5ea9a9e5fcd792a2dcc23180e6e43bd64ea51882378eb2524d35ea3a65ec5aa`): o mesmo rosto do identity pack (V53), cabelo grisalho penteado para trás, bigode grisalho curto, olhos castanhos com rugas de riso, nariz marcado; o cardigã verde-escuro sobre a camisa azul-clara, os óculos no bolso. Referência de rosto de Abel a partir do EP04 no Flow. Conferência de semelhança com pessoa real: Evelin | Evelin |
 | V194 | 2026-12-16 | **EP04 no Flow: plano de trabalho aprovado.** (1) Base realista primeiro: Abel e Hollis realistas (retrato e corpo), os looks de sábado de Claire, Olivia, Maya e June refeitos com os rostos realistas (mesmas roupas da V153) e a foto do anúncio da SC008 refeita com Hollis e Claire aos 28 realistas; as imagens sem rosto da V153 (apartamento de Abel, andar de cima da fábrica, envelope, carta, álbum, telas) continuam valendo. (2) Depois, cena a cena, como no EP03, começando pela SC001; o cold open depois da SC001. (3) A decupagem da SC002 à SC008 e da cena extra "The Kitchen Table" é escrita quando cada cena chegar e aprovada antes dos keyframes | Evelin |
@@ -382,6 +383,7 @@ Legenda de status:
 | 2026-12-16 | EP04 no Flow: plano aprovado (V194), base realista primeiro, depois a SC001 | Showrunner GL AI |
 | 2026-12-16 | Abel realista: retrato aprovado (V195) | Showrunner GL AI |
 | 2026-12-16 | Abel realista: corpo inteiro aprovado (V196) | Showrunner GL AI |
+| 2026-12-16 | Hollis: a imagem da V153 fica como referência realista, recortada em retrato e corpo (V197) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
