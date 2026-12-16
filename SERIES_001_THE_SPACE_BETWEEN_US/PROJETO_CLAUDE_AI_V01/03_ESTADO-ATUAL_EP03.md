@@ -44,4 +44,4 @@ As decupagens aprovadas dessas cenas estão em `05_STORYBOARDS/S01E03_UNCUT/`. O
 
 ## Próximo passo combinado
 
-A cena extra **"Eight Minutes"** (SC009_UC01) no corte ORIGINAL (N71). Com ela, o EP03 inteiro fica com pacote do Flow.
+A cena extra **"Eight Minutes"** (SC009_UC01), agora **integral, com a UNCUT** (N72): keyframes até o limite das ferramentas, o Pedro assume o resto. Com ela, o EP03 inteiro fica com pacote do Flow.
