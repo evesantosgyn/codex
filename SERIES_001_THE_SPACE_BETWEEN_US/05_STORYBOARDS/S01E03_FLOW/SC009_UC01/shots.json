@@ -1,0 +1,1114 @@
+{
+ "geracoes": [
+  {
+   "g": "G01",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_AT",
+   "chars": [
+    "CLAIRE (today, 35)"
+   ],
+   "memoria": false,
+   "cortes": [
+    {
+     "sh": "SH01",
+     "dur": 4.0,
+     "usar": "0,0–4,0 s",
+     "cap": "Claire no ateliê, olhando o corredor escuro"
+    }
+   ]
+  },
+  {
+   "g": "G02",
+   "kf": "TSBU_S01E03_SC009_UC01_SH02_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_SALA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH02",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "cap": "A sala, sete anos atrás: Claire desenhando no sofá"
+    }
+   ]
+  },
+  {
+   "g": "G03",
+   "kf": "TSBU_S01E03_SC009_UC01_SH03_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_SALA",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH03",
+     "dur": 4.0,
+     "usar": "0,0–4,0 s",
+     "cap": "A mensagem chega: 8 minutes, 9:42"
+    }
+   ]
+  },
+  {
+   "g": "G04",
+   "kf": "TSBU_S01E03_SC009_UC01_SH04_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_SALA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH04",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "cap": "O sorriso que ela não segura; olha o relógio e a porta"
+    }
+   ]
+  },
+  {
+   "g": "G05",
+   "kf": "TSBU_S01E03_SC009_UC01_SH05_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_ENTRADA",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH05",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "cap": "A chave gira na fechadura de bronze"
+    }
+   ]
+  },
+  {
+   "g": "G06",
+   "kf": "TSBU_S01E03_SC009_UC01_SH06_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_ENTRADA",
+   "chars": [
+    "OLIVIA (seven years ago, 26)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH06",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "cap": "Olivia na porta, encharcada"
+    }
+   ]
+  },
+  {
+   "g": "G07",
+   "kf": "TSBU_S01E03_SC009_UC01_SH07-O_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_ENTRADA",
+   "chars": [
+    "OLIVIA (seven years ago, 26)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH07-O",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "Olivia: \"Eight minutes.\" … \"It's raining.\" … \"Our floor.\""
+    }
+   ]
+  },
+  {
+   "g": "G08",
+   "kf": "TSBU_S01E03_SC009_UC01_SH07-C_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_ENTRADA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH07-C",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "Claire: \"Eleven.\" … \"You're dripping on my floor.\""
+    }
+   ]
+  },
+  {
+   "g": "G09",
+   "kf": "TSBU_S01E03_SC009_UC01_SH08_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_ENTRADA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH08",
+     "dur": 4.0,
+     "usar": "0,0–4,0 s",
+     "cap": "\"Our floor\" a desmonta; a bolsa cai"
+    }
+   ]
+  },
+  {
+   "g": "G10",
+   "kf": "TSBU_S01E03_SC009_UC01_SH09A_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_ENTRADA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH09A",
+     "dur": 7.0,
+     "usar": "0,0–7,0 s",
+     "cap": "O beijo: Olivia pergunta, Claire responde"
+    }
+   ]
+  },
+  {
+   "g": "G11",
+   "kf": "TSBU_S01E03_SC009_UC01_SH09B_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_ENTRADA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH09B",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "cap": "As testas juntas"
+    }
+   ]
+  },
+  {
+   "g": "G12",
+   "kf": "TSBU_S01E03_SC009_UC01_SH10_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_CORREDOR",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH10",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "O corredor: contra a parede, a jaqueta cai"
+    }
+   ]
+  },
+  {
+   "g": "G13",
+   "kf": "TSBU_S01E03_SC009_UC01_SH11_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_CORREDOR",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH11",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "A porta do quarto: Claire inverte"
+    }
+   ]
+  },
+  {
+   "g": "G14",
+   "kf": "TSBU_S01E03_SC009_UC01_SH12_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH12",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "O quarto: a chuva escorre, a sombra no lençol"
+    }
+   ]
+  },
+  {
+   "g": "G15",
+   "kf": "TSBU_S01E03_SC009_UC01_SH13_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH13",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "A camiseta molhada sai; Claire ri"
+    }
+   ]
+  },
+  {
+   "g": "G16",
+   "kf": "TSBU_S01E03_SC009_UC01_SH14_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH14",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "O primeiro botão: Olivia espera, Claire abre"
+    }
+   ]
+  },
+  {
+   "g": "G17",
+   "kf": "TSBU_S01E03_SC009_UC01_SH15_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH15",
+     "dur": 7.0,
+     "usar": "0,0–7,0 s",
+     "cap": "A boca na clavícula"
+    }
+   ]
+  },
+  {
+   "g": "G18",
+   "kf": "TSBU_S01E03_SC009_UC01_SH16_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH16",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "A mão nas costelas, abaixo da renda"
+    }
+   ]
+  },
+  {
+   "g": "G19",
+   "kf": "TSBU_S01E03_SC009_UC01_SH17_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH17",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "cap": "A mão de Claire agarra o lençol"
+    }
+   ]
+  },
+  {
+   "g": "G20",
+   "kf": "TSBU_S01E03_SC009_UC01_SH18_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH18",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "Os dedos de Claire nas costas de Olivia"
+    }
+   ]
+  },
+  {
+   "g": "G21",
+   "kf": "TSBU_S01E03_SC009_UC01_SH19_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH19",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "A cabeça de Claire afunda no travesseiro"
+    }
+   ]
+  },
+  {
+   "g": "G22",
+   "kf": "TSBU_S01E03_SC009_UC01_SH20_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH20",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "As mãos entrelaçadas no travesseiro"
+    }
+   ]
+  },
+  {
+   "g": "G23",
+   "kf": "TSBU_S01E03_SC009_UC01_SH21_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH21",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "Silhuetas contra a janela; fade para o preto"
+    }
+   ]
+  },
+  {
+   "g": "G24",
+   "kf": "TSBU_S01E03_SC009_UC01_SH22_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH22",
+     "dur": 7.0,
+     "usar": "0,0–7,0 s",
+     "cap": "Claire na porta do banheiro, sem medo de ser olhada"
+    }
+   ]
+  },
+  {
+   "g": "G25",
+   "kf": "TSBU_S01E03_SC009_UC01_SH23_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "OLIVIA (seven years ago, 26)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH23",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "cap": "Olivia na cama: \"...Hi.\""
+    }
+   ]
+  },
+  {
+   "g": "G26",
+   "kf": "TSBU_S01E03_SC009_UC01_SH24_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH24",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "Claire atravessa o quarto"
+    }
+   ]
+  },
+  {
+   "g": "G27",
+   "kf": "TSBU_S01E03_SC009_UC01_SH25_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH25",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "O beijo na janela de chuva"
+    }
+   ]
+  },
+  {
+   "g": "G28",
+   "kf": "TSBU_S01E03_SC009_UC01_SH26_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH26",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "As mãos de Olivia na base das costas"
+    }
+   ]
+  },
+  {
+   "g": "G29",
+   "kf": "TSBU_S01E03_SC009_UC01_SH27_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH27",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "A boca de Olivia no pescoço, por cima do ombro"
+    }
+   ]
+  },
+  {
+   "g": "G30",
+   "kf": "TSBU_S01E03_SC009_UC01_SH28_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH28",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "A cabeça tomba no vidro; o fôlego embaça; fade"
+    }
+   ]
+  },
+  {
+   "g": "G31",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-2S_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH29-2S",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "cap": "Depois: frente a frente, o lençol nos ombros"
+    }
+   ]
+  },
+  {
+   "g": "G32",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-O_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "OLIVIA (seven years ago, 26)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH29-O a",
+     "dur": 2.0,
+     "usar": "0,0–2,0 s",
+     "cap": "\"Claire...\""
+    },
+    {
+     "sh": "SH29-O b",
+     "dur": 4.5,
+     "usar": "2,0–6,5 s",
+     "cap": "os lábios se abrem; \"...Nothing. Sleep.\""
+    },
+    {
+     "sh": "SH29-O c",
+     "dur": 1.5,
+     "usar": "6,5–8,0 s",
+     "cap": "Olivia não fecha os olhos"
+    }
+   ]
+  },
+  {
+   "g": "G33",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-C_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QN",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH29-C a",
+     "dur": 1.5,
+     "usar": "0,0–1,5 s",
+     "cap": "\"Mm?\""
+    },
+    {
+     "sh": "SH29-C b",
+     "dur": 3.0,
+     "usar": "4,0–7,0 s",
+     "cap": "Claire sorri, já dormindo"
+    }
+   ]
+  },
+  {
+   "g": "G34",
+   "kf": "TSBU_S01E03_SC009_UC01_SH30_KF_V01.png",
+   "classe": "ALT_ORIGINAL",
+   "loc": "REF_ENTRADA",
+   "chars": [],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH30",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "cap": "A jaqueta molhada no chão (elipse)"
+    }
+   ]
+  },
+  {
+   "g": "G35",
+   "kf": "TSBU_S01E03_SC009_UC01_SH31_KF_V01.png",
+   "classe": "UNCUT_ONLY",
+   "loc": "REF_QA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH31",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "cap": "A manhã: Claire dormindo sozinha"
+    }
+   ]
+  },
+  {
+   "g": "G36",
+   "kf": "TSBU_S01E03_SC009_UC01_SH32_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_QA",
+   "chars": [
+    "CLAIRE (seven years ago, 28)"
+   ],
+   "memoria": true,
+   "cortes": [
+    {
+     "sh": "SH32",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "cap": "Claire acorda; o lado de Olivia vazio e morno"
+    }
+   ]
+  },
+  {
+   "g": "G37",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "classe": "COMMON",
+   "loc": "REF_AT",
+   "chars": [
+    "CLAIRE (today, 35)"
+   ],
+   "memoria": false,
+   "cortes": [
+    {
+     "sh": "SH33",
+     "dur": 3.5,
+     "usar": "0,0–3,5 s",
+     "cap": "Presente: ainda olhando o corredor"
+    },
+    {
+     "sh": "SH34",
+     "dur": 4.5,
+     "usar": "3,5–8,0 s",
+     "cap": "Fecha os olhos; nada cai. CUT TO BLACK"
+    }
+   ]
+  }
+ ],
+ "uncut": [
+  {
+   "g": "G01",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "sh": "SH01",
+   "dur": 4.0,
+   "usar": "0,0–4,0 s",
+   "cap": "Claire no ateliê, olhando o corredor escuro"
+  },
+  {
+   "g": "G02",
+   "kf": "TSBU_S01E03_SC009_UC01_SH02_KF_V01.png",
+   "sh": "SH02",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "A sala, sete anos atrás: Claire desenhando no sofá"
+  },
+  {
+   "g": "G03",
+   "kf": "TSBU_S01E03_SC009_UC01_SH03_KF_V01.png",
+   "sh": "SH03",
+   "dur": 4.0,
+   "usar": "0,0–4,0 s",
+   "cap": "A mensagem chega: 8 minutes, 9:42"
+  },
+  {
+   "g": "G04",
+   "kf": "TSBU_S01E03_SC009_UC01_SH04_KF_V01.png",
+   "sh": "SH04",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "O sorriso que ela não segura; olha o relógio e a porta"
+  },
+  {
+   "g": "G05",
+   "kf": "TSBU_S01E03_SC009_UC01_SH05_KF_V01.png",
+   "sh": "SH05",
+   "dur": 3.0,
+   "usar": "0,0–3,0 s",
+   "cap": "A chave gira na fechadura de bronze"
+  },
+  {
+   "g": "G06",
+   "kf": "TSBU_S01E03_SC009_UC01_SH06_KF_V01.png",
+   "sh": "SH06",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "Olivia na porta, encharcada"
+  },
+  {
+   "g": "G07",
+   "kf": "TSBU_S01E03_SC009_UC01_SH07-O_KF_V01.png",
+   "sh": "SH07-O",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "Olivia: \"Eight minutes.\" … \"It's raining.\" … \"Our floor.\""
+  },
+  {
+   "g": "G08",
+   "kf": "TSBU_S01E03_SC009_UC01_SH07-C_KF_V01.png",
+   "sh": "SH07-C",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "Claire: \"Eleven.\" … \"You're dripping on my floor.\""
+  },
+  {
+   "g": "G09",
+   "kf": "TSBU_S01E03_SC009_UC01_SH08_KF_V01.png",
+   "sh": "SH08",
+   "dur": 4.0,
+   "usar": "0,0–4,0 s",
+   "cap": "\"Our floor\" a desmonta; a bolsa cai"
+  },
+  {
+   "g": "G10",
+   "kf": "TSBU_S01E03_SC009_UC01_SH09A_KF_V01.png",
+   "sh": "SH09A",
+   "dur": 7.0,
+   "usar": "0,0–7,0 s",
+   "cap": "O beijo: Olivia pergunta, Claire responde"
+  },
+  {
+   "g": "G11",
+   "kf": "TSBU_S01E03_SC009_UC01_SH09B_KF_V01.png",
+   "sh": "SH09B",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "As testas juntas"
+  },
+  {
+   "g": "G12",
+   "kf": "TSBU_S01E03_SC009_UC01_SH10_KF_V01.png",
+   "sh": "SH10",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "O corredor: contra a parede, a jaqueta cai"
+  },
+  {
+   "g": "G13",
+   "kf": "TSBU_S01E03_SC009_UC01_SH11_KF_V01.png",
+   "sh": "SH11",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "A porta do quarto: Claire inverte"
+  },
+  {
+   "g": "G14",
+   "kf": "TSBU_S01E03_SC009_UC01_SH12_KF_V01.png",
+   "sh": "SH12",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "O quarto: a chuva escorre, a sombra no lençol"
+  },
+  {
+   "g": "G15",
+   "kf": "TSBU_S01E03_SC009_UC01_SH13_KF_V01.png",
+   "sh": "SH13",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "A camiseta molhada sai; Claire ri"
+  },
+  {
+   "g": "G16",
+   "kf": "TSBU_S01E03_SC009_UC01_SH14_KF_V01.png",
+   "sh": "SH14",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "O primeiro botão: Olivia espera, Claire abre"
+  },
+  {
+   "g": "G17",
+   "kf": "TSBU_S01E03_SC009_UC01_SH15_KF_V01.png",
+   "sh": "SH15",
+   "dur": 7.0,
+   "usar": "0,0–7,0 s",
+   "cap": "A boca na clavícula"
+  },
+  {
+   "g": "G18",
+   "kf": "TSBU_S01E03_SC009_UC01_SH16_KF_V01.png",
+   "sh": "SH16",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "A mão nas costelas, abaixo da renda"
+  },
+  {
+   "g": "G19",
+   "kf": "TSBU_S01E03_SC009_UC01_SH17_KF_V01.png",
+   "sh": "SH17",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "A mão de Claire agarra o lençol"
+  },
+  {
+   "g": "G20",
+   "kf": "TSBU_S01E03_SC009_UC01_SH18_KF_V01.png",
+   "sh": "SH18",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "Os dedos de Claire nas costas de Olivia"
+  },
+  {
+   "g": "G21",
+   "kf": "TSBU_S01E03_SC009_UC01_SH19_KF_V01.png",
+   "sh": "SH19",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "A cabeça de Claire afunda no travesseiro"
+  },
+  {
+   "g": "G22",
+   "kf": "TSBU_S01E03_SC009_UC01_SH20_KF_V01.png",
+   "sh": "SH20",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "As mãos entrelaçadas no travesseiro"
+  },
+  {
+   "g": "G23",
+   "kf": "TSBU_S01E03_SC009_UC01_SH21_KF_V01.png",
+   "sh": "SH21",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "Silhuetas contra a janela; fade para o preto"
+  },
+  {
+   "g": "G24",
+   "kf": "TSBU_S01E03_SC009_UC01_SH22_KF_V01.png",
+   "sh": "SH22",
+   "dur": 7.0,
+   "usar": "0,0–7,0 s",
+   "cap": "Claire na porta do banheiro, sem medo de ser olhada"
+  },
+  {
+   "g": "G25",
+   "kf": "TSBU_S01E03_SC009_UC01_SH23_KF_V01.png",
+   "sh": "SH23",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "Olivia na cama: \"...Hi.\""
+  },
+  {
+   "g": "G26",
+   "kf": "TSBU_S01E03_SC009_UC01_SH24_KF_V01.png",
+   "sh": "SH24",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "Claire atravessa o quarto"
+  },
+  {
+   "g": "G27",
+   "kf": "TSBU_S01E03_SC009_UC01_SH25_KF_V01.png",
+   "sh": "SH25",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "O beijo na janela de chuva"
+  },
+  {
+   "g": "G28",
+   "kf": "TSBU_S01E03_SC009_UC01_SH26_KF_V01.png",
+   "sh": "SH26",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "As mãos de Olivia na base das costas"
+  },
+  {
+   "g": "G29",
+   "kf": "TSBU_S01E03_SC009_UC01_SH27_KF_V01.png",
+   "sh": "SH27",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "A boca de Olivia no pescoço, por cima do ombro"
+  },
+  {
+   "g": "G30",
+   "kf": "TSBU_S01E03_SC009_UC01_SH28_KF_V01.png",
+   "sh": "SH28",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "A cabeça tomba no vidro; o fôlego embaça; fade"
+  },
+  {
+   "g": "G31",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-2S_KF_V01.png",
+   "sh": "SH29-2S",
+   "dur": 3.0,
+   "usar": "0,0–3,0 s",
+   "cap": "Depois: frente a frente, o lençol nos ombros"
+  },
+  {
+   "g": "G32",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-O_KF_V01.png",
+   "sh": "SH29-O a",
+   "dur": 2.0,
+   "usar": "0,0–2,0 s",
+   "cap": "\"Claire...\""
+  },
+  {
+   "g": "G33",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-C_KF_V01.png",
+   "sh": "SH29-C a",
+   "dur": 1.5,
+   "usar": "0,0–1,5 s",
+   "cap": "\"Mm?\""
+  },
+  {
+   "g": "G32",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-O_KF_V01.png",
+   "sh": "SH29-O b",
+   "dur": 4.5,
+   "usar": "2,0–6,5 s",
+   "cap": "os lábios se abrem; \"...Nothing. Sleep.\""
+  },
+  {
+   "g": "G33",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-C_KF_V01.png",
+   "sh": "SH29-C b",
+   "dur": 3.0,
+   "usar": "4,0–7,0 s",
+   "cap": "Claire sorri, já dormindo"
+  },
+  {
+   "g": "G32",
+   "kf": "TSBU_S01E03_SC009_UC01_SH29-O_KF_V01.png",
+   "sh": "SH29-O c",
+   "dur": 1.5,
+   "usar": "6,5–8,0 s",
+   "cap": "Olivia não fecha os olhos"
+  },
+  {
+   "g": "G35",
+   "kf": "TSBU_S01E03_SC009_UC01_SH31_KF_V01.png",
+   "sh": "SH31",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "A manhã: Claire dormindo sozinha"
+  },
+  {
+   "g": "G36",
+   "kf": "TSBU_S01E03_SC009_UC01_SH32_KF_V01.png",
+   "sh": "SH32",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "Claire acorda; o lado de Olivia vazio e morno"
+  },
+  {
+   "g": "G37",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "sh": "SH33",
+   "dur": 3.5,
+   "usar": "0,0–3,5 s",
+   "cap": "Presente: ainda olhando o corredor"
+  },
+  {
+   "g": "G37",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "sh": "SH34",
+   "dur": 4.5,
+   "usar": "3,5–8,0 s",
+   "cap": "Fecha os olhos; nada cai. CUT TO BLACK"
+  }
+ ],
+ "original": [
+  {
+   "g": "G01",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "sh": "SH01",
+   "dur": 4.0,
+   "usar": "0,0–4,0 s",
+   "cap": "Claire no ateliê, olhando o corredor escuro"
+  },
+  {
+   "g": "G02",
+   "kf": "TSBU_S01E03_SC009_UC01_SH02_KF_V01.png",
+   "sh": "SH02",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "A sala, sete anos atrás: Claire desenhando no sofá"
+  },
+  {
+   "g": "G03",
+   "kf": "TSBU_S01E03_SC009_UC01_SH03_KF_V01.png",
+   "sh": "SH03",
+   "dur": 4.0,
+   "usar": "0,0–4,0 s",
+   "cap": "A mensagem chega: 8 minutes, 9:42"
+  },
+  {
+   "g": "G04",
+   "kf": "TSBU_S01E03_SC009_UC01_SH04_KF_V01.png",
+   "sh": "SH04",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "O sorriso que ela não segura; olha o relógio e a porta"
+  },
+  {
+   "g": "G05",
+   "kf": "TSBU_S01E03_SC009_UC01_SH05_KF_V01.png",
+   "sh": "SH05",
+   "dur": 3.0,
+   "usar": "0,0–3,0 s",
+   "cap": "A chave gira na fechadura de bronze"
+  },
+  {
+   "g": "G06",
+   "kf": "TSBU_S01E03_SC009_UC01_SH06_KF_V01.png",
+   "sh": "SH06",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "Olivia na porta, encharcada"
+  },
+  {
+   "g": "G07",
+   "kf": "TSBU_S01E03_SC009_UC01_SH07-O_KF_V01.png",
+   "sh": "SH07-O",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "Olivia: \"Eight minutes.\" … \"It's raining.\" … \"Our floor.\""
+  },
+  {
+   "g": "G08",
+   "kf": "TSBU_S01E03_SC009_UC01_SH07-C_KF_V01.png",
+   "sh": "SH07-C",
+   "dur": 6.0,
+   "usar": "0,0–6,0 s",
+   "cap": "Claire: \"Eleven.\" … \"You're dripping on my floor.\""
+  },
+  {
+   "g": "G09",
+   "kf": "TSBU_S01E03_SC009_UC01_SH08_KF_V01.png",
+   "sh": "SH08",
+   "dur": 4.0,
+   "usar": "0,0–4,0 s",
+   "cap": "\"Our floor\" a desmonta; a bolsa cai"
+  },
+  {
+   "g": "G10",
+   "kf": "TSBU_S01E03_SC009_UC01_SH09A_KF_V01.png",
+   "sh": "SH09A",
+   "dur": 7.0,
+   "usar": "0,0–7,0 s",
+   "cap": "O beijo: Olivia pergunta, Claire responde"
+  },
+  {
+   "g": "G11",
+   "kf": "TSBU_S01E03_SC009_UC01_SH09B_KF_V01.png",
+   "sh": "SH09B",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "As testas juntas"
+  },
+  {
+   "g": "G34",
+   "kf": "TSBU_S01E03_SC009_UC01_SH30_KF_V01.png",
+   "sh": "SH30",
+   "dur": 5.0,
+   "usar": "0,0–5,0 s",
+   "cap": "A jaqueta molhada no chão (elipse)"
+  },
+  {
+   "g": "G36",
+   "kf": "TSBU_S01E03_SC009_UC01_SH32_KF_V01.png",
+   "sh": "SH32",
+   "dur": 8.0,
+   "usar": "0,0–8,0 s",
+   "cap": "Claire acorda; o lado de Olivia vazio e morno"
+  },
+  {
+   "g": "G37",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "sh": "SH33",
+   "dur": 3.5,
+   "usar": "0,0–3,5 s",
+   "cap": "Presente: ainda olhando o corredor"
+  },
+  {
+   "g": "G37",
+   "kf": "TSBU_S01E03_SC009_UC01_SH01_KF_V01.png",
+   "sh": "SH34",
+   "dur": 4.5,
+   "usar": "3,5–8,0 s",
+   "cap": "Fecha os olhos; nada cai. CUT TO BLACK"
+  }
+ ],
+ "dur_uncut": 219.5,
+ "dur_original": 75.0
+}
