@@ -3,6 +3,8 @@
 > **Proposta, até a aprovação das durações.** A cena tem **dois cortes** (N72): **UNCUT** (33 planos, ~3:40) e **ORIGINAL** (13 planos, ~1:15, com o SH30 no lugar do SH10 ao SH29).
 > É a última cena do EP03: entra no fim da SC009 e termina no **CUT TO BLACK. END OF EPISODE 03**. Base: o roteiro das cenas extras (N62), a decupagem (V02), a cor das lembranças (V144), Claire aos 28 realista (V174), Olivia aos 26 realista (V188), as regras UNCUT N53–N61, N72, N74.
 
+
+> **Atualização 2026-12-16 (N75): use os prompts `TSBU_S01E03_SC009_UC01_FLOW-PROMPTS_V02.md`.** Os beijos ficaram longos e com paixão (os lábios juntos de 4 a 5 s ou mais, sem bitoca). No G2, recusar take em que o beijo dure menos que o escrito no prompt.
 ## A cena em uma linha
 É a lembrança de Claire: a última noite, sete anos atrás. Olivia escreve *"I'll be home in 8 minutes"*, chega em 11, encharcada. As duas fazem amor. Olivia não dorme. De manhã, o lado dela da cama está vazio e morno, e Claire sorri, achando que ela foi fotografar a luz. No presente, Claire fecha os olhos.
 

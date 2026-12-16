@@ -3,6 +3,8 @@
 > **Proposta, até a aprovação das durações.** A V02 traz os **dois cortes** (N73): a **UNCUT**, com os 12 planos (58 s), e a **ORIGINAL**, com os 8 planos COMMON (36 s, sem mudança desde a V01, V189). Os 4 planos UNCUT_ONLY (SH03–SH06) agora têm keyframe e prompt.
 > A cena entra **entre a SC007 e a SC008**. Base: o roteiro das cenas extras (N62), a decupagem da SC007_UC01, a cor das lembranças (V144), Claire aos 28 realista (V174), Olivia aos 26 realista (V188) e a foto de Claire dormindo (V183).
 
+
+> **Atualização 2026-12-16 (N75): use os prompts `TSBU_S01E03_SC007_UC01_FLOW-PROMPTS_V03.md`.** Os beijos ficaram longos e com paixão (os lábios juntos de 4 a 5 s ou mais, sem bitoca). No G2, recusar take em que o beijo dure menos que o escrito no prompt.
 ## A cena em uma linha
 É a lembrança de Olivia: a manhã em que ela partiu, sete anos atrás. Ela não dormiu. Na UNCUT, ela olha Claire dormir, tira uma mecha do rosto dela e beija o ombro dela. A mão sobe para acordar Claire, **para a um sopro do rosto e volta**. Ela fotografa Claire dormindo e não a acorda. Nenhuma fala.
 
