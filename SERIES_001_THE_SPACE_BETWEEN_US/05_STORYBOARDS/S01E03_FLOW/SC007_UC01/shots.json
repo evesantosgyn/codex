@@ -1,0 +1,132 @@
+[
+ {
+  "sh": "SH01",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH01_KF_V01.png"
+  ],
+  "dur": 3.0,
+  "usar": "0,0–3,0 s",
+  "cap": "Olivia na van fecha os olhos",
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA (today, 33)"
+  ],
+  "memoria": false,
+  "som": "The rain starting on the van roof; the muffled street.",
+  "classe": "COMMON"
+ },
+ {
+  "sh": "SH02",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH02_KF_V01.png"
+  ],
+  "dur": 5.0,
+  "usar": "0,0–5,0 s",
+  "cap": "Os olhos de Olivia aos 26, abertos",
+  "loc": "REF_QUARTO",
+  "chars": [
+   "OLIVIA (seven years ago, 26)"
+  ],
+  "memoria": true,
+  "som": "The city at dawn, very far; one bird.",
+  "classe": "COMMON"
+ },
+ {
+  "sh": "SH07",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH07_KF_V01.png"
+  ],
+  "dur": 6.0,
+  "usar": "0,0–6,0 s",
+  "cap": "A mão sobe, para a um sopro do rosto e volta",
+  "loc": "REF_QUARTO",
+  "chars": [
+   "OLIVIA (seven years ago, 26)",
+   "CLAIRE (seven years ago, 28)"
+  ],
+  "memoria": true,
+  "som": "Claire's slow breathing; Olivia's breath HELD off screen; the faint dawn outside.",
+  "classe": "COMMON"
+ },
+ {
+  "sh": "SH08",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH08_KF_V01.png"
+  ],
+  "dur": 5.0,
+  "usar": "0,0–5,0 s",
+  "cap": "Olivia com a camisa de Claire e a câmera",
+  "loc": "REF_QUARTO",
+  "chars": [
+   "OLIVIA (seven years ago, 26)"
+  ],
+  "memoria": true,
+  "som": "The cotton of the shirt; a tiny click of the focus ring; the dawn outside.",
+  "classe": "COMMON"
+ },
+ {
+  "sh": "SH09",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH09_KF_V01.png"
+  ],
+  "dur": 4.0,
+  "usar": "0,0–4,0 s",
+  "cap": "Pelo visor: Claire dormindo",
+  "loc": "REF_QUARTO",
+  "chars": [
+   "CLAIRE (seven years ago, 28)"
+  ],
+  "memoria": true,
+  "som": "Silence; the held breath of the person looking.",
+  "classe": "COMMON"
+ },
+ {
+  "sh": "SH10",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH10_KF_V01.png"
+  ],
+  "dur": 2.0,
+  "usar": "0,0–2,0 s",
+  "cap": "O clique do obturador",
+  "loc": "REF_QUARTO",
+  "chars": [
+   "OLIVIA (seven years ago, 26)"
+  ],
+  "memoria": true,
+  "som": "THE CLICK of the shutter: the only strong sound of the scene.",
+  "classe": "COMMON"
+ },
+ {
+  "sh": "SH11",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH11_KF_V01.png"
+  ],
+  "dur": 5.0,
+  "usar": "0,0–5,0 s",
+  "cap": "Os olhos enchem; nada cai",
+  "loc": "REF_QUARTO",
+  "chars": [
+   "OLIVIA (seven years ago, 26)"
+  ],
+  "memoria": true,
+  "som": "After the click, one sustained note enters softly (music in post, not generated); the dawn.",
+  "classe": "COMMON"
+ },
+ {
+  "sh": "SH12",
+  "kf": [
+   "TSBU_S01E03_SC007_UC01_SH12_KF_V01.png"
+  ],
+  "dur": 6.0,
+  "usar": "0,0–6,0 s",
+  "cap": "Olivia abre os olhos na van; June entra",
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA (today, 33)",
+   "JUNE"
+  ],
+  "memoria": false,
+  "som": "The rain on the roof; the driver's door opening and closing; the sustained note fades into the rain.",
+  "classe": "COMMON"
+ }
+]
