@@ -1,0 +1,340 @@
+[
+ {
+  "geracao": "G01",
+  "kf": "TSBU_S01E03_SC009_SH01_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH01",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "Claire, de casaco, diante da parede de fotos"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [
+   "CLAIRE"
+  ],
+  "som": "The muffled rain outside; the low hum of the computer.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G02",
+  "kf": "TSBU_S01E03_SC009_SH02_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH02",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "As mãos tiram a moldura da parede"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "The frame lifting off the nail; a tiny scrape.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G03",
+  "kf": "TSBU_S01E03_SC009_SH03_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH03",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "A moldura deitada na mesa; a tira ao lado"
+   },
+   {
+    "sh": "SH06",
+    "dur": 2.0,
+    "usar": "4,0–6,0 s",
+    "cap": "Ela devolve a tira à mesa"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "The glass of the frame on the wood; the strip laid down.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G04",
+  "kf": "TSBU_S01E03_SC009_SH04_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH04",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "A tira contra a luz da tela; a foto embaixo"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "The low hum of the computer; the rain outside.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G05",
+  "kf": "TSBU_S01E03_SC009_SH05_KF_V05.png",
+  "planos": [
+   {
+    "sh": "SH05",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Claire olha a tira contra a luz"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [
+   "CLAIRE"
+  ],
+  "som": "Her breath; the hum of the computer.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G06",
+  "kf": "TSBU_S01E03_SC009_SH07_KF_V02.png",
+  "planos": [
+   {
+    "sh": "SH07",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Os contatos param em \"Olivia\""
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "Silence; the rain outside.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G07",
+  "kf": "TSBU_S01E03_SC009_SH08_KF_V02.png",
+  "planos": [
+   {
+    "sh": "SH08",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "A conversa antiga; \"You kept them.\" no campo"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "Silence.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G08",
+  "kf": "TSBU_S01E03_SC009_SH09_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH09",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Claire, o polegar parado; uma pausa longa"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [
+   "CLAIRE"
+  ],
+  "som": "Silence; her held breath.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G09",
+  "kf": "TSBU_S01E03_SC009_SH10_KF_V01.png",
+  "planos": [
+   {
+    "sh": "SH10",
+    "dur": 2.0,
+    "usar": "0,0–2,0 s",
+    "cap": "Enviado: \"You kept them.\" · Delivered"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "The soft send sound (added in post).",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G10",
+  "kf": "TSBU_S01E03_SC009_SH11_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH11",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "O celular acende na caixa; Olivia prende o ar"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA"
+  ],
+  "som": "The rain on the roof; the engine idling; the phone's short vibration on the metal.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G11",
+  "kf": "TSBU_S01E03_SC009_SH12_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH12",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Na tela: \"Claire\" · \"You kept them.\""
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [],
+  "som": "THE VIBRATION on the metal; the rain on the roof.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G12",
+  "kf": "TSBU_S01E03_SC009_SH13_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH13",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "Olivia olha o nome; os olhos enchem, nada cai"
+   },
+   {
+    "sh": "SH17",
+    "dur": 2.0,
+    "usar": "4,0–6,0 s",
+    "cap": "Uma respiração; ela envia"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "OLIVIA"
+  ],
+  "som": "Her breath; the rain; the soft send sound (in post).",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G13",
+  "kf": "TSBU_S01E03_SC009_SH14_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH14",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "June vira o rosto para a própria janela"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [
+   "JUNE"
+  ],
+  "som": "The rain on her window; the engine idling.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G14",
+  "kf": "TSBU_S01E03_SC009_SH15_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH15",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Olivia digita uma linha longa e apaga"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [],
+  "som": "Soft keyboard taps; the rain.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G15",
+  "kf": "TSBU_S01E03_SC009_SH16_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH16",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "\"So did you.\"; o dedo vai ao enviar"
+   }
+  ],
+  "loc": "REF_VAN",
+  "chars": [],
+  "som": "Silence; the rain.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G16",
+  "kf": "TSBU_S01E03_SC009_SH18_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH18",
+    "dur": 2.0,
+    "usar": "0,0–2,0 s",
+    "cap": "O celular de Claire vibra: \"Olivia\" · \"So did you.\""
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "THE VIBRATION on the wood.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G17",
+  "kf": "TSBU_S01E03_SC009_SH19_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH19",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Claire lê. Quase sem ar"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [
+   "CLAIRE"
+  ],
+  "som": "Her caught breath; the rain outside.",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G18",
+  "kf": "TSBU_S01E03_SC009_SH20_KF_V04.png",
+  "planos": [
+   {
+    "sh": "SH20",
+    "dur": 3.0,
+    "usar": "0,0–3,0 s",
+    "cap": "Claire ergue os olhos para a parede"
+   },
+   {
+    "sh": "SH22",
+    "dur": 3.0,
+    "usar": "3,0–6,0 s",
+    "cap": "Ela não a põe de volta. Fica"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [
+   "CLAIRE"
+  ],
+  "som": "The rain outside; then the closing music enters (in post).",
+  "classe": "COMMON"
+ },
+ {
+  "geracao": "G19",
+  "kf": "TSBU_S01E03_SC009_SH21_KF_V01.png",
+  "planos": [
+   {
+    "sh": "SH21",
+    "dur": 4.0,
+    "usar": "0,0–4,0 s",
+    "cap": "O espaço vazio na parede"
+   }
+  ],
+  "loc": "REF_AT",
+  "chars": [],
+  "som": "The muffled rain.",
+  "classe": "COMMON"
+ }
+]
