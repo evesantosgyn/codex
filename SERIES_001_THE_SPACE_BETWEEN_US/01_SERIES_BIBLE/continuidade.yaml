@@ -177,6 +177,7 @@ personagens:
     status_visual: "APROVADO (V53, 2026-11-17)"
     referencia: 02_CHARACTERS/ABEL_ORTIZ/abel-ortiz_identity-pack.png
     referencia_realista: "02_CHARACTERS/ABEL_ORTIZ/abel_REALISTA_retrato_V01.png (V195, 2026-12-16, sha256 f5ea9a9e5fcd792a…); a partir do EP04 no Flow"
+    referencia_realista_corpo: "02_CHARACTERS/ABEL_ORTIZ/abel_REALISTA_corpo_V01.png (V196, sha256 018a91763c8d6177…): cardigã verde-escuro, camisa azul-clara, cinto marrom, calça cinza de lã, sapatos marrons"
     ficha: 02_CHARACTERS/ABEL_ORTIZ/ficha.md
     idade: 74
     profissao: "Antigo dono da loja de ferragens em frente à fábrica (41 anos); hoje a loja é uma loja de velas"
