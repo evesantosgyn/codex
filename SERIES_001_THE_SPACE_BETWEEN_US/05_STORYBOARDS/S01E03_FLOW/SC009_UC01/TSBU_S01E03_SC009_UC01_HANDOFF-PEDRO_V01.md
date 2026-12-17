@@ -1,5 +1,7 @@
 # TSBU · S01E03 · SC009_UC01 "Eight Minutes" · Entrega para o Pedro (Flow) V01
 
+> **Atualização 2026-12-17 (N77): use `TSBU_S01E03_SC009_UC01_FLOW-PROMPTS_V04.md`.** Mesma cena, em linguagem neutra e fotográfica para os filtros do Flow. O gemido entra só na pós (N61). Se o Flow recusar mesmo assim, o plano é seu (P-24).
+
 > **Atualização 2026-12-17 (N76):** gerar SEMPRE no modo **frames para vídeo**, com o keyframe no campo do **frame inicial** (nunca como ingrediente) e duração **8 s**. Conferir o primeiro frame de cada take: se não for idêntico ao keyframe, ou se vier com menos de 8 s, **descartar na hora**. Nos planos fechados de mãos e corpo, anexar só o keyframe, sem foto de locação.
 > **Use os prompts `TSBU_S01E03_SC009_UC01_FLOW-PROMPTS_V03.md`** (N76: G03, G05, G16–G20, G22, G28 e G29 reescritos; o resto igual à V02).
 
