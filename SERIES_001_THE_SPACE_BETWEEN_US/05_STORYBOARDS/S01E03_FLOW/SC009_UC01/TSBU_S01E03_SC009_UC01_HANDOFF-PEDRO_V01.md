@@ -1,5 +1,8 @@
 # TSBU · S01E03 · SC009_UC01 "Eight Minutes" · Entrega para o Pedro (Flow) V01
 
+> **Atualização 2026-12-17 (N76):** gerar SEMPRE no modo **frames para vídeo**, com o keyframe no campo do **frame inicial** (nunca como ingrediente) e duração **8 s**. Conferir o primeiro frame de cada take: se não for idêntico ao keyframe, ou se vier com menos de 8 s, **descartar na hora**. Nos planos fechados de mãos e corpo, anexar só o keyframe, sem foto de locação.
+> **Use os prompts `TSBU_S01E03_SC009_UC01_FLOW-PROMPTS_V03.md`** (N76: G03, G05, G16–G20, G22, G28 e G29 reescritos; o resto igual à V02).
+
 > **Proposta, até a aprovação das durações.** A cena tem **dois cortes** (N72): **UNCUT** (33 planos, ~3:40) e **ORIGINAL** (13 planos, ~1:15, com o SH30 no lugar do SH10 ao SH29).
 > É a última cena do EP03: entra no fim da SC009 e termina no **CUT TO BLACK. END OF EPISODE 03**. Base: o roteiro das cenas extras (N62), a decupagem (V02), a cor das lembranças (V144), Claire aos 28 realista (V174), Olivia aos 26 realista (V188), as regras UNCUT N53–N61, N72, N74.
 

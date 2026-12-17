@@ -1,5 +1,7 @@
 # TSBU · S01E03 · SC007_UC01 "Morning Light" · Entrega para o Pedro (Flow) V02
 
+> **Atualização 2026-12-17 (N76):** gerar SEMPRE no modo **frames para vídeo**, com o keyframe no campo do **frame inicial** (nunca como ingrediente) e duração **8 s**. Conferir o primeiro frame de cada take: se não for idêntico ao keyframe, ou se vier com menos de 8 s, **descartar na hora**. Nos planos fechados de mãos e corpo, anexar só o keyframe, sem foto de locação.
+
 > **Proposta, até a aprovação das durações.** A V02 traz os **dois cortes** (N73): a **UNCUT**, com os 12 planos (58 s), e a **ORIGINAL**, com os 8 planos COMMON (36 s, sem mudança desde a V01, V189). Os 4 planos UNCUT_ONLY (SH03–SH06) agora têm keyframe e prompt.
 > A cena entra **entre a SC007 e a SC008**. Base: o roteiro das cenas extras (N62), a decupagem da SC007_UC01, a cor das lembranças (V144), Claire aos 28 realista (V174), Olivia aos 26 realista (V188) e a foto de Claire dormindo (V183).
 

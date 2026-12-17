@@ -1,5 +1,7 @@
 # TSBU · S01E03 · SC007_UC01 "Morning Light" · Prompts do Flow (Omni) V03
 
+> **Atualização 2026-12-17 (N76):** gerar SEMPRE no modo **frames para vídeo**, com o keyframe no campo do **frame inicial** (nunca como ingrediente) e duração **8 s**. Conferir o primeiro frame de cada take: se não for idêntico ao keyframe, ou se vier com menos de 8 s, **descartar na hora**. Nos planos fechados de mãos e corpo, anexar só o keyframe, sem foto de locação.
+
 > Proposta, não é decisão até o G2. Dois cortes (N73): **UNCUT** (12 planos) e **ORIGINAL** (8 planos COMMON, os mesmos prompts da V01, sem mudança). Um prompt por plano, literal (P-28). Cada geração: 8 s, 16:9, keyframe como primeiro quadro; o corte usa só a janela "usar".
 
 > **V03 (2026-12-16, N75):** o beijo no ombro do SH05 ficou longo: os lábios de Olivia ficam no ombro de 0 a 6 s, sem levantar; continua terno, porque Claire dorme e não acorda. O resto é igual à V02.

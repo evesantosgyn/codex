@@ -40,7 +40,7 @@
    "g": "G03",
    "kf": "TSBU_S01E03_SC009_UC01_SH03_KF_V01.png",
    "classe": "COMMON",
-   "loc": "REF_SALA",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -50,7 +50,8 @@
      "usar": "0,0–4,0 s",
      "cap": "A mensagem chega: 8 minutes, 9:42"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G04",
@@ -74,7 +75,7 @@
    "g": "G05",
    "kf": "TSBU_S01E03_SC009_UC01_SH05_KF_V01.png",
    "classe": "COMMON",
-   "loc": "REF_ENTRADA",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -84,7 +85,8 @@
      "usar": "0,0–3,0 s",
      "cap": "A chave gira na fechadura de bronze"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G06",
@@ -268,7 +270,7 @@
    "g": "G16",
    "kf": "TSBU_S01E03_SC009_UC01_SH14_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -278,13 +280,14 @@
      "usar": "0,0–8,0 s",
      "cap": "O primeiro botão: Olivia espera, Claire abre"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G17",
    "kf": "TSBU_S01E03_SC009_UC01_SH15_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -294,13 +297,14 @@
      "usar": "0,0–7,0 s",
      "cap": "A boca na clavícula"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G18",
    "kf": "TSBU_S01E03_SC009_UC01_SH16_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -310,13 +314,14 @@
      "usar": "0,0–6,0 s",
      "cap": "A mão nas costelas, abaixo da renda"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G19",
    "kf": "TSBU_S01E03_SC009_UC01_SH17_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -326,13 +331,14 @@
      "usar": "0,0–5,0 s",
      "cap": "A mão de Claire agarra o lençol"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G20",
    "kf": "TSBU_S01E03_SC009_UC01_SH18_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -342,7 +348,8 @@
      "usar": "0,0–6,0 s",
      "cap": "Os dedos de Claire nas costas de Olivia"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G21",
@@ -366,7 +373,7 @@
    "g": "G22",
    "kf": "TSBU_S01E03_SC009_UC01_SH20_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -376,7 +383,8 @@
      "usar": "0,0–6,0 s",
      "cap": "As mãos entrelaçadas no travesseiro"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G23",
@@ -470,7 +478,7 @@
    "g": "G28",
    "kf": "TSBU_S01E03_SC009_UC01_SH26_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -480,13 +488,14 @@
      "usar": "0,0–6,0 s",
      "cap": "As mãos de Olivia na base das costas"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G29",
    "kf": "TSBU_S01E03_SC009_UC01_SH27_KF_V01.png",
    "classe": "UNCUT_ONLY",
-   "loc": "REF_QN",
+   "loc": null,
    "chars": [],
    "memoria": true,
    "cortes": [
@@ -496,7 +505,8 @@
      "usar": "0,0–6,0 s",
      "cap": "A boca de Olivia no pescoço, por cima do ombro"
     }
-   ]
+   ],
+   "n76": "so o keyframe como frame inicial"
   },
   {
    "g": "G30",
