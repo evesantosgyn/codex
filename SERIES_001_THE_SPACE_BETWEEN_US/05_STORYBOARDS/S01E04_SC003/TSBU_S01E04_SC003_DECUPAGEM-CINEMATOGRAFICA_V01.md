@@ -1,6 +1,6 @@
 # S01E04 SC003 "Abel's Albums" — Decupagem cinematográfica
 
-2026-12-20 · Showrunner GL AI · base aprovada: roteiro V1.1 (N66), escaleta (N64), Abel realista (V195–V196), looks de sábado realistas de Claire (V198) e Olivia (V199), o apartamento de Abel, o álbum de 1986 e o envelope (V153), clima do EP04 (sábado, 25 de outubro, céu limpo e frio; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203, V205, V207), música (V206) · **PROPOSTA, a aprovar antes dos keyframes**
+2026-12-20 · Showrunner GL AI · base aprovada: roteiro V1.1 (N66), escaleta (N64), Abel realista (V195–V196), looks de sábado realistas de Claire (V198) e Olivia (V199), o apartamento de Abel, o álbum de 1986 e o envelope (V153), clima do EP04 (sábado, 25 de outubro, céu limpo e frio; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203, V205, V207), música (V206) · **APROVADA (N80, Evelin, 2026-12-20)**
 
 ## A cena
 
@@ -94,7 +94,7 @@ Keyframes previstos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC003_SH##_KF_V01
 | Foley | O álbum pesado, as páginas; o bule e a xícara; o tripé; a caneta no papel; os casacos; o envelope e o barbante; a lona da bolsa | SH07–SH09, SH18, SH19, SH23, SH28, SH29 |
 | SFX | O zumbido baixo da câmera de Olivia | SH03 |
 | **O relógio cuco** | **Parado: nenhum tique-taque.** É o detalhe | SH01 |
-| Música | **Proposta (V206):** uma deixa só, a da ternura. **Piano solo, poucas notas, intensidade 1**, entra na pausa antes do SH21 e segue baixa no SH22–SH23; **para seco no SH24**, em cima de *"letters"*. Do SH24 ao fim, sem música: o silêncio é o perigo. Referência em palavras: um piano íntimo de cinema independente, de sala pequena, com muito espaço entre as notas. Trilha original ou biblioteca licenciada para monetização | SH21–SH23 |
+| Música | **Aprovada (N80, V206):** uma deixa só, a da ternura. **Piano solo, poucas notas, intensidade 1**, entra na pausa antes do SH21 e segue baixa no SH22–SH23; **para seco no SH24**, em cima de *"letters"*. Do SH24 ao fim, sem música: o silêncio é o perigo. Referência em palavras: um piano íntimo de cinema independente, de sala pequena, com muito espaço entre as notas. Trilha original ou biblioteca licenciada para monetização | SH21–SH23 |
 
 ## Referências
 
@@ -111,7 +111,7 @@ Keyframes previstos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC003_SH##_KF_V01
 - **Abel (74):**
     - cabelo grisalho penteado com cuidado; bigode grisalho curto; olhos castanhos com rugas de riso; nariz marcado;
     - cardigã de lã verde-escuro abotoado sobre camisa azul-clara passada, **os óculos de leitura no bolso da camisa**; calça cinza de lã; sapatos marrons gastos;
-    - mãos grandes e gastas; **uma pequena cicatriz no polegar direito** (o cânone diz "num polegar"; **proposta: o direito**, para fixar a continuidade).
+    - mãos grandes e gastas; **uma pequena cicatriz no polegar direito** (fixado no direito, N80).
 - **Claire:**
     - o rosto realista, **franja**, olhos castanhos, pele clara sem sardas fortes, **batom vinho** (o traço fixo dela; sem batom só no pijama);
     - suéter de cashmere marrom-chocolate de gola redonda, casaco longo cinza-chumbo **aberto** (no sofá, tirado e dobrado ao lado; na porta, vestido), jeans preto, botas pretas de salto bloco;
