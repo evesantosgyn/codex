@@ -74,3 +74,15 @@ ABEL (74): the man in the Abel reference, the same face; carefully combed grey h
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and real wrinkles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH05 · Claire no sofá (= SH14, SH16, SH22, SH25)
+
+- **O plano:** Claire, close, no sofá, 85 mm, parado
+- **Anexar:** `claire_REALISTA_retrato_V02.png` e `SH02 aprovado`
+
+```
+The same afternoon, the same room, the same woman and the same cool light as the attached wide shot. Static close-up, 85mm, symmetrical and still. CLAIRE, the woman in the FIRST image, sits on the small sofa with the red-and-cream crochet throw, framed from mid-chest up, centered, her body facing the camera and her face turned slightly toward the LEFT of the frame, toward the old man in the armchair (out of frame). Her eyes are on him; a precise, composed face, lips closed, about to correct him. Behind her, soft and out of focus: shelves crowded with photo albums and shoe boxes and a framed black-and-white street photo on a grey plaster wall. She sits on the cooler side of the room, away from the window: soft neutral daylight on her face, a faint warm touch from the table lamp at the LEFT edge of the frame. At the RIGHT edge of the frame, very soft and out of focus, a sliver of a cream knit sleeve and a camera tripod leg.
+
+CLAIRE (37, architect): the woman in the Claire reference, the same face; curtain bangs; dark-brown wavy hair past her shoulders; brown eyes; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a chocolate-brown cashmere crew-neck sweater; small gold hoops; a thin chain with a small dark-red teardrop pendant; NO rings.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
