@@ -1,0 +1,17 @@
+# TSBU · S01E04 · SC005 "Almost" · prompts dos keyframes realistas · V01
+
+> Método da V205: cada plano é uma **foto nova no Gemini**, com **no máximo dois anexos**. Decupagem aprovada (N82). Todo prompt termina no bloco LOOK. Luz: **pôr do sol (~17h45)**, a janela em arco inteira dourada, mais laranja que na SC004, o sol entre as duas, de perfil; no salão, os últimos feixes longos no piso; **o SH19 já esfriando**. Nos planos a duas, **Claire à ESQUERDA (lado da janela), Olivia à DIREITA (lado do salão)**. Nenhum toque, nenhum beijo, nenhum texto legível.
+
+## SH02 · O silêncio: as duas de perfil, a janela entre elas
+
+- **O plano:** plano a duas, de perfil, a janela inteira dourada entre elas, 35 mm
+- **Anexar:** `TSBU_S01E04_SC004_SH16_KF_V01.png` (Claire na janela) e `TSBU_S01E04_SC004_SH20_KF_V01.png` (Olivia, a câmera e a bolsa)
+
+```
+A real photograph, a film still, medium-wide two-shot in strict PROFILE, 35mm, on the plank walkway of a pipe scaffold high inside an old red-brick factory, at sunset. Behind and between them, the big ARCHED window of small square panes fills the background, entirely glowing gold-orange with the low sun; dust floating in the beams; the worn planks lit warm; a rusty pipe guardrail on the RIGHT, with the empty hall far below, cold and dim.
+On the LEFT, in profile facing RIGHT, CLAIRE, the woman in the FIRST image, standing still, her arms down, the yellow tape measure loose in one hand: curtain bangs, dark-brown wavy hair, the long charcoal wool coat OPEN over the chocolate-brown sweater, black jeans, black block-heel boots, small gold hoops, the dark-red teardrop pendant, the SILVER watch ONLY on her LEFT wrist, NO rings.
+On the RIGHT, in profile facing LEFT, about a step and a half away from her, OLIVIA, the woman in the SECOND image, standing still, the boxy black-and-silver medium-format camera now hanging on its strap against her chest, her hands lowered: dark-blond wavy hair LOOSE, a CLOSED cream chunky cable-knit sweater with the sleeves pushed up, light-blue jeans, brown boots, over-ear headphones around her neck; NO watch; ONE thin gold ring on her RIGHT hand only. Just behind her on the RIGHT, the olive-green canvas bag hangs by its leather strap on the guardrail over the drop, its flap open, a brown-paper bundle tied with string visible inside.
+They look at each other across the gap of gold light. Nobody moves. They do not touch.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways lit by the backlight; late-October sunset light, warm gold-orange backlight from the window, rim light on both profiles, the faces in soft warm shade; deep shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```

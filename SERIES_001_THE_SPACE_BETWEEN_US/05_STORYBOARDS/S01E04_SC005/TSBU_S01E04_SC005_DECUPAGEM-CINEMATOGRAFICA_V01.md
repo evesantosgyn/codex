@@ -1,6 +1,6 @@
 # S01E04 SC005 "Almost" — Decupagem cinematográfica
 
-2026-12-20 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta (N64, E8), decupagem e keyframes da SC004 (N81, V210), os looks de sábado realistas de Claire (V198) e Olivia (V199), o andar de cima da fábrica (V153: `S01E04_LOC_FABRICA-ANDAR-SUPERIOR_SOL_V01.png`), o envelope e as cartas (`S01E04_PROP_ENVELOPE-CARTAS_V01.png`), clima do EP04 (sábado, 25 de outubro; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203, V205, V207, V209, V210), música (V206) · **PROPOSTA (não aprovada)**
+2026-12-20 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta (N64, E8), decupagem e keyframes da SC004 (N81, V210), os looks de sábado realistas de Claire (V198) e Olivia (V199), o andar de cima da fábrica (V153: `S01E04_LOC_FABRICA-ANDAR-SUPERIOR_SOL_V01.png`), o envelope e as cartas (`S01E04_PROP_ENVELOPE-CARTAS_V01.png`), clima do EP04 (sábado, 25 de outubro; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203, V205, V207, V209, V210), música (V206) · **APROVADA (N82, Evelin, 2026-12-20)**
 
 ## A cena
 
