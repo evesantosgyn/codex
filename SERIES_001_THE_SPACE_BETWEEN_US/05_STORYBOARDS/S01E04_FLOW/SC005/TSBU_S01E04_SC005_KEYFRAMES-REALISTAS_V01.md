@@ -148,3 +148,14 @@ A real photograph, a film still, low angle right at floor level, 35mm, shallow d
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn wood, old paper, torn brown paper, canvas); late-October sunset light, a warm gold-orange beam with glowing dust, deep shadows around it; muted colors, soft film grain, shallow depth of field, a slight motion blur on the flying letters. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable words on the letters, no readable signs, logos or brands.
 ```
+
+## SH19 · O salão de baixo: a luz esfria
+
+- **O plano:** contra-plongée, 24 mm, do chão do salão: as cartas espalhadas em primeiro plano, o andaime no alto com as duas pequenas no guarda-corpo, olhando para baixo; a luz baixando e esfriando
+- **Anexar:** `TSBU_S01E04_SC005_SH16_KF_V01.png` (as cartas, o salão) e `TSBU_S01E04_SC004_SH11_KF_V01.png` (o andaime e as duas vistas de baixo)
+
+```
+A real photograph, a film still, low angle from the floor of the empty factory hall looking UP, 24mm, deep focus: in the near foreground, on the worn wooden planks, the scattered old cream envelopes and the torn brown paper from the FIRST image, the olive-green bag on its side, the snapped string; high above, the tall scaffold from the SECOND image against the row of arched windows, and at its top, small, at the rusty guardrail, two women side by side looking DOWN at the floor, motionless: on the LEFT a dark-haired woman with bangs in a long charcoal coat, on the RIGHT a dark-blond woman in a cream chunky sweater; their faces too small to read, only their posture: still, a little apart from each other. The light is changing: the last thin stripe of gold sun is fading off the high windows, the hall turning cool blue-grey, dust settling in the air. No text.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; late-October dusk, the last warm gold fading into cool blue-grey shadow; muted colors, soft film grain, a sense of height and silence. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable words on the letters, no readable signs, logos or brands.
+```
