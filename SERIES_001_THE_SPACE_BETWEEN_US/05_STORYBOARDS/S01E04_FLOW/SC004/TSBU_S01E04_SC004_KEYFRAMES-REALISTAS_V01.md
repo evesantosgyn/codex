@@ -123,3 +123,13 @@ The same moment and the same place as the SECOND image, now a medium shot, 50mm,
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field, gentle lens flare. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands, no readable numbers on the tape.
 ```
+## SH17 · Olivia, close: não ajuda, olha (serve também ao SH24)
+
+- **O plano:** Olivia, close, 85 mm; olha Claire (fora do quadro, à ESQUERDA); o corrimão de tubo desfocado em primeiro plano
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` e `TSBU_S01E04_SC004_SH16_KF_V01.png`
+
+```
+The same moment and the same place as the SECOND image, now a close-up, 85mm, shallow depth of field, on OLIVIA, the woman in the FIRST image (the same face as in both images), standing on the high wooden walkway, framed from the chest up, her face turned a little to the LEFT of the frame, her eyes resting on someone off-screen to the LEFT who is measuring the window; she does not move to help, she only looks: still, quiet, tender and a little caught, lips closed and soft, no smile. Hazel-green eyes, light soft freckles, ONE small mole just below her lower lip on HER LEFT side (the viewer's right), nothing else on the chin; natural lips, no lipstick; dark-blond wavy hair worn LOOSE, nothing on top of her head; a CLOSED cream chunky cable-knit crew-neck sweater; over-ear headphones around her neck; the brown leather strap of her olive-green canvas bag across her chest; small gold hoops; NO watch. Golden late-afternoon light from the great arched window at the LEFT falls warm across her face; behind her, out of focus, the dark roof trusses and the dim hall. In the soft foreground at the bottom of the frame, a blurred steel scaffold handrail tube crossing the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, light freckles only; real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
