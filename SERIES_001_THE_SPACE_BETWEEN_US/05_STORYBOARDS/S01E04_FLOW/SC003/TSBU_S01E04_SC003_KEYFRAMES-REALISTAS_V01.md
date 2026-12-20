@@ -154,3 +154,13 @@ OLIVIA (34, photographer and filmmaker): the woman in the Olivia reference, the 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real freckles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH18 · o chá que ninguém pediu
+
+- **O plano:** insert, Abel serve chá numa xícara, 100 mm, parado
+- **Anexar:** `SH07 aprovado`
+
+```
+The same afternoon, the same room and the same cool light as the attached image. Static macro insert, 100mm, very shallow depth of field; no face in the frame. On the small wooden side table next to the armchair, beside the stack of photo albums: an old white porcelain teapot with blue flower decoration, held and tilted by a big, worn old man's hand coming in from the LEFT, the cuff of a dark-green knit cardigan at his wrist, pours a thin stream of amber tea into a matching porcelain cup with blue flowers on a saucer. A little steam rises from the cup. A second, empty cup waits on its saucer. The warm pool of the table lamp touches the porcelain; the rest falls into cool daylight and soft shadow.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural textures of porcelain, old wood and skin with real wrinkles; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
