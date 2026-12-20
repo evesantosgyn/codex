@@ -193,3 +193,13 @@ A real photograph, a film still, extreme close-up looking straight DOWN into the
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (matte ground glass, black metal, leatherette); late-October golden hour; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no numbers or markings other than the fine plain grid lines, no brand names.
 ```
+## SH27 · Insert: o polegar no disparador, CLICK
+
+- **O plano:** insert, 100 mm; o polegar de Olivia aperta o disparador da câmera de médio formato
+- **Anexar:** `TSBU_S01E04_SC004_SH19_KF_V01.png` (a câmera e as mãos) e `TSBU_S01E04_SC004_SH20_KF_V01.png` (a luz e o figurino)
+
+```
+A real photograph, a film still, extreme close-up insert, 100mm, very shallow depth of field, on the SAME boxy black-and-silver medium-format camera as in the FIRST image, held at waist height by the woman from the SECOND image, in the same golden light. Her RIGHT hand (one thin gold ring on the ring finger) grips the side of the camera body, and her THUMB presses down firmly on the small round chrome shutter release button on the front corner of the body: the exact instant of the click, the thumb tip slightly flattened by the pressure. The black leatherette and worn chrome edges catch warm golden late-afternoon light; behind, completely out of focus, the cream chunky-knit sweater and a warm golden blur. No face in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (black leatherette, worn chrome, skin with pores and fine lines on the knuckle); late-October golden hour, warm and low, deep shadows; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no brand names, no readable numbers or markings on the camera.
+```
