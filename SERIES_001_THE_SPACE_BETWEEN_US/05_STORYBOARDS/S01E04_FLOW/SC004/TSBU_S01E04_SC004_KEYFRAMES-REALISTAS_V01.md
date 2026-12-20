@@ -83,3 +83,13 @@ A real photograph, a film still, wide shot, 24mm, camera low near the floor, ins
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture; real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos, brands or labels on the hard hats.
 ```
+## SH12 · Olivia, de baixo, ao pé da escada (serve também ao SH14)
+
+- **O plano:** Olivia, plano médio de baixo para cima, 50 mm; olha para cima, para Claire (fora do quadro, acima, à ESQUERDA)
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` e `TSBU_S01E04_SC004_SH11_KF_V01.png`
+
+```
+The same moment and the same place as the SECOND image, now a medium shot from a low angle, 50mm, camera below chest height looking up, on OLIVIA, the woman in the FIRST image (the same face as in both images). She stands at the foot of the old steel scaffold ladder, framed from the waist up, her head tilted back and her eyes looking UP and to the LEFT of the frame toward someone climbing above, one eyebrow raised, a dry amused half-smile, about to ask a question. Hazel-green eyes, light soft freckles, ONE small mole just below her lower lip on HER LEFT side (the viewer's right), nothing else on the chin; natural lips, no lipstick; dark-blond wavy hair worn LOOSE; a cream chunky cable-knit sweater; over-ear headphones around her neck; an olive-green canvas bag with brown leather straps across her body; a thin manila folder held against her chest; small gold hoops; NO watch. Behind her and above, slightly out of focus: the steel scaffold tubes and planks, the tall arched windows glowing with low amber late-afternoon sun, the dark wooden roof trusses of the empty factory hall. Warm amber rim light on her hair from the windows, her face in soft, cooler light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, light freckles only; real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
