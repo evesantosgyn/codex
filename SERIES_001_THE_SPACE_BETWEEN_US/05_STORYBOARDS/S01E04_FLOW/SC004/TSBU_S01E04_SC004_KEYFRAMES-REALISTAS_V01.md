@@ -173,3 +173,13 @@ The same moment, place and golden backlight as the SECOND image, now a medium sh
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands, no readable numbers on the tape.
 ```
+## SH22 · Claire, close: "Don't." (serve também ao SH25 e ao SH28)
+
+- **O plano:** Claire, close, 85 mm, virando o rosto para a DIREITA, para Olivia
+- **Anexar:** `claire_REALISTA_retrato_V02.png` e `TSBU_S01E04_SC004_SH21_KF_V01.png`
+
+```
+The same moment, place and golden light as the SECOND image, now a close-up, 85mm, shallow depth of field, on CLAIRE, the woman in the FIRST image (the same face as in both images), at the great arched window on the high walkway, framed from the shoulders up. She has just turned her face to the RIGHT of the frame, away from the window, toward someone standing a few steps away on the right; her eyes meet that person's, steady and bare, her lips just parted on a single quiet word; not angry: unguarded, almost pleading, the composure gone for a second. Curtain bangs; dark-brown wavy hair past her shoulders, lit at the edges from behind; brown eyes catching the light; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a long charcoal wool coat worn OPEN over a chocolate-brown cashmere crew-neck sweater; small gold hoops; a thin chain with a small dark-red teardrop pendant. The golden late-afternoon sun from the arched window now comes from BEHIND her at the LEFT, rimming her hair and cheek in gold, her face in soft warm bounce light; the background out of focus, warm shadow and the blurred iron window frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
