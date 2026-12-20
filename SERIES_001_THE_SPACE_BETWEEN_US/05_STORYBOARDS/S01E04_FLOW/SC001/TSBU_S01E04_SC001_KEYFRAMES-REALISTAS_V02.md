@@ -41,10 +41,10 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ## SH03 · tela
 
 - **O plano:** Insert: a tela, digitando, 100 mm macro
-- **Anexar:** `SH01 aprovado`
+- **Anexar:** `SH02 aprovado`
 
 ```
-The same moment, the same marble island, the same cream mug, the same pajamas and watch and the same cool light as the attached wide shot. Static macro insert, 100mm, top-down on the light marble: a black smartphone, screen ON, a plain messaging app in light mode. At the top the contact name "Olivia". Message bubbles from top to bottom: received (grey) "Love you too, baby. I'll be home in 8 minutes"; sent (blue) "You kept them."; received (grey) "So did you.". In the text field at the bottom, being typed: "The commission wants" with a blinking cursor after it, and the keyboard open. Status bar time 10:27. Exactly this text and nothing else readable. The edge of the cream mug at one side.
+The same black smartphone, the same marble, the same cream mug and the same cool light as the attached image. Static macro insert, 100mm, top-down on the light marble: a black smartphone, screen ON, a plain messaging app in light mode. At the top the contact name "Olivia". Message bubbles from top to bottom: received (grey) "Love you too, baby. I'll be home in 8 minutes"; sent (blue) "You kept them."; received (grey) "So did you.". In the text field at the bottom, being typed: "The commission wants" with a blinking cursor after it, and the keyboard open. Status bar time 10:27. Exactly this text and nothing else readable. The edge of the cream mug at one side.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
