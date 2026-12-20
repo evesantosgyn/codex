@@ -72,9 +72,9 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 - **Anexar:** `maya_REALISTA_retrato_V01.jpg` · `SH01 aprovado (a casa)`
 
 ```
-The same moment, the same marble island, the same cream mug, the same pajamas and watch and the same cool light as the attached wide shot. Medium shot, 50mm, slight handheld feel. The apartment entrance: a dark wooden front door just swung open, a large round brass-framed mirror and a narrow console with a vase of red branches beside it, the living room and the windows beyond. Maya steps in, her keys in her RIGHT hand, the bakery bag in her LEFT, mid-sentence, amused, already talking. THE BAG: a white paper bakery bag with NO handles, the top folded over, printed RIVERTON BAKERY with a small wheat sprig.
+The woman is Maya from attachment 1 (her face). Attachment 2 is the same apartment a moment earlier: match its style, its dark wood, its cool overcast light and its photographic film look. Medium shot, 50mm, slight handheld feel. The apartment entrance: a dark wooden front door just swung open, a large round brass-framed mirror and a narrow console with a vase of red branches beside it, the living room and the windows beyond. Maya steps in, her keys in her RIGHT hand, the bakery bag in her LEFT, mid-sentence, amused, already talking. THE BAG: a white paper bakery bag with NO handles, the top folded over, printed RIVERTON BAKERY with a small wheat sprig.
 
-MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
+MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -89,7 +89,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 Medium shot, 50mm, slight handheld feel. Maya has stopped short at the end of the marble island (the same kitchen as the attached wide shot), the bakery bag set on the marble under her LEFT hand, looking down at something on the island off frame; ironic, deadpan, eyebrows up. The windows and the city behind her. THE BAG: a white paper bakery bag with NO handles, the top folded over, printed RIVERTON BAKERY with a small wheat sprig.
 
-MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
+MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -119,7 +119,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 Close-up, 85mm, slight handheld feel. Maya sits on a stool across the island, chin resting on her LEFT hand (the watch and the gold ring on it), looking at her friend off frame LEFT; waiting, a knowing ironic half-smile. Behind her, out of focus: the windows and the city, a dark pendant.
 
-MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
+MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -136,7 +136,7 @@ Static medium two-shot, 50mm, across the island: Claire on the LEFT (the woman o
 
 CLAIRE (35, architect): the woman in the Claire reference, the same face; dark-brown wavy hair with curtain bangs, loose and a little messy from sleep; brown eyes; fair, clear, even skin (almost no freckles); no lipstick, no makeup; black silk pajamas with thin white piping (button-up top); small gold hoops; a silver-case white-dial watch with a black leather strap ONLY on her LEFT wrist; no rings, no necklace. Dry, composed, secretly unsettled; she never smiles openly.
 
-MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
+MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -177,7 +177,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 Static close-up, 85mm, the same woman, framing and light as the attached close-up, but her hands are now together on the marble and she is still. She looks at her friend off frame LEFT, serious for once: no smile at all, soft worried eyes, a real pause before she speaks.
 
-MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
+MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -207,7 +207,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 Medium shot, 50mm, slight handheld feel. Maya, seen from behind at the RIGHT of frame, walking away toward the windows with Claire's cream mug in both hands, looking back to the LEFT over her shoulder; the joke back in her eyes, a dry half-smile. The city through the windows.
 
-MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
+MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -224,7 +224,7 @@ Static medium two-shot, the same framing, people and light as the attached image
 
 CLAIRE (35, architect): the woman in the Claire reference, the same face; dark-brown wavy hair with curtain bangs, loose and a little messy from sleep; brown eyes; fair, clear, even skin (almost no freckles); no lipstick, no makeup; black silk pajamas with thin white piping (button-up top); small gold hoops; a silver-case white-dial watch with a black leather strap ONLY on her LEFT wrist; no rings, no necklace. Dry, composed, secretly unsettled; she never smiles openly.
 
-MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
+MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
