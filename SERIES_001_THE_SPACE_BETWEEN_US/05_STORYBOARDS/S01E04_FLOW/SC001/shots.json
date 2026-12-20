@@ -1,0 +1,273 @@
+{
+ "versao": "V01",
+ "cena": "S01E04 SC001 Saturday Rules",
+ "geracoes": [
+  {
+   "g": "G01",
+   "sh": "SH01",
+   "kf": "TSBU_S01E04_SC001_SH01_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)"
+   ],
+   "dur": 4,
+   "usar": "0,0–4,0 s",
+   "fala": null,
+   "cap": "A cozinha; Claire sozinha com o celular"
+  },
+  {
+   "g": "G02",
+   "sh": "SH02",
+   "kf": "TSBU_S01E04_SC001_SH02_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "A mão desvira o celular; a tela acende"
+  },
+  {
+   "g": "G03",
+   "sh": "SH03",
+   "kf": "TSBU_S01E04_SC001_SH03_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "A tela: digita, apaga, digita"
+  },
+  {
+   "g": "G04",
+   "sh": "SH04",
+   "kf": "TSBU_S01E04_SC001_SH04_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "Claire: o polegar parado"
+  },
+  {
+   "g": "G05",
+   "sh": "SH05",
+   "kf": "TSBU_S01E04_SC001_SH05_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": "I brought bagels and I'm not running, so don't ask.",
+   "cap": "Maya entra com os bagels"
+  },
+  {
+   "g": "G06",
+   "sh": "SH06",
+   "kf": "TSBU_S01E04_SC001_SH02_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 2,
+   "usar": "0,0–2,0 s",
+   "fala": null,
+   "cap": "A mão vira o celular para baixo, tarde demais"
+  },
+  {
+   "g": "G07",
+   "sh": "SH07",
+   "kf": "TSBU_S01E04_SC001_SH07_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": "You texted her.",
+   "cap": "Maya vê o celular: 'You texted her.'"
+  },
+  {
+   "g": "G08",
+   "sh": "SH08",
+   "kf": "TSBU_S01E04_SC001_SH08_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)"
+   ],
+   "dur": 2,
+   "usar": "0,0–2,0 s",
+   "fala": "It was about negatives.",
+   "cap": "Claire, seca: 'It was about negatives.'"
+  },
+  {
+   "g": "G09",
+   "sh": "SH09",
+   "kf": "TSBU_S01E04_SC001_SH09_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": "It's always about negatives.",
+   "cap": "Maya: 'It's always about negatives.'"
+  },
+  {
+   "g": "G10",
+   "sh": "SH10",
+   "kf": "TSBU_S01E04_SC001_SH08_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)"
+   ],
+   "dur": 5,
+   "usar": "0,0–5,0 s",
+   "fala": "Good morning. Regarding the landmarks commission's request for documentation of the original window frames—",
+   "cap": "Claire lê em voz de reunião"
+  },
+  {
+   "g": "G11",
+   "sh": "SH11",
+   "kf": "TSBU_S01E04_SC001_SH09_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 2,
+   "usar": "0,0–2,0 s",
+   "fala": "No.",
+   "cap": "Maya corta: 'No.'"
+  },
+  {
+   "g": "G12",
+   "sh": "SH12",
+   "kf": "TSBU_S01E04_SC001_SH08_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)"
+   ],
+   "dur": 4,
+   "usar": "0,0–4,0 s",
+   "fala": "—it would be advisable to confirm the 1928 profiles against a second, independent—",
+   "cap": "Claire continua, impassível"
+  },
+  {
+   "g": "G13",
+   "sh": "SH13",
+   "kf": "TSBU_S01E04_SC001_SH09_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": "Claire. It's Saturday. Nobody advises on a Saturday.",
+   "cap": "Maya: 'It's Saturday.'"
+  },
+  {
+   "g": "G14",
+   "sh": "SH14",
+   "kf": "TSBU_S01E04_SC001_SH14_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)",
+    "MAYA (34)"
+   ],
+   "dur": 5,
+   "usar": "0,0–5,0 s",
+   "fala": "The commission wants the 1928 frames confirmed against a second source. Do you have one?",
+   "cap": "As duas: Claire lê o que sobrou"
+  },
+  {
+   "g": "G15",
+   "sh": "SH15",
+   "kf": "TSBU_S01E04_SC001_SH09_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 2,
+   "usar": "0,0–2,0 s",
+   "fala": "Better. Still a cover letter.",
+   "cap": "Maya: 'Better. Still a cover letter.'"
+  },
+  {
+   "g": "G16",
+   "sh": "SH16",
+   "kf": "TSBU_S01E04_SC001_SH16_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "A tela: 'Delivered'"
+  },
+  {
+   "g": "G17",
+   "sh": "SH17",
+   "kf": "TSBU_S01E04_SC001_SH17_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "Maya rasga o bagel e dá metade"
+  },
+  {
+   "g": "G18",
+   "sh": "SH18",
+   "kf": "TSBU_S01E04_SC001_SH18_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 6,
+   "usar": "0,0–6,0 s",
+   "fala": "Just don't disappear on me when she disappears on you.",
+   "cap": "A piada morre: 'Just don't disappear on me...'"
+  },
+  {
+   "g": "G19",
+   "sh": "SH19",
+   "kf": "TSBU_S01E04_SC001_SH19_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)"
+   ],
+   "dur": 5,
+   "usar": "0,0–5,0 s",
+   "fala": "She's not going anywhere. She has a film to finish.",
+   "cap": "Claire: 'She has a film to finish.'"
+  },
+  {
+   "g": "G20",
+   "sh": "SH20",
+   "kf": "TSBU_S01E04_SC001_SH20_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "MAYA (34)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": "That's what I'm afraid of.",
+   "cap": "Maya leva o café: 'That's what I'm afraid of.'"
+  },
+  {
+   "g": "G21",
+   "sh": "SH21",
+   "kf": "TSBU_S01E04_SC001_SH21_KF_V03.png",
+   "classe": "COMMON",
+   "chars": [
+    "CLAIRE (35)",
+    "MAYA (34)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "O celular vibra; as duas olham"
+  }
+ ],
+ "dur_total": 70,
+ "cortes": "UNCUT = ORIGINAL (todos COMMON)"
+}
