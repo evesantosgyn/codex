@@ -1,6 +1,6 @@
 # S01E04 SC004 "The First Photograph" — Decupagem cinematográfica
 
-2026-12-20 · Showrunner GL AI · base aprovada: roteiro V1.1 (N66), escaleta (N64), looks de sábado realistas de Claire (V198) e Olivia (V199), o andar de cima da fábrica (V153: `S01E04_LOC_FABRICA-ANDAR-SUPERIOR_SOL_V01.png`), o salão da fábrica (`03_LOCATIONS/FABRICA_RESTAURACAO/`), clima do EP04 (sábado, 25 de outubro, céu limpo e frio; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203, V205, V207, V209), música (V206) · **PROPOSTA, a aprovar antes dos keyframes**
+2026-12-20 · Showrunner GL AI · base aprovada: roteiro V1.1 (N66), escaleta (N64), looks de sábado realistas de Claire (V198) e Olivia (V199), o andar de cima da fábrica (V153: `S01E04_LOC_FABRICA-ANDAR-SUPERIOR_SOL_V01.png`), o salão da fábrica (`03_LOCATIONS/FABRICA_RESTAURACAO/`), clima do EP04 (sábado, 25 de outubro, céu limpo e frio; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203, V205, V207, V209), música (V206) · **APROVADA (N81, Evelin, 2026-12-20)**
 
 ## A cena
 
@@ -93,7 +93,7 @@ Keyframes previstos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC004_SH##_KF_V01
 | Room tone | O salão vazio e grande, com eco; os pombos no telhado; a rua distante | Todo plano |
 | Foley | A chave e a porta de ferro; a trena (a fita saindo e voltando); o papel das cópias; a caneta; os degraus de metal do andaime; as tábuas; a lona da bolsa; o capuz do visor abrindo | SH01–SH19 |
 | **O clique** | **O obturador de médio formato, seco e mecânico, o único acento da cena.** Depois dele, um segundo de silêncio total antes do corte | SH27 |
-| Música | **Proposta: sem música.** O silêncio do salão e a respiração das duas carregam o SH22–SH25; o clique é o único "acorde". (Alternativa, se a Evelin preferir: uma nota longa de piano, intensidade 1, entrando no SH15 com a luz dourada e parando seco no "Don't.", no mesmo vocabulário da deixa da SC003, V206) | — |
+| Música | **Aprovada (N81): sem música.** O silêncio do salão e a respiração das duas carregam o SH22–SH25; o clique é o único "acorde" | — |
 
 ## Referências
 
@@ -131,6 +131,6 @@ Keyframes previstos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC004_SH##_KF_V01
 - [ ] A bolsa pendurada no corrimão a partir do SH18, até o fim da cena
 - [ ] A câmera de médio formato de visor por cima; Olivia olha **para baixo** no visor, não pelo olho
 - [ ] Nenhum toque entre as duas; nenhum movimento de câmera
-- [ ] Sem música (se a proposta for aprovada)
+- [ ] Nenhuma música
 
 **O que volta para a Evelin:** os takes candidatos com ID (`TSBU_S01E04_SC004_SH##_RAW_V##.mp4`), as observações de atuação e continuidade, e o corte da cena com timecode.
