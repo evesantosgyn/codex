@@ -33,3 +33,13 @@ A real photograph, a film still, medium two-shot, 50mm, at eye level, inside the
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles on Claire, no sun spots, no redness); real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands, no readable numbers on the tape.
 ```
+## SH04 · A cópia de 1986 contra a janela real
+
+- **O plano:** insert, a cópia erguida na frente da janela real (a cópia nítida, a janela desfocada atrás), 100 mm
+- **Anexar:** `TSBU_S01E04_SC004_SH03_KF_V01.png`
+
+```
+The same moment and the same place as the attached image, now a close-up detail shot, 100mm, shallow depth of field, over the shoulder of the blond woman. Her RIGHT hand (one thin gold ring on the ring finger, the cream chunky-knit sleeve pushed up) holds up an old faded 1980s color photograph with a white border, sharp in the foreground. In the photograph: the same tall ARCHED factory window seen from inside, in faded 1980s colors, its iron frame of small panes clearly divided by ONE strong horizontal iron CROSSBAR across the window just below the arch. Behind the photograph, out of focus, the real arched window of the empty factory hall, glowing with low amber late-afternoon sun, its frame WITHOUT the crossbar. No face in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (old photo paper, skin with pores, rusted iron, brick); late-October afternoon light, low and amber, cool in the shade; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no handwriting on the photo, no readable signs, logos or brands.
+```
