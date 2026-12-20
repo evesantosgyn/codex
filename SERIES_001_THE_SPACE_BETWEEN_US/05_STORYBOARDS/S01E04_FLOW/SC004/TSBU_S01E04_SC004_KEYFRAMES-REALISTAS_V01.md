@@ -63,3 +63,13 @@ The same moment and the same place as the SECOND image, now a close-up, 85mm, sh
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands, no readable numbers on the tape.
 ```
+## SH09 · O caderno: a caneta acrescenta a travessa
+
+- **O plano:** insert, o caderno de Claire, de cima; a caneta acrescenta a travessa ao desenho do arco
+- **Anexar:** `TSBU_S01E04_SC003_SH23_KF_V01.png` (o mesmo caderno e o mesmo arco) e `TSBU_S01E04_SC004_SH03_KF_V01.png` (a luz e o lugar)
+
+```
+A real photograph, a film still, close-up insert from above, 100mm, shallow depth of field. The same notebook and the same pencil-and-ink drawing of a brick ARCHED window as in the FIRST image, now held open in the empty red-brick factory hall of the SECOND image. A woman's RIGHT hand holds a fine black pen and is adding ONE neat horizontal line across the drawn arch, just below the curve: a crossbar, the ink of the new line slightly fresher and darker than the rest of the drawing. Her LEFT hand holds the notebook steady at the edge, with a SILVER watch with a white dial and a black leather strap on the LEFT wrist and the cuff of a long charcoal wool coat over a chocolate-brown sweater sleeve; NO rings on either hand. Below, out of focus, the old wooden floor of the hall. Low late-afternoon autumn sun falls across the page in warm amber, with cool shadow at the edges. No face in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (paper grain, ink, skin with pores, wool); late-October afternoon light, low and amber, cool in the shade; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text, no words, no letters or numbers anywhere on the page, no readable marks on the watch.
+```
