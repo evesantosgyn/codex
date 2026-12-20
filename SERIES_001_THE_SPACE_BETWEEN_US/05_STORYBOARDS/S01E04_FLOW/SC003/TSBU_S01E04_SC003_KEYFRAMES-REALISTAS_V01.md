@@ -118,3 +118,15 @@ The same album, the same old pages and the same cool afternoon light as the atta
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; the texture of old paper, faded photo emulsion and black album card; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH10 · a arquiteta se esquece de si
+
+- **O plano:** Claire, close, inclinada para o álbum, a borda dele em primeiro plano, 85 mm, parado
+- **Anexar:** `claire_REALISTA_retrato_V02.png` e `SH05 aprovado`
+
+```
+The same afternoon, the same room, the same woman and the same cool light as the attached close-up. Static close-up, 85mm. CLAIRE, the woman in the FIRST image, sits on the sofa leaning forward toward the LEFT of the frame, toward an open photo album held out to her. In the LEFT foreground, very soft and out of focus, the edge of the open album with its worn dark-red cloth cover and thick black pages. Her eyes are down on the album, and her face has just opened: the composed, careful look is gone, her brows lift slightly, her lips part in a small, unguarded, delighted almost-smile, the face of someone recognizing something she loves; for a moment she forgets herself. Behind her, soft and out of focus: the shelves with photo albums and boxes and the red-and-cream crochet throw. Soft neutral daylight on her face, a faint warm touch from the table lamp at the left.
+
+CLAIRE (37, architect): the woman in the Claire reference, the same face; curtain bangs; dark-brown wavy hair past her shoulders; brown eyes; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a chocolate-brown cashmere crew-neck sweater; small gold hoops; a thin chain with a small dark-red teardrop pendant; NO rings.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
