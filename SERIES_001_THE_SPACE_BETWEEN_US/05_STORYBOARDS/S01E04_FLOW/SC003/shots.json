@@ -1,0 +1,402 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E04 SC003 Abel\u0027s Albums",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E04_SC003_SH01_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O relógio cuco parado"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E04_SC003_SH02_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)",
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "A sala: Olivia no tripé, Abel na poltrona, Claire no sofá"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E04_SC003_SH03_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O monitor da câmera de Olivia"
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E04_SC003_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "You\u0027re the one taking out my windows.",
+                         "cap":  "Abel: \"You\u0027re the one taking out my windows.\""
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E04_SC003_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "Putting them back. … If I can prove what they were.",
+                         "cap":  "Claire: \"Putting them back.\" \"If I can prove what they were.\""
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E04_SC003_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Abel vira a cabeça e mede Claire"
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E04_SC003_SH07_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  7,
+                         "usar":  "0,0–7,0 s",
+                         "fala":  "I took a picture of that building every spring. Since my son was born. He\u0027s fifty now. The building looks better.",
+                         "cap":  "Abel: \"I took a picture of that building every spring…\""
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E04_SC003_SH08_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "As mãos de Abel abrem o álbum e o viram para Claire"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E04_SC003_SH09_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A página: a fábrica em 1986"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E04_SC003_SH10_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "That\u0027s the profile. That\u0027s exactly the profile.",
+                         "cap":  "Claire: \"That\u0027s the profile. That\u0027s exactly the profile.\""
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E04_SC003_SH11_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "You can have it. Not the album. A copy.",
+                         "cap":  "Abel: \"You can have it. Not the album. A copy.\""
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E04_SC003_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "Your shoulders are up by your ears.",
+                         "cap":  "Abel: \"Your shoulders are up by your ears.\""
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E04_SC003_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia abaixa os ombros"
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E04_SC003_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "Claire quase sorri"
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E04_SC003_SH11_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "She did that seven years ago too. Asked a hundred questions and forgot to breathe.",
+                         "cap":  "Abel: \"She did that seven years ago too…\""
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SH16",
+                         "kf":  "TSBU_S01E04_SC003_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "Claire olha para Olivia"
+                     },
+                     {
+                         "g":  "G17",
+                         "sh":  "SH17",
+                         "kf":  "TSBU_S01E04_SC003_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia não olha"
+                     },
+                     {
+                         "g":  "G18",
+                         "sh":  "SH18",
+                         "kf":  "TSBU_S01E04_SC003_SH18_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Abel serve chá que ninguém pediu"
+                     },
+                     {
+                         "g":  "G19",
+                         "sh":  "SH19",
+                         "kf":  "TSBU_S01E04_SC003_SH19_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia ajusta o tripé"
+                     },
+                     {
+                         "g":  "G20",
+                         "sh":  "SH20",
+                         "kf":  "TSBU_S01E04_SC003_SH20_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire olha sem disfarçar"
+                     },
+                     {
+                         "g":  "G21",
+                         "sh":  "SH21",
+                         "kf":  "TSBU_S01E04_SC003_SH21_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  7,
+                         "usar":  "0,0–7,0 s",
+                         "fala":  "She watches you when you\u0027re not looking. My wife did that.",
+                         "cap":  "Abel: \"She watches you when you\u0027re not looking. My wife did that.\""
+                     },
+                     {
+                         "g":  "G22",
+                         "sh":  "SH22",
+                         "kf":  "TSBU_S01E04_SC003_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire não sabe onde pôr isso"
+                     },
+                     {
+                         "g":  "G23",
+                         "sh":  "SH23",
+                         "kf":  "TSBU_S01E04_SC003_SH23_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A caneta desenha um arco"
+                     },
+                     {
+                         "g":  "G24",
+                         "sh":  "SH24",
+                         "kf":  "TSBU_S01E04_SC003_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  6,
+                         "usar":  "0,0–6,0 s",
+                         "fala":  "I kept every one of those letters, you know. You never came back for them.",
+                         "cap":  "Abel: \"I kept every one of those letters, you know…\""
+                     },
+                     {
+                         "g":  "G25",
+                         "sh":  "SH25",
+                         "kf":  "TSBU_S01E04_SC003_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "Claire levanta os olhos"
+                     },
+                     {
+                         "g":  "G26",
+                         "sh":  "SH26",
+                         "kf":  "TSBU_S01E04_SC003_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "Another day, Abel.",
+                         "cap":  "Olivia: \"Another day, Abel.\""
+                     },
+                     {
+                         "g":  "G27",
+                         "sh":  "SH27",
+                         "kf":  "TSBU_S01E04_SC003_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Abel olha Olivia, depois Claire, e deixa para lá"
+                     },
+                     {
+                         "g":  "G28",
+                         "sh":  "SH28",
+                         "kf":  "TSBU_S01E04_SC003_SH28_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "ABEL (74)",
+                                       "OLIVIA (33)",
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "For your film. Before I forget I have them.",
+                         "cap":  "LATER. Abel: \"For your film. Before I forget I have them.\""
+                     },
+                     {
+                         "g":  "G29",
+                         "sh":  "SH29",
+                         "kf":  "TSBU_S01E04_SC003_SH29_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O pacote entra fechado na bolsa"
+                     },
+                     {
+                         "g":  "G30",
+                         "sh":  "SH30",
+                         "kf":  "TSBU_S01E04_SC003_SH30_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire vê o pacote entrar na bolsa → CUT TO"
+                     }
+                 ],
+    "dur_total":  114,
+    "cortes":  "UNCUT = ORIGINAL (todos COMMON)"
+}
