@@ -53,3 +53,13 @@ The same moment and the same place as the SECOND image, now a close-up, 85mm, sh
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, light freckles only; real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH06 · Claire, close, a trena na mão (serve também ao SH08)
+
+- **O plano:** Claire, close, 85 mm; continua medindo, não olha Olivia (à DIREITA, fora do quadro)
+- **Anexar:** `claire_REALISTA_retrato_V02.png` e `TSBU_S01E04_SC004_SH03_KF_V01.png`
+
+```
+The same moment and the same place as the SECOND image, now a close-up, 85mm, shallow depth of field, on CLAIRE, the woman in the FIRST image (the same face as in both images). She stands at the tall arched factory window, framed from mid-chest up, her face in three-quarter profile turned to the LEFT toward the window, eyes up on the iron mullion she is measuring, the yellow tape measure stretched up along it in her raised hand at the LEFT edge of the frame; precise, composed, not looking at anyone, lips closed. Curtain bangs; dark-brown wavy hair past her shoulders; brown eyes; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a long charcoal wool coat worn open over a chocolate-brown cashmere crew-neck sweater; small gold hoops; a thin chain with a small dark-red teardrop pendant; NO rings. Low late-afternoon autumn sun through the window lights her face from the LEFT in warm amber; behind her, out of focus, the cool shadowy hall. In the soft RIGHT foreground edge, a blurred sliver of a cream chunky-knit sleeve.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands, no readable numbers on the tape.
+```
