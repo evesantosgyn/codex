@@ -82,3 +82,14 @@ A real photograph, a film still, extreme close two-shot in strict PROFILE, 100mm
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and fine hairs lit by the backlight; late-October sunset light, strong warm gold-orange backlight between them, the faces in soft warm shade; deep shadows, muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH11 · Claire fecha os olhos
+
+- **O plano:** close extremo de Claire, 100 mm, o perfil de Olivia desfocado na borda direita
+- **Anexar:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E04_SC005_SH10_KF_V01.png` (o momento)
+
+```
+A real photograph, a film still, extreme close-up, 100mm, very shallow depth of field: the same moment and the same light as the SECOND image, now only the dark-haired woman on the LEFT, CLAIRE, the woman in the FIRST image, the same person, exactly her face, seen in three-quarter profile facing RIGHT: curtain bangs, dark-brown wavy hair, strong straight dark eyebrows, clear skin with no freckles, soft wine-colored lipstick, a small gold hoop. Her EYES ARE CLOSED: the lids just lowered, the lashes resting, her brows relaxed; her lips slightly parted, a held breath; surrender, not sleep. At the far RIGHT edge of the frame, out of focus, the blurred profile of the blond woman's nose and lips, very close. Between them, the low sunset glow, gold-orange; rim light along her nose, lips, lashes and the flyaways of her bangs; her face in warm soft shade. From the eyebrows to the chin; no hands.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, clear and even (no freckles on Claire, no blotches, no redness), real hair with glowing flyaways; late-October sunset light, warm gold-orange backlight; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
