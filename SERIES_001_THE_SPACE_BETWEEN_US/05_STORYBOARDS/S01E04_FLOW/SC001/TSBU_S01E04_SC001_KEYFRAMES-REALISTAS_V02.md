@@ -84,10 +84,10 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ## SH07 · Maya
 
 - **O plano:** Maya para no fim da ilha, plano médio, 50 mm
-- **Anexar:** `maya_REALISTA_retrato_V01.jpg` · `SH01 aprovado`
+- **Anexar:** `SH05 aprovado` · `SH01 aprovado`
 
 ```
-Medium shot, 50mm, slight handheld feel. Maya has stopped short at the end of the marble island (the same kitchen as the attached wide shot), the bakery bag set on the marble under her LEFT hand, looking down at something on the island off frame; ironic, deadpan, eyebrows up. The windows and the city behind her. THE BAG: a white paper bakery bag with NO handles, the top folded over, printed RIVERTON BAKERY with a small wheat sprig.
+The woman is Maya from attachment 1, exactly the same face, hair, jacket, watch, ring and bag. Attachment 2 is the kitchen: the same marble island, apples, pendants, windows and cool light. Medium shot, 50mm, slight handheld feel. Maya has stopped short at the end of the marble island, the bakery bag set on the marble under her LEFT hand, looking down at something on the island off frame; ironic, deadpan, eyebrows up. The windows and the city behind her. THE BAG: a white paper bakery bag with NO handles, the top folded over, printed RIVERTON BAKERY with a small wheat sprig.
 
 MAYA (34, her best friend): the woman in the Maya reference (attachment 1), the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
