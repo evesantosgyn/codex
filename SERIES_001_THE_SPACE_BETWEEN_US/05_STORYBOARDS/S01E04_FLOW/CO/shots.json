@@ -1,0 +1,438 @@
+{
+ "versao": "V01",
+ "geracoes": [
+  {
+   "g": "G01",
+   "kf": "TSBU_S01E04_CO_SH01_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": true,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH01",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "As duas mãos no vidro: a de Olivia sobre a de Claire, e não sai"
+  },
+  {
+   "g": "G02",
+   "kf": "TSBU_S01E04_CO_SH02_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": true,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH02",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "A mão de Claire vira por baixo; palma com palma"
+  },
+  {
+   "g": "G03",
+   "kf": "TSBU_S01E04_CO_SH03_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH03",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "Claire levanta os olhos para Olivia e não desvia"
+  },
+  {
+   "g": "G04",
+   "kf": "TSBU_S01E04_CO_SH04_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": true,
+   "chars": [
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH04",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "Olivia espera; a pergunta nos olhos"
+  },
+  {
+   "g": "G05",
+   "kf": "TSBU_S01E04_CO_SH05_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH05",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "Claire se levanta e puxa Olivia pelas mãos"
+  },
+  {
+   "g": "G06",
+   "kf": "TSBU_S01E04_CO_SH06_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH06",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "O beijo, de perfil, contra o brilho (N75, N78)"
+  },
+  {
+   "g": "G07",
+   "kf": "TSBU_S01E04_CO_SH07_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH07",
+     "dur": 3.0,
+     "usar": "0,0–3,0 s",
+     "classe": "COMMON"
+    },
+    {
+     "sh": "SH08",
+     "dur": 2.0,
+     "usar": "3,0–5,0 s",
+     "classe": "ALT_ORIGINAL"
+    }
+   ],
+   "cap": "Fragmento: as bocas, os olhos fechados (o SH08 sai do fim)"
+  },
+  {
+   "g": "G08",
+   "kf": "TSBU_S01E04_CO_SH09_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH09",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "Olivia senta Claire na borda da mesa de luz; o beijo continua (N78)"
+  },
+  {
+   "g": "G09",
+   "kf": "TSBU_S01E04_CO_SH10_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH10",
+     "dur": 4.0,
+     "usar": "0,0–4,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "Olivia tira o relógio de Claire e o deixa no vidro"
+  },
+  {
+   "g": "G10",
+   "kf": "TSBU_S01E04_CO_SH11_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH11",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "Claire tira o grampo; o cabelo de Olivia cai"
+  },
+  {
+   "g": "G11",
+   "kf": "TSBU_S01E04_CO_SH12_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH12",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "Olivia deita Claire no vidro aceso"
+  },
+  {
+   "g": "G12",
+   "kf": "TSBU_S01E04_CO_SH13_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH13",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "A blusa vermelha abre botão a botão sobre a seda preta"
+  },
+  {
+   "g": "G13",
+   "kf": "TSBU_S01E04_CO_SH14_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH14",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "A boca de Olivia na base do pescoço de Claire"
+  },
+  {
+   "g": "G14",
+   "kf": "TSBU_S01E04_CO_SH15_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH15",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "Claire tira a camisa verde-oliva dos ombros de Olivia; a tatuagem"
+  },
+  {
+   "g": "G15",
+   "kf": "TSBU_S01E04_CO_SH16_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH16",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "A mão de Olivia na seda preta, na cintura"
+  },
+  {
+   "g": "G16",
+   "kf": "TSBU_S01E04_CO_SH17_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH17",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "As costas de Claire sobem do vidro"
+  },
+  {
+   "g": "G17",
+   "kf": "TSBU_S01E04_CO_SH18_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH18",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "Claire, olhos fechados, o âmbar nos lábios"
+  },
+  {
+   "g": "G18",
+   "kf": "TSBU_S01E04_CO_SH19_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH19",
+     "dur": 6.0,
+     "usar": "0,0–6,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "As mãos entrelaçadas no vidro; o brilho estoura para o branco"
+  },
+  {
+   "g": "G19",
+   "kf": "TSBU_S01E04_CO_SH20_KF_V02.png",
+   "classe": "UNCUT_ONLY",
+   "sonho": true,
+   "chars": [
+    "CLAIRE (today, 35)",
+    "OLIVIA (today, 33)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH20",
+     "dur": 8.0,
+     "usar": "0,0–8,0 s",
+     "classe": "UNCUT_ONLY"
+    }
+   ],
+   "cap": "Depois: Claire junto a Olivia; \"Wake up, Claire.\""
+  },
+  {
+   "g": "G20",
+   "kf": "TSBU_S01E04_CO_SH21_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": false,
+   "chars": [
+    "CLAIRE (today, 35, waking)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH21",
+     "dur": 4.0,
+     "usar": "0,0–4,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "Corte seco: Claire acorda; a manhã fria"
+  },
+  {
+   "g": "G21",
+   "kf": "TSBU_S01E04_CO_SH22_KF_V01.png",
+   "classe": "COMMON",
+   "sonho": false,
+   "chars": [],
+   "cortes": [
+    {
+     "sh": "SH22",
+     "dur": 5.0,
+     "usar": "0,0–5,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "A mão espalmada no lado vazio da cama"
+  },
+  {
+   "g": "G22",
+   "kf": "TSBU_S01E04_CO_SH23_KF_V02.png",
+   "classe": "COMMON",
+   "sonho": false,
+   "chars": [
+    "CLAIRE (today, 35, waking)"
+   ],
+   "cortes": [
+    {
+     "sh": "SH23",
+     "dur": 4.0,
+     "usar": "0,0–4,0 s",
+     "classe": "COMMON"
+    }
+   ],
+   "cap": "O criado-mudo: a tira; a mão de Claire se fecha no lençol → TITLE"
+  }
+ ],
+ "uncut": [
+  "SH01",
+  "SH02",
+  "SH03",
+  "SH04",
+  "SH05",
+  "SH06",
+  "SH07",
+  "SH09",
+  "SH10",
+  "SH11",
+  "SH12",
+  "SH13",
+  "SH14",
+  "SH15",
+  "SH16",
+  "SH17",
+  "SH18",
+  "SH19",
+  "SH20",
+  "SH21",
+  "SH22",
+  "SH23"
+ ],
+ "original": [
+  "SH01",
+  "SH02",
+  "SH03",
+  "SH04",
+  "SH05",
+  "SH06",
+  "SH07",
+  "SH08",
+  "SH21",
+  "SH22",
+  "SH23"
+ ],
+ "dur_uncut": 106.0,
+ "dur_original": 41.0
+}
