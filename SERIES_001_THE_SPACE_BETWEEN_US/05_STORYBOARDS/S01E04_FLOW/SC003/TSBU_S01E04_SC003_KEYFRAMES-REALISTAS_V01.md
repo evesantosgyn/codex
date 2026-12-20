@@ -164,3 +164,15 @@ The same afternoon, the same room and the same cool light as the attached image.
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural textures of porcelain, old wood and skin with real wrinkles; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH19 · Olivia ajusta o tripé
+
+- **O plano:** Olivia, plano médio, pelo olhar de Claire, ajustando o tripé para o próximo plano, 50 mm
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` e `SH13 aprovado`
+
+```
+The same afternoon, the same room, the same woman and the same cool light as the attached close shot. Medium shot, 50mm, from the height of someone sitting on the sofa across the room, looking at her. OLIVIA, the woman in the FIRST image, stands beside the small video camera on its tripod, framed from the knees up, slightly left of center, her body turned three-quarters toward the camera on the tripod. She leans in a little and adjusts the tripod head with both hands, loosening a handle to re-angle the camera for the next shot; concentrated, lips closed, her loose dark-blond hair falling forward across one side of her face. Over-ear headphones around her neck. The camera has no brand and no markings. Behind her, soft and out of focus: the grey plaster wall with framed black-and-white street photos and the edge of the tall window with the cool daylight. Light jeans and brown leather lace-up boots visible at the bottom of the frame.
+
+OLIVIA (34, photographer and filmmaker): the woman in the Olivia reference, the same face; hazel-green eyes; light freckles on her nose and cheeks; ONE small mole just below her lower lip on her left side; natural brows; no lipstick, natural lips; dark-blond hair worn LOOSE, a little messy, falling past her shoulders; a cream chunky-knit sweater; light straight jeans; worn brown lace-up boots; small gold hoops; thin gold necklaces; a thin gold band ONLY on the ring finger of her RIGHT hand; NO watch.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real freckles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
