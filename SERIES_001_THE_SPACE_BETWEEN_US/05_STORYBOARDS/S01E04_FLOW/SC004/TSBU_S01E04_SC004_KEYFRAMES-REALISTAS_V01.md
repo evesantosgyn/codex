@@ -183,3 +183,13 @@ The same moment, place and golden light as the SECOND image, now a close-up, 85m
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH26 · O visor de cima, por dentro
+
+- **O plano:** o vidro fosco quadrado do visor de cima, visto de cima, 100 mm; Claire na imagem do vidro, INVERTIDA esquerda-direita (a janela dourada à DIREITA do vidro), olhando para a lente
+- **Anexar:** `TSBU_S01E04_SC004_SH22_KF_V01.png` (Claire) e `TSBU_S01E04_SC004_SH19_KF_V01.png` (a câmera e o visor)
+
+```
+A real photograph, a film still, extreme close-up looking straight DOWN into the open waist-level viewfinder hood of the SAME boxy black-and-silver medium-format camera as in the SECOND image: the four black metal hood panels frame the shot, and inside them, filling most of the frame, the square matte GROUND GLASS shows a soft, glowing, slightly dim image of the woman from the FIRST image, CLAIRE, in a close-up, looking straight into the lens (straight out at the viewer), her lips closed now, still and open-faced; the image on the glass is MIRRORED left to right, so the golden arched window glows behind her on the RIGHT side of the glass and her hair is lit from the right. Faint fine etched grid lines on the ground glass, a little vignetting at its corners, the gold of the late-afternoon light inside the square. At the very edges of the frame, out of focus, a hint of cream knit and fingertips holding the camera.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (matte ground glass, black metal, leatherette); late-October golden hour; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no numbers or markings other than the fine plain grid lines, no brand names.
+```
