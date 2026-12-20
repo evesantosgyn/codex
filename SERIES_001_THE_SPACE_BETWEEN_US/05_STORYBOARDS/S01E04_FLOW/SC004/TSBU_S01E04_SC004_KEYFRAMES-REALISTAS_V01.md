@@ -133,3 +133,13 @@ The same moment and the same place as the SECOND image, now a close-up, 85mm, sh
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, light freckles only; real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH18 · Insert: a bolsa pendurada no corrimão (o plantio da SC005)
+
+- **O plano:** insert, 100 mm; Olivia pendura a bolsa de lona verde na borda do andaime; a bolsa fica no corrimão, sobre o vão; a aba entreaberta, o pacote de Abel visível por dentro
+- **Anexar:** `TSBU_S01E04_SC003_SH29_KF_V01.png` (a mesma bolsa e o mesmo pacote) e `TSBU_S01E04_SC004_SH17_KF_V01.png` (o lugar e a luz)
+
+```
+A real photograph, a film still, close-up insert, 100mm, shallow depth of field, on the high scaffold walkway of the same place and golden light as the SECOND image. The same olive-green canvas bag with brown leather straps and buckles as in the FIRST image is being hung by its long leather strap over a horizontal steel scaffold handrail tube, the bag dangling on the OUTER side of the rail, above a deep empty drop to the dim factory floor far below, out of focus. The bag's flap is half open, and inside, clearly visible, is the same thick bundle of worn brown paper tied with string as in the FIRST image. A woman's RIGHT hand (one thin gold ring on the ring finger, the cream chunky-knit sleeve pushed up) is just letting go of the strap on the rail. Warm golden late-afternoon light from the side across the canvas and the iron, dust in the air. No face in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn canvas, leather, rusted steel, paper, skin with pores); late-October golden hour, warm and low, deep shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no writing on the paper, no readable signs, logos or brands.
+```
