@@ -1,5 +1,7 @@
 # TSBU · S01E04 · SC001 "Saturday Rules" · keyframes realistas no Gemini · V01
 
+> **Substituído pela V02** (`TSBU_S01E04_SC001_KEYFRAMES-REALISTAS_V02.md`): recomeço pedido pela Evelin em 2026-12-20.
+
 > Proposta, não é decisão. V194/V203: a SC001 refeita com os rostos realistas, depois do cold open. A composição, a luz e a geografia dos keyframes de 2026-12-02 (manifesto `05_STORYBOARDS/S01E04_SC001/TSBU_S01E04_SC001_KF-MANIFEST_V01.md`) continuam; mudam os rostos e a jaqueta de Maya, que passa a ser **azul-marinho** (V200).
 
 **Mantidos sem gerar de novo (sem rosto):** SH02 (a mão de Claire desvira o celular), SH03 (a tela, digitando) e SH16 (a tela, enviada).
