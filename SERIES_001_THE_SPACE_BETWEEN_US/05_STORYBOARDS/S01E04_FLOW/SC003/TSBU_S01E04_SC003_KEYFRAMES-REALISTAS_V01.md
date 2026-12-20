@@ -52,3 +52,13 @@ THE ROOM: Abel's small, lived-in living room above an old storefront in lower Ma
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH03 · o monitor de Olivia
+
+- **O plano:** insert, o monitor da câmera de Olivia com Abel enquadrado, 100 mm, parado
+- **Anexar:** `SH02 aprovado`
+
+```
+The same afternoon, the same room, the same people and the same cool light as the attached image. Static macro insert, 100mm, very shallow depth of field: the small flip-out LCD monitor of the video camera on the tripod, seen from just behind it, filling most of the frame. On the monitor screen: the man in the armchair from the attached image, framed in a clean interview close-up, the window and the red-brick factory with arched windows soft behind him. In a corner of the screen, a tiny solid RED recording dot; no other symbols, no numbers, no text on the screen. Around the monitor, out of focus: the dark camera body and, beyond it, the soft shape of the real armchair and window.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures of plastic, metal and glass; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
