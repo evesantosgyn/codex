@@ -126,3 +126,14 @@ A real photograph, a film still: the same shot as the attached image, one second
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn canvas, cracked leather, brown paper, rust); late-October sunset light, warm gold-orange, long shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH15 · Plongée: a bolsa cai
+
+- **O plano:** plongée, 35 mm, do alto do andaime olhando para baixo: a bolsa caindo no salão vazio, o piso lá embaixo com as faixas de sol
+- **Anexar:** `TSBU_S01E04_SC005_SH14_KF_V01.png` (a bolsa, o tubo, a luz) e `TSBU_S01E04_SC004_SH11_KF_V01.png` (o salão e o andaime vistos de longe)
+
+```
+A real photograph, a film still, high-angle shot looking straight DOWN from the top of the scaffold, 35mm: the same olive-green canvas bag as in the FIRST image, in mid-air, falling, small in the frame, tumbling, its flap open, its brown leather strap trailing above it, the brown-paper bundle tied with string coming out of it; below, far down, the wide empty wooden floor of the old factory hall from the SECOND image, worn planks, long diagonal stripes of warm gold-orange sunset light from the arched windows across the floor, the rest in deep cool shadow; in the near foreground at the top edge of the frame, out of focus, the rusty guardrail pipe and the edge of the scaffold boards. Dust floating in the light. A slight motion blur on the falling bag. No people, no hands, no faces.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; late-October sunset light, warm gold-orange stripes, cool shadows; muted colors, soft film grain, a sense of height and vertigo. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
