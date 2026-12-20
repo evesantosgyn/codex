@@ -43,3 +43,13 @@ The same moment and the same place as the attached image, now a close-up detail 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (old photo paper, skin with pores, rusted iron, brick); late-October afternoon light, low and amber, cool in the shade; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no handwriting on the photo, no readable signs, logos or brands.
 ```
+## SH05 · Olivia, close, embaixo (serve também ao SH07 e ao SH10)
+
+- **O plano:** Olivia, close, 85 mm; ela olha a cópia; Claire fora do quadro, à ESQUERDA
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` e `TSBU_S01E04_SC004_SH03_KF_V01.png`
+
+```
+The same moment and the same place as the SECOND image, now a close-up, 85mm, shallow depth of field, on OLIVIA, the woman in the FIRST image (the same face as in both images). She stands in the empty factory hall by the arched window, framed from mid-chest up, her face turned a little to the LEFT of the frame, eyes down on the old faded photograph she holds up at chest height in her RIGHT hand (only the top edge of the photo in frame, no readable content); a small knowing look, about to make a point, lips closed. Hazel-green eyes, light soft freckles, ONE small mole just below her lower lip on HER LEFT side (the viewer's right), nothing else on the chin; natural lips, no lipstick; dark-blond wavy hair worn LOOSE; a cream chunky cable-knit sweater; over-ear headphones around her neck; the brown leather strap of her olive-green canvas bag across her chest; small gold hoops and thin gold necklaces; NO watch. Low late-afternoon autumn sun from the arched window at the LEFT lights her face from the side in warm amber; behind her, out of focus, the cool shadowy hall, iron columns. In the soft LEFT foreground edge, a sliver of a dark charcoal coat shoulder.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, light freckles only; real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
