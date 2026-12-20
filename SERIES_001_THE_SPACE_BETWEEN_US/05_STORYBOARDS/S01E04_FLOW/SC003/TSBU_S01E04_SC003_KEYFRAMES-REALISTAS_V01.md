@@ -98,3 +98,13 @@ ABEL (74): the man in the Abel reference, the same face; carefully combed grey h
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and real wrinkles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH08 · as mãos abrem o álbum
+
+- **O plano:** insert, as mãos de Abel abrem o álbum nos joelhos e o viram para Claire, 100 mm, parado
+- **Anexar:** `SH07 aprovado`
+
+```
+The same afternoon, the same man, the same album and the same cool light as the attached image. Static macro insert, 100mm, very shallow depth of field, slightly from above. Only his hands, his knees and the album are in frame; no face. The heavy photo album with the worn dark-red cloth cover rests open on his knees, over grey wool trousers, the edge of the dark-green knit cardigan at the top of the frame. His big, worn, old hands, with age spots and prominent veins, hold the open album and are turning it toward the RIGHT of the frame, toward someone sitting there. His RIGHT hand is in sharp focus at the front: a clearly visible small, pale, old scar runs across the base of his RIGHT thumb. The album pages are thick black paper with old photo corners; the visible photographs are soft and out of focus.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real wrinkles and age spots; the texture of old cloth and paper; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
