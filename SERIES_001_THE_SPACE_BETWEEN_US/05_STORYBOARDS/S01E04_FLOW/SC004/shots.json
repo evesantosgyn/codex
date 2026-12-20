@@ -1,0 +1,377 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E04 SC004 The First Photograph",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E04_SC004_SH01_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A chave na porta lateral"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E04_SC004_SH02_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "O salão vazio, da porta"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E04_SC004_SH03_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "As duas na primeira janela"
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E04_SC004_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A cópia de 1986 contra a janela real"
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E04_SC004_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "That one had a crossbar.",
+                         "cap":  "Olivia: \"That one had a crossbar.\""
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E04_SC004_SH06_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "It didn\u0027t.",
+                         "cap":  "Claire: \"It didn\u0027t.\""
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E04_SC004_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "It had a crossbar.",
+                         "cap":  "Olivia: \"It had a crossbar.\""
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E04_SC004_SH06_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire olha a cópia: tinha"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E04_SC004_SH09_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A caneta acrescenta a travessa"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E04_SC004_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia vê e esconde o sorriso"
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E04_SC004_SH11_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "O pé do andaime"
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E04_SC004_SH12_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "No helmets?",
+                         "cap":  "Olivia: \"No helmets?\""
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E04_SC004_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "It\u0027s Saturday.",
+                         "cap":  "Claire: \"It\u0027s Saturday.\""
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E04_SC004_SH12_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia sorri e sobe atrás"
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E04_SC004_SH15_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "O andar de cima: a luz dourada"
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SH16",
+                         "kf":  "TSBU_S01E04_SC004_SH16_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire mede o arco em contraluz"
+                     },
+                     {
+                         "g":  "G17",
+                         "sh":  "SH17",
+                         "kf":  "TSBU_S01E04_SC004_SH17_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia não ajuda. Olha."
+                     },
+                     {
+                         "g":  "G18",
+                         "sh":  "SH18",
+                         "kf":  "TSBU_S01E04_SC004_SH18_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A bolsa no corrimão, sobre o vão"
+                     },
+                     {
+                         "g":  "G19",
+                         "sh":  "SH19",
+                         "kf":  "TSBU_S01E04_SC004_SH19_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A câmera sai da bolsa; o visor abre"
+                     },
+                     {
+                         "g":  "G20",
+                         "sh":  "SH20",
+                         "kf":  "TSBU_S01E04_SC004_SH20_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia olha para dentro do visor"
+                     },
+                     {
+                         "g":  "G21",
+                         "sh":  "SH21",
+                         "kf":  "TSBU_S01E04_SC004_SH21_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire sente antes de ver"
+                     },
+                     {
+                         "g":  "G22",
+                         "sh":  "SH22",
+                         "kf":  "TSBU_S01E04_SC004_SH22_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "Don\u0027t.",
+                         "cap":  "Claire: \"Don\u0027t.\""
+                     },
+                     {
+                         "g":  "G23",
+                         "sh":  "SH23",
+                         "kf":  "TSBU_S01E04_SC004_SH20_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia baixa a câmera dois dedos. Espera."
+                     },
+                     {
+                         "g":  "G24",
+                         "sh":  "SH24",
+                         "kf":  "TSBU_S01E04_SC004_SH17_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "Say it again and I\u0027ll stop.",
+                         "cap":  "Olivia: \"Say it again and I\u0027ll stop.\""
+                     },
+                     {
+                         "g":  "G25",
+                         "sh":  "SH25",
+                         "kf":  "TSBU_S01E04_SC004_SH22_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  6,
+                         "usar":  "0,0–6,0 s",
+                         "fala":  null,
+                         "cap":  "Claire não diz. Olha para a lente."
+                     },
+                     {
+                         "g":  "G26",
+                         "sh":  "SH26",
+                         "kf":  "TSBU_S01E04_SC004_SH26_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "O visor por dentro"
+                     },
+                     {
+                         "g":  "G27",
+                         "sh":  "SH27",
+                         "kf":  "TSBU_S01E04_SC004_SH27_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  1,
+                         "usar":  "0,0–1,0 s",
+                         "fala":  null,
+                         "cap":  "O polegar no disparador: CLICK"
+                     },
+                     {
+                         "g":  "G28",
+                         "sh":  "SH28",
+                         "kf":  "TSBU_S01E04_SC004_SH22_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Depois do clique, o mesmo olhar"
+                     }
+                 ],
+    "dur_total":  87,
+    "cortes":  "UNCUT = ORIGINAL (todos COMMON)",
+    "musica":  "nenhuma (N81)"
+}
