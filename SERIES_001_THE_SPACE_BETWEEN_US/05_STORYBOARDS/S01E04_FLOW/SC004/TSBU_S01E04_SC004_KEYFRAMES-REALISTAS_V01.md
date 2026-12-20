@@ -73,3 +73,13 @@ A real photograph, a film still, close-up insert from above, 100mm, shallow dept
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (paper grain, ink, skin with pores, wool); late-October afternoon light, low and amber, cool in the shade; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text, no words, no letters or numbers anywhere on the page, no readable marks on the watch.
 ```
+## SH11 · Geral no pé do andaime
+
+- **O plano:** geral, 24 mm, câmera baixa no pé do andaime; Claire já na escada, Olivia embaixo; o suporte de capacetes à DIREITA, intocado
+- **Anexar:** `TSBU_S01E04_SC004_SH02_KF_V01.png` (o salão, os andaimes, os capacetes, os corpos) e `TSBU_S01E04_SC004_SH03_KF_V01.png` (os rostos e o figurino)
+
+```
+A real photograph, a film still, wide shot, 24mm, camera low near the floor, inside the same empty red-brick factory hall as the FIRST image, at the foot of an old steel scaffold that stands against the wall of tall ARCHED windows. The same two women as in the SECOND image, same faces and clothes. On the LEFT of the frame, CLAIRE (dark-brown wavy hair with curtain bangs, long charcoal wool coat worn open, chocolate-brown sweater, black jeans, block-heel boots) is already a few rungs up the scaffold's steel ladder, climbing, one hand on a rung, seen from below and slightly behind, her face turned a little toward camera. On the RIGHT, OLIVIA (dark-blond wavy hair worn LOOSE, cream chunky cable-knit sweater, light-blue jeans, brown lace-up boots, over-ear headphones around her neck, olive-green canvas bag with brown leather straps across her body, a thin manila folder under her arm) stands on the floor at the foot of the ladder, looking up at her. At the far RIGHT edge of the frame, a wall-mounted rack of clean WHITE hard hats, all hanging untouched. Long amber shafts of low late-afternoon sun fall through the arched windows across the dusty wooden floor; the rest of the hall falls into cool shadow, iron columns, dust in the light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture; real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos, brands or labels on the hard hats.
+```
