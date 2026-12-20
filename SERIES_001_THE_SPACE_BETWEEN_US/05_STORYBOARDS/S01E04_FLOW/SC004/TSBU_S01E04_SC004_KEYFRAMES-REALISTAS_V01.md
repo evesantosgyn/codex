@@ -153,3 +153,13 @@ A real photograph, a film still, close-up insert, 100mm, shallow depth of field,
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (black leatherette, worn chrome, glass, canvas, skin with pores); late-October golden hour, warm and low, deep shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no brand names, no readable numbers on the lens.
 ```
+## SH20 · Olivia com a câmera na cintura (serve também ao SH23)
+
+- **O plano:** Olivia, plano médio, 50 mm, a câmera na altura da cintura; olha para baixo, dentro do visor de cima; a câmera apontada para Claire (fora do quadro, à ESQUERDA)
+- **Anexar:** `TSBU_S01E04_SC004_SH17_KF_V01.png` (o rosto, o figurino, a luz) e `TSBU_S01E04_SC004_SH19_KF_V01.png` (a câmera)
+
+```
+The same woman, place and golden light as the FIRST image, now a medium shot, 50mm, at eye level, OLIVIA framed from the thighs up on the high wooden scaffold walkway, her body turned three-quarters toward the LEFT of the frame. She holds the SAME boxy black-and-silver medium-format camera as in the SECOND image at her WAIST with both hands, its waist-level viewfinder hood open on top, the lens pointed to the LEFT toward someone off-screen; her head is bowed and her eyes look straight DOWN into the open viewfinder, absorbed, quiet, lips closed. Hazel-green eyes, light soft freckles, ONE small mole just below her lower lip on HER LEFT side (the viewer's right); natural lips; dark-blond wavy hair worn LOOSE, falling forward a little, nothing on top of her head; a CLOSED cream chunky cable-knit crew-neck sweater with the sleeves pushed up; light-blue jeans; over-ear headphones around her neck; small gold hoops; ONE thin gold ring on her RIGHT hand only; NO watch; NO bag on her (it hangs on the rail). Golden late-afternoon light from the great arched window at the LEFT falls on her face and the camera; behind her, out of focus, the scaffold handrail, the dark roof trusses and the dim hall.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, light freckles only; real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no brand names, no readable signs, logos or numbers.
+```
