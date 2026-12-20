@@ -27,3 +27,14 @@ Hands, in profile: the dark-haired woman faces RIGHT, so the hand we see is her 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways lit by the backlight; late-October sunset light, warm gold-orange backlight from the window, rim light on both profiles, the faces in soft warm shade; deep shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH06 · As botas nas tábuas: as de Claire ficam
+
+- **O plano:** insert, as botas nas tábuas, câmera baixa, 50 mm
+- **Anexar:** `TSBU_S01E04_SC005_SH02_KF_V01.png` (as botas e as tábuas inteiras) e `TSBU_S01E04_SC005_SH05_KF_V01.png` (a distância de agora)
+
+```
+The same place, the same two women, the same light and the same clothes as the attached images, now a low insert shot, 50mm, the camera almost on the worn wooden planks of the scaffold walkway, framing only their feet and lower legs, in profile. On the LEFT, the dark-haired woman's black block-heel ankle boots and black jeans, with the hem of her long charcoal coat: planted, still, the toes pointing RIGHT, not stepping back. On the RIGHT, the blond woman's worn brown lace-up boots and light-blue jeans, the toes pointing LEFT: her front boot is coming down onto the plank in a second step, the heel just touching, closing the gap, now less than one step between the two pairs of boots. The planks glow gold in the low sunset light from the window behind them, long shadows of the boots stretching toward the camera, dust in the air; the rusty pipe guardrail soft in the background at the RIGHT. No faces, no hands.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (scuffed leather, worn denim, splintered old planks, dust); late-October sunset light, warm gold-orange backlight, long shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
