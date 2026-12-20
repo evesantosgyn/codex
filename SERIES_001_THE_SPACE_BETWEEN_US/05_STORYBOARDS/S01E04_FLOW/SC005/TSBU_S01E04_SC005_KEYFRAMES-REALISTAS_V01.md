@@ -71,3 +71,14 @@ A real photograph, a film still, close-up, 85mm, over the shoulder: the reverse 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no freckles on Claire, no blotches, no redness), real hair with flyaways lit by the backlight; late-October sunset light, warm gold-orange backlight, soft falloff into shadow; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH10 · As testas quase se tocam
+
+- **O plano:** plano a duas, perfil extremo, as testas quase se tocando, o sol entre elas, 100 mm (no Flow, um push-in muito lento)
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` (o rosto de Olivia) e `TSBU_S01E04_SC005_SH07_KF_V01.png` (o momento e Claire)
+
+```
+A real photograph, a film still, extreme close two-shot in strict PROFILE, 100mm, very shallow depth of field: the same two women, the same place and the same light as the SECOND image, a few seconds later. Their faces are now so close that their foreheads ALMOST touch: a thin line of gold light, a finger's width, still separates their foreheads and the tips of their noses; they do NOT touch. On the LEFT, facing RIGHT, the dark-haired woman with curtain bangs and wine-colored lipstick, exactly as in the SECOND image: her eyes half-lowered, her lips slightly parted, breathing. On the RIGHT, facing LEFT, OLIVIA, the woman in the FIRST image, exactly her face in profile: light freckles, ONE small mole just below her lower lip on the side we see, natural lips; her eyes half-lowered on the other woman's mouth, lips parted. Their breathing is the same. Between their two profiles, the low sunset sun through the arched window: a soft blinding glow of gold-orange, rim light outlining their foreheads, noses, lips and chins, flyaways glowing; dark-brown hair on the left, dark-blond hair on the right, filling the edges of the frame. Only their faces and a little of their necks; no hands.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and fine hairs lit by the backlight; late-October sunset light, strong warm gold-orange backlight between them, the faces in soft warm shade; deep shadows, muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
