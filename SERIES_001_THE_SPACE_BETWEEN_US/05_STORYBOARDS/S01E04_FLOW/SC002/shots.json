@@ -1,0 +1,190 @@
+{
+ "versao": "V01",
+ "cena": "S01E04 SC002 Second Source",
+ "geracoes": [
+  {
+   "g": "G01",
+   "sh": "SH01",
+   "kf": "TSBU_S01E04_SC002_SH01_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "A rua: a van diante da delicatessen"
+  },
+  {
+   "g": "G02",
+   "sh": "SH02",
+   "kf": "TSBU_S01E04_SC002_SH02_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "OLIVIA (33)",
+    "JUNE (40)"
+   ],
+   "dur": 4,
+   "usar": "0,0–4,0 s",
+   "fala": null,
+   "cap": "As duas pelo para-brisa"
+  },
+  {
+   "g": "G03",
+   "sh": "SH03",
+   "kf": "TSBU_S01E04_SC002_SH03_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "A tela acende: \"Claire\""
+  },
+  {
+   "g": "G04",
+   "sh": "SH04",
+   "kf": "TSBU_S01E04_SC002_SH04_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "JUNE (40)"
+   ],
+   "dur": 4,
+   "usar": "0,0–4,0 s",
+   "fala": null,
+   "cap": "June vê o nome antes e bebe o café"
+  },
+  {
+   "g": "G05",
+   "sh": "SH05",
+   "kf": "TSBU_S01E04_SC002_SH05_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "OLIVIA (33)"
+   ],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "Olivia lê; o sorriso quebra no meio"
+  },
+  {
+   "g": "G06",
+   "sh": "SH06",
+   "kf": "TSBU_S01E04_SC002_SH06_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "A mensagem recebida; ela digita"
+  },
+  {
+   "g": "G07",
+   "sh": "SH07",
+   "kf": "TSBU_S01E04_SC002_SH07_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "A resposta enviada"
+  },
+  {
+   "g": "G08",
+   "sh": "SH08",
+   "kf": "TSBU_S01E04_SC002_SH04_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "JUNE (40)"
+   ],
+   "dur": 2,
+   "usar": "0,0–2,0 s",
+   "fala": "You just invited her to Abel's.",
+   "cap": "June: 'You just invited her to Abel's.'"
+  },
+  {
+   "g": "G09",
+   "sh": "SH09",
+   "kf": "TSBU_S01E04_SC002_SH05_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "OLIVIA (33)"
+   ],
+   "dur": 2,
+   "usar": "0,0–2,0 s",
+   "fala": "I answered a work question.",
+   "cap": "Olivia: 'I answered a work question.'"
+  },
+  {
+   "g": "G10",
+   "sh": "SH10",
+   "kf": "TSBU_S01E04_SC002_SH04_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "JUNE (40)"
+   ],
+   "dur": 2,
+   "usar": "0,0–2,0 s",
+   "fala": "On a Saturday.",
+   "cap": "June: 'On a Saturday.'"
+  },
+  {
+   "g": "G11",
+   "sh": "SH11",
+   "kf": "TSBU_S01E04_SC002_SH11_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "Olivia vira o celular para baixo"
+  },
+  {
+   "g": "G12",
+   "sh": "SH12",
+   "kf": "TSBU_S01E04_SC002_SH12_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 3,
+   "usar": "0,0–3,0 s",
+   "fala": null,
+   "cap": "June liga o motor"
+  },
+  {
+   "g": "G13",
+   "sh": "SH13",
+   "kf": "TSBU_S01E04_SC002_SH13_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "JUNE (40)"
+   ],
+   "dur": 5,
+   "usar": "0,0–5,0 s",
+   "fala": "Abel has the letters.",
+   "cap": "June: 'Abel has the letters.'"
+  },
+  {
+   "g": "G14",
+   "sh": "SH14",
+   "kf": "TSBU_S01E04_SC002_SH14_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [
+    "OLIVIA (33)"
+   ],
+   "dur": 4,
+   "usar": "0,0–4,0 s",
+   "fala": null,
+   "cap": "Olivia não responde"
+  },
+  {
+   "g": "G15",
+   "sh": "SH15",
+   "kf": "TSBU_S01E04_SC002_SH01_KF_V01.png",
+   "classe": "COMMON",
+   "chars": [],
+   "dur": 4,
+   "usar": "0,0–4,0 s",
+   "fala": null,
+   "cap": "A van vai embora → CUT TO SC003"
+  }
+ ],
+ "dur_total": 48,
+ "cortes": "UNCUT = ORIGINAL (todos COMMON)"
+}
