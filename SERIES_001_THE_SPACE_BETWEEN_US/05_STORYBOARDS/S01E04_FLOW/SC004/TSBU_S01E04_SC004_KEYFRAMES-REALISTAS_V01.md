@@ -93,3 +93,13 @@ The same moment and the same place as the SECOND image, now a medium shot from a
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, light freckles only; real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH13 · Claire na escada, de baixo
+
+- **O plano:** Claire na escada do andaime, vista de baixo, 50 mm; não para de subir; olha de relance para baixo, para Olivia (fora do quadro, embaixo, à DIREITA)
+- **Anexar:** `claire_REALISTA_retrato_V02.png` e `TSBU_S01E04_SC004_SH11_KF_V01.png`
+
+```
+The same moment and the same place as the SECOND image, now a medium shot from a low angle, 50mm, camera below looking up, on CLAIRE, the woman in the FIRST image (the same face as in both images). She is climbing the old steel scaffold ladder, framed from the knees up, both hands on the rungs above her, still moving up, glancing back down over her RIGHT shoulder toward someone below at the RIGHT of the frame, a dry, composed look, the corner of her mouth just turning, lips closed. Curtain bangs; dark-brown wavy hair past her shoulders; brown eyes; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a long charcoal wool coat worn OPEN and swinging, a chocolate-brown cashmere crew-neck sweater, black jeans, black block-heel ankle boots on the rung; small gold hoops; a thin chain with a small dark-red teardrop pendant; a SILVER watch with a white dial and a black strap ONLY on her LEFT wrist; NO rings. Behind and above her: the scaffold planks, the tall arched windows glowing with low amber late-afternoon sun, the dark wooden roof trusses of the empty factory hall, dust in the light. Warm amber rim light on her hair and coat.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
