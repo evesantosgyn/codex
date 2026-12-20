@@ -1,6 +1,6 @@
 # TSBU · S01E04 · SC002 "Second Source" · manifesto dos keyframes · V01
 
-Decupagem aprovada (N79). Prompts: `TSBU_S01E04_SC002_KEYFRAMES-REALISTAS_V01.md`. 11 keyframes previstos: SH01, SH02, SH03, SH04, SH05, SH06, SH07, SH11, SH12, SH13, SH14 (SH08 e SH10 = SH04; SH09 = SH05; SH15 = SH01).
+Decupagem aprovada (N79). **Os 11 keyframes estão aprovados (2026-12-20).** Prompts: `TSBU_S01E04_SC002_KEYFRAMES-REALISTAS_V01.md`. 11 keyframes previstos: SH01, SH02, SH03, SH04, SH05, SH06, SH07, SH11, SH12, SH13, SH14 (SH08 e SH10 = SH04; SH09 = SH05; SH15 = SH01).
 
 | Plano | Arquivo | Data | Observações | SHA-256 |
 |---|---|---|---|---|
@@ -14,3 +14,4 @@ Decupagem aprovada (N79). Prompts: `TSBU_S01E04_SC002_KEYFRAMES-REALISTAS_V01.md
 | SH11 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC002_SH11_KF_V01.png` | 2026-12-20 | A mão esquerda vira o celular para baixo no joelho (rima com o SH06 da SC001); sem aro nem relógio; a tatuagem no mesmo lugar do SH03; sem logotipo. Sem retoque | `30a314ebe0e4bf8bb36bba06a39521b55379509ceb7239ab4bcd4276acf0f971` |
 | SH12 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC002_SH12_KF_V01.png` | 2026-12-20 | A mão direita de June (manga caramelo, punho cinza-chumbo, sem anel nem relógio) gira a chave; o painel sem nada legível. **Aceito com os copos no porta-copos** (no SH02/SH04 estão no painel). Sem retoque | `ae87c7fdc905d629831db1fa2577ef4884102d3567fc426f29724476f1fb47f7` |
 | SH13 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC002_SH13_KF_V01.png` | 2026-12-20 | June de perfil, as duas mãos no volante, os olhos na rua à direita, séria e sem deadpan; o relógio só no pulso esquerdo; a manga creme de Olivia desfocada à esquerda. Sem retoque | `0bc2b289a17d11239314d12ac876659921e0af1130fe6a5e74237005e04e6343` |
+| SH14 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC002_SH14_KF_V01.png` | 2026-12-20 | Olivia não responde: olha pela janela, a vitrine quente à esquerda (o quadro do SH05), sem o sorriso. **Retoque local:** apagada a segunda pinta no queixo | `5cb85fa0acb070e37be8323b95f4f5fe04949d7eda15cfedc7db42f69ea3c23a` |
