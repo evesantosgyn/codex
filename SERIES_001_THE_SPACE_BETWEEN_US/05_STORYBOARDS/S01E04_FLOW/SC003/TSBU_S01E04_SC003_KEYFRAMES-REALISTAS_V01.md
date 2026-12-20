@@ -200,3 +200,13 @@ ABEL (74): the man in the Abel reference, the same face; carefully combed grey h
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and real wrinkles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH23 · a caneta desenha um arco
+
+- **O plano:** insert, o caderno no colo de Claire; a caneta desenha um arco, não uma palavra; a mão esquerda com o relógio prateado segura o caderno, 100 mm, parado
+- **Anexar:** `SH02 aprovado`
+
+```
+The same afternoon, the same woman and the same cool light as the attached wide shot. Static macro insert, 100mm, slightly from above, very shallow depth of field; no face in the frame. A small open notebook with plain cream paper rests on her lap, over black jeans, the edge of a chocolate-brown cashmere sweater at the top of the frame. Her LEFT hand holds the notebook steady at its left edge; on her LEFT wrist, a small watch with a SILVER steel case, a white dial and a thin black leather strap. Her RIGHT hand holds a simple black pen and draws on the page, slowly, a single clean architectural ARCH: a tall rounded window arch in ink, like the arched windows of an old factory, half finished, the pen tip still on the paper. No words and no letters on the page, only the arch and a few faint construction lines. Slim hands with natural nails, NO rings on either hand. Behind, soft and out of focus, the red-and-cream crochet throw of the sofa.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture, the grain of paper and wool; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
