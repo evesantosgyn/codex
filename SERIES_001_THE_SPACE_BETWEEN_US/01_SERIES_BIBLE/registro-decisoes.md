@@ -411,6 +411,7 @@ Legenda de status:
 | 2026-12-20 | Guia de música incidental no pacote do Pedro, fora do prompt do Flow (V206) | Showrunner GL AI |
 | 2026-12-20 | SC002 do EP04: keyframes realistas e pacote do Flow V01 aprovados (V207) | Showrunner GL AI |
 | 2026-12-20 | A decupagem entra no pacote de cada cena (V208) | Showrunner GL AI |
+| 2026-12-20 | SC003 do EP04: decupagem aprovada (N80) | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |
