@@ -113,7 +113,7 @@ Keyframes previstos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC003_SH##_KF_V01
     - cardigã de lã verde-escuro abotoado sobre camisa azul-clara passada, **os óculos de leitura no bolso da camisa**; calça cinza de lã; sapatos marrons gastos;
     - mãos grandes e gastas; **uma pequena cicatriz no polegar direito** (o cânone diz "num polegar"; **proposta: o direito**, para fixar a continuidade).
 - **Claire:**
-    - o rosto realista, **franja**, olhos castanhos, pele clara sem sardas fortes, **batom vinho discreto** só se o look aprovado tiver (V198: sem anel);
+    - o rosto realista, **franja**, olhos castanhos, pele clara sem sardas fortes, **batom vinho** (o traço fixo dela; sem batom só no pijama);
     - suéter de cashmere marrom-chocolate de gola redonda, casaco longo cinza-chumbo **aberto** (no sofá, tirado e dobrado ao lado; na porta, vestido), jeans preto, botas pretas de salto bloco;
     - argolas, um pingente vermelho-escuro em gota, **relógio prateado de mostrador branco só no pulso esquerdo**, **sem anéis**.
 - **Olivia:**

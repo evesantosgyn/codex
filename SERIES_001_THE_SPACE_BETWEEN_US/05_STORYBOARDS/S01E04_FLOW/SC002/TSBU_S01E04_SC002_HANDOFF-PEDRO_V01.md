@@ -6,6 +6,7 @@
 
 | Arquivo | Para quê |
 |---|---|
+| `TSBU_S01E04_SC002_DECUPAGEM-CINEMATOGRAFICA_V01.md` | A decupagem cinematográfica aprovada: a intenção, plano a plano, o ritmo, o som e as travas |
 | `TSBU_S01E04_SC002_FLOW-PROMPTS_V01.md` | 15 gerações (G01–G15), um prompt literal por plano, com o que anexar e o trecho a usar |
 | `shots.json` | As gerações, as durações e as falas |
 | `TSBU_S01E04_SC002_STORYBOARD-FLOW_V01.jpg` | O storyboard |
