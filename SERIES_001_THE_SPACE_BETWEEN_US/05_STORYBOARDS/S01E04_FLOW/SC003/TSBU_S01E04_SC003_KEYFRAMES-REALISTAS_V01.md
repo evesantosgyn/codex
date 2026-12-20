@@ -210,3 +210,13 @@ The same afternoon, the same woman and the same cool light as the attached wide 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture, the grain of paper and wool; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH28 · LATER. A porta e o envelope
+
+- **O plano:** plano médio na porta do apartamento, 35 mm, parado
+- **Anexar:** `SH02 aprovado` e `SH19 aprovado`
+
+```
+A little later the same afternoon, in the same apartment, with the same three people and the same cool light as the attached images. Static medium shot, 35mm, at the apartment's front door: an old dark-wood door standing open onto a dim stairwell, a row of coat hooks on the grey plaster wall beside it, a worn runner rug. ABEL, the old man from the first image (grey combed hair, grey mustache, dark-green cardigan over a light-blue shirt, reading glasses in the pocket), stands on the LEFT and holds out with both hands a thick, worn manila envelope, bulging with old letters, tied around with plain string. OLIVIA, the blond woman from the second image (loose dark-blond hair, cream chunky-knit sweater, light jeans, brown boots, headphones around her neck, the green canvas bag with leather straps across her body), stands in the center facing him and takes the envelope with both hands, polite and closed. Behind them, on the RIGHT and slightly out of focus, CLAIRE, the dark-haired woman from the first image (curtain bangs, dark-brown wavy hair, wine lipstick, chocolate-brown sweater, black jeans), is pulling on her long charcoal wool coat, one arm already in the sleeve, her eyes on the envelope.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real wrinkles and freckles; real hair with flyaways; a clear, cold late-October afternoon: soft cool daylight from the living room behind the camera, the stairwell beyond the door in dim shadow, NEVER golden, NEVER a sunset glow; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands; no writing on the envelope.
+```
