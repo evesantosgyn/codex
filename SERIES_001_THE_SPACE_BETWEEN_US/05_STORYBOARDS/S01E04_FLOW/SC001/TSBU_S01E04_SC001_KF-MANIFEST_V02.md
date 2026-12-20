@@ -1,6 +1,6 @@
 # Manifesto de keyframes realistas · S01E04 · SC001 "Saturday Rules" · V02 (Flow)
 
-Keyframes refeitos com os rostos realistas (V194/V203). SH02, SH03 e SH16 seguem os V01 (sem rosto).
+Keyframes refeitos do zero com os rostos realistas (V194/V203; prompts `TSBU_S01E04_SC001_KEYFRAMES-REALISTAS_V02.md`). **Os 15 keyframes da cena estão completos (V03).** Reaproveitamentos: SH06 = SH02; SH10, SH12 = SH08; SH11, SH13, SH15 = SH09.
 
 | Arquivo | Plano | Classe | Aprovado em | Origem e edições | SHA-256 |
 |---|---|---|---|---|---|
@@ -19,3 +19,4 @@ Keyframes refeitos com os rostos realistas (V194/V203). SH02, SH03 e SH16 seguem
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH18_KF_V03.png` | SH18 | COMMON | 2026-12-20 | Gemini, a partir do SH09; sem retoque. Séria, sem sorriso; mãos juntas no mármore; olhar à esquerda. 1672×941 | `2d32d187d7de0b1dc2475e666170fbe8b48551672f9e575474d721233ae01612` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH19_KF_V03.png` | SH19 | COMMON | 2026-12-20 | Gemini, a partir do SH08; sem retoque. A mudança é sutil (sobrancelhas relaxadas, olhos mais abertos); o vídeo carrega a pausa e a volta à compostura. 1672×941 | `bd66f03affe06e1957c3ee542565fbe71acd9fd33f3960c5279fe3d5d2708bf2` |
 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH20_KF_V03.png` | SH20 | COMMON | 2026-12-20 | Gemini, SH07 + SH14; sem retoque. Maya à direita, de costas, olhando à esquerda por cima do ombro, com a caneca creme de Claire; relógio no pulso esquerdo. 1672×941 | `98a93c7fba3c29f6be152774fa97b5da1aec06621aa75706214cba5b18c45993` |
+| `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC001_SH21_KF_V03.png` | SH21 | COMMON | 2026-12-20 | Gemini, SH14 + SH20; 2º passe: tirado o anel da mão de Claire e o relógio voltou a ser prateado. Maya EM PÉ com a caneca de Claire (continuidade com o SH20; o V01 a mostrava sentada). O celular aceso, ilegível. 1672×941 | `aa5e71954a87a92df70672ccc39765dc3c145fe1f7c8eff15b8db1d531dc3c98` |
