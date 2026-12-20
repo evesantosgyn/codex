@@ -188,3 +188,15 @@ CLAIRE (37, architect): the woman in the Claire reference, the same face; curtai
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH21 · "My wife did that."
+
+- **O plano:** Abel, close, inclinado para Claire, a xícara na mão, 85 mm, push-in lento no Flow
+- **Anexar:** `abel_REALISTA_retrato_V01.png` e `SH04 aprovado`
+
+```
+The same afternoon, the same room, the same man and the same cool light as the attached close-up. Static close-up, 85mm, a little tighter than the attached image: from the shoulders up. ABEL, the man in the FIRST image, leans forward out of the worn brown leather armchair toward the RIGHT of the frame, toward the woman on the sofa (out of frame), as if to say something just for her. In his big, worn hands, close to his chest, a white porcelain teacup with blue flowers. His eyes on her, gentle and knowing; his voice would be low; a soft, private, slightly sad half-smile under his grey mustache, a memory of his late wife in his face. Behind him, through the tall window, the old red-brick factory with tall ARCHED windows, soft and out of focus. The low autumn sun from the window touches the side of his face; the other side in cool shadow.
+
+ABEL (74): the man in the Abel reference, the same face; carefully combed grey hair; a short grey mustache; brown eyes with laugh lines; a strong nose; a dark-green wool cardigan buttoned over a pressed light-blue shirt, reading glasses tucked in the shirt pocket; big, worn hands.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and real wrinkles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
