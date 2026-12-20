@@ -115,3 +115,14 @@ A real photograph, a film still, insert close-up, 50mm, shallow depth of field: 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn canvas, cracked leather, chunky knit, rust); late-October sunset light, warm gold-orange; muted colors, soft film grain, shallow depth of field, a slight motion blur on the elbow. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH14 · A bolsa escorrega do tubo
+
+- **O plano:** insert, 50 mm, a mesma posição de câmera do SH13: a bolsa escapa pela ponta do tubo e começa a cair
+- **Anexar:** `TSBU_S01E04_SC005_SH13_KF_V01.png` (o plano anterior)
+
+```
+A real photograph, a film still: the same shot as the attached image, one second later, the same camera position, the same place and the same light. The sleeve and the arm have moved up and out of the frame at the top LEFT. The leather strap has just slipped off the rusty pipe: the olive-green canvas bag is in the air, just below the pipe, tipping outward over the void of the factory hall, the strap trailing up loose; the flap has flipped open and the brown-paper bundle tied with string is sliding out of the opening. A slight motion blur on the falling bag. The pipe, the scaffold clamp, the wooden boards, the arched windows in the background and the warm gold-orange sunset light are exactly the same. No hands, no faces.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn canvas, cracked leather, brown paper, rust); late-October sunset light, warm gold-orange, long shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
