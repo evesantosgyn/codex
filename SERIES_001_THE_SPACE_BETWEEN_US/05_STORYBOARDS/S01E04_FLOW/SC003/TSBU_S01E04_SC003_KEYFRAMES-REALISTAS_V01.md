@@ -86,3 +86,15 @@ CLAIRE (37, architect): the woman in the Claire reference, the same face; curtai
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH07 · Abel pega o álbum
+
+- **O plano:** Abel, plano médio na poltrona, 50 mm, parado
+- **Anexar:** `abel_REALISTA_retrato_V01.png` e `SH04 aprovado`
+
+```
+The same afternoon, the same room, the same man and the same cool light as the attached close-up. Static medium shot, 50mm, frontal, from the height of the camera on the tripod. ABEL, the man in the FIRST image, sits in the worn brown leather armchair by the tall window, framed from the knees up. He leans slightly to his left toward a small side table stacked with old photo albums and lifts the top one with both big, worn hands: a heavy, thick album with a worn dark-red cloth cover and frayed corners. His face is warm, a little proud, eyes on the album. A small, pale old scar across the base of his RIGHT thumb. Behind him, through the window, the old red-brick factory with tall ARCHED windows, soft and out of focus. At the RIGHT edge of the frame, very soft and out of focus, the corner of the sofa with the red-and-cream crochet throw. The table lamp with the cream shade glows near the side table.
+
+ABEL (74): the man in the Abel reference, the same face; carefully combed grey hair; a short grey mustache; brown eyes with laugh lines; a strong nose; a dark-green wool cardigan buttoned over a pressed light-blue shirt, reading glasses tucked in the shirt pocket; grey wool trousers; big, worn hands.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and real wrinkles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
