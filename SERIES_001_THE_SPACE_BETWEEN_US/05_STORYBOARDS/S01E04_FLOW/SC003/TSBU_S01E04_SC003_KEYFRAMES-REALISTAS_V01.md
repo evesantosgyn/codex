@@ -220,3 +220,13 @@ A little later the same afternoon, in the same apartment, with the same three pe
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real wrinkles and freckles; real hair with flyaways; a clear, cold late-October afternoon: soft cool daylight from the living room behind the camera, the stairwell beyond the door in dim shadow, NEVER golden, NEVER a sunset glow; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands; no writing on the envelope.
 ```
+## SH29 · o pacote entra fechado na bolsa
+
+- **O plano:** insert, as mãos de Olivia põem o pacote de cartas fechado na bolsa de lona verde, 100 mm, parado
+- **Anexar:** `SH28 aprovado`
+
+```
+The same moment, the same woman, the same bundle and the same cool light as the attached image. Static macro insert, 100mm, very shallow depth of field; no face in the frame. Her hands, coming out of the cuffs of the cream chunky-knit sweater, slide the same thick bundle of old letters wrapped in worn brown paper and tied with plain string, still CLOSED and unopened, down into the open flap of her olive-green canvas bag with brown leather straps and buckles, resting against her hip over light jeans. The string is still knotted. Her slim hands with natural nails; a thin gold band ONLY on the ring finger of her RIGHT hand; no watch. Out of focus behind, the dark wood of the open door.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture, the textures of canvas, leather, old paper and string; a clear, cold late-October afternoon: soft cool daylight, NEVER golden, NEVER a sunset glow; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands; no writing on the bundle.
+```
