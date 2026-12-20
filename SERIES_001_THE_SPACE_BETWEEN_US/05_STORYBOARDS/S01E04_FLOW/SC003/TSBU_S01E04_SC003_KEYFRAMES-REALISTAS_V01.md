@@ -222,7 +222,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 - **Anexar:** `abel_REALISTA_retrato_V01.png` e `olivia_REALISTA_retrato_V01.jpg`
 
 ```
-The same apartment later the same afternoon, the light a little lower and cooler. Static medium-wide shot, 35mm, inside, toward the open apartment door and a narrow old stairway beyond it. On the RIGHT, ABEL handing a thick, worn, closed manila envelope tied with string to OLIVIA on the LEFT; Olivia now wears a brown waxed-canvas jacket open over her cream sweater, her green canvas camera bag on her shoulder and the folded tripod under her arm. Behind them, slightly soft, CLAIRE putting on her long charcoal wool coat by the door. Coats, goodbyes.
+The same apartment later the same afternoon, the light a little lower and cooler. Static medium-wide shot, 35mm, inside, toward the open apartment door and a narrow old stairway beyond it. On the RIGHT, ABEL handing a thick, worn, closed manila envelope tied with string to OLIVIA on the LEFT; Olivia in the same cream sweater, her green canvas camera bag on her shoulder and the folded tripod under her arm. Behind them, slightly soft, CLAIRE putting on her long charcoal wool coat by the door. Coats, goodbyes.
 
 ABEL (74): the man in the Abel reference, the same face; grey hair combed back with care; a short grey moustache; brown eyes with laugh lines; a strong nose; a buttoned dark-green wool cardigan over a pressed light-blue shirt with reading glasses in the shirt pocket; grey wool trousers; worn brown shoes; large, worn hands; a small scar on his RIGHT thumb. Dry humour, unhurried, measures people over the top of the lens.
 
