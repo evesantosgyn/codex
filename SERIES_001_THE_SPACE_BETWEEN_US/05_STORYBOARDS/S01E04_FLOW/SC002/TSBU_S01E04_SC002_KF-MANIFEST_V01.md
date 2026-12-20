@@ -5,3 +5,4 @@ Decupagem aprovada (N79). Prompts: `TSBU_S01E04_SC002_KEYFRAMES-REALISTAS_V01.md
 | Plano | Arquivo | Data | Observações | SHA-256 |
 |---|---|---|---|---|
 | SH01 (= SH15) | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC002_SH01_KF_V01.png` | 2026-12-20 | A rua; a van vista pelo lado da calçada (a delicatessen do lado de Olivia); Olivia perto do vidro, June ao volante; os copos no painel; nada legível. Sem retoque | `ddc835c2bf01c60d79e4aa74e53f412f33b529840c46745f175db0680629ad31` |
+| SH02 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC002_SH02_KF_V01.png` | 2026-12-20 | As duas pelo para-brisa; Olivia à esquerda (suéter creme, pinta do lado esquerdo dela, tatuagem no antebraço esquerdo, celular virado no joelho), June à direita (sobretudo caramelo, as folhas na mão direita); os copos no painel. **Aceito sem o aro** na mão direita de Olivia (plano aberto; o aro volta no SH06/SH07). Sem retoque | `2db67df8758aa7623eca9f1d524de94c4cfe0baa5ff802c122d13f14c0f32a72` |
