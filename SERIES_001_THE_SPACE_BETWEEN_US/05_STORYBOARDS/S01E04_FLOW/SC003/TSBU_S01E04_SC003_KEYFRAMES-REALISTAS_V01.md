@@ -142,3 +142,15 @@ ABEL (74): the man in the Abel reference, the same face; carefully combed grey h
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and real wrinkles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH13 · Olivia atrás da câmera (= SH17, SH26)
+
+- **O plano:** Olivia atrás da câmera no tripé, o corpo da câmera desfocado em primeiro plano, 85 mm
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` e `SH02 aprovado`
+
+```
+The same afternoon, the same room and the same cool light as the attached wide shot. Close shot, 85mm, at standing eye level, from slightly in front of and to the side of the video camera. OLIVIA, the woman in the FIRST image, stands behind the small video camera on its tripod, framed from mid-chest up, slightly right of center. In the LEFT foreground, very soft and out of focus, the dark body of the camera and its flip-out monitor. Her eyes are down on the little monitor, focused, working; her shoulders are a little raised and tense, up toward her ears. Over-ear headphones rest around her neck. Behind her, soft and out of focus: a corner of the grey plaster wall with framed black-and-white street photos and a bookshelf. Soft, cool daylight from the window falls across her face from the LEFT.
+
+OLIVIA (34, photographer and filmmaker): the woman in the Olivia reference, the same face; hazel-green eyes; light freckles on her nose and cheeks; ONE small mole just below her lower lip on her left side; natural brows; no lipstick, natural lips; dark-blond hair worn LOOSE today, a little messy, falling past her shoulders; a cream chunky-knit sweater; small gold hoops; thin gold necklaces; NO watch.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real freckles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
