@@ -103,3 +103,13 @@ The same moment and the same place as the SECOND image, now a medium shot from a
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October afternoon light, low and amber where it falls, cool in the shade; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH15 · A revelação: o andar de cima
+
+- **O plano:** geral do andar de cima, da passarela, 24 mm; a janela grande em arco, a luz dourada nas tábuas, a poeira; Claire chega à janela (à ESQUERDA); a cabeça de Olivia aparece no alto da escada (à DIREITA)
+- **Anexar:** `TSBU_S01E04_SC004_SH11_KF_V01.png` (o salão, o andaime, as duas) e `TSBU_S01E04_SC004_SH13_KF_V01.png` (Claire e o figurino)
+
+```
+A real photograph, a film still, wide shot, 24mm, at standing height on the upper level of the same old red-brick factory as the FIRST image: a long wooden plank walkway of the steel scaffold running high along the wall, level with the TOP of the tall arched windows. The great ARCHED window fills the left half of the frame, its iron frame of small panes glowing GOLDEN with the low late-afternoon sun, long golden shafts of light falling across the worn planks, dust floating in the light, the factory's dark wooden roof trusses close overhead. On the LEFT, CLAIRE, the woman in the SECOND image (same face, long charcoal wool coat worn open, chocolate-brown sweater, black jeans), has just reached the window and stands in golden backlight, small in the frame, looking up at the arch. On the RIGHT edge of the walkway, at the top of the steel ladder, the head and shoulders of OLIVIA (dark-blond wavy hair worn LOOSE, cream chunky knit, headphones around her neck) are just coming up into view. Far below the walkway's edge, out of focus, the empty hall in cool shadow. This is the first golden light of the story: warm, quiet, almost sacred.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn wood, rusted iron, old glass, brick); late-October golden hour, the light warm and low, deep cool shadows; gentle falloff, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
