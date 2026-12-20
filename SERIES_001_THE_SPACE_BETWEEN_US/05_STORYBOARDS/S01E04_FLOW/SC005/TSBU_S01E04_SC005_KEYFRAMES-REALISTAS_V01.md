@@ -60,3 +60,14 @@ A real photograph, a film still, close-up, 85mm, over the shoulder: the same mom
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; late-October sunset light, warm gold on her face, soft falloff into shadow; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH09 · Claire não responde. Não sai.
+
+- **O plano:** close de Claire sobre o ombro de Olivia, 85 mm
+- **Anexar:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E04_SC005_SH08_KF_V01.png` (o contraplano)
+
+```
+A real photograph, a film still, close-up, 85mm, over the shoulder: the reverse angle of the SECOND image, now from behind the blond woman. In the RIGHT foreground, out of focus, the back of the blond woman's head and shoulder: dark-blond wavy hair, a silver over-ear headphone band, the cream chunky-knit sweater. Facing us, three-quarters toward the RIGHT, very close to her, CLAIRE, the woman in the FIRST image, the same person, exactly her face: curtain bangs, dark-brown wavy hair past her shoulders, brown eyes, strong straight dark eyebrows, clear skin with no freckles, soft wine-colored lipstick, small gold hoops, the long charcoal wool coat open over the chocolate-brown sweater, the dark-red teardrop pendant. She does not answer and she does not move away: very still, her lips slightly parted, breathing; her eyes drop to the other woman's mouth and come back up a little too fast; the guard down, wanting and afraid. Behind her at the LEFT, the big arched window glowing gold-orange with the low sunset, soft and blurred, rim light in her hair and along her cheek, her face in warm soft shade. No hands in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no freckles on Claire, no blotches, no redness), real hair with flyaways lit by the backlight; late-October sunset light, warm gold-orange backlight, soft falloff into shadow; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
