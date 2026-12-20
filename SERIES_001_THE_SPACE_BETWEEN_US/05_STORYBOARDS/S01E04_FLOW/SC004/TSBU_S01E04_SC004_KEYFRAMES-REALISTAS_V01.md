@@ -143,3 +143,13 @@ A real photograph, a film still, close-up insert, 100mm, shallow depth of field,
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn canvas, leather, rusted steel, paper, skin with pores); late-October golden hour, warm and low, deep shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no writing on the paper, no readable signs, logos or brands.
 ```
+## SH19 · Insert: a câmera de médio formato sai da bolsa
+
+- **O plano:** insert, 100 mm; as mãos tiram da bolsa a câmera de médio formato e abrem o visor de cima; **a mesma câmera** da manhã da partida (EP03)
+- **Anexar:** `TSBU_S01E03_SC007_UC01_SH08_KF_V01.png` (a câmera) e `TSBU_S01E04_SC004_SH18_KF_V01.png` (a bolsa, o corrimão e a luz)
+
+```
+A real photograph, a film still, close-up insert, 100mm, shallow depth of field, on the high scaffold walkway of the same place and golden light as the SECOND image. Two hands lift the SAME boxy black-and-silver medium-format film camera as in the FIRST image (square body, waist-level folding viewfinder hood on top, large lens in front, no brand name visible) up out of the open olive-green canvas bag with brown leather straps that hangs on the rusted steel handrail. The LEFT hand cradles the camera from below; the RIGHT hand (one thin gold ring on the ring finger) flips open the folding waist-level hood on top, its metal side panels springing up. The cream chunky-knit sleeves pushed up on both forearms; NO watch on either wrist. Warm golden late-afternoon light glints on the metal and the lens. No face in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (black leatherette, worn chrome, glass, canvas, skin with pores); late-October golden hour, warm and low, deep shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no brand names, no readable numbers on the lens.
+```
