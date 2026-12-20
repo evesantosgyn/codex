@@ -15,3 +15,15 @@ They look at each other across the gap of gold light. Nobody moves. They do not 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways lit by the backlight; late-October sunset light, warm gold-orange backlight from the window, rim light on both profiles, the faces in soft warm shade; deep shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH05 · Olivia dá um passo; Claire não recua
+
+- **O plano:** plano a duas, de perfil, 50 mm
+- **Anexar:** `TSBU_S01E04_SC005_SH02_KF_V01.png`
+
+```
+The same place, the same two women, the same light and the same clothes as the attached image, a moment later, now a closer medium two-shot in strict PROFILE, 50mm, from the knees up. The blond woman on the RIGHT has just taken ONE step toward the dark-haired woman: she is now only about one step away from her, her weight on the front foot, the medium-format camera still hanging against her chest, her hands down and empty, her eyes on the other woman's face, asking without a word. The dark-haired woman on the LEFT has NOT moved back: she stands exactly where she was, still, her eyes on the blond woman, lips slightly parted, the tape measure loose in her hand. The gold-orange window glows between and behind them, the sun low between their profiles, rim light on their hair; the olive-green bag still hangs on the guardrail at the RIGHT edge. They do not touch.
+Hands, in profile: the dark-haired woman faces RIGHT, so the hand we see is her RIGHT hand: bare, no watch on that wrist, no rings. The blond woman faces LEFT, so the hand we see is her LEFT hand: bare, no rings.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways lit by the backlight; late-October sunset light, warm gold-orange backlight from the window, rim light on both profiles, the faces in soft warm shade; deep shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
