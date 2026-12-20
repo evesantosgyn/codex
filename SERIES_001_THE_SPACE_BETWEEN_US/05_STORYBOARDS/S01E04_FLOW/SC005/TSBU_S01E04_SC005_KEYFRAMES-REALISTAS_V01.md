@@ -38,3 +38,14 @@ The same place, the same two women, the same light and the same clothes as the a
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (scuffed leather, worn denim, splintered old planks, dust); late-October sunset light, warm gold-orange backlight, long shadows; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH07 · Perto o bastante para perguntar
+
+- **O plano:** plano a duas, de perfil, mais perto, os rostos a um palmo, 85 mm
+- **Anexar:** `TSBU_S01E04_SC005_SH05_KF_V01.png`
+
+```
+The same place, the same two women, the same light and the same clothes as the attached image, a few seconds later, now a close two-shot in strict PROFILE, 85mm, from the chest up, shallow depth of field. The blond woman on the RIGHT has taken a second step: their faces are now only a hand's width apart, at the same height, nose to nose in profile. She looks at the dark-haired woman's eyes, her lips slightly parted, asking without a word. The dark-haired woman on the LEFT has still not moved back: she holds her ground, her chin very slightly lifted, her eyes on the blond woman's eyes, her lips parted, breathing. Between their two profiles, the low sun glows gold-orange through the arched window, blurred into a soft warm glow; rim light outlines their noses, lips and hair; flyaways glowing. The medium-format camera strap and the cream sweater at the bottom RIGHT; the open charcoal coat collar and the dark-red teardrop pendant at the bottom LEFT. They do not touch. No hands in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and fine hairs lit by the backlight, real hair with flyaways; late-October sunset light, warm gold-orange backlight, rim light on both profiles, the faces in soft warm shade; deep shadows, muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
