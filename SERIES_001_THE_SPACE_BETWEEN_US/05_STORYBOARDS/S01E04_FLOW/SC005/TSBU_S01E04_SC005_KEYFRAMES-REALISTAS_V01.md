@@ -49,3 +49,14 @@ The same place, the same two women, the same light and the same clothes as the a
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and fine hairs lit by the backlight, real hair with flyaways; late-October sunset light, warm gold-orange backlight, rim light on both profiles, the faces in soft warm shade; deep shadows, muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH08 · Olivia pergunta sem palavras
+
+- **O plano:** close de Olivia sobre o ombro de Claire, 85 mm
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` (o rosto) e `TSBU_S01E04_SC005_SH07_KF_V01.png` (o momento)
+
+```
+A real photograph, a film still, close-up, 85mm, over the shoulder: the same moment and place as the SECOND image, now from behind the dark-haired woman. In the LEFT foreground, out of focus, the back of the dark-haired woman's head and shoulder: dark-brown wavy hair, the charcoal wool coat collar. Facing us, three-quarters toward the LEFT, very close to her, OLIVIA, the woman in the FIRST image, the same person, exactly her face: hazel-green eyes, light soft freckles across the nose and cheeks, ONE small mole just below her lower lip on HER LEFT side, natural lips without lipstick, dark-blond wavy hair LOOSE with glowing flyaways, over-ear headphones around her neck, the cream chunky-knit sweater. She asks without a word: her eyes search the other woman's eyes, then drop for an instant to her mouth; lips slightly parted, a held breath, tender and afraid at the same time. Low sunset light from the arched window at the LEFT lights her face in warm gold; behind her, the empty factory hall soft and dim, the rusty guardrail blurred. No hands in the frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; late-October sunset light, warm gold on her face, soft falloff into shadow; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
