@@ -108,3 +108,13 @@ The same afternoon, the same man, the same album and the same cool light as the 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real wrinkles and age spots; the texture of old cloth and paper; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH09 · a fábrica em 1986
+
+- **O plano:** insert, a página do álbum com a foto da fábrica em 1986, as janelas em arco intactas, 100 mm, parado
+- **Anexar:** `SH08 aprovado`
+
+```
+The same album, the same old pages and the same cool afternoon light as the attached image. Static macro insert, 100mm, straight down onto the open album page, very shallow depth of field; no hands, no people in the frame. On the thick black album page, held by small old paper photo corners, one old color photograph from the spring of 1986, its colors faded and warm with age, slightly yellowed, a thin white border: it shows the same old red-brick factory building seen from across the street, a few floors tall, with a long row of tall ARCHED windows, every window whole and intact, the glass clean and catching a pale spring sky; a young tree with fresh green leaves on the sidewalk in front; a 1980s street. The photograph is in sharp focus at the center; the edges of the page and a corner of the next photo fall soft. No writing on the page and no writing on the photograph.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; the texture of old paper, faded photo emulsion and black album card; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
