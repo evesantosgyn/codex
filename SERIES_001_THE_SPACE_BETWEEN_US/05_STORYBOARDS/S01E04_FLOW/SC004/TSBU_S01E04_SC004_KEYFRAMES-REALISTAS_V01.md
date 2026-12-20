@@ -113,3 +113,13 @@ A real photograph, a film still, wide shot, 24mm, at standing height on the uppe
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn wood, rusted iron, old glass, brick); late-October golden hour, the light warm and low, deep cool shadows; gentle falloff, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH16 · Claire na janela, em contraluz dourado
+
+- **O plano:** Claire, plano médio na janela, em contraluz dourado, 50 mm; mede o arco com a trena; o ombro de Olivia desfocado em primeiro plano à DIREITA
+- **Anexar:** `claire_REALISTA_retrato_V02.png` e `TSBU_S01E04_SC004_SH15_KF_V01.png`
+
+```
+The same moment and the same place as the SECOND image, now a medium shot, 50mm, on CLAIRE, the woman in the FIRST image (the same face as in both images), on the high wooden walkway at the great ARCHED window. She stands in three-quarter profile turned to the LEFT, facing the window, both arms raised, stretching a yellow metal tape measure along the curve of the iron arch above her, absorbed, lips slightly parted. Curtain bangs; dark-brown wavy hair past her shoulders lit at the edges like a halo; brown eyes; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a long charcoal wool coat worn OPEN over a chocolate-brown cashmere crew-neck sweater; small gold hoops; a thin chain with a small dark-red teardrop pendant; a SILVER watch with a white dial and a black strap ONLY on her LEFT wrist; NO rings. The low late-afternoon sun pours through the small panes behind and beside her: strong GOLDEN backlight, her face in soft warm bounce light, dust floating in the beams. In the soft RIGHT foreground edge, out of focus, the shoulder of a cream chunky-knit sweater and a few strands of dark-blond hair.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; late-October golden hour, warm and low, deep shadows; gentle falloff, muted colors, soft film grain, shallow depth of field, gentle lens flare. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands, no readable numbers on the tape.
+```
