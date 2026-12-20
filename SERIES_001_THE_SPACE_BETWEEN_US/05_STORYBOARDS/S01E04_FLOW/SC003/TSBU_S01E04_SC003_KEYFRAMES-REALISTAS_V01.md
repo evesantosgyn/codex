@@ -35,3 +35,20 @@ Static macro insert, 100mm, very shallow depth of field. On an old plastered wal
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural texture of old wood and plaster; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH02 · a sala
+
+- **O plano:** geral da sala, do canto atrás de Olivia, 35 mm, parado
+- **Anexar:** `abel_REALISTA_retrato_V01.png` e `claire_REALISTA_retrato_V02.png`
+
+```
+Static wide interior shot, 35mm, from a back corner of the room, behind Olivia. In the LEFT foreground, out of focus: OLIVIA seen from behind and slightly from the side, her loose dark-blond hair over a cream knit sweater, headphones around her neck, standing beside a small video camera on a tripod, the camera pointed at the armchair. In the middle of the frame, in the worn brown leather armchair by the tall window: ABEL, the man in the FIRST image, sitting upright, hands on his knees, looking at the camera on the tripod. Through the window behind him, across the street, the old red-brick factory with tall ARCHED windows. On the RIGHT, on the small sofa with the red-and-cream crochet throw: CLAIRE, the woman in the SECOND image, sitting with her knees together, a small notebook on her lap, her long charcoal coat folded beside her; she looks at Abel. A stack of photo albums on a side table next to the armchair. The table lamp is on.
+
+ABEL (74): the man in the Abel reference, the same face; carefully combed grey hair; a short grey mustache; brown eyes with laugh lines; a strong nose; a dark-green wool cardigan buttoned over a pressed light-blue shirt, reading glasses tucked in the shirt pocket; grey wool trousers; worn brown shoes; big, worn hands.
+
+CLAIRE (37, architect): the woman in the Claire reference, the same face; curtain bangs; dark-brown wavy hair past her shoulders; brown eyes; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a chocolate-brown cashmere crew-neck sweater; black straight jeans; black block-heel boots; small gold hoops; a thin chain with a small dark-red teardrop pendant; a silver watch with a white dial and black strap ONLY on her LEFT wrist; NO rings.
+
+THE ROOM: Abel's small, lived-in living room above an old storefront in lower Manhattan. A worn brown leather armchair by a tall window; across the street, through the window, an old red-brick factory with tall ARCHED windows. A small sofa with a red-and-cream crochet throw. Shelves crowded with photo albums and shoe boxes; framed black-and-white street photos; a carved wooden cuckoo clock on the wall, its pendulum hanging still. A lit table lamp with a cream shade. A porcelain teapot with blue flowers. Old wooden floor, a faded rug.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; the table lamp adds a small warm pool; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
