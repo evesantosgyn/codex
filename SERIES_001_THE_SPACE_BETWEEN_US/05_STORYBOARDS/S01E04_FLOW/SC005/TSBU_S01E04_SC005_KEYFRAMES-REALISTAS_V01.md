@@ -137,3 +137,14 @@ A real photograph, a film still, high-angle shot looking straight DOWN from the 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; late-October sunset light, warm gold-orange stripes, cool shadows; muted colors, soft film grain, a sense of height and vertigo. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH16 · O impacto: as cartas na luz
+
+- **O plano:** plano baixo, rente ao chão, 35 mm: a bolsa acaba de bater no piso do salão, o papel pardo rasgou, as cartas se espalham pelas tábuas, algumas ainda no ar, numa faixa de sol
+- **Anexar:** `TSBU_S01E04_SC005_SH15_KF_V01.png` (a bolsa, o pacote, o salão, a luz)
+
+```
+A real photograph, a film still, low angle right at floor level, 35mm, shallow depth of field: the worn wooden floor of the same empty factory hall as the attached image, crossed by a long stripe of warm gold-orange sunset light. The olive-green canvas bag has just hit the floor and lies on its side, the flap thrown open. The brown-paper bundle has burst: the brown paper torn open, the string snapped, and dozens of old letters and envelopes in cream and pale yellowed paper are scattering across the planks, some still sliding, a few still in the air, turning in the sunlight, dust rising and glowing in the beam. The letters are blank or show only illegible faded handwriting shapes, nothing readable. Behind, out of focus, the iron columns and the dark depth of the hall. No people.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn wood, old paper, torn brown paper, canvas); late-October sunset light, a warm gold-orange beam with glowing dust, deep shadows around it; muted colors, soft film grain, shallow depth of field, a slight motion blur on the flying letters. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable words on the letters, no readable signs, logos or brands.
+```
