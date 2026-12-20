@@ -230,3 +230,15 @@ The same moment, the same woman, the same bundle and the same cool light as the 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture, the textures of canvas, leather, old paper and string; a clear, cold late-October afternoon: soft cool daylight, NEVER golden, NEVER a sunset glow; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands; no writing on the bundle.
 ```
+## SH30 · Claire vê o pacote entrar na bolsa
+
+- **O plano:** Claire, close, de casaco, junto da porta, 85 mm, parado; CUT TO
+- **Anexar:** `claire_REALISTA_retrato_V02.png` e `SH28 aprovado`
+
+```
+The same moment, the same doorway, the same woman and the same cool light as the attached image. Static close-up, 85mm. CLAIRE, the woman in the FIRST image, stands near the open front door, framed from mid-chest up, now wearing her long charcoal wool coat over the chocolate-brown sweater, the collar of the coat up around her neck. Her eyes are turned down and to the LEFT of the frame, toward the bag where the bundle of letters is disappearing (out of frame). Narrowed eyes, head barely turned, very still: a quiet suspicion, weighing what she has just seen, her lips closed. Behind her, soft and out of focus: the grey plaster wall with the row of coat hooks and a framed black-and-white street photo. Soft, cool daylight on her face from the living room; the stairwell side in shadow.
+
+CLAIRE (37, architect): the woman in the Claire reference, the same face; curtain bangs; dark-brown wavy hair past her shoulders; brown eyes; strong straight dark eyebrows; clear skin with NO freckles; a soft wine-colored lipstick; a long charcoal wool coat over a chocolate-brown cashmere crew-neck sweater; small gold hoops; a thin chain with a small dark-red teardrop pendant; NO rings.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, but clear and even (no blotches, no heavy freckles, no sun spots, no redness); real hair with flyaways; a clear, cold late-October afternoon: soft cool daylight, NEVER golden, NEVER a sunset glow; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
