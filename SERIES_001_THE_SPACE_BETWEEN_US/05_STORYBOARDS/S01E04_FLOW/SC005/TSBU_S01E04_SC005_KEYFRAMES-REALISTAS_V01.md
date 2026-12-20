@@ -93,3 +93,14 @@ A real photograph, a film still, extreme close-up, 100mm, very shallow depth of 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, clear and even (no freckles on Claire, no blotches, no redness), real hair with glowing flyaways; late-October sunset light, warm gold-orange backlight; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH12 · Olivia vence o último centímetro
+
+- **O plano:** close extremo de Olivia, 100 mm, o perfil de Claire (olhos fechados) na borda esquerda
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` (o rosto) e `TSBU_S01E04_SC005_SH11_KF_V01.png` (o contraplano)
+
+```
+A real photograph, a film still, extreme close-up, 100mm, very shallow depth of field: the reverse angle of the SECOND image, the same moment and the same light. Now OLIVIA, the woman in the FIRST image, the same person, exactly her face, seen in three-quarter profile facing LEFT: hazel-green eyes, light soft freckles across the nose and cheeks, ONE small mole just below her lower lip on HER LEFT side, natural lips without lipstick, dark-blond wavy hair loose with glowing flyaways, a small gold hoop. She leans in the last inch: her eyes half-closing, lowered on the other woman's lips, her own lips parted, her chin tilting forward; tender, certain, about to. At the far LEFT edge of the frame, very close, the dark-haired woman's profile with her EYES CLOSED, wine-colored lips parted, dark bangs, slightly soft. They do NOT touch: a sliver of warm light still between them. The low sunset glow behind, gold-orange, rim light along Olivia's nose, lips and lashes. From the eyebrows to the chin; no hands.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with glowing flyaways; late-October sunset light, warm gold-orange backlight, her face in soft warm shade; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
