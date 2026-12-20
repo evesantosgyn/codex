@@ -62,3 +62,15 @@ The same afternoon, the same room, the same people and the same cool light as th
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures of plastic, metal and glass; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH04 · Abel, close de entrevista (= SH06, SH12, SH24, SH27)
+
+- **O plano:** Abel, close de entrevista, a fábrica pela janela atrás, 85 mm, parado
+- **Anexar:** `abel_REALISTA_retrato_V01.png` e `SH03 aprovado`
+
+```
+The same afternoon, the same room, the same man and the same cool light as the attached monitor image. Static interview close-up, 85mm, at the eye level of a seated person, from where the camera on the tripod stands. ABEL, the man in the FIRST image, sits in the worn brown leather armchair, framed from mid-chest up, slightly left of center, looking straight into the lens with a dry, measuring half-smile, about to speak. Behind him, through the tall window, the old red-brick factory with tall ARCHED windows, soft and out of focus. The low autumn sun from the window touches the side of his face; the other side in cool shadow. At the RIGHT edge of the frame, very soft and out of focus, the corner of the sofa with the red-and-cream crochet throw.
+
+ABEL (74): the man in the Abel reference, the same face; carefully combed grey hair; a short grey mustache; brown eyes with laugh lines; a strong nose; a dark-green wool cardigan buttoned over a pressed light-blue shirt, reading glasses tucked in the shirt pocket; big, worn hands out of frame.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and real wrinkles; real hair with flyaways; a clear, cold late-October afternoon around 2:30 pm: a low autumn sun comes in sideways through the window, soft and only slightly warm, NEVER golden, NEVER a sunset glow; the rest of the room in cooler, neutral daylight; gentle falloff into shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
