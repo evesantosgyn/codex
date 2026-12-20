@@ -31,7 +31,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 - **Anexar:** `SH01 aprovado`
 
 ```
-Static macro insert, 100mm, very shallow depth of field. On the light grey-veined marble of the island: Claire's LEFT hand (the silver white-dial watch with black leather strap on the wrist, the black silk pajama cuff with white piping, no rings, natural short nails) turning over a black smartphone that was lying face down. The edge of the cream coffee mug soft in the foreground. Cool window light.
+The same moment, the same marble island, the same cream mug, the same pajamas and watch and the same cool light as the attached wide shot. Static macro insert, 100mm, very shallow depth of field. On the light grey-veined marble of the island: Claire's LEFT hand (the silver white-dial watch with black leather strap on the wrist, the black silk pajama cuff with white piping, no rings, natural short nails) turning over a black smartphone that was lying face down. The edge of the cream coffee mug soft in the foreground. Cool window light.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -44,7 +44,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 - **Anexar:** `SH01 aprovado`
 
 ```
-Static macro insert, 100mm, top-down on the light marble: a black smartphone, screen ON, a plain messaging app in light mode. At the top the contact name "Olivia". Message bubbles from top to bottom: received (grey) "Love you too, baby. I'll be home in 8 minutes"; sent (blue) "You kept them."; received (grey) "So did you.". In the text field at the bottom, being typed: "The commission wants" with a blinking cursor after it, and the keyboard open. Status bar time 10:27. Exactly this text and nothing else readable. The edge of the cream mug at one side.
+The same moment, the same marble island, the same cream mug, the same pajamas and watch and the same cool light as the attached wide shot. Static macro insert, 100mm, top-down on the light marble: a black smartphone, screen ON, a plain messaging app in light mode. At the top the contact name "Olivia". Message bubbles from top to bottom: received (grey) "Love you too, baby. I'll be home in 8 minutes"; sent (blue) "You kept them."; received (grey) "So did you.". In the text field at the bottom, being typed: "The commission wants" with a blinking cursor after it, and the keyboard open. Status bar time 10:27. Exactly this text and nothing else readable. The edge of the cream mug at one side.
 
 THE KITCHEN: a lived-in high-floor Manhattan apartment kitchen: a long island of light grey-veined marble, dark wood cabinets, a brushed-brass faucet, three smoked-amber glass globe pendants over the island switched OFF (dark bulbs), a wooden bowl of green apples on the island, floor-to-ceiling black-framed windows with the city seen from high up. Saturday morning.
 
@@ -57,7 +57,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 - **Anexar:** `SH01 aprovado`
 
 ```
-Static close-up, 85mm. Claire at the island, holding the phone low in her RIGHT hand, her LEFT hand against her cheek (the watch on that wrist), eyes down on the screen, thumb still over it; unsettled, alone with it, lips closed. Behind her, out of focus: dark cabinets, the brass faucet, a dark pendant, a slice of the windows.
+The same moment, the same marble island, the same cream mug, the same pajamas and watch and the same cool light as the attached wide shot. Static close-up, 85mm. Claire at the island, holding the phone low in her RIGHT hand, her LEFT hand against her cheek (the watch on that wrist), eyes down on the screen, thumb still over it; unsettled, alone with it, lips closed. Behind her, out of focus: dark cabinets, the brass faucet, a dark pendant, a slice of the windows.
 
 CLAIRE (35, architect): the woman in the Claire reference, the same face; dark-brown wavy hair with curtain bangs, loose and a little messy from sleep; brown eyes; fair, clear, even skin (almost no freckles); no lipstick, no makeup; black silk pajamas with thin white piping (button-up top); small gold hoops; a silver-case white-dial watch with a black leather strap ONLY on her LEFT wrist; no rings, no necklace. Dry, composed, secretly unsettled; she never smiles openly.
 
@@ -72,7 +72,7 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 - **Anexar:** `maya_REALISTA_retrato_V01.jpg` · `SH01 aprovado (a casa)`
 
 ```
-Medium shot, 50mm, slight handheld feel. The apartment entrance: a dark wooden front door just swung open, a large round brass-framed mirror and a narrow console with a vase of red branches beside it, the living room and the windows beyond. Maya steps in, her keys in her RIGHT hand, the bakery bag in her LEFT, mid-sentence, amused, already talking. THE BAG: a white paper bakery bag with NO handles, the top folded over, printed RIVERTON BAKERY with a small wheat sprig.
+The same moment, the same marble island, the same cream mug, the same pajamas and watch and the same cool light as the attached wide shot. Medium shot, 50mm, slight handheld feel. The apartment entrance: a dark wooden front door just swung open, a large round brass-framed mirror and a narrow console with a vase of red branches beside it, the living room and the windows beyond. Maya steps in, her keys in her RIGHT hand, the bakery bag in her LEFT, mid-sentence, amused, already talking. THE BAG: a white paper bakery bag with NO handles, the top folded over, printed RIVERTON BAKERY with a small wheat sprig.
 
 MAYA (34, her best friend): the woman in the Maya reference, the same face; chin-length curly dark-brown hair with copper glints, loose, no hair clip; green eyes; light freckles; an open NAVY-BLUE running jacket with a hood (never olive or green) over a heather-grey tee, black leggings, white running shoes; small gold hoops; a brown leather watch with a white dial and ONE plain gold ring, both ONLY on her LEFT hand. Quick, ironic.
 
