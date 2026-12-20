@@ -104,3 +104,14 @@ A real photograph, a film still, extreme close-up, 100mm, very shallow depth of 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with glowing flyaways; late-October sunset light, warm gold-orange backlight, her face in soft warm shade; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH13 · O cotovelo pega a alça
+
+- **O plano:** insert, 50 mm: o cotovelo de Olivia no suéter creme se move e pega a alça de couro da bolsa no corrimão
+- **Anexar:** `TSBU_S01E04_SC004_SH18_KF_V01.png` (a bolsa no corrimão) e `TSBU_S01E04_SC005_SH02_KF_V01.png` (a posição das duas e a luz)
+
+```
+A real photograph, a film still, insert close-up, 50mm, shallow depth of field: the same olive-green canvas bag as in the FIRST image, hanging by its brown leather strap from the rusty round guardrail pipe, over the void of the empty factory hall, the flap half open with the brown-paper bundle tied with string just visible inside; the same place and the same low sunset light as the SECOND image. Into the frame from the LEFT comes the bent ELBOW of the blond woman, in the cream chunky cable-knit sweater sleeve, moving as she leans toward the other woman: the elbow catches the leather strap and drags it sideways along the pipe; the bag tilts and starts to slide toward the end of the pipe. Only the elbow and forearm in the sleeve, no hands, no faces. Warm gold-orange sunset light raking from the LEFT, long shadows; the factory floor far below, soft and dim.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn canvas, cracked leather, chunky knit, rust); late-October sunset light, warm gold-orange; muted colors, soft film grain, shallow depth of field, a slight motion blur on the elbow. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
