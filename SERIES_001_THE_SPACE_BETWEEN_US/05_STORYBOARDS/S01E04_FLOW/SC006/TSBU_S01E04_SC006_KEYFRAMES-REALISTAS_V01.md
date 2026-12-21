@@ -24,3 +24,15 @@ Light: dusk, a little darker than the FIRST image: the windows a soft deep blue-
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn planks, canvas, paper, wool); natural dusk light, muted colors, soft film grain, deep focus with the letters slightly soft at the very front. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH03 · As mãos de Claire juntam as cartas
+
+- **O plano:** insert, as mãos de Claire juntando as cartas no piso, 50 mm
+- **Anexar:** `TSBU_S01E04_SC006_SH02_KF_V01.png` (a bolsa, as cartas, a luz) e `TSBU_S01E04_SC006_SH01_KF_V01.png` (as mãos e o relógio)
+
+```
+A real photograph, a film still, insert, 50mm, close and low over the worn wooden floor of the factory hall, at dusk, the same bag, torn brown paper, string and scattered cream envelopes and letters as in the FIRST image. Only the hands and forearms of the dark-haired woman from the images, crouched just out of frame at the top: the cuffs of her long charcoal wool coat over the chocolate-brown sweater sleeves. Her two hands gather the letters fast and precise into one neat stack: her LEFT hand, with the SILVER watch with a white dial on that wrist, holds the growing stack; her RIGHT hand, bare, no watch and no rings, sweeps another envelope off the planks toward it. Next to her hands, the olive-green canvas bag lying open on its side, the torn brown wrapping paper and the loose string. No readable writing on any letter or envelope: only faint blurred lines and faded stamps.
+Light: dusk, soft cool window light from the side, gentle shadows on the planks; natural skin tones, the paper cream, the canvas olive-green; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, wool, worn planks, paper, canvas, string); natural dusk light, muted colors, soft film grain, shallow depth of field, a slight motion blur on the moving right hand. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere, no readable writing, signs, logos or brands.
+```
