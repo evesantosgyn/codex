@@ -29,3 +29,14 @@ The cold blue-white light of the laptop screen lights her face from the front an
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways, real wool; low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands; no screen visible in the frame.
 ```
+## SH01 · O geral do ateliê: Claire entra de casaco
+
+- **O plano:** geral do ateliê, 24 mm, o espelho do SH01 da SC009 do EP03. Claire de pé junto da mesa, ainda de casaco; **a parede de fotos com o espaço vazio** à esquerda.
+- **Anexar, nesta ordem:** `TSBU_S01E03_SC009_SH01_KF_V04.png` (o ateliê, o enquadramento), `claire_REALISTA_corpo-sabado_V01.png` (a roupa) e `TSBU_S01E04_SC008_SH04_KF_V01.png` (o rosto e a luz desta noite)
+
+```
+A real photograph, a film still, wide shot, 24mm, the same home architecture study at night as in the FIRST image, the same framing and furniture: on the LEFT, the wall covered in framed black-and-white photographs of buildings and cities, and in the middle of that wall one EMPTY SPACE where a frame used to hang: a single small nail and a slightly lighter rectangle on the wall, no frame there; on the right, the dark wood desk with the warm desk lamp lit, a large computer monitor glowing cool, a vase of white lilies, the bookshelves with warm shelf lights. CLAIRE, the woman in the THIRD image, has just come in and stands beside the desk, half-turned toward it, her hands at her sides: she still wears her coat, as in the SECOND image: the long charcoal wool coat OPEN over the chocolate-brown sweater, black straight jeans, black block-heel boots; a silver watch on her LEFT wrist; no rings. Her face is still and tired. Nobody else.
+Light: night; only the warm desk lamp, the warm shelf lights and the cool glow of the monitor; the rest of the room in deep shadow; no ceiling light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood, paper, glass, wool); low-key night light, warm practical lamps against cool screen light, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: no readable writing in the photographs or on the screen, no signs, logos or brands.
+```
