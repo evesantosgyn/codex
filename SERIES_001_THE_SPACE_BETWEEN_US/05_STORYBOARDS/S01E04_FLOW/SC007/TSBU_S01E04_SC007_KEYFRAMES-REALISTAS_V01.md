@@ -18,3 +18,16 @@ Light: night; warm streetlight falls through the windshield on her face from the
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways, real wool; low-key night light, warm practical streetlight against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH05 · Olivia, close, os olhos no envelope
+
+- **O plano:** Olivia no banco do passageiro, close, a janela escura atrás dela, 85 mm. Serve também ao SH07.
+- **Anexar, nesta ordem:** `olivia_REALISTA_retrato_V01.jpg` (o rosto), `olivia_REALISTA_corpo-sabado_V01.png` (a roupa) e `TSBU_S01E03_SC008_SH03_KF_V04.png` (a van à noite, o enquadramento)
+
+```
+A real photograph, a film still, close-up, 85mm, inside a parked production van at night, seen from the driver's side. OLIVIA, the woman in the FIRST image, the same person, exactly her face: hazel-green eyes, light soft freckles across the nose and cheeks, ONE small mole just below her lower lip on HER LEFT side, natural lips without lipstick, dark-blond wavy hair worn LOOSE. She wears the clothes from the SECOND image: the cream chunky cable-knit sweater; black over-ear headphones around her neck; the strap of a camera across her chest. She sits in the passenger seat exactly as in the THIRD image, three-quarters toward the LEFT of the frame, her head slightly bowed, her eyes DOWN on her lap, on a torn brown paper envelope that stays out of frame below: shame, her eyes do not come up, her lips pressed together, about to say something weak in her own defence. No tears.
+Behind her, her passenger window: a dark, DRY city street at night, a few warm streetlights as soft round bokeh, the dark brick of an old factory. The glass is completely dry and clean, NO rain, NO drops on any window.
+Light: night; warm streetlight from the window behind her rims her hair and cheek, a softer warm light from the windshield on her face; the rest of the cab in deep shadow; no interior light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways, real knit; low-key night light, warm practical streetlight against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
