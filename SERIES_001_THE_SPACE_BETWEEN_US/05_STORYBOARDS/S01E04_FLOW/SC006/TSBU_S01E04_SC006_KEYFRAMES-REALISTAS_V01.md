@@ -36,3 +36,15 @@ Light: dusk, soft cool window light from the side, gentle shadows on the planks;
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, wool, worn planks, paper, canvas, string); natural dusk light, muted colors, soft film grain, shallow depth of field, a slight motion blur on the moving right hand. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere, no readable writing, signs, logos or brands.
 ```
+
+## SH04 · Olivia no meio da escada olha Claire lá embaixo
+
+- **O plano:** Olivia na escada do andaime, no meio da descida, plano médio, 50 mm
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` (o rosto) e `TSBU_S01E04_SC006_SH02_KF_V01.png` (o salão, a escada, a luz e o look)
+
+```
+A real photograph, a film still, medium shot, 50mm, from slightly below, in the empty red-brick factory hall shown in the SECOND image, at dusk. OLIVIA, the woman in the FIRST image, the same person, exactly her face: hazel-green eyes, light soft freckles across the nose and cheeks, ONE small mole just below her lower lip on HER LEFT side, natural lips without lipstick, dark-blond wavy hair worn LOOSE. She is halfway down the aluminium ladder that leans on the pipe scaffold, her body facing the ladder, both hands on the rails, one boot on a lower rung; she has stopped for a second and turns her head over her shoulder toward the LEFT of the frame, looking DOWN at someone on the floor below: worried, her lips slightly parted, the urge to hurry and the fear of what is coming. She wears the cream chunky cable-knit sweater with the sleeves pushed up, light-blue jeans, brown lace-up boots, over-ear headphones around her neck, the boxy black-and-silver medium-format camera hanging on its strap against her chest; NO watch; ONE thin gold ring on her RIGHT hand only. Behind her, the scaffold pipes, the plank walkway, the tall arched windows of small panes and the red brick.
+Light: dusk, about fifteen minutes after sunset: the windows a soft deep blue-grey with a faint peach glow only in the highest arches; soft cool window light on her face, gentle shadows; the brick reddish-brown, skin natural; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
