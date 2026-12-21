@@ -238,3 +238,18 @@ Light: late dusk, dark: the hall in deep shadow, the only light the thin blue li
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real rust, paint, brick and skin texture; muted colors, soft film grain. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere.
 ```
+
+## SH31 · Olivia sozinha
+
+- **O plano:** médio, 50 mm, Olivia sozinha no salão escuro depois que a porta bate, as cartas contra o peito; ela olha para a porta, fora do quadro à ESQUERDA; os olhos molhados
+- **Anexar:** 1) `olivia_REALISTA_retrato_V01.jpg` (o rosto) 2) `TSBU_S01E04_SC006_SH14_KF_V01.png` (o rosto aprovado na cena, o look)
+- **Depois:** aplicar a luz do SH29 se vier clara
+
+```
+A real photograph, a film still, a medium shot, 50mm, at eye level. OLIVIA, the woman in the FIRST image, the same person, exactly her face: hazel-green eyes, light freckles across her nose and cheeks, ONE small mole just below her lower lip on her left side, soft rounded features, a small straight nose, dark-blond wavy hair worn loose. The same woman and clothes as in the SECOND image: the cream cable-knit sweater, the black over-ear headphones around her neck, the medium-format camera on its strap against her chest.
+She stands alone in an empty red-brick factory hall, framed from the waist up, slightly right of center, the small stack of old cream letters held flat against her chest with both hands, a thin gold band on her RIGHT hand. She looks off-frame to the LEFT, toward a door that has just closed; her eyes wet and shining, nothing falling, her lips pressed together, holding still.
+Behind her, soft and out of focus, the pipe scaffold, the iron columns and the tall arched windows, deep blue with the last of the dusk.
+Light: late dusk, dark: only cool blue light from the windows behind and to the side, a soft rim on her hair and cheek, her face half in shadow; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere, nothing readable on the letters.
+```
