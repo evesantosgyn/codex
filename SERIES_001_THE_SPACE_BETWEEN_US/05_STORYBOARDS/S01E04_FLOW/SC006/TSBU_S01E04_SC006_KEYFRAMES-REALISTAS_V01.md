@@ -168,3 +168,20 @@ Light: late dusk, dark: a thin cool blue window light from the right, the rest o
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real skin and eyelash texture; muted colors, soft film grain, extremely shallow depth of field, the eyes sharp. NOT a 3D render, NOT CGI, no airbrushed skin, no HDR. 16:9. No text anywhere.
 ```
+
+## SH26 · A devolução: os dedos não se tocam
+
+- **O plano:** plano médio a duas, de lado, 50 mm; Claire à ESQUERDA estende as cartas, Olivia à DIREITA as recebe; os dedos NÃO se tocam (N84)
+- **Anexar:** `TSBU_S01E04_SC006_SH12_KF_V01.png` (as duas, os looks, o salão)
+- **Depois:** rostos trocados em recortes ampliados, como no SH12
+
+```
+A real photograph, a film still, a medium two-shot from the side, 50mm, at chest height, in the empty red-brick factory hall shown in the attached image, at late dusk. The two women of the attached image, the same people and the same clothes, now standing close, about an arm's length apart, in profile to the camera, facing each other.
+At the LEFT: CLAIRE, the dark-haired woman with curtain bangs and wine lipstick, in the long charcoal wool coat OPEN over the chocolate-brown sweater; she holds the small stack of cream letters out at arm's length toward the other woman, her face closed and still, her eyes lowered to the letters, not looking at her.
+At the RIGHT: OLIVIA, the dark-blond woman with loose wavy hair, in the cream cable-knit sweater, the black headphones around her neck, the medium-format camera on her chest; she reaches out with her RIGHT hand, a thin gold ring on it, and takes the letters by the other end, her eyes on Claire's face, pleading.
+Between their hands, the letters, and a clear gap of air: their fingers DO NOT TOUCH, a few centimeters apart, sharply visible in the center of the frame.
+Behind them, soft and out of focus, the iron columns and the tall arched windows, deep blue with late dusk.
+Light: late dusk, dark: cool blue window light from behind and the side, rim light on their profiles, deep shadows; natural skin; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; muted colors, soft film grain, shallow depth of field with the hands and letters sharp. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere, nothing readable on the letters.
+```
