@@ -141,3 +141,17 @@ A real photograph, a film still, a static insert, 50mm, looking up at the row of
 The exact moment the daylight dies: outside, the sky is a deep dusk blue, almost night; the very last thin line of orange lies only along the bottom edge of the sky, low behind distant bare trees and rooftops. Inside, the hall is already dark: the brick in deep shadow, faintly reddish, the iron frames and the scaffold pipes almost black against the glass; a faint cool blue glow falls through the panes onto the dust in the air. No lamps on anywhere.
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures of old glass, iron and brick; natural low light, deep shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere.
 ```
+
+## SH23 · Close mais fechado de Claire: "You did it again…"
+
+- **O plano:** close fechado, 100 mm, do queixo à testa, Claire virada para a DIREITA (Olivia fora de quadro); os olhos brilham, nada cai (N84)
+- **Anexar:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E04_SC006_SH13_KF_V01.png` (o mesmo rosto, o look); o salão só descrito
+
+```
+A real photograph, a film still, a TIGHT close-up of her face from the chin to the forehead, 100mm, at eye level. The woman is the SAME person as in the FIRST and SECOND images, exactly her face as in the FIRST image: curtain bangs across her forehead, dark-brown wavy hair, warm brown eyes, strong straight dark eyebrows, smooth clear skin with no freckles, full lips with soft WINE-colored lipstick, a small gold hoop earring visible.
+Three-quarters toward the RIGHT of the frame, looking at someone off-frame at the RIGHT. The moment the anger breaks into hurt: her eyes glossy and wet, the tears held at the rim of her lower lids, NOT falling, none on her cheeks; her brows lifting slightly in the middle; her lips parted on a word, the chin barely trembling; very still.
+Behind her, almost black and out of focus, the empty factory hall.
+Light: late dusk, darker than the SECOND image: a soft cool blue window light from the right on her face, catching the wet shine of her eyes; the other side of her face falling into deep shadow; natural skin; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real eyelashes; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no airbrushed skin, no HDR. 16:9. No text anywhere.
+```
