@@ -87,3 +87,18 @@ Light: dusk, about twenty-five minutes after sunset, darker than the SECOND imag
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH12 · O espaço: as duas e as cartas entre elas
+
+- **O plano:** geral a duas, de lado, 35 mm; serve também ao SH22
+- **Anexar:** `TSBU_S01E04_SC006_SH05_KF_V01.png` (Claire), `TSBU_S01E04_SC006_SH11_KF_V01.png` (Olivia) e `TSBU_S01E04_SC006_SH02_KF_V01.png` (o salão, as cartas)
+
+```
+A real photograph, a film still, wide shot, 35mm, the camera at chest height, looking ACROSS the empty red-brick factory hall shown in the THIRD image, at dusk. Two women stand far apart, about five meters of worn wooden floor between them, and the scattered cream letters, the torn brown paper, the loose string and the open olive-green canvas bag lie on the floor in that empty space between them.
+At the LEFT of the frame: CLAIRE, the woman in the FIRST image, the same person and the same clothes: curtain bangs, dark-brown wavy hair, wine lipstick, the long charcoal wool coat OPEN over the chocolate-brown sweater, black jeans, black block-heel boots, the silver watch with a black leather strap on her LEFT wrist; she has just stood up, a small stack of letters held against her chest in both hands, her body turned toward the RIGHT, her face hard and still, looking at the other woman.
+At the RIGHT of the frame, at the foot of the pipe scaffold and the aluminium ladder: OLIVIA, the woman in the SECOND image, the same person and the same clothes: dark-blond wavy hair loose, the cream cable-knit sweater, light-blue jeans, brown boots, the black headphones around her neck, the medium-format camera on her chest; standing still, her body turned toward the LEFT, her eyes on Claire, guilty, not coming any closer.
+Neither moves toward the other. The tall arched windows run along the back wall behind them, iron columns, the high wooden roof.
+Light: dusk, about thirty minutes after sunset, darker than the THIRD image: the windows a deep blue-grey with only a faint trace of peach at the very top; the hall in soft cool light and deep shadows; skin natural, the brick reddish-brown; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; natural dusk light, muted colors, soft film grain, deep focus. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable writing on the letters.
+```
