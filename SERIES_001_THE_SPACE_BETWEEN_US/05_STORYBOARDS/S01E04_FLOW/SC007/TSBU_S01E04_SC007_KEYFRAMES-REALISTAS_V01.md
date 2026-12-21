@@ -43,3 +43,13 @@ Light: night; warm streetlight from behind the camera falls on her face through 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real wet eyes, real hair with flyaways; low-key night light, warm practical streetlight against cool shadows, soft reflections on glass, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH13 · Olivia ainda no vidro, a lágrima já escorrida
+
+- **O plano:** = SH08 no fim: a lágrima já desceu pela bochecha e ficou. Ela vai dizer, quase sem voz, *"If I tell her the rest, she loses more than me."*
+- **Anexar:** `TSBU_S01E04_SC007_SH08_KF_V01.png` (o SH08 aprovado). Edição da mesma imagem.
+
+```
+EDIT THIS EXACT IMAGE. Keep everything exactly the same: her face, eyes, freckles, mole, hair, hoops, sweater, headphones, the framing through the window, the reflections of the streetlights on the glass, the dark cab and the light.
+Change only this: the single tear has now FALLEN. It has run down her cheek, from the inner corner of her lower eyelid, and left ONE thin wet shining track down her cheek, stopping near the corner of her mouth. She did NOT wipe it. Her eyes are still full and wet with red rims, but no new tear is falling. Her lips are now very slightly parted, as if about to say something almost without voice. Her eyes still look out through the glass at nothing.
+Only ONE tear track, on one cheek. No other tears, no sobbing, no wiping.
+```
