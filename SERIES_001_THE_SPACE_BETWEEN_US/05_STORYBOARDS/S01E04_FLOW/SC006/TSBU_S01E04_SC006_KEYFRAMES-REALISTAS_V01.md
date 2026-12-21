@@ -198,3 +198,15 @@ Light: late dusk, dark: a thin cool blue window light from the side on the paper
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real skin and paper texture; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere.
 ```
+
+## SH28 · Insert: a carta entra no bolso interno
+
+- **O plano:** insert, 85 mm, a mão direita de Claire guarda a carta dobrada no bolso interno do casaco, junto ao peito
+- **Anexar:** `TSBU_S01E04_SC006_SH27_KF_V01.png` (a carta dobrada, o casaco, as mangas)
+
+```
+A real photograph, a film still, a close insert, 85mm, at chest height: a woman's RIGHT hand, no rings, holding the old cream letter from the attached image now folded in half, slipping it into the inside breast pocket of her long charcoal wool coat; her LEFT hand holds the coat open by the lapel, the silver watch with a white dial and a BLACK LEATHER strap visible on that LEFT wrist. The chocolate-brown sweater shows between the open coat panels. Only the hands, the folded letter, the coat lining and the sweater fill the frame; no face. The folded paper shows only its blank outside; no writing visible.
+Light: late dusk, dark: a thin cool blue window light from the side catching the edge of the paper, the coat lining in deep shadow; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real wool, lining, skin and paper texture; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere.
+```
