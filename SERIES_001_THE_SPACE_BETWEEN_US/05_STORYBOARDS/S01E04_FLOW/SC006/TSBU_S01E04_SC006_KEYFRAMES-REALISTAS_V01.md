@@ -225,3 +225,16 @@ Light: late dusk, dark: the windows a deep blue, the hall almost dark, long cool
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; natural low light, muted colors, soft film grain, deep focus. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere.
 ```
+
+## SH30 · Insert: a porta de ferro
+
+- **O plano:** insert, 50 mm, a porta de ferro de correr no fundo do salão, de dentro; a mão de Claire puxa a porta e ela sai; a porta bate (o som fecha a cena)
+- **Anexar:** `TSBU_S01E04_SC006_SH29_KF_V01.png` (a porta, a luz de referência do fim da cena)
+- **Depois:** aplicar o mesmo retoque de luz do SH29
+
+```
+A real photograph, a film still, a static insert, 50mm, from inside the dark empty red-brick factory hall shown in the attached image: the big old iron sliding door at the end of the hall, painted dark grey, rusted, heavy rivets, set in the brick wall, almost closed: only a narrow vertical gap of cool blue evening light is left at its edge. On the edge of the door, gripping it, a woman's LEFT hand with a silver watch with a white dial and a BLACK LEATHER strap, no rings, and the dark charcoal wool sleeve of her coat, pulling it shut from the outside as she leaves; the rest of her is already gone through the gap.
+Light: late dusk, dark: the hall in deep shadow, the only light the thin blue line from outside through the gap, catching the rivets and the knuckles; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real rust, paint, brick and skin texture; muted colors, soft film grain. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere.
+```
