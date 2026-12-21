@@ -75,3 +75,15 @@ Light: dusk, soft cool window light from the side on the paper, gentle shadows; 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real paper texture, real skin; natural dusk light, muted colors, soft film grain, shallow depth of field with the typed lines sharp. NOT a 3D render, NOT CGI, no HDR. 16:9. No other text anywhere.
 ```
+
+## SH11 · Olivia desce o último degrau e para
+
+- **O plano:** Olivia ao pé do andaime, plano médio, 50 mm
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` (o rosto) e `TSBU_S01E04_SC006_SH04_KF_V01.png` (a escada, o andaime, o look e a luz)
+
+```
+A real photograph, a film still, medium shot, 50mm, at eye level, in the empty red-brick factory hall shown in the SECOND image, at dusk, a few minutes later than the SECOND image. OLIVIA, the woman in the FIRST image, the same person, exactly her face: hazel-green eyes, light soft freckles across the nose and cheeks, ONE small mole just below her lower lip on HER LEFT side, natural lips without lipstick, dark-blond wavy hair worn LOOSE. She has just stepped off the last rung of the aluminium ladder onto the wooden floor at the foot of the pipe scaffold, and she STOPS there: standing, her body turned toward the LEFT of the frame, one hand still resting on the ladder rail, the other hanging at her side; she does not come any closer. Her eyes on someone off-frame at the LEFT, a few meters away; her eyes lowered a little, shame and guilt, her lips closed, waiting for what comes. She wears the cream chunky cable-knit sweater with the sleeves pushed up, light-blue jeans, brown lace-up boots, over-ear headphones around her neck, the boxy black-and-silver medium-format camera hanging on its strap against her chest; NO watch; ONE thin gold ring on her RIGHT hand only. Behind her, the scaffold pipes, the plank walkway above, the tall arched windows of small panes and the red brick.
+Light: dusk, about twenty-five minutes after sunset, darker than the SECOND image: the windows behind her a deep blue-grey, the last faint peach gone almost completely; soft cool window light on her face, deeper shadows; skin natural, the brick reddish-brown; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
