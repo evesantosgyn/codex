@@ -53,3 +53,15 @@ EDIT THIS EXACT IMAGE. Keep everything exactly the same: her face, eyes, freckle
 Change only this: the single tear has now FALLEN. It has run down her cheek, from the inner corner of her lower eyelid, and left ONE thin wet shining track down her cheek, stopping near the corner of her mouth. She did NOT wipe it. Her eyes are still full and wet with red rims, but no new tear is falling. Her lips are now very slightly parted, as if about to say something almost without voice. Her eyes still look out through the glass at nothing.
 Only ONE tear track, on one cheek. No other tears, no sobbing, no wiping.
 ```
+## SH09 · O reflexo: June vê a lágrima
+
+- **O plano:** por cima do ombro direito de June, 50 mm. A nuca de Olivia, virada para a janela dela, e, no vidro escuro, **o reflexo do rosto de Olivia com a lágrima**.
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC007_SH13_KF_V01.png` (o rosto de Olivia com a lágrima, para o reflexo) e `TSBU_S01E04_SC007_SH04_KF_V01.png` (June, o cabelo e o casaco, para o ombro em primeiro plano)
+
+```
+A real photograph, a film still, 50mm, inside a parked production van at night, shot from just behind and over the RIGHT shoulder of the driver. In the soft out-of-focus foreground on the LEFT of the frame: the driver's shoulder and the side of her head, straight black hair and the collar of a camel wool coat, as in the SECOND image; we do not see her face. In the middle of the frame, sharp: the passenger, OLIVIA, seen from behind and slightly to the side, her dark-blond wavy LOOSE hair, the cream cable-knit sweater and black headphones around her neck; she has turned her head away from the driver toward her own passenger window on the RIGHT of the frame, so we see only her hair and the back of her head.
+In that dark passenger window, like a mirror against the black street, the clear REFLECTION of her face: the same woman as in the FIRST image, her wet eyes, and ONE thin shining tear track down her cheek. The reflection is a little soft and ghostly, but her face and the tear are readable. Through the glass, beyond the reflection, a few warm streetlights as soft round bokeh. The glass is dry and clean, NO rain.
+Light: night; low warm streetlight through the windshield, the cab in deep shadow; the reflection lit faintly by the same warm light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real hair with flyaways, real wool and knit, a real reflection on glass; low-key night light, warm practical streetlight against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
