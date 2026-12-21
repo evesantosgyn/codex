@@ -130,3 +130,14 @@ Light: dusk, soft cool window light on one side of her face, the other side in s
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no airbrushed skin, no HDR. 16:9. No text anywhere.
 ```
+
+## SH17 · Insert: as janelas, a luz vai embora
+
+- **O plano:** insert, 50 mm, as janelas em arco do alto do salão, sem ninguém; a virada de luz da cena
+- **Anexar:** `TSBU_S01E04_SC006_SH12_KF_V01.png` (o salão, as janelas)
+
+```
+A real photograph, a film still, a static insert, 50mm, looking up at the row of tall arched windows of small iron-framed panes high on the red-brick wall of the empty factory hall shown in the attached image, the top of the pipe scaffold and its wooden planks crossing the lower part of the frame. No people.
+The exact moment the daylight dies: outside, the sky is a deep dusk blue, almost night; the very last thin line of orange lies only along the bottom edge of the sky, low behind distant bare trees and rooftops. Inside, the hall is already dark: the brick in deep shadow, faintly reddish, the iron frames and the scaffold pipes almost black against the glass; a faint cool blue glow falls through the panes onto the dust in the air. No lamps on anywhere.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures of old glass, iron and brick; natural low light, deep shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere.
+```
