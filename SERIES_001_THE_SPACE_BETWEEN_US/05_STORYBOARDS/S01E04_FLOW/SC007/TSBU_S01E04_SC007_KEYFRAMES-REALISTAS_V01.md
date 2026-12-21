@@ -111,3 +111,14 @@ Light: night; a faint warm streetlight from the windshield grazes the hand and t
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, wool, matte plastic, rubber knob); low-key night light, warm practical glow against deep shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere: no readable numbers, symbols, labels, logos or brands on the dashboard.
 ```
+## SH15 · Insert: June gira a chave, o painel acende
+
+- **O plano:** insert, 100 mm, a mão DIREITA de June gira a chave na ignição e o painel acende quente: o mesmo gesto do SH11 da SC008 do EP03, agora numa noite seca.
+- **Anexar, nesta ordem:** `TSBU_S01E03_SC008_SH11_KF_V04.png` (a chave e o painel, o enquadramento) e `TSBU_S01E04_SC007_SH11_KF_V01.png` (a mão e a manga de hoje)
+
+```
+A real photograph, a film still, insert, 100mm, the same framing as the FIRST image: the steering column of the production van at night, a woman's RIGHT hand turning the key in the ignition. The hand and sleeve are exactly those of the SECOND image: slender fingers, short natural nails, NO watch, NO ring; the camel wool coat sleeve over the ribbed cuff of a charcoal-grey hoodie, completely DRY, NO raindrops on the sleeve or anywhere. As the key turns, the instrument gauges behind the wheel come alive in a soft warm amber glow, the needles just lifting; the warm dashboard light falls on her knuckles.
+Light: night; the warm amber dashboard glow is the main light now, a faint warm streetlight from the windshield; deep shadow around.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, wool, worn metal key, matte plastic, leather wheel); low-key night light, warm glowing gauges against deep shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere: no readable numbers, letters, symbols, logos or brands on the gauges, key or dashboard.
+```
