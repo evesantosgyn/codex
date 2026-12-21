@@ -65,3 +65,16 @@ Light: night; low warm streetlight through the windshield, the cab in deep shado
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real hair with flyaways, real wool and knit, a real reflection on glass; low-key night light, warm practical streetlight against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH02 · Geral de trás dos bancos
+
+- **O plano:** INT., geral de trás dos bancos, 24 mm (o espelho do SH01 da SC008 do EP03). Serve também ao SH12.
+- **Anexar, nesta ordem:** `TSBU_S01E03_SC008_SH01_KF_V04.png` (a van à noite, o enquadramento), `TSBU_S01E04_SC007_SH04_KF_V01.png` (June) e `TSBU_S01E04_SC007_SH05_KF_V01.png` (Olivia)
+
+```
+A real photograph, a film still, wide shot, 24mm, from the back of a parked production van at night, looking forward between and past the two front seats toward the windshield, the same van and the same framing as in the FIRST image. On the LEFT, in the driver's seat behind the wheel: JUNE, the woman in the SECOND image, seen from behind and a little from the side, straight black hair, the camel wool coat; both hands resting on the wheel; the engine is off. On the RIGHT, in the passenger seat: OLIVIA, the woman in the THIRD image, seen from behind and a little from the side, dark-blond wavy LOOSE hair, the cream cable-knit sweater, black headphones around her neck; her head slightly bowed toward her lap. Neither moves. Neither speaks.
+Through the windshield: a dark, DRY, empty city street at night, a few warm streetlights, and the dark red-brick facade of an old factory with tall arched windows, all of them unlit. The windshield is completely dry and clean, NO rain, NO drops.
+Inside, in the foreground at the sides, the dark shapes of the van's equipment shelves and cases, as in the FIRST image; any laptop screen is OFF and dark. No interior light; the dashboard dark.
+Light: night; only warm streetlight coming through the windshield, rimming the two women's hair and shoulders; everything else in deep shadow.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (hair, wool, knit, leather seats, metal cases); low-key night light, warm practical streetlight against deep shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
