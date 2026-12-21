@@ -116,3 +116,17 @@ Light: dusk, about thirty minutes after sunset: soft cool window light on her fa
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, nothing readable on the letters.
 ```
+
+## SH14 · Close de Olivia: a resposta
+
+- **O plano:** close, 85 mm, Olivia de pé ao pé do andaime, virada para a ESQUERDA (Claire fora de quadro); serve também ao SH16, ao SH19, ao SH21 e ao SH24
+- **Anexar:** `olivia_REALISTA_retrato_V01.jpg` (o rosto) e `TSBU_S01E04_SC006_SH11_KF_V01.png` (o look); o salão só descrito (lição do SH13)
+
+```
+A real photograph, a film still, a tight CLOSE-UP of her face and shoulders, 85mm, at eye level. The woman is the SAME person as in the FIRST and SECOND images, exactly her face as in the FIRST image: a soft, rounded face around 30, hazel-green eyes, light soft freckles across her nose and cheeks, ONE small dark mole just below her lower lip on HER LEFT side, a small straight nose, natural lips without lipstick, dark-blond wavy hair worn loose. The same cream chunky cable-knit sweater and the BLACK over-ear headphones around her neck as in the SECOND image.
+She stands at the foot of a pipe scaffold in an empty red-brick factory hall, three-quarters toward the LEFT of the frame, looking at someone off-frame at the LEFT, a few meters away. Her face: shame and guilt, her eyes glossy but no tears falling, her brows drawn together, her lips slightly parted as if about to answer and not finding the words.
+Behind her, very soft and out of focus, the scaffold pipes, red brick and tall arched windows, deep blue-grey with dusk.
+Light: dusk, soft cool window light on one side of her face, the other side in shadow; natural skin with visible freckles; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no airbrushed skin, no HDR. 16:9. No text anywhere.
+```
