@@ -155,3 +155,16 @@ Light: late dusk, darker than the SECOND image: a soft cool blue window light fr
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real eyelashes; muted colors, soft film grain, very shallow depth of field. NOT a 3D render, NOT CGI, no airbrushed skin, no HDR. 16:9. No text anywhere.
 ```
+
+## SH25 · Detalhe dos olhos de Claire
+
+- **O plano:** detalhe (ECU), 135 mm, só a faixa dos olhos, da franja ao meio do nariz; o instante antes de ela se virar para ir embora
+- **Anexar:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E04_SC006_SH23_KF_V01.png` (os olhos molhados)
+
+```
+A real photograph, a film still, an EXTREME close-up of her eyes only, 135mm: the frame holds just the band of her face from the tips of her curtain bangs down to the middle of her nose, both eyes filling the frame. The woman is the SAME person as in the FIRST and SECOND images: warm brown eyes, strong straight dark eyebrows, dark lashes, a few strands of her dark-brown bangs across the top of the frame, smooth clear skin with no freckles.
+Her eyes are glossy and wet, the tears pooled along the rim of her lower lids, catching a cold blue light, NOT falling, nothing on her skin. Her gaze is fixed at the RIGHT, off-frame, and in this instant she is deciding to leave: the eyes steady, then just beginning to lower; her brows drawn slightly together.
+Light: late dusk, dark: a thin cool blue window light from the right, the rest of the frame falling into soft shadow; natural skin with pores; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real skin and eyelash texture; muted colors, soft film grain, extremely shallow depth of field, the eyes sharp. NOT a 3D render, NOT CGI, no airbrushed skin, no HDR. 16:9. No text anywhere.
+```
