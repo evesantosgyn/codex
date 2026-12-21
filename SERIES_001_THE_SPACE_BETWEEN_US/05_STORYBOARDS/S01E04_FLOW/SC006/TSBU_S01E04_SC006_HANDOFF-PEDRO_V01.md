@@ -1,5 +1,7 @@
 # TSBU · S01E04 · SC006 "The Name" · Handoff para o Pedro · V01
 
+**Pacote APROVADO (Evelin, 2026-12-20).** Salvo no Drive na pasta do pacote da SC006 (`1wbdc8T9zsNuLlJWM1KxusjUOCsE9F1Om`), com `KEYFRAMES/` e `PERSONAGENS/`.
+
 > Proposta, não é decisão até o G2. Os 21 keyframes realistas aprovados estão no manifesto `TSBU_S01E04_SC006_KF-MANIFEST_V01.md`. A decupagem é `05_STORYBOARDS/S01E04_SC006/TSBU_S01E04_SC006_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N84).
 
 ## O que está no pacote
