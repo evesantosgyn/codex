@@ -78,3 +78,14 @@ Light: night; only warm streetlight coming through the windshield, rimming the t
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (hair, wool, knit, leather seats, metal cases); low-key night light, warm practical streetlight against deep shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH01 · EXT. A van diante da fábrica, de faróis apagados
+
+- **O plano:** EXT., geral, 35 mm. Serve também ao SH16, quando os faróis acendem (o Flow acende).
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC002_SH01_KF_V01.png` (a van branca por fora, no meio-fio) e `TSBU_S01E04_SC007_SH02_KF_V01.png` (a rua, a fábrica e a luz desta noite)
+
+```
+A real photograph, a film still, wide shot, 35mm, eye level from across a dark, empty city street at night. The same white production van as in the FIRST image is parked at the curb in front of the old red-brick factory with tall arched windows shown in the SECOND image; the factory is completely dark, not one window lit. The van's headlights and all its lights are OFF. Through the van's windshield, two dark silhouettes in the front seats, barely visible, not moving. A few warm streetlights along the sidewalk throw soft pools of light; the street is DRY and empty, no cars moving, no people. Clear cold night, NO rain, no wet puddles, no fog.
+Light: night; only the warm streetlights, the van's white body catching their glow; the factory and the sky in deep shadow.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (brick, painted metal, asphalt); low-key night light, warm practical streetlight against cool dark shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos, brands or license plate characters.
+```
