@@ -1,6 +1,6 @@
 # S01E04 SC007 "Part of It" — Decupagem cinematográfica
 
-2026-12-21 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta (N64), a van à noite do EP03 (SC008, keyframes realistas V04), a van de dia do EP04 (SC002, N79 e V207), os looks de sábado realistas de Olivia (V199) e June (V201), o envelope e as cartas (V153: `S01E04_PROP_ENVELOPE-CARTAS_V01.png`), o fim da SC006 (N84), clima do EP04 (sábado, 25 de outubro, céu limpo e frio), regra de trabalho do EP04 no Flow (V194, V203), música (V206) · **keyframes no ChatGPT** · **PROPOSTA, a aprovar antes dos keyframes**
+2026-12-21 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta (N64), a van à noite do EP03 (SC008, keyframes realistas V04), a van de dia do EP04 (SC002, N79 e V207), os looks de sábado realistas de Olivia (V199) e June (V201), o envelope e as cartas (V153: `S01E04_PROP_ENVELOPE-CARTAS_V01.png`), o fim da SC006 (N84), clima do EP04 (sábado, 25 de outubro, céu limpo e frio), regra de trabalho do EP04 no Flow (V194, V203), música (V206) · **keyframes no ChatGPT** · **APROVADA (N85, Evelin, 2026-12-21)**
 
 ## A cena
 
