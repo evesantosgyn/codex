@@ -1,6 +1,6 @@
 # S01E04 SC006 "The Name" — Decupagem cinematográfica
 
-2026-12-20 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta (N64), decupagem e keyframes da SC004 (N81, V210) e da SC005 (N82, V211), os looks de sábado realistas de Claire (V198) e Olivia (V199), o andar de cima no azul (V153: `S01E04_LOC_FABRICA-ANDAR-SUPERIOR_AZUL_V01.png`), a carta em close com o texto exato (V153: `S01E04_PROP_CARTA_V01.png`), Hollis (V197), o casaco de Claire com bolso interno (V75), clima do EP04 (sábado, 25 de outubro; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203), música (V206), N83 · **PROPOSTA, aguardando aprovação**
+2026-12-20 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta (N64), decupagem e keyframes da SC004 (N81, V210) e da SC005 (N82, V211), os looks de sábado realistas de Claire (V198) e Olivia (V199), o andar de cima no azul (V153: `S01E04_LOC_FABRICA-ANDAR-SUPERIOR_AZUL_V01.png`), a carta em close com o texto exato (V153: `S01E04_PROP_CARTA_V01.png`), Hollis (V197), o casaco de Claire com bolso interno (V75), clima do EP04 (sábado, 25 de outubro; pôr do sol ~17h55), regra de trabalho do EP04 no Flow (V194, V203), música (V206), N83 · **APROVADA (N84, Evelin, 2026-12-20)**
 
 ## A cena
 
@@ -95,7 +95,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E04_SC006_SH##_KF_V01.png
 | Diálogo | Claire: 7 falas; Olivia: 4 (*"Claire—"*, *"Yes."*, *"Seven years."*, *"Part of it."*). Vozes baixas; o eco do salão nas vozes | SH08–SH23 |
 | Room tone | O salão grande e vazio, com eco; o vento nas janelas; os pombos no telhado sumindo com a luz | Todo plano |
 | Foley | Os degraus de metal do andaime (SH01, SH04, SH11); os passos no piso; as cartas e o papel pardo (SH03); a folha (SH06, SH07, SH27); o forro do casaco (SH28); **a porta de ferro batendo e o eco** (SH30–SH31) | SH01–SH31 |
-| **Música** | **Proposta: nenhuma.** O piano parou seco no impacto da SC005, e o silêncio continua até a porta. O eco da porta faz o papel que a música faria. Se você quiser música, a entrada natural é **uma nota de piano no SH32**, levando à SC007. Vai na pós, nunca no prompt do Flow (V206) | — |
+| **Música** | **Nenhuma (N84).** O piano parou seco no impacto da SC005, e o silêncio continua até a porta. O eco da porta faz o papel que a música faria. Se você quiser música, a entrada natural é **uma nota de piano no SH32**, levando à SC007. Vai na pós, nunca no prompt do Flow (V206) | — |
 
 ## Referências
 
