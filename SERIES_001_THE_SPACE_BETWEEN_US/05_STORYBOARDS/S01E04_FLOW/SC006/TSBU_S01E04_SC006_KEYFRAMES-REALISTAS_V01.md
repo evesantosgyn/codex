@@ -12,3 +12,15 @@ A real photograph, a film still, 35mm, low angle from the floor of an old red-br
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wool, denim, scuffed aluminium, old brick); dusk light, cool blue-grey window light with the last warm trace up high, soft shadows, no artificial light; deep shadows, muted colors, soft film grain, a slight motion blur on her moving boot. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH02 · Claire atravessa o salão até as cartas
+
+- **O plano:** geral do salão, câmera baixa, as cartas em primeiro plano, 24 mm
+- **Anexar:** `TSBU_S01E04_SC006_SH01_KF_V01.png` (Claire, o look e a luz) e `TSBU_S01E04_SC005_SH16_KF_V01.png` (a bolsa e as cartas no piso)
+
+```
+A real photograph, a film still, wide shot, 24mm, the camera very low on the worn wooden floor of the empty factory hall, at dusk. In the foreground, large and close to the lens, the olive-green canvas bag lying on its side with the flap open, the torn brown wrapping paper, the loose string, and cream envelopes and letters scattered across the planks, exactly as in the SECOND image (no readable writing on them). In the middle distance, walking straight toward the camera and the letters, fast and precise, CLAIRE, the woman in the FIRST image, the same person and the same clothes: curtain bangs, dark-brown wavy hair, the long charcoal wool coat OPEN over the chocolate-brown sweater, black jeans, black block-heel boots, the silver watch only on her LEFT wrist, no rings; her face set, eyes on the letters. Behind her, the pipe scaffold along the wall of tall arched windows and the aluminium ladder leaning on it; at the top of the ladder, small in the background, the second woman in a cream sweater and light-blue jeans just starting to climb down. Iron columns, red-brick walls, the high wooden roof.
+Light: dusk, a little darker than the FIRST image: the windows a soft deep blue-grey, a faint peach glow only in the highest arches; the hall in soft cool window light with gentle shadows; the brick stays reddish-brown, skin natural; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (worn planks, canvas, paper, wool); natural dusk light, muted colors, soft film grain, deep focus with the letters slightly soft at the very front. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
