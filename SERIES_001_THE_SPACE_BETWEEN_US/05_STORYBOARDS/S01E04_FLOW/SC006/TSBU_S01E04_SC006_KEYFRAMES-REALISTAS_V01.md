@@ -61,3 +61,17 @@ Light: dusk, about twenty minutes after sunset: soft cool window light on her fa
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable writing, signs, logos or brands.
 ```
+
+## SH06 · Insert: a carta, o alto da folha
+
+- **O plano:** insert, o alto da folha nas mãos de Claire, 100 mm
+- **Anexar:** `S01E04_PROP_CARTA_V01.png` (a carta, o texto exato, V153) e `TSBU_S01E04_SC006_SH05_KF_V01.png` (as mãos, as mangas, o relógio)
+- **Na aprovação:** conferir o texto letra a letra (V152): *WHITCOMBE* / *DEVELOPMENT GROUP* / *April 28,* / *FINAL NOTICE TO VACATE* / *This is our final offer.*; o resto borrado
+
+```
+Edit the FIRST image, the old typed letter, and keep its printed text EXACTLY as it is, letter by letter: the letterhead "WHITCOMBE" and "DEVELOPMENT GROUP" in navy serif capitals with the thin rule under it, the typed date "April 28,", the typed title "FINAL NOTICE TO VACATE", and the typed line "This is our final offer."; the other paragraph lines stay blurred and unreadable, exactly as they are. Do not add, remove, change or translate any word.
+Change only the framing and the scene: now it is a close insert, 100mm, of the TOP part of this same sheet, from the letterhead down to the line "This is our final offer.", held in two hands. The sheet is now held up in the air by the dark-haired woman of the SECOND image: her two thumbs on the side edges of the paper, the cuffs of her charcoal wool coat and the chocolate-brown sweater sleeves at the bottom corners of the frame; the silver watch with a white dial and a black leather strap on her LEFT wrist (at the RIGHT of the frame); no rings. The paper keeps its creases, its age stains and the coffee ring.
+Light: dusk, soft cool window light from the side on the paper, gentle shadows; the paper cream, the ink navy and black; behind the sheet, the factory floor dark and out of focus.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real paper texture, real skin; natural dusk light, muted colors, soft film grain, shallow depth of field with the typed lines sharp. NOT a 3D render, NOT CGI, no HDR. 16:9. No other text anywhere.
+```
