@@ -420,6 +420,7 @@ Legenda de status:
 | 2026-12-20 | A decupagem entra no pacote de cada cena (V208) | Showrunner GL AI |
 | 2026-12-20 | SC003 do EP04: decupagem aprovada (N80) | Showrunner GL AI |
 | 2026-12-21 | SC007 do EP04: decupagem aprovada (N85) | Showrunner GL AI |
+| 2026-12-21 | SC007 do EP04: 10 keyframes realistas e pacote do Flow aprovados (16 gerações, 57 s, sem música); salvo no Drive | Showrunner GL AI |
 | 2026-12-02 | EP04: pacotes de cena do cold open (N68) e da SC001 (N69) aprovados | Showrunner GL AI |
 | 2026-12-02 | EP04: desenvolvimento visual completo (V153) | Showrunner GL AI |
 | 2026-12-02 | EP04 SC001: Maya sem presilha, como no look aprovado (V154) | Showrunner GL AI |

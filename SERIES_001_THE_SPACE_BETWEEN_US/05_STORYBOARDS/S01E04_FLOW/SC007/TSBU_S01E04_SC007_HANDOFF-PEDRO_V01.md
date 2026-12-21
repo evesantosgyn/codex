@@ -1,6 +1,6 @@
 # TSBU · S01E04 · SC007 "Part of It" · Handoff para o Pedro · V01
 
-**Pacote em aprovação.** Quando a Evelin aprovar, ele vai para a pasta do pacote da SC007 no Drive (`1lHjuO5ukGfQEi0sSHElzWrydyMBIoE7W`), com `KEYFRAMES/` e `PERSONAGENS/`.
+**Pacote APROVADO (Evelin, 2026-12-21).** Salvo no Drive na pasta do pacote da SC007 (`1lHjuO5ukGfQEi0sSHElzWrydyMBIoE7W`), com `KEYFRAMES/` e `PERSONAGENS/`.
 
 > Proposta, não é decisão até o G2. Os 10 keyframes realistas aprovados estão no manifesto `TSBU_S01E04_SC007_KF-MANIFEST_V01.md`. A decupagem é `05_STORYBOARDS/S01E04_SC007/TSBU_S01E04_SC007_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N85).
 
