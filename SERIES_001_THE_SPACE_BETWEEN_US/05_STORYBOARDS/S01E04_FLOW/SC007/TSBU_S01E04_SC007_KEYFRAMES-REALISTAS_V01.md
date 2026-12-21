@@ -31,3 +31,15 @@ Light: night; warm streetlight from the window behind her rims her hair and chee
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways, real knit; low-key night light, warm practical streetlight against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH08 · Olivia pelo vidro da janela: a lágrima cai
+
+- **O plano:** Olivia vista de fora da van, pelo vidro da janela do passageiro, close, 85 mm. O keyframe é o **começo** do plano: os olhos cheios e a lágrima ainda na borda da pálpebra; o Flow faz a lágrima cair.
+- **Anexar, nesta ordem:** `olivia_REALISTA_retrato_V01.jpg` (o rosto e os olhos) e `TSBU_S01E04_SC007_SH05_KF_V01.png` (o mesmo rosto, o cabelo, a roupa e a luz desta noite)
+
+```
+A real photograph, a film still, close-up, 85mm, shot from OUTSIDE a parked production van at night, looking in through the closed passenger window. OLIVIA, the woman in the FIRST image, the same person, exactly her face, and the same woman, hair, clothes and night light as in the SECOND image: hazel-green eyes, light soft freckles, a slim straight nose, ONE small dark mole just below her lower lip on HER LEFT side, natural lips, dark-blond wavy hair worn LOOSE, small gold hoops, the cream cable-knit sweater, black over-ear headphones around her neck. She has turned her face away from the driver, toward her own window, so she now faces the camera through the glass, a little off-center, her eyes open and unfocused, looking out at nothing: her eyes are FULL of tears, the lower lids wet and shining, and ONE single tear is just gathering on the edge of her lower eyelid, about to fall; her lips pressed together, her chin very still; she is holding it and losing. No tear on her cheek yet.
+The glass between us is DRY and clean, NO rain, NO drops, but it carries faint reflections of the street: two warm streetlights glowing softly over the glass, and the dim shape of a brick wall. Behind her, inside the dark cab, far out of focus, only the soft dark silhouette of the driver.
+Light: night; warm streetlight from behind the camera falls on her face through the glass; the cab behind her in deep shadow.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real wet eyes, real hair with flyaways; low-key night light, warm practical streetlight against cool shadows, soft reflections on glass, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
