@@ -73,3 +73,16 @@ Light: night; the warm desk lamp on one side, the new cold light of the laptop o
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood, wool, hair, metal, glass); low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: nothing readable on any screen, no logos or brands on the computers.
 ```
+## SH06 · Insert: os dedos digitam o nome
+
+- **O plano:** insert, 100 mm, o teclado do laptop e, acima, o campo de busca: **Hollis Whitcombe** (texto exato, V152). O resto da tela vazio ou borrado.
+- **Anexar, nesta ordem:** `S01E04_PROP_TELA-SC008_V01.png` (o navegador e o campo de busca) e `TSBU_S01E04_SC008_SH05_KF_V01.png` (o laptop, as mãos e a luz desta noite)
+
+```
+A real photograph, a film still, insert, 100mm, close on the same slim silver laptop as in the SECOND image, at night on a dark wooden desk. Both of a woman's hands are typing on the keyboard: her LEFT wrist wears a silver watch with a white dial and a black leather strap; no rings; the charcoal wool coat sleeves with the brown sweater cuffs. Above the keyboard, the screen shows the same web browser as in the FIRST image, with a rounded search field near the top containing EXACTLY this text, and nothing else in the field:
+Hollis Whitcombe
+with a thin text cursor right after the last letter. Below the field, the page is still empty and white, no results yet. The search text is sharp and readable; everything else on the screen is plain or soft.
+Light: night; the cold white-blue glow of the screen on the fingers; the warm desk lamp from the side; deep shadow around.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, aluminium, keys, wool); low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. The ONLY readable text is "Hollis Whitcombe" in the search field: no other words, no logos or brands, no browser name.
+```
