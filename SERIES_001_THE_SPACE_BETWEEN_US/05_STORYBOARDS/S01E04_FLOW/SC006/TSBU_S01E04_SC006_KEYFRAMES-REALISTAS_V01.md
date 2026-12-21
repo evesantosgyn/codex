@@ -253,3 +253,18 @@ Light: late dusk, dark: only cool blue light from the windows behind and to the 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere, nothing readable on the letters.
 ```
+
+## SH32 · Geral final: Olivia sozinha no salão
+
+- **O plano:** o mesmo enquadramento do SH12 (geral, eixo lateral), agora SEM Claire; Olivia sozinha à DIREITA, as cartas no peito; o vazio à esquerda onde Claire estava; o salão quase no escuro
+- **Anexar:** `TSBU_S01E04_SC006_SH12_KF_V01.png` (o enquadramento)
+- **Depois:** aplicar a luz do SH29
+
+```
+Edit the attached image. Keep the camera, the framing, the hall, the columns, the scaffold, the windows and the floor exactly the same. Change only this:
+- Remove the dark-haired woman in the charcoal coat on the LEFT completely; where she stood there is now only empty wooden floor and the hall behind, nothing else.
+- The dark-blond woman on the RIGHT stays where she is, the same face, hair and clothes, the cream cable-knit sweater, the black headphones around her neck, the camera on her chest; now she holds the small stack of letters flat against her chest with both hands, standing still, alone, looking toward the empty space at the left.
+- Remove the bag and the brown paper from the floor; leave only a few scattered letters.
+- It is later: late dusk, almost night. The windows are deep blue, the hall is dark, long cool shadows; no lamps on.
+A real photograph, a still from a film shot on 35mm film, soft film grain, muted colors. 16:9. No text anywhere.
+```
