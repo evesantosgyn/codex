@@ -1,6 +1,6 @@
 # S01E04 SC008 "The Announcement" — Decupagem cinematográfica
 
-2026-12-21 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta, Hollis (N65, V197), Harlow Yards (N67), o ateliê à noite do EP03 (SC009, keyframes realistas V04), o look de sábado realista de Claire (V198), a foto do anúncio realista (V202), a tela da busca (V153: `S01E04_PROP_TELA-SC008_V01.png`), texto em tela gerado no ChatGPT (V152), regra de trabalho do EP04 no Flow (V194, V203), música (V206) · **keyframes no ChatGPT** · **PROPOSTA, aguardando aprovação**
+2026-12-21 · Showrunner GL AI · base: roteiro V1.1 (N66), escaleta, Hollis (N65, V197), Harlow Yards (N67), o ateliê à noite do EP03 (SC009, keyframes realistas V04), o look de sábado realista de Claire (V198), a foto do anúncio realista (V202), a tela da busca (V153: `S01E04_PROP_TELA-SC008_V01.png`), texto em tela gerado no ChatGPT (V152), regra de trabalho do EP04 no Flow (V194, V203), música (V206) · **keyframes no ChatGPT** · **APROVADA (N86, Evelin, 2026-12-21)**
 
 ## A cena
 
@@ -24,7 +24,7 @@ Mesma noite de sábado, depois da SC007: o ateliê do apartamento de Claire. **1
 - **Luz:** noite. Duas fontes: **o abajur quente** (a mesa, as mãos, metade do rosto) e **a luz fria das telas** (o laptop no rosto, de frente). Quando Claire lê, **o frio do laptop ganha do quente do abajur**. No fim, o celular acende por baixo.
 - **Câmera:** parada. Os inserts das telas e da mesa, de cima ou de frente; os closes de Claire, estáveis, sem câmera na mão. É a cena mais quieta do episódio.
 - **Som:** o casaco, o papel dobrado na mesa, o laptop abrindo, **as teclas**, o trackpad; o silêncio do apartamento; **a vibração do celular** na mesa de madeira. **Nenhuma fala.**
-- **Música (V206):** proposta: **nada durante a cena**. A trilha entra **no preto**, na vibração do celular, e leva para os créditos (o tema do fim do episódio, que fica com o Pedro). **Decisão da Evelin.**
+- **Música (V206, N86):** **nada durante a cena**. A trilha entra **no preto**, na vibração do celular, e leva para os créditos (o tema do fim do episódio, que fica com o Pedro).
 
 ## Plano a plano
 
