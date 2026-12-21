@@ -1,0 +1,266 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E04 SC005 Almost",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E04_SC004_SH20_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia baixa a câmera"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E04_SC005_SH02_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  6,
+                         "usar":  "0,0–6,0 s",
+                         "fala":  null,
+                         "cap":  "O silêncio, de perfil"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E04_SC004_SH22_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire olha. Não diz nada."
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E04_SC004_SH17_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia respira. Decide."
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E04_SC005_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia dá um passo. Claire não recua."
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E04_SC005_SH06_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "As botas: as de Claire ficam"
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E04_SC005_SH07_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Perto o bastante para perguntar"
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E04_SC005_SH08_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)",
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia pergunta sem palavras"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E04_SC005_SH09_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire não responde. Não sai."
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E04_SC005_SH10_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  7,
+                         "usar":  "0,0–7,0 s",
+                         "fala":  null,
+                         "cap":  "As testas quase se tocam"
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E04_SC005_SH11_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire fecha os olhos"
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E04_SC005_SH12_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)",
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia vence o último centímetro"
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E04_SC005_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "O braço pega a alça"
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E04_SC005_SH14_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "A bolsa escorrega do tubo"
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E04_SC005_SH15_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Plongée: a bolsa cai"
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SH16",
+                         "kf":  "TSBU_S01E04_SC005_SH16_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "O impacto: as cartas na luz"
+                     },
+                     {
+                         "g":  "G17",
+                         "sh":  "SH17",
+                         "kf":  "TSBU_S01E04_SC005_SH11_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "Claire abre os olhos"
+                     },
+                     {
+                         "g":  "G18",
+                         "sh":  "SH18",
+                         "kf":  "TSBU_S01E04_SC005_SH10_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "As duas olham para baixo"
+                     },
+                     {
+                         "g":  "G19",
+                         "sh":  "SH19",
+                         "kf":  "TSBU_S01E04_SC005_SH19_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "O salão de baixo: a luz esfria"
+                     }
+                 ],
+    "dur_total":  68,
+    "cortes":  "UNCUT = ORIGINAL (todos COMMON)",
+    "musica":  "piano solo na pós, do SH05 ao impacto do SH16 (para seco)"
+}
