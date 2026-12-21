@@ -48,3 +48,16 @@ Light: dusk, about fifteen minutes after sunset: the windows a soft deep blue-gr
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores and freckles, real hair with flyaways; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+
+## SH05 · Claire, agachada, para numa carta
+
+- **O plano:** Claire agachada junto às cartas, plano médio-fechado, 85 mm
+- **Anexar:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E04_SC006_SH02_KF_V01.png` (o salão, as cartas, a luz e o look)
+
+```
+A real photograph, a film still, medium close-up, 85mm, at the height of a crouching person, in the empty red-brick factory hall shown in the SECOND image, at dusk. CLAIRE, the woman in the FIRST image, the same person, exactly her face: curtain bangs across her forehead, dark-brown wavy hair past her shoulders, brown eyes, strong straight dark eyebrows, clear skin with no freckles, soft wine-colored lipstick, small gold hoops, a dark-red teardrop pendant on a thin gold chain. She is crouched on the worn wooden floor next to the scattered letters and the open olive-green canvas bag, three-quarters toward the RIGHT of the frame; she wears the long charcoal wool coat OPEN over the chocolate-brown sweater. In her hands, held low in front of her, a small stack of cream letters; she has stopped on the top one, a single folded sheet of old cream paper, and reads it; the back of the sheet faces the camera, no writing visible on it. Her face: concentration turning into something else, her eyes fixed on the page, her lips closed, very still, the moment just before she understands. A silver watch with a black leather strap on her LEFT wrist; no rings.
+Behind her, soft and out of focus, iron columns and the tall arched windows, blue-grey with dusk.
+Light: dusk, about twenty minutes after sunset: soft cool window light on her face from the side, gentle shadows; skin natural, the brick reddish-brown in the blur; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable writing, signs, logos or brands.
+```
