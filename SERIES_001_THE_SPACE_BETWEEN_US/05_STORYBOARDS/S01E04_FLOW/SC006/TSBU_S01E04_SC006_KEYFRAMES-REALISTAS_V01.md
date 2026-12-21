@@ -185,3 +185,16 @@ Light: late dusk, dark: cool blue window light from behind and the side, rim lig
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; muted colors, soft film grain, shallow depth of field with the hands and letters sharp. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere, nothing readable on the letters.
 ```
+
+## SH27 · Insert: Claire dobra uma carta
+
+- **O plano:** insert, 100 mm, só as mãos de Claire dobrando ao meio uma das cartas, rente ao peito; ela fica com esta
+- **Anexar:** `TSBU_S01E04_SC006_SH03_KF_V01.png` (as mãos, o relógio, as mangas)
+
+```
+A real photograph, a film still, a close insert, 100mm, of a woman's two hands at chest height folding a single sheet of old cream letter paper in half, slowly, along its old crease; only the hands, the paper and the cuffs fill the frame. The same hands and sleeves as in the attached image: the cuffs of a long charcoal wool coat and a chocolate-brown sweater, a silver watch with a white dial and a BLACK LEATHER strap on her LEFT wrist, no rings, natural short nails. The sheet shows only the blank back of the paper, slightly yellowed, with age stains; no writing visible.
+Behind the hands, very dark and out of focus, the coat and the empty factory hall.
+Light: late dusk, dark: a thin cool blue window light from the side on the paper and the knuckles, deep shadows around; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real skin and paper texture; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere.
+```
