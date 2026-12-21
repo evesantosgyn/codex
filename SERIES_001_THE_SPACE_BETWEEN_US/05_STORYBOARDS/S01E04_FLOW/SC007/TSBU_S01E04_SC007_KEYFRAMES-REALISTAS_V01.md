@@ -100,3 +100,14 @@ Light: night; a warm streetlight from the window at the side grazes the paper an
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (kraft paper, string, old paper, knit, denim, skin); low-key night light, warm practical light against deep shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere: no readable writing, letterhead, signs, logos or brands.
 ```
+## SH11 · Insert: June aumenta o aquecimento
+
+- **O plano:** insert, 100 mm, o painel da van. A mão DIREITA de June (sem relógio) gira o botão do aquecimento; o botão acende fraco. O painel continua apagado (o motor ainda está desligado).
+- **Anexar, nesta ordem:** `TSBU_S01E03_SC008_SH11_KF_V04.png` (o painel da van, a mão de June) e `TSBU_S01E04_SC007_SH04_KF_V01.png` (a manga do casaco caramelo e a luz desta noite)
+
+```
+A real photograph, a film still, insert, 100mm, close on the center of the dashboard of the same production van as in the FIRST image, at night. A woman's RIGHT hand, the driver's, reaches in from the left of the frame and turns the round heater temperature knob toward warm: slender fingers, short natural nails, NO watch, NO ring on this hand; the sleeve is the camel wool coat over the cuff of a charcoal-grey hoodie, as in the SECOND image, DRY, no raindrops. Only the small indicator around the knob glows a faint warm orange; the rest of the dashboard and its screen are DARK, the gauges unlit; the engine is off. Beside the knob, the dark air vents.
+Light: night; a faint warm streetlight from the windshield grazes the hand and the knob; deep shadow around.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, wool, matte plastic, rubber knob); low-key night light, warm practical glow against deep shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere: no readable numbers, symbols, labels, logos or brands on the dashboard.
+```
