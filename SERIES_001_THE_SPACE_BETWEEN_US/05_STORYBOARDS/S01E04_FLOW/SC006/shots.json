@@ -1,0 +1,430 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E04 SC006 The Name",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E04_SC006_SH01_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire desce primeiro"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E04_SC006_SH02_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire atravessa o piso até as cartas"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E04_SC006_SH03_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "As mãos de Claire juntam as cartas"
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E04_SC006_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia na escada, olha para baixo"
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E04_SC006_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire para numa carta e lê"
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E04_SC006_SH06_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A carta: o alto da folha"
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E04_SC006_SH07_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A assinatura"
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E04_SC006_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "This is Hollis.",
+                         "cap":  "Claire: \"This is Hollis.\""
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E04_SC006_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "Claire—",
+                         "cap":  "Olivia: \"Claire—\""
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E04_SC006_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "He was at every Christmas I can remember.",
+                         "cap":  "Claire: \"He was at every Christmas I can remember.\""
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E04_SC006_SH11_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia ao pé do andaime: para"
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E04_SC006_SH12_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "O espaço entre elas"
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E04_SC006_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "You knew.",
+                         "cap":  "Claire: \"You knew.\""
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E04_SC006_SH14_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "Yes.",
+                         "cap":  "Olivia: \"Yes.\""
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E04_SC006_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "How long?",
+                         "cap":  "Claire: \"How long?\""
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SH16",
+                         "kf":  "TSBU_S01E04_SC006_SH14_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "Seven years.",
+                         "cap":  "Olivia: \"Seven years.\""
+                     },
+                     {
+                         "g":  "G17",
+                         "sh":  "SH17",
+                         "kf":  "TSBU_S01E04_SC006_SH17_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A luz vai embora"
+                     },
+                     {
+                         "g":  "G18",
+                         "sh":  "SH18",
+                         "kf":  "TSBU_S01E04_SC006_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "Is this why you left?",
+                         "cap":  "Claire: \"Is this why you left?\""
+                     },
+                     {
+                         "g":  "G19",
+                         "sh":  "SH19",
+                         "kf":  "TSBU_S01E04_SC006_SH14_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "Part of it.",
+                         "cap":  "Olivia: \"Part of it.\""
+                     },
+                     {
+                         "g":  "G20",
+                         "sh":  "SH20",
+                         "kf":  "TSBU_S01E04_SC006_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  "Which part?",
+                         "cap":  "Claire: \"Which part?\""
+                     },
+                     {
+                         "g":  "G21",
+                         "sh":  "SH21",
+                         "kf":  "TSBU_S01E04_SC006_SH14_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia abre a boca. Nada sai."
+                     },
+                     {
+                         "g":  "G22",
+                         "sh":  "SH22",
+                         "kf":  "TSBU_S01E04_SC006_SH12_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire espera"
+                     },
+                     {
+                         "g":  "G23",
+                         "sh":  "SH23",
+                         "kf":  "TSBU_S01E04_SC006_SH23_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "You did it again. You decided what I get to know.",
+                         "cap":  "Claire: \"You did it again. You decided what I get to know.\""
+                     },
+                     {
+                         "g":  "G24",
+                         "sh":  "SH24",
+                         "kf":  "TSBU_S01E04_SC006_SH14_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia recebe"
+                     },
+                     {
+                         "g":  "G25",
+                         "sh":  "SH25",
+                         "kf":  "TSBU_S01E04_SC006_SH25_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Os olhos de Claire"
+                     },
+                     {
+                         "g":  "G26",
+                         "sh":  "SH26",
+                         "kf":  "TSBU_S01E04_SC006_SH26_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  6,
+                         "usar":  "0,0–6,0 s",
+                         "fala":  null,
+                         "cap":  "A devolução: os dedos não se tocam"
+                     },
+                     {
+                         "g":  "G27",
+                         "sh":  "SH27",
+                         "kf":  "TSBU_S01E04_SC006_SH27_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire dobra a carta"
+                     },
+                     {
+                         "g":  "G28",
+                         "sh":  "SH28",
+                         "kf":  "TSBU_S01E04_SC006_SH28_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O bolso interno"
+                     },
+                     {
+                         "g":  "G29",
+                         "sh":  "SH29",
+                         "kf":  "TSBU_S01E04_SC006_SH29_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (37)",
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Claire vai embora sem olhar para trás"
+                     },
+                     {
+                         "g":  "G30",
+                         "sh":  "SH30",
+                         "kf":  "TSBU_S01E04_SC006_SH30_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A porta de ferro bate"
+                     },
+                     {
+                         "g":  "G31",
+                         "sh":  "SH31",
+                         "kf":  "TSBU_S01E04_SC006_SH31_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia sozinha"
+                     },
+                     {
+                         "g":  "G32",
+                         "sh":  "SH32",
+                         "kf":  "TSBU_S01E04_SC006_SH32_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "OLIVIA (33)"
+                                   ],
+                         "dur":  7,
+                         "usar":  "0,0–7,0 s",
+                         "fala":  null,
+                         "cap":  "O salão vazio, todo azul"
+                     }
+                 ],
+    "dur_total":  120,
+    "cortes":  "UNCUT = ORIGINAL (todos COMMON)",
+    "musica":  "nenhuma (N84); opcional: uma nota de piano no SH32, só na pós"
+}
