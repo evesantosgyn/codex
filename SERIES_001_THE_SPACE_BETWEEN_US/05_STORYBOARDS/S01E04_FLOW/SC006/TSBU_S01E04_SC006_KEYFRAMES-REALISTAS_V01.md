@@ -210,3 +210,18 @@ Light: late dusk, dark: a thin cool blue window light from the side catching the
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real wool, lining, skin and paper texture; muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere.
 ```
+
+## SH29 · Geral do fundo do salão: Claire vai até a porta
+
+- **O plano:** geral, 35 mm, a câmera no fundo do salão, junto à porta de ferro, olhando de volta para dentro; Claire vem na direção da câmera, Olivia fica pequena ao fundo, ao pé do andaime
+- **Anexar:** `TSBU_S01E04_SC006_SH12_KF_V01.png` (o salão, as duas, os looks)
+- **Se os rostos saírem errados:** recortes, como no SH12 e no SH26
+
+```
+A real photograph, a film still, a wide shot, 35mm, the camera low and static at the far end of the empty red-brick factory hall shown in the attached image, beside the big iron door, looking back down the whole length of the hall: the two rows of iron columns, the pipe scaffold along the walls, the tall arched windows, the scattered letters and the bag left on the wooden floor far away.
+In the foreground, walking straight toward the camera and the door, about four meters away: CLAIRE, the dark-haired woman with curtain bangs and wine lipstick, in the long charcoal wool coat now buttoned closed, black jeans, black block-heel boots; her hands empty at her sides, her face set and still, her eyes fixed ahead, not looking back.
+Far in the background, small, standing alone at the foot of the scaffold and the aluminium ladder: OLIVIA, the dark-blond woman in the cream cable-knit sweater and light-blue jeans, the letters held against her chest, watching her go, not moving.
+Light: late dusk, dark: the windows a deep blue, the hall almost dark, long cool shadows, a faint blue light on the floorboards; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; natural low light, muted colors, soft film grain, deep focus. NOT a 3D render, NOT CGI, no HDR, not bright. 16:9. No text anywhere.
+```
