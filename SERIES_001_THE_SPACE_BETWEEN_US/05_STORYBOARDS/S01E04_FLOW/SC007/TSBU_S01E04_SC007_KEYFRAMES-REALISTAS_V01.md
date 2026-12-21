@@ -89,3 +89,14 @@ Light: night; only the warm streetlights, the van's white body catching their gl
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (brick, painted metal, asphalt); low-key night light, warm practical streetlight against cool dark shadows, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable signs, logos, brands or license plate characters.
 ```
+## SH03 · Insert: o envelope rasgado no colo de Olivia
+
+- **O plano:** insert, 100 mm, o colo de Olivia visto de cima, no banco do passageiro.
+- **Anexar, nesta ordem:** `S01E04_PROP_ENVELOPE-CARTAS_V01.png` (o envelope e as cartas) e `TSBU_S01E04_SC007_SH05_KF_V01.png` (o suéter, a luz desta noite)
+
+```
+A real photograph, a film still, insert, 100mm, looking down at the lap of a woman sitting in the passenger seat of a parked van at night. On her lap, over light-blue jeans: the torn brown kraft paper envelope from the FIRST image, the paper ripped open along one side, the loose string hanging off it, and a thin stack of old cream letters inside it, their letterheads and lines blurred and unreadable. Her two hands rest flat and still on top of the envelope, not holding it, not opening it, just resting there: the cuffs of the cream chunky cable-knit sweater from the SECOND image over her wrists; ONE thin gold ring on her RIGHT hand only; no watch; natural short nails.
+Light: night; a warm streetlight from the window at the side grazes the paper and her fingers; deep shadow around; no interior light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (kraft paper, string, old paper, knit, denim, skin); low-key night light, warm practical light against deep shadow, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere: no readable writing, letterhead, signs, logos or brands.
+```
