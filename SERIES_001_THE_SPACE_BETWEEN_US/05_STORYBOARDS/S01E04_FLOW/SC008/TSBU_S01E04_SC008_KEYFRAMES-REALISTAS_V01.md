@@ -62,3 +62,14 @@ Light: night; the warm desk lamp from the side lights the wood, the paper and th
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood grain, old paper, film negative, skin, wool); low-key night light, warm practical lamp against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces except the small old photograph. No text anywhere: nothing readable on the folded letter, no logos or brands.
 ```
+## SH05 · Claire abre o laptop ao lado do iMac
+
+- **O plano:** médio por cima do ombro esquerdo de Claire, 35 mm. Sentada à mesa, ela abre o laptop, ao lado do iMac; a tela do laptop acaba de acender, fria, ainda sem nada legível.
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC008_SH01_KF_V01.png` (o ateliê, a mesa e a roupa), `S01E04_PROP_TELA-SC008_V01.png` (o laptop ao lado do iMac) e `TSBU_S01E04_SC008_SH09_KF_V01.png` (Claire sentada, a luz fria)
+
+```
+A real photograph, a film still, medium over-the-shoulder shot, 35mm, the same home study at night as in the FIRST image. CLAIRE, the woman in the FIRST and THIRD images, seen from behind her LEFT shoulder, sits at the dark wooden desk, still in her open charcoal wool coat; her dark-brown wavy hair over the coat collar; we see only the edge of her cheek. With both hands she is lifting open the lid of a slim silver laptop that sits on the desk BESIDE the large desktop monitor, as in the SECOND image; the laptop screen has just woken up: a plain, cold, blank white-blue glow, nothing on it yet. Her LEFT wrist, on the lid, wears a silver watch with a white dial and a black leather strap; no rings. On the desk: the warm desk lamp, the white lilies, the desktop monitor glowing softly; nearby, a framed photograph lying face up, a strip of orange film negatives and a folded cream letter.
+Light: night; the warm desk lamp on one side, the new cold light of the laptop on her hands and the edge of her face; the rest of the room in deep shadow.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood, wool, hair, metal, glass); low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: nothing readable on any screen, no logos or brands on the computers.
+```
