@@ -86,3 +86,14 @@ Light: night; the cold white-blue glow of the screen on the fingers; the warm de
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, aluminium, keys, wool); low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. The ONLY readable text is "Hollis Whitcombe" in the search field: no other words, no logos or brands, no browser name.
 ```
+## SH07 · Insert da tela: os resultados
+
+- **O plano:** insert da tela do laptop, 85 mm: os resultados da busca. O campo com **Hollis Whitcombe** em cima; embaixo, artigos (títulos borrados) e a miniatura de **um baile de caridade**, Hollis de smoking. Só o nome da busca é legível.
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC008_SH06_KF_V01.png` (a tela, o navegador, o campo de busca) e `hollis_REALISTA_retrato_V01.png` (o rosto de Hollis)
+
+```
+A real photograph, a film still, insert, 85mm, close on the same laptop screen as in the FIRST image, at night: the same browser and the same rounded search field at the top, still containing EXACTLY "Hollis Whitcombe". Below it, a page of search results: a column of several news-article results, each with a small blurred headline and two lines of soft grey text that are NOT readable; on the right, one larger thumbnail photo from a charity gala: the man from the SECOND image, the same person, exactly his face, silver-haired, smiling, in a black tuxedo and bow tie, holding a glass, warm ballroom lights and other blurred guests behind him. A mouse cursor arrow rests near the thumbnail. The screen fills most of the frame; a sliver of the laptop bezel and the dark desk at the edges.
+Light: the screen glows cold white-blue in a dark room; a faint warm reflection of a desk lamp on the glass.
+
+LOOK: a real photograph of a real screen, a still from a film shot on 35mm film with an ARRI camera; slight screen texture, natural reflections, muted colors, soft film grain, shallow depth of field so the article text stays soft. NOT a 3D render, NOT a flat screenshot, no HDR. 16:9. The ONLY readable text is "Hollis Whitcombe" in the search field: all headlines and article text blurred and unreadable; no logos or brands, no browser or site names.
+```
