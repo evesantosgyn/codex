@@ -40,3 +40,14 @@ Light: night; only the warm desk lamp, the warm shelf lights and the cool glow o
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood, paper, glass, wool); low-key night light, warm practical lamps against cool screen light, muted colors, soft film grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: no readable writing in the photographs or on the screen, no signs, logos or brands.
 ```
+## SH02 · Insert: a carta sai do bolso de dentro
+
+- **O plano:** insert, 100 mm, o peito de Claire: a mão DIREITA tira a carta dobrada do bolso de dentro do casaco aberto; a ESQUERDA segura a lapela, com o relógio. É o gesto do SH28 da SC006 ao contrário.
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC006_SH28_KF_V01.png` (o bolso, as mãos, a carta) e `TSBU_S01E04_SC008_SH01_KF_V01.png` (a roupa e a luz do ateliê)
+
+```
+A real photograph, a film still, insert, 100mm, the same framing, hands and coat as in the FIRST image, but now at night in a home study: a woman's chest and hands. Her LEFT hand holds the edge of her open charcoal wool coat, a silver watch with a white dial and a black leather strap on that wrist; her RIGHT hand, no watch, no rings, is pulling a single cream sheet of paper, folded ONCE, OUT of the inside pocket of the coat lining; the folded letter is halfway out. Under the coat, the chocolate-brown cashmere sweater; a thin chain with a small dark-red teardrop pendant. No face.
+Light: night, as in the SECOND image: the warm desk lamp from the side grazes the paper and the hands; the rest in deep shadow; a faint cool glow from a screen.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, wool, lining, old paper); low-key night light, warm practical lamp against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere: nothing readable on the paper, no logos or brands.
+```
