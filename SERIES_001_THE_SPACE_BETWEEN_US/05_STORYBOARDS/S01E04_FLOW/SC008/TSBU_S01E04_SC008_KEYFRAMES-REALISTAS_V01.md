@@ -51,3 +51,14 @@ Light: night, as in the SECOND image: the warm desk lamp from the side grazes th
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (skin, wool, lining, old paper); low-key night light, warm practical lamp against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces. No text anywhere: nothing readable on the paper, no logos or brands.
 ```
+## SH03 · Insert de cima: a carta ao lado da tira de negativo
+
+- **O plano:** a mesa vista de cima, 50 mm. A mão direita de Claire acaba de pôr a carta dobrada na madeira, **ao lado da tira de negativo**; perto, a foto emoldurada deitada. As duas coisas que Olivia deixou com ela.
+- **Anexar, nesta ordem:** `TSBU_S01E03_SC009_SH03_KF_V04.png` (a mesa, a foto emoldurada e a tira) e `TSBU_S01E04_SC008_SH02_KF_V01.png` (a carta e a mão desta noite)
+
+```
+A real photograph, a film still, top-down insert, 50mm, the same dark wooden desk at night as in the FIRST image, with the same framed old photograph of a laughing young woman lying face up and the same strip of three orange film negatives beside it. A woman's RIGHT hand, no watch, no rings, the charcoal wool coat sleeve, has just laid the cream letter from the SECOND image, folded ONCE, flat on the wood, right beside the strip of negatives; her fingertips are still touching the edge of the folded letter. The folded letter and the strip of negatives lie side by side, close, the framed photograph a little farther up. Nothing else on that part of the desk.
+Light: night; the warm desk lamp from the side lights the wood, the paper and the orange negatives; deep shadow at the edges; a faint cool glow from a screen.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood grain, old paper, film negative, skin, wool); low-key night light, warm practical lamp against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No faces except the small old photograph. No text anywhere: nothing readable on the folded letter, no logos or brands.
+```
