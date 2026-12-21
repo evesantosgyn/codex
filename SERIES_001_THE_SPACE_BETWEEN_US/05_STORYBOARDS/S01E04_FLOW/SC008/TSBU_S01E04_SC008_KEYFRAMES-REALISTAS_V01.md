@@ -18,3 +18,14 @@ Light: night; the warm desk lamp lights her face from below and from the side, t
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways, real wool and cashmere; low-key night light, warm practical lamp against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
 ```
+## SH09 · Claire, close, a luz fria do laptop
+
+- **O plano:** o mesmo close, agora sentada diante do laptop, lendo, a luz fria da tela no rosto, 85 mm. Serve também ao SH11 (o tempo longo).
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E04_SC008_SH04_KF_V01.png` (o mesmo rosto, a roupa e o ateliê desta noite)
+
+```
+A real photograph, a film still, close-up, 85mm, in a home architecture study at night. CLAIRE, the woman in the FIRST image, the same person, exactly her face, and the same woman, clothes, jewelry and room as in the SECOND image: curtain bangs, dark-brown wavy hair, brown eyes, strong straight dark eyebrows, clear skin with no freckles, wine-colored lipstick; the charcoal wool coat still on and open over the chocolate-brown sweater; small gold hoops; the small dark-red teardrop pendant. Now she sits at her desk facing a laptop that is just below the bottom of the frame, and she is READING the screen: her eyes lowered toward the screen, focused, moving down a line; she recognizes something and her face goes completely still; the eyes a little red-rimmed but DRY, no tears; her lips closed.
+The cold blue-white light of the laptop screen lights her face from the front and from below, and wins over the warm desk lamp, which now only touches the edge of her hair and shoulder from behind. Behind her, soft and dark: the bookshelves, the lamp, the white lilies.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways, real wool; low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands; no screen visible in the frame.
+```
