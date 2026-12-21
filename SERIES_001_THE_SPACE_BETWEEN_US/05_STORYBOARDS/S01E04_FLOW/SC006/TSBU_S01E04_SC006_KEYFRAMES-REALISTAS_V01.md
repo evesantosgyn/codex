@@ -102,3 +102,17 @@ Light: dusk, about thirty minutes after sunset, darker than the THIRD image: the
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures; natural dusk light, muted colors, soft film grain, deep focus. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere, no readable writing on the letters.
 ```
+
+## SH13 · Close de Claire: "How long have you known?"
+
+- **O plano:** close, 85 mm, Claire de pé, virada para a DIREITA (Olivia fora de quadro); serve também ao SH15, ao SH18 e ao SH20
+- **Anexar:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E04_SC006_SH12_KF_V01.png` (o salão, o look, a luz)
+- **Nota (método do SH12):** planos com as duas juntas → gerar o geral, recortar cada uma e trocar o rosto no recorte
+
+```
+A real photograph, a film still, close-up from the chest up, 85mm, at eye level, in the empty red-brick factory hall shown in the SECOND image, at dusk. CLAIRE, the woman in the FIRST image, the same person, exactly her face: curtain bangs across her forehead, dark-brown wavy hair past her shoulders, brown eyes, strong straight dark eyebrows, clear skin with no freckles, soft wine-colored lipstick, small gold hoop earrings, a dark-red teardrop pendant on a thin gold chain. She stands, three-quarters toward the RIGHT of the frame, looking at someone off-frame at the RIGHT, a few meters away. Her face: cold, controlled anger, the jaw set, the eyes steady and hard, not blinking, her lips just parted as she asks a question she already fears the answer to. She wears the long charcoal wool coat OPEN over the chocolate-brown sweater; a few cream letters held against her chest at the bottom of the frame.
+Behind her, soft and out of focus, the iron columns, the pipe scaffold and the tall arched windows, blue-grey with dusk.
+Light: dusk, about thirty minutes after sunset: soft cool window light on her face from the side, the other side of her face in shadow; skin natural, the lipstick wine; no lamps on.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores, real hair with flyaways; natural dusk light, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, nothing readable on the letters.
+```
