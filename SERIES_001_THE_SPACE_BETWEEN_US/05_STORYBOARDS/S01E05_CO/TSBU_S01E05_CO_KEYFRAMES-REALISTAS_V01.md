@@ -130,3 +130,17 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o rosto de Claire igual ao do SH04, rindo; **a mão de Hollis no ombro dela, com o anel de sinete**; as cabeças desfocadas em primeiro plano; o rosto de Hollis fora do quadro ou cortado; a lente longa (o fundo comprimido).
+
+## SH03 · Médio dos dois diante da maquete: o aperto de mão
+
+- **O plano:** médio dos dois, 50 mm, câmera parada, composto como foto institucional. Hollis à ESQUERDA estende a mão; Claire à DIREITA a aperta. HOLLIS: *"Smile like you planned it."* É o instante antes do flash da V202, num quadro um pouco mais aberto (da cintura para cima), com a maquete entre eles.
+- **Anexar, nesta ordem:** `claire_REALISTA_28-anos_V01.png` (o rosto de Claire) e `TSBU_S01E05_CO_SH06_KF_V01.png` (Hollis, Claire, a maquete, a cor)
+
+```
+A real photograph, a film still, a medium two-shot from the waist up, 50mm, static camera, the same two people, clothes, room, light and warm film color as in the SECOND image, a slightly wider framing than the SECOND image so we see more of the white architectural model between and behind them. On the LEFT, the silver-haired, grey-bearded man in his early sixties from the SECOND image, exactly his face, the navy jacket, the open white shirt, the white pocket square; on the RIGHT, CLAIRE, exactly the face of the woman in the FIRST image, NO bangs, long dark-brown wavy hair, wine-colored lipstick, gold hoops, the black blazer over a black top, no necklace, no watch, no rings. They are shaking hands in the middle of the frame. He leans in a little toward her, warm and at ease, saying something with a small knowing smile; she looks at him, radiant, about to laugh. Behind them: the tall windows with green spring trees, a warm lamp, a few blurred guests.
+Light: soft warm spring daylight from the tall windows.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; natural skin texture with pores, real hair; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
+
+**O que vou conferir:** os dois rostos iguais aos da V202 (Hollis à esquerda, Claire à direita); o aperto de mão no centro; Hollis falando, inclinado; Claire prestes a rir; o quadro um pouco mais aberto que a V202, com a maquete entre eles.
