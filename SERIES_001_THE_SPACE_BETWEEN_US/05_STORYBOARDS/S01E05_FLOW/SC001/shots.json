@@ -1,0 +1,165 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E05 SC001 Unread",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E05_SC001_SH01_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A cozinha às 7h; ela de pé, o café; o celular no mármore"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E05_SC001_SH02_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A notificação: Olivia · Saturday, 7:48 PM"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E05_SC001_SH03_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Close: a xícara na boca; os olhos descem para o celular"
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E05_SC001_SH04_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "O polegar toca a notificação"
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E05_SC001_SH05_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A mensagem: \"Not part of it. All of it. When you ask.\""
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E05_SC001_SH06_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Ela lê. E lê de novo"
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E05_SC001_SH07_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O polegar sobre o teclado. Nada"
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E05_SC001_SH03_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Close: o fôlego. Ela decide não decidir"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E05_SC001_SH09_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "O celular vai para o bolso de dentro"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E05_SC001_SH10_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A mão encontra a carta. Ela deixa os dois"
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E05_SC001_SH11_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O último gole; a xícara no pires"
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E05_SC001_SH12_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A cozinha vazia; a xícara na ilha"
+                     }
+                 ],
+    "dur_total":  40,
+    "cortes":  "uma versão só (N87)",
+    "musica":  "nenhuma (o ato 1 não tem trilha; N91)"
+}
