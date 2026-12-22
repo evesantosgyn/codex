@@ -170,3 +170,15 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** a mesma maquete do SH01 (prédios brancos, árvores pequenas); a luz quente com sombras longas; a mão com a taça na borda, desfocada; **nenhum texto ou etiqueta na maquete**.
+
+## SH05 · Por cima do ombro do fotógrafo: o flash
+
+- **O plano:** 35 mm, câmera parada, por cima do ombro de um fotógrafo de evento (de costas, fora de foco, em primeiro plano à esquerda), a câmera digital dele erguida; adiante, nítidos, **Hollis e Claire diante da maquete**, apertando as mãos e olhando para ele: a pose da V202. **O flash estoura** e lava os dois de branco por um instante.
+- **Anexar, nesta ordem:** `TSBU_S01E05_CO_SH06_KF_V01.png` (a pose, a roupa, a maquete) e `TSBU_S01E05_CO_SH03_KF_V01.png` (os rostos, a sala, a cor)
+
+```
+A real photograph, a film still, an over-the-shoulder shot, 35mm, static camera, in the same warm spring film color as the SECOND image. In the near foreground on the LEFT, out of focus, the back of the head and the shoulder of an event photographer in a dark jacket, his hands raising a black professional digital camera with a flash unit on top toward the two people ahead. Ahead, in sharp focus, a few meters away in front of the white architectural model: the same silver-haired, grey-bearded man in the navy jacket and the same young dark-haired woman in the black blazer as in BOTH images, standing side by side and shaking hands, both turned toward the camera, smiling for the photo, exactly the pose of the FIRST image. At this exact instant the camera FLASH fires: a sudden burst of cold white light hits the two of them and the model, bleaching their faces and clothes almost white, the flash blooming into a soft glow, while the room around them stays warm. Behind them: the tall windows with spring trees, blurred guests.
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; the flash as a real overexposed burst, not a lens-flare effect. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere: no brand or logo on the camera or flash, no signs.
+```
+
+**O que vou conferir:** o fotógrafo de costas, desfocado, em primeiro plano; Hollis e Claire na pose da V202, reconhecíveis apesar do flash; **o flash lavando os dois de branco**, com a sala ainda quente; nenhuma marca na câmera.
