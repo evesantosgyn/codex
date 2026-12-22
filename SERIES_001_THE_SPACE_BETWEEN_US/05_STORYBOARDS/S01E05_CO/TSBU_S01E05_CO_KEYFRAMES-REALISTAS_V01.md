@@ -89,3 +89,16 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o rosto do SH11 (largo, nariz curto, a pinta do lado esquerdo dela); **a câmera erguida no peito e os olhos para baixo, dentro do visor**; o capuz do visor aberto; nenhuma marca legível; a mesma roupa e o mesmo fundo do SH11.
+
+## SH09 · POV pelo visor quadrado: Hollis no vidro despolido
+
+- **O plano:** o que Olivia vê, olhando para baixo, dentro do visor da câmera de médio formato: **um quadrado** de vidro despolido, com as bordas pretas da caixa do visor em volta. Dentro do quadrado, **Hollis** sorrindo, a mão no ombro de Claire, diante da maquete. A imagem levemente trêmula. **No visor por cima de uma câmera de médio formato, a imagem aparece invertida da esquerda para a direita:** Hollis à direita do quadrado e Claire à esquerda (o contrário da V202). É um detalhe real dessas câmeras.
+- **Anexar:** `TSBU_S01E05_CO_SH06_KF_V01.png` (Hollis, Claire, a maquete, a cor)
+
+```
+A real photograph, a film still, an extreme close-up point-of-view shot looking DOWN into the waist-level viewfinder of an old medium-format camera. The frame is filled by the dark metal hood of the viewfinder, black edges all around, and in the center a bright SQUARE of ground glass. On the ground glass, slightly soft, with the fine grainy texture of focusing glass and faint thin focusing lines, we see the scene from the image: the silver-haired, grey-bearded man in the navy jacket and open white shirt smiling, with his hand resting on the shoulder of the young dark-haired woman in the black blazer, in front of the large white architectural model of white buildings and tiny trees, tall windows with spring trees behind. The image on the ground glass is MIRRORED left to right, as in a real waist-level viewfinder: the man is on the RIGHT of the square and the woman on the LEFT. Warm spring light; the square glows a little against the dark hood. A very slight motion blur, as if the hands holding the camera are not quite steady.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, soft film grain, the matte texture of ground glass; shallow depth of field. NOT a 3D render, NOT CGI, no HDR. 16:9. No text anywhere, no numbers, no logos or brands on the camera or in the image.
+```
+
+**O que vou conferir:** o quadrado de vidro despolido dentro da caixa preta do visor; Hollis (grisalho, barba, paletó azul-marinho) e Claire (cabelo escuro, blazer preto) reconhecíveis; **a imagem espelhada** (Hollis à direita); nenhum texto ou número.
