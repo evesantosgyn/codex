@@ -210,3 +210,17 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** a mesma porta do SH07; Olivia de costas, a mão no vidro empurrando; a roupa e o cabelo iguais; a rua clara entrando, um pouco estourada; nenhum rosto, nenhuma placa ou texto.
+
+## SH15 · POV de Claire: a porta de vidro, vazia
+
+- **O plano:** POV de Claire, 85 mm, câmera parada, de longe, do lugar da maquete, por cima de cabeças e ombros desfocados: **a porta de vidro no fundo, ainda balançando, entreaberta. Vazia.** A rua clara do lado de fora. Nenhuma Olivia.
+- **Anexar, nesta ordem:** `TSBU_S01E05_CO_SH13_KF_V01.png` (a porta, a rua, a luz) e `TSBU_S01E05_CO_SH07_KF_V01.png` (a porta vista de longe, a sala, a cor)
+
+```
+A real photograph, a film still, a long-lens point-of-view shot, 85mm, static camera, from across the same sales pavilion, looking past the out-of-focus heads and shoulders of a few guests in dark suits in the near foreground, toward the same tall glass entrance door in its dark metal frame as in BOTH images, on the same spring afternoon, in the same warm film color. The door is still slightly ajar, swinging closed, caught mid-motion; the doorway is EMPTY, no one there. Through the glass and the gap, the bright warm spring street: trees, sunlight on the sidewalk, a blurred parked car. Inside, the warm lamp and the light wooden wall beside the door.
+Light: warm interior light; the door and the street bright at the end of the room.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; compressed long-lens perspective, shallow depth of field, the door sharp. NOT a 3D render, NOT CGI, no HDR. 16:9. No person near the door, no faces visible. No text anywhere: no signs, no license plates, no logos.
+```
+
+**O que vou conferir:** a mesma porta do SH07 e do SH13; **ninguém na porta**; a porta entreaberta, ainda em movimento; a rua clara; os ombros desfocados em primeiro plano; nenhum texto.
