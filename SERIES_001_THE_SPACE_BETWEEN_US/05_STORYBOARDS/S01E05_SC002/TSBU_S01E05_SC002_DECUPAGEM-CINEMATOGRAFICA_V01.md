@@ -1,6 +1,6 @@
 # S01E05 SC002 "The File" — Decupagem cinematográfica
 
-2026-12-22 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), N67 (a fundação; Hollis indicou o estúdio), a SC001 aprovada (N91; o look de segunda V212), o estúdio de Claire (ficha `03_LOCATIONS/ESCRITORIO_CLAIRE/ficha.md`, V12; a sala de vidro do EP01 SC009), a carta da V153 (`S01E04_PROP_CARTA_V01.png`), texto em tela (V152) · **keyframes no ChatGPT** · **PROPOSTA, aguardando aprovação**
+2026-12-22 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), N67 (a fundação; Hollis indicou o estúdio), a SC001 aprovada (N91; o look de segunda V212), o estúdio de Claire (ficha `03_LOCATIONS/ESCRITORIO_CLAIRE/ficha.md`, V12; a sala de vidro do EP01 SC009), a carta da V153 (`S01E04_PROP_CARTA_V01.png`), texto em tela (V152) · **keyframes no ChatGPT** · **APROVADA (N92, Evelin, 2026-12-22)**
 
 ## A cena
 
