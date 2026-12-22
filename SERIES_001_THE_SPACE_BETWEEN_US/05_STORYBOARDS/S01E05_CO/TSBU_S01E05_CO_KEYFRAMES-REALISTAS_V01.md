@@ -56,3 +56,18 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o rosto do SH04; **o flash** (a luz branca de frente, sem deixar o rosto estourado); o sorriso ainda para a foto e **os olhos procurando à direita**; a maquete branca igual à da V202; as mãos sem anel e os pulsos sem relógio.
+
+## SH11 · Olivia aos 26, close: baixa a câmera e olha Claire
+
+- **O plano:** Olivia junto da porta de vidro, no fundo do pavilhão, close, 85 mm, câmera levemente na mão. Ela acabou de **baixar a câmera de médio formato** até o peito sem fotografar e olha **Claire**, longe, do outro lado da sala. Base do SH08, SH07 e SH13.
+- **Anexar, nesta ordem:** `olivia_REALISTA_26-anos_V01.png` (o rosto), `S01E03_LOOK_OLIVIA-26_V01.png` (a jaqueta de lona cor de areia), `S01E03_LOOK_OLIVIA-26_CAMISA_V01.png` (a câmera de médio formato) e `TSBU_S01E05_CO_SH06_KF_V01.png` (o pavilhão e a cor)
+
+```
+A real photograph, a film still, close-up, 85mm, slightly handheld, inside the same sales pavilion as in the FOURTH image, on a spring afternoon, seven years ago, with the same warm film color. OLIVIA, the young woman in the FIRST image, the same person, exactly her face: long dark-blonde hair loose past her shoulders, freckles, a small mole just below her lower lip on HER left side (the right side of the image), light eyes, no makeup or almost none; small hoop earrings and thin necklaces. She wears the sand-colored canvas jacket from the SECOND image over a gray t-shirt; no watch, no rings, no badge, no glass in her hand. Around her neck, on a strap, the medium-format camera with a waist-level viewfinder on top from the THIRD image; she has just LOWERED it to her chest without taking the picture, both hands still on it. She stands near a tall glass door at the back of the room, apart from the guests. She looks across the room, to the LEFT of the frame, at someone far away: her face still, her mouth closed, her eyes sad and dry; the decision already made.
+Behind her, very soft: the glass door with bright spring daylight from the street, a tall window, a blurred guest in a suit.
+Light: soft warm spring daylight from the glass door behind her, a gentle rim light on her hair, her face in soft light.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; natural skin texture with pores and freckles, real hair with flyaways; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
+
+**O que vou conferir:** o rosto igual ao da V188 (sardas, **a pinta abaixo do lábio do lado esquerdo dela**, cabelo longo e solto); a jaqueta cor de areia; **a câmera de médio formato com visor por cima**, baixada no peito; sem relógio, anel ou crachá; **o olhar para a esquerda** (onde Claire está); os olhos tristes e secos.
