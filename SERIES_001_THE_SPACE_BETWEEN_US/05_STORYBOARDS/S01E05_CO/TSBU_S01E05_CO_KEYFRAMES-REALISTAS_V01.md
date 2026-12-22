@@ -182,3 +182,17 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o fotógrafo de costas, desfocado, em primeiro plano; Hollis e Claire na pose da V202, reconhecíveis apesar do flash; **o flash lavando os dois de branco**, com a sala ainda quente; nenhuma marca na câmera.
+
+## SH07 · Geral de trás: Olivia sozinha junto da porta de vidro
+
+- **O plano:** 35 mm, leve na mão, de trás, por entre ombros de convidados desfocados: **a porta de vidro no fundo do pavilhão**, com a rua clara do lado de fora. Junto da porta, **Olivia aos 26**, sozinha, a câmera no pescoço, **sem taça**, o olhar fixo em Claire (fora de quadro, para a direita). Ela é pequena no quadro, mas é o único ponto parado da sala.
+- **Anexar, nesta ordem:** `olivia_REALISTA_26-anos_V01.png` (o rosto), `TSBU_S01E05_CO_SH11_KF_V01.png` (Olivia, a roupa, a câmera) e `TSBU_S01E05_CO_SH01_KF_V01.png` (o pavilhão, a luz, a cor)
+
+```
+A real photograph, a film still, a wide shot, 35mm, slightly handheld, from inside the same sales pavilion as the THIRD image, on the same spring afternoon, in the same warm film color. We look past the out-of-focus shoulders and backs of two guests in dark suits holding champagne glasses in the near foreground, toward the far end of the room: a tall glass entrance door in a dark metal frame, the bright spring street and trees visible through it. Standing alone right beside that glass door, small in the frame but sharp: OLIVIA, exactly the face of the young woman in the FIRST image and the same woman as in the SECOND image, 26, long wavy dirty-blonde hair, the sand-colored canvas jacket open over the grey T-shirt, the black-and-chrome medium-format camera hanging from a strap around her neck, NO glass in her hands, her arms down, completely still while the guests around her move and talk. She is looking off to the RIGHT of the frame, at someone across the room, with a fixed, quiet, unreadable look. A few guests between us and her, blurred.
+Light: warm spring daylight inside; the glass door bright behind her, a soft rim of light on her hair.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; real textures; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: no signs on the door, no logos, no brands.
+```
+
+**O que vou conferir:** Olivia reconhecível mesmo pequena (o rosto do SH11); a jaqueta cor de areia e a câmera no pescoço; **sem taça**; parada, olhando para a direita; a porta de vidro com a rua clara atrás dela; os ombros desfocados em primeiro plano; nenhum texto na porta.
