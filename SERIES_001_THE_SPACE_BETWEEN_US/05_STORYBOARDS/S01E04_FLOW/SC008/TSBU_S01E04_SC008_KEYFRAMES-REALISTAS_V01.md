@@ -141,3 +141,14 @@ Light: night; the cold glow of the phone screen spills on the wood and the edge 
 
 LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood grain, glass, paper, film negative); low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. The ONLY readable text is "7:48", "Saturday" and "Olivia": no message, no logos or brands.
 ```
+## SH15 · Médio: Claire diante da mesa, não abre
+
+- **O plano:** médio, 50 mm, Claire de pé diante da mesa, ainda de casaco aberto, os braços junto do corpo; olha para baixo, para o celular aceso na madeira. **Não toca nele.** É o último quadro antes do preto (C-33: parada, os olhos secos).
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC008_SH01_KF_V01.png` (o ateliê, a roupa, Claire de pé), `TSBU_S01E04_SC008_SH04_KF_V01.png` (o rosto, a expressão, a luz do abajur) e `TSBU_S01E04_SC008_SH13_KF_V01.png` (o celular aceso na mesa)
+
+```
+A real photograph, a film still, medium shot, 50mm, the same home study at night as in the FIRST image. CLAIRE, the woman in the FIRST and SECOND images, exactly her face from the SECOND image, stands still in front of the dark wooden desk, facing the camera across it, framed from the thighs up: her open charcoal wool coat over a chocolate-brown cashmere crew-neck, gold hoop earrings, a small dark-red teardrop pendant, curtain bangs and dark-brown wavy hair; a silver watch with a white dial and a black leather strap ONLY on her LEFT wrist; no rings. Both arms hang down by her sides; her hands do NOT touch anything. She looks down at the desk, at the smartphone from the THIRD image lying face up on the wood, its screen lit, glowing; beside it the folded letter and the strip of orange negatives. Her face is still, closed, eyes dry, lips together; no tears, no smile.
+Light: night; the warm desk lamp on one side of her face; the cold glow of the phone rising faintly from below onto her chin; the rest of the room falling into deep shadow behind her.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real skin texture, real wool and hair; low-key night light, warm practical lamp against cool shadows, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: nothing readable on the phone screen, no logos.
+```
