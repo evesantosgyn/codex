@@ -112,3 +112,20 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o mesmo rosto do SH03 e da V02; sem a xícara; os olhos na tela, lendo; o brilho frio e fraco da tela embaixo do rosto; contida, sem lágrima; o figurino igual.
+
+## SH07 · Insert: o polegar sobre o teclado
+
+- **O plano:** insert, 100 mm, câmera parada, o mesmo do SH05. **O teclado aberto**, o campo de resposta **vazio**, o cursor piscando. **O polegar direito paira sobre as teclas**, um pouco acima delas, sem tocar. Nada digitado. A mensagem de Olivia ainda visível acima.
+- **Chat:** o mesmo do SH02, SH04 e SH05.
+- **Anexar:** `TSBU_S01E05_SC001_SH05_KF_V01.png`
+
+```
+EDIT THIS IMAGE. Keep exactly the same phone, the same right hand with the charcoal coat sleeve and the black knit cuff (no watch, no ring), the same marble, the same grey light, and exactly the same conversation: "Olivia" at the top, "Saturday 7:48 PM", and the single grey bubble with exactly "Not part of it. / All of it. / When you ask."
+Change only:
+- The on-screen keyboard is now OPEN at the bottom of the screen, in dark mode, plain letter keys (small, soft, not the focus); the conversation moves up so the grey bubble is still fully visible above the message field.
+- The message field above the keyboard is EMPTY, with a thin blinking cursor. Nothing typed.
+- Her thumb hovers just above the keyboard keys, a few millimeters over them, NOT touching, hesitating.
+LOOK: a real photograph, a still from a film shot on 35mm film; natural skin texture, real glass reflections. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The only readable text: "Olivia", "Saturday 7:48 PM" and "Not part of it. All of it. When you ask." exactly; the keyboard letters small and soft. No logos or brands.
+```
+
+**O que vou conferir:** o teclado aberto; o campo vazio com o cursor; o polegar no ar, sem tocar; a mensagem ainda inteira e certa; a mão sem relógio e sem anel.
