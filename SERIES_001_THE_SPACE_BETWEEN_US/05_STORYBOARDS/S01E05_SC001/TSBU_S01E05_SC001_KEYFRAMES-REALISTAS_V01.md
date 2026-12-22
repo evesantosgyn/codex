@@ -18,3 +18,18 @@ LOOK: a real photograph, natural skin texture, real wool and knit textures. NOT 
 ```
 
 **O que vou conferir:** o mesmo rosto e a franja; o casaco **abotoado**; a gola alta preta; a calça preta de alfaiataria; o pingente vermelho aparecendo; o relógio só no pulso esquerdo; sem anéis; o fundo cinza igual.
+
+## SH01 · Geral da cozinha, 7 da manhã
+
+- **O plano:** geral, 35 mm, câmera parada, da ponta da ilha para a janela. Luz cinza de segunda, os pendentes apagados. Claire de pé no canto da ilha, de casaco abotoado, a xícara de espresso na mão. **O celular virado para cima no mármore**, perto dela. Ela não se senta. Base de SH03, SH09, SH11 e SH12.
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `claire_REALISTA_corpo-segunda_V01.png` (a roupa), `S01E01_SC004_KF-C2_V06.png` (a cozinha de dia) e `S01E01_SC002_KF-PLATE-N_V01.png` (a cozinha inteira)
+
+```
+A real photograph, a film still, a wide shot, 35mm, static camera, in a luxury Manhattan apartment kitchen at 7 a.m. on an overcast Monday in late October: the same kitchen as in the THIRD and FOURTH images: a large island of pale marble with grey veins, dark wood cabinets, a gold faucet, glass globe pendant lights hanging above the island, all of them OFF; a black-and-chrome espresso machine on the back counter; a bronze bowl of green apples on the island; floor-to-ceiling windows with the Manhattan skyline in flat grey morning light, no sun, no rain.
+CLAIRE, exactly the face of the woman in the FIRST image, wearing exactly the clothes of the SECOND image (the long charcoal wool coat BUTTONED, the black turtleneck, black trousers), stands at the near corner of the island, already dressed for work, holding a small white espresso cup and saucer, not sitting. Her phone lies face up on the marble beside her hand, the screen lit with a single small notification. She looks tired and closed, her eyes down. The rest of the kitchen is empty and still.
+Light: cold, soft, grey daylight from the windows; no warm lights on; the marble pale and cool.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture; deep, quiet space. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere: the phone screen too small to read, no logos or brands, no numbers on any clock.
+```
+
+**O que vou conferir:** a cozinha do EP01 (a ilha de mármore, a fruteira de bronze, a cafeteira, a janela); a luz cinza, os pendentes apagados; Claire de pé, o casaco abotoado, a xícara; o celular virado para cima, perto dela; nada legível.
