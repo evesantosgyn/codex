@@ -77,3 +77,21 @@ LOOK: a real photograph, a still from a film shot on 35mm film; natural skin tex
 ```
 
 **O que vou conferir:** a mão direita sem relógio e sem anel; a manga cinza-chumbo e a gola alta preta no punho; o polegar na notificação; os textos da tela iguais ao SH02; cinco dedos certos.
+
+## SH05 · Insert: a conversa aberta, a mensagem
+
+- **O plano:** insert, 100 mm, câmera parada, mais fechado na tela que o SH04. A conversa com Olivia aberta: no topo **"Olivia"**; a marca de hora **"Saturday 7:48 PM"**; **um balão cinza só**, com exatamente **"Not part of it. All of it. When you ask."**; embaixo o campo de resposta **vazio**, sem teclado. A mão direita segurando o celular no mármore. Base do SH07.
+- **Chat:** o mesmo do SH02 e SH04.
+- **Anexar:** `TSBU_S01E05_SC001_SH04_KF_V01.png`
+
+```
+EDIT THIS IMAGE, and frame a little tighter on the phone screen. Keep exactly the same phone, the same right hand with the charcoal coat sleeve (no watch, no ring), the same marble and the same cold grey light.
+The phone is now UNLOCKED and shows an open message conversation, in dark mode: at the top, a small round grey contact circle and exactly the name "Olivia"; in the middle of the screen, a small grey timestamp exactly "Saturday 7:48 PM"; under it, ONE single grey message bubble on the left side, with exactly this text, in three short lines:
+"Not part of it.
+All of it.
+When you ask."
+No other bubbles, no reply, no "Read" label. At the bottom, the empty message field with a thin blinking cursor; NO keyboard. Her thumb rests just below the bubble, not typing.
+LOOK: a real photograph, a still from a film shot on 35mm film; real glass reflections of the grey window on the screen, natural skin texture. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The only readable text: "Olivia", "Saturday 7:48 PM" and "Not part of it. All of it. When you ask.", spelled exactly, with the periods. No logos or brands.
+```
+
+**O que vou conferir:** a frase letra a letra, com os três pontos finais; um balão só, à esquerda; "Olivia" no topo e "Saturday 7:48 PM"; o campo vazio, sem teclado; a mão sem relógio e sem anel.
