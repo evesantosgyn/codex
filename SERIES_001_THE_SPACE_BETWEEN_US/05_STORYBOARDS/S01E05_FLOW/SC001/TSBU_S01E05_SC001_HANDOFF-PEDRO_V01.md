@@ -1,6 +1,6 @@
 # TSBU · S01E05 · SC001 "Unread" · Handoff para o Pedro · V01
 
-**Pacote para aprovação.** É a primeira cena do EP05, depois do cold open.
+**Pacote APROVADO (Evelin, 2026-12-22).** É a primeira cena do EP05, depois do cold open. Está salvo no Drive, na pasta do pacote da SC001 (`1fxywzpAh26N9MsU4kNUDmQBvXYhMoY_L`), com as subpastas `KEYFRAMES/` e `PERSONAGENS/`.
 
 > Proposta, não é decisão até o G2. Os keyframes estão no manifesto `TSBU_S01E05_SC001_KF-MANIFEST_V01.md`: 11 novos, e o SH08 reaproveita o SH03. A decupagem é `05_STORYBOARDS/S01E05_SC001/TSBU_S01E05_SC001_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N91). **Uma versão só (N87).**
 
