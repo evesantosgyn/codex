@@ -1,6 +1,6 @@
 # TSBU · S01E05 · COLD OPEN "May" · Handoff para o Pedro · V01
 
-**Pacote em revisão (Evelin).** Quando aprovado, vai para a pasta do pacote do cold open no Drive (`17AUjPw5CWWOlzOIQU84DHXB0fkwTwwKB`), com `KEYFRAMES/` e `PERSONAGENS/`.
+**Pacote APROVADO (Evelin, 2026-12-22).** É o cold open do EP05. Salvo no Drive na pasta do pacote do cold open (`17AUjPw5CWWOlzOIQU84DHXB0fkwTwwKB`), com `KEYFRAMES/` e `PERSONAGENS/`.
 
 > Proposta, não é decisão até o G2. Os 16 keyframes estão no manifesto `TSBU_S01E05_CO_KF-MANIFEST_V01.md`. A decupagem é `05_STORYBOARDS/S01E05_CO/TSBU_S01E05_CO_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N90). **Uma versão só (N87):** não há corte ORIGINAL/UNCUT.
 
