@@ -129,3 +129,22 @@ LOOK: a real photograph, a still from a film shot on 35mm film; natural skin tex
 ```
 
 **O que vou conferir:** o teclado aberto; o campo vazio com o cursor; o polegar no ar, sem tocar; a mensagem ainda inteira e certa; a mão sem relógio e sem anel.
+
+## SH08 · reaproveita o SH03
+
+- O close do SH03 serve ao SH08 (o fôlego depois de não responder). Nenhum keyframe novo.
+
+## SH09 · Médio de lado: o celular no bolso de dentro
+
+- **O plano:** médio, 50 mm, câmera parada, de lado (perfil três quartos), na ponta da ilha. **A mão esquerda** (com o relógio) **abre a lapela esquerda do casaco**; **a mão direita** (sem relógio) **desliza o celular, de tela apagada, para o bolso de dentro**, junto ao peito. O rosto baixo, contido. A cozinha e a luz do SH01 atrás. Base do SH10.
+- **Chat:** o mesmo do SH01, SH03 e SH06 (o chat de Claire).
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `claire_REALISTA_corpo-segunda_V01.png` (a roupa) e `TSBU_S01E05_SC001_SH01_KF_V01.png` (a cozinha e a luz)
+
+```
+A real photograph, a film still, a medium shot from her side, three-quarter profile, 50mm, static camera, at the near corner of the marble island in the kitchen of the THIRD image, the same cold grey morning light. CLAIRE, exactly the face of the woman in the FIRST image (curtain bangs, strong dark eyebrows, brown eyes, wine-colored lipstick, gold hoops), wearing exactly the clothes of the SECOND image: the long charcoal wool coat, buttoned below the chest, the black turtleneck, the red teardrop pendant.
+Her LEFT hand, with the silver watch with the white dial and black strap on its wrist, holds the left front of her coat open at the chest, showing the dark lining of the coat and an inside pocket. Her RIGHT hand, with NO watch and NO ring, slides her black phone, screen dark, down into that inside pocket against her chest. Her face is lowered, eyes on her hands, contained and quiet; no tears.
+Behind her, soft and out of focus: the marble island, the bronze bowl of green apples, the dark cabinets, the pendant lights switched off, the grey window.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain; natural skin texture, real wool. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin. 16:9. No text anywhere, no logos.
+```
+
+**O que vou conferir:** o rosto da V02; a mão esquerda com o relógio abrindo a lapela; a mão direita sem relógio pondo o celular, de tela apagada, no bolso de dentro; o forro escuro; o casaco ainda abotoado embaixo; a cozinha e a luz do SH01.
