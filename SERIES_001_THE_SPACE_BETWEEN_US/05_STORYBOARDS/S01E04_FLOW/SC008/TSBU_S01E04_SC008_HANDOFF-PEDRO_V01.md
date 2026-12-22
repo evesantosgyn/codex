@@ -1,6 +1,6 @@
 # TSBU · S01E04 · SC008 "The Announcement" · Handoff para o Pedro · V01
 
-**Pacote em revisão (Evelin).** É a última cena do EP04.
+**Pacote APROVADO (Evelin, 2026-12-22).** É a última cena do EP04. Salvo no Drive na pasta do pacote da SC008 (`1ML_Nlolq4TJmUz3TjLUNC4ocTwnbR8Wi`), com `KEYFRAMES/` e `PERSONAGENS/`.
 
 > Proposta, não é decisão até o G2. Os 13 keyframes estão no manifesto `TSBU_S01E04_SC008_KF-MANIFEST_V01.md` (12 novos e o SH21 da SC009 do EP03 reaproveitado no SH12). A decupagem é `05_STORYBOARDS/S01E04_SC008/TSBU_S01E04_SC008_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N86).
 

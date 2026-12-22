@@ -584,3 +584,4 @@ Legenda de status:
 | 2026-11-12 | P11 parcialmente resolvida: vídeo no MiniMax H3, consistência por LoRA; criado `00_ESTUDIO/04_manual-ferramentas.md` | Showrunner GL AI |
 | 2026-11-12 | Revisão de continuidade do V3.1 aprovada integralmente: roteiro promovido a V3.2; P14 e P15 resolvidas; fatos de cânone, figurino por dia e cold open registrados | Showrunner GL AI |
 | 2026-11-12 | Resolvidas P01–P10 e P13: June 34; Maya arquiteta sênior + gerente, olhos verdes, cabelo no queixo; Planta B + rótulos da A; planta do apto corrigida em texto; franja nova da Claire; SH por cena; café "The Quiet Hour"; rostos de Claire e Olivia travados; N05, N08 e N09 aprovados; cronologia quinta/sexta; gesto da SC004. Roteiro promovido a V3.1 | Showrunner GL AI |
+| 2026-12-22 | SC008 do EP04: 12 keyframes realistas e o pacote do Flow aprovados (15 gerações, 53 s; SH12 reaproveita o SH21 da SC009 do EP03); o EP04 fecha no Flow | Showrunner GL AI |
