@@ -33,3 +33,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a cozinha do EP01 (a ilha de mármore, a fruteira de bronze, a cafeteira, a janela); a luz cinza, os pendentes apagados; Claire de pé, o casaco abotoado, a xícara; o celular virado para cima, perto dela; nada legível.
+
+## SH02 · Insert: a notificação no mármore
+
+- **O plano:** insert de cima, 100 mm, câmera parada. O celular do EP04 (SC008 SH13) no mármore da cozinha, na luz cinza. Na tela bloqueada, **uma notificação só: "Olivia"** e a hora em que chegou, **"Saturday, 7:48 PM"**, sem prévia da mensagem. O relógio grande da tela mostra **7:02** e **Monday** (a hora de agora; o único texto além da notificação). Base de SH04 e SH05.
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC008_SH13_KF_V01.png` (o celular e o desenho da tela) e `TSBU_S01E05_SC001_SH01_KF_V01.png` (o mármore e a luz)
+
+```
+A real photograph, a film still, an insert shot from above at a slight angle, 100mm, static camera: the same black phone as in the FIRST image (thin dark frame, no case, no brand visible) lies face up on the pale grey-veined marble island from the SECOND image, in the flat, cold, grey morning light of the SECOND image; the edge of the bronze bowl of green apples soft and out of focus at the top of the frame. The lock screen is dark, with exactly the same layout as in the FIRST image: the small lock icon, a large thin clock reading exactly "7:02", and under it exactly "Monday". Below, ONE single notification banner with the green messages icon and exactly the name "Olivia", and on the right of the banner, in small grey text, exactly "Saturday, 7:48 PM"; NO message preview, no other text in the banner; a small blue unread dot. Nothing else on the screen except the flashlight and camera icons at the bottom.
+Light: cold, soft grey daylight, a faint reflection of the window on the glass of the screen; no warm light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real glass and marble textures, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The only readable text: "7:02", "Monday", "Olivia" and "Saturday, 7:48 PM", spelled exactly. No logos or brands.
+```
+
+**O que vou conferir:** o mesmo celular do EP04; o mármore e a luz cinza do SH01; os textos letra a letra ("7:02", "Monday", "Olivia", "Saturday, 7:48 PM"); nenhuma prévia da mensagem; nada mais legível.
