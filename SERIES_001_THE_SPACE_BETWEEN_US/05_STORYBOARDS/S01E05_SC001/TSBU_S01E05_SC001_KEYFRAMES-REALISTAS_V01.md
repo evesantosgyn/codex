@@ -148,3 +148,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02; a mão esquerda com o relógio abrindo a lapela; a mão direita sem relógio pondo o celular, de tela apagada, no bolso de dentro; o forro escuro; o casaco ainda abotoado embaixo; a cozinha e a luz do SH01.
+
+## SH10 · Insert: a mão encontra a carta
+
+- **O plano:** insert do peito, 100 mm, câmera parada. A frente esquerda do casaco aberta pela **mão esquerda com o relógio** (como no SH09); dentro, no bolso do forro escuro, **o celular de tela apagada já guardado** e, ao lado dele, **a carta creme dobrada** (a mesma da SC008 do EP04). **Os dedos da mão direita** (sem relógio, sem anel) **tocam a borda da carta e ficam**. Ela não a tira. A gola alta preta e o pingente vermelho no alto do quadro. A luz cinza da manhã.
+- **Chat:** o mesmo do SH01, SH03, SH06 e SH09 (o chat de Claire).
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC001_SH09_KF_V01.png` (a roupa, as mãos, a luz e o lado do bolso) e `TSBU_S01E04_SC008_SH02_KF_V01.png` (a carta e o enquadramento)
+
+```
+A real photograph, a film still, an insert shot of a woman's chest, 100mm, static camera, framed like the SECOND image but with the clothes, the hands and the cold grey morning light of the FIRST image: the black fine-knit turtleneck, the small dark-red teardrop pendant on a thin gold chain at the top of the frame, the long charcoal wool coat.
+Her LEFT hand, with the silver watch with the white dial and black leather strap, holds the left front of the coat open, on the same side as in the FIRST image, showing the dark lining and the inside pocket. Inside the pocket: her black phone, screen dark, already tucked in, and right beside it the same folded cream-colored letter as in the SECOND image, its upper edge showing above the pocket. The fingertips of her RIGHT hand (NO watch, NO ring) rest on the edge of the folded letter, touching it, still, not pulling it out.
+Light: soft, cold, grey daylight from a window at the side; no warm lamp.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain; real paper fibers, real wool, natural skin texture. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. No text anywhere: nothing written visible on the letter, no logos.
+```
+
+**O que vou conferir:** a mão esquerda com o relógio segurando o casaco aberto, do mesmo lado do SH09; o celular apagado e a carta creme juntos no bolso; os dedos da mão direita só encostando na carta; a gola alta preta e o pingente; a luz cinza (sem o abajur quente do EP04); nada escrito à vista.
