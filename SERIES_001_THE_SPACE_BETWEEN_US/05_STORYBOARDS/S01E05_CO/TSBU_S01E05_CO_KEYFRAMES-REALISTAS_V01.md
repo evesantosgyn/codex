@@ -144,3 +144,17 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** os dois rostos iguais aos da V202 (Hollis à esquerda, Claire à direita); o aperto de mão no centro; Hollis falando, inclinado; Claire prestes a rir; o quadro um pouco mais aberto que a V202, com a maquete entre eles.
+
+## SH01 · Geral do pavilhão, do fundo para a maquete
+
+- **O plano:** o primeiro plano do cold open. Geral, 24 mm, câmera parada, do fundo do pavilhão (do lado da porta de vidro) para a maquete no centro: o pavilhão inteiro na luz de primavera, convidados de terno com taças, garçons; **Hollis e Claire junto da maquete, pequenos no quadro**, apertando as mãos.
+- **Anexar, nesta ordem:** `TSBU_S01E05_CO_SH03_KF_V01.png` (Hollis, Claire, a maquete, a cor) e `TSBU_S01E05_CO_SH06_KF_V01.png` (o pavilhão)
+
+```
+A real photograph, a film still, a wide establishing shot, 24mm, static camera, from the back of a large sales pavilion on a spring afternoon, seven years ago, in the same warm film color as the FIRST image. The whole room: tall floor-to-ceiling windows with green spring trees outside, light wooden columns and panels, a warm lamp; in the CENTER of the room, the large white architectural model of white apartment buildings and tiny trees on its wooden counter. Around it, about twenty elegant guests in suits and dresses holding champagne glasses, talking, a waiter with a tray. At the model, small in the frame, the silver-haired man in the navy jacket and the young dark-haired woman in the black blazer from the FIRST image are shaking hands, a few guests applauding politely around them. In the near foreground, out of focus, the back of a guest's shoulder and a champagne glass.
+Light: soft warm spring daylight pouring in from the tall windows, gentle and bright.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; real textures; natural perspective. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: no signs, no banners, no logos, no brands, no readable writing on the model or the walls.
+```
+
+**O que vou conferir:** o mesmo pavilhão da V202 (janelas altas, árvores, madeira clara, abajur); a maquete no centro; Hollis e Claire pequenos, apertando as mãos, reconhecíveis pela roupa e pelo cabelo; **nenhuma faixa, placa ou logotipo**; a cor quente.
