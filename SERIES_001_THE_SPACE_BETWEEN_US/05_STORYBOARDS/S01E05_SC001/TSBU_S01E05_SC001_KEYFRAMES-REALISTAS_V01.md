@@ -178,3 +178,21 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02; a xícara na mão direita, inclinada nos lábios, os olhos fechados; o pires na mão esquerda, com o relógio; **nenhum celular no mármore**; o casaco abotoado; a cozinha e a luz do SH01.
+
+## SH12 · Geral: a cozinha sem ninguém
+
+- **O plano:** geral, 35 mm, câmera parada, **exatamente o eixo do SH01**. Claire já saiu. **A xícara branca vazia no pires**, no canto da ilha onde ela estava; **nenhum celular**. A luz cinza, os pendentes apagados. A cozinha grande e vazia.
+- **Chat:** o mesmo do SH01.
+- **Anexar:** `TSBU_S01E05_SC001_SH01_KF_V01.png`
+
+```
+EDIT THIS IMAGE. Keep exactly the same kitchen, the same framing and camera position, the same cold grey Monday-morning light, the pendant lights off, the marble island, the bronze bowl of green apples, the gold faucet, the espresso machine, the windows with the city.
+Change only:
+- The woman is GONE: nobody in the kitchen.
+- The phone is GONE from the marble.
+- On the near corner of the marble island, where she stood, a small white espresso cup, empty, sitting on its white saucer.
+The kitchen is still and empty.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. No text anywhere, no logos.
+```
+
+**O que vou conferir:** o mesmo quadro do SH01; ninguém; sem o celular; a xícara vazia no pires, no canto da ilha; tudo o mais igual.
