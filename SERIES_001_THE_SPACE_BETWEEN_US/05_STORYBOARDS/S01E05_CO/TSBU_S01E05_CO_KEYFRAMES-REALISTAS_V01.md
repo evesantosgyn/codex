@@ -196,3 +196,17 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** Olivia reconhecível mesmo pequena (o rosto do SH11); a jaqueta cor de areia e a câmera no pescoço; **sem taça**; parada, olhando para a direita; a porta de vidro com a rua clara atrás dela; os ombros desfocados em primeiro plano; nenhum texto na porta.
+
+## SH13 · A porta de vidro, de dentro: Olivia sai
+
+- **O plano:** 35 mm, câmera parada, de dentro do pavilhão, mais perto da porta que o SH07: **Olivia, de costas, empurra a porta de vidro e sai**; a porta abre para fora, **a rua clara entra por um segundo** (luz, árvores, um carro passando desfocado). O cabelo dela balança.
+- **Anexar, nesta ordem:** `TSBU_S01E05_CO_SH07_KF_V01.png` (Olivia, a roupa, a porta, a cor) e `TSBU_S01E05_CO_SH11_KF_V01.png` (a roupa e o cabelo de costas)
+
+```
+A real photograph, a film still, a medium-wide shot, 35mm, static camera, from inside the same sales pavilion as the FIRST image, closer to the same tall glass door in its dark metal frame, on the same spring afternoon, in the same warm film color. The same young woman as in BOTH images, OLIVIA, seen from BEHIND, walking out: long wavy dirty-blonde hair swinging, the sand-colored canvas jacket, the dark trousers, the camera strap across her back. Her right hand is flat on the glass, pushing the door open outward; the door is half open and she is stepping through it. Through the open door, the bright spring street floods in: hard warm sunlight, green trees, a parked car, the edge of a sidewalk, slightly overexposed. Inside, near the edges of the frame, the blurred shoulder of a guest and the warm lamp.
+Light: the bright street light pouring in around her, silhouetting her a little; the interior warm and dim.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; a slight motion blur in her hair; real glass reflections. NOT a 3D render, NOT CGI, no HDR. 16:9. No faces visible. No text anywhere: no signs on the door, no readable street signs, no license plates, no logos.
+```
+
+**O que vou conferir:** a mesma porta do SH07; Olivia de costas, a mão no vidro empurrando; a roupa e o cabelo iguais; a rua clara entrando, um pouco estourada; nenhum rosto, nenhuma placa ou texto.
