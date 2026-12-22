@@ -1,6 +1,6 @@
 # S01E05 — WHAT YOU DIDN'T KNOW · Escaleta V1
 
-**Status:** PROPOSTA (2026-12-22), aguardando aprovação · **Duração-alvo:** ~14:20 de cenas, ~16:00 com as pausas da §13 · cold open + 9 cenas, **uma delas UNCUT, dentro do episódio (N87)** · **uma versão só**
+**Status:** ✅ APROVADA (2026-12-22, N88) · **Duração-alvo:** ~14:20 de cenas, ~16:00 com as pausas da §13 · cold open + 9 cenas, **uma delas UNCUT, dentro do episódio (N87)** · **uma versão só**
 **Tempo da história:** **segunda-feira, 27 de outubro**, dois dias depois do EP04. As regras de Claire ("no personal conversations during work hours") voltam a valer, e ela quebra a própria regra.
 
 ## O que a bíblia pede (cânone)
