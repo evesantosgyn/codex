@@ -1,0 +1,204 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E04 SC008 The Announcement",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E04_SC008_SH01_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (34)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire chega em casa; a parede com o espaço vazio"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E04_SC008_SH02_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A carta sai do bolso de dentro"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E04_SC008_SH03_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A carta ao lado da tira de negativo"
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E04_SC008_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (34)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Os olhos nas duas coisas que Olivia deixou"
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E04_SC008_SH05_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (34)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ela abre o laptop"
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E04_SC008_SH06_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ela digita: Hollis Whitcombe"
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E04_SC008_SH07_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Os resultados: o baile de caridade"
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E04_SC008_SH08_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A foto de arquivo e a legenda"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E04_SC008_SH09_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (34)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ela lê; reconhece a si mesma"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E04_SC008_SH10_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A data: May 6"
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E04_SC008_SH09_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (34)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Maio. O mês em que Olivia foi embora"
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E03_SC009_SH21_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A parede: o espaço vazio"
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E04_SC008_SH13_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O celular acende: Olivia"
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E04_SC008_SH04_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (34)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire olha o celular"
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E04_SC008_SH15_KF_V01.png",
+                         "classe":  "COMMON",
+                         "chars":  [
+                                       "CLAIRE (34)"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Ela não abre → CUT TO BLACK"
+                     }
+                 ],
+    "dur_total":  53,
+    "cortes":  "UNCUT = ORIGINAL (todos COMMON)",
+    "musica":  "nenhuma na cena; a trilha entra no preto (N86, V206)"
+}
