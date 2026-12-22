@@ -19,13 +19,13 @@
 
 *Estimated duration: 0:50. Memory colour (V144).*
 
-A glass pavilion. Spring light. In the middle, under a white canopy, a large architectural model: HARLOW YARDS. Towers, courtyards, tiny trees.
+A pavilion of tall windows, green trees outside. Spring light. In the middle, on a wooden counter, a large white architectural model: HARLOW YARDS. White buildings, courtyards, tiny trees.
 
 Polite applause. Champagne flutes. People in good suits.
 
-At the model, HOLLIS WHITCOMBE, early sixties, silver hair, navy suit, the ease of a man who has never been late for anything. He holds out his hand.
+At the model, HOLLIS WHITCOMBE, early sixties, silver hair, grey beard, navy jacket, open white shirt, the ease of a man who has never been late for anything. He holds out his hand.
 
-CLAIRE, 28. No bangs. Her hair long and loose. A dark dress, a little too formal, the dress of someone who bought it for this day.
+CLAIRE, 28. No bangs. Her hair long and loose. A black blazer over a black top, a little too formal, the outfit of someone who bought it for this day.
 
 She takes his hand.
 
@@ -664,7 +664,7 @@ The door closes behind them.
   - os dois cafés de papel de Hollis (SC003); as folhas do discurso de Harlow Yards (SC004B).
 - **A fala "Delancey and Clinton"** situa o bairro da investigação no Lower East Side. **Confirmar** que não contradiz a geografia aprovada da fábrica.
 - **Figurino:**
-  - **Claire:** segunda de trabalho, alfaiataria escura, **o casaco cinza-chumbo** com o bolso interno (SC001–SC005, SC008), sem casaco na SC006; **aos 28:** o vestido escuro do anúncio (cold open) e **a camisa branca** (V143) na SC004B, sem franja;
+  - **Claire:** segunda de trabalho, alfaiataria escura, **o casaco cinza-chumbo** com o bolso interno (SC001–SC005, SC008), sem casaco na SC006; **aos 28:** o blazer preto sobre a blusa preta do anúncio (V202, cold open) e **a camisa branca** (V143) na SC004B, sem franja;
   - **Olivia:** L1 de trabalho, coque (SC003–SC004, SC007); em casa, cabelo solto e suéter (SC008); **aos 26:** cabelo mais longo, a câmera de médio formato (V148);
   - **Hollis:** a definir no desenvolvimento visual (corpo V197 já existe);
   - **Maya e June:** a definir.

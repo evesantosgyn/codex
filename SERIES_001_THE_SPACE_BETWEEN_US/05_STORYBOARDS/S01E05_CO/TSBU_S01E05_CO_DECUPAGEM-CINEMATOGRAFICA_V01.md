@@ -1,19 +1,19 @@
 # S01E05 COLD OPEN "May" — Decupagem cinematográfica
 
-2026-12-22 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), a linguagem das lembranças (V144), Claire aos 28 realista (V174), Olivia aos 26 realista (V188), Hollis (V197), **a foto do anúncio realista (V202)**, a câmera de médio formato (V148), Harlow Yards (N67), texto em tela (V152) · **keyframes no ChatGPT** · **PROPOSTA, aguardando aprovação**
+2026-12-22 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), a linguagem das lembranças (V144), Claire aos 28 realista (V174), Olivia aos 26 realista (V188), Hollis (V197), **a foto do anúncio realista (V202)**, a câmera de médio formato (V148), Harlow Yards (N67), texto em tela (V152) · **keyframes no ChatGPT** · **APROVADA (N90, Evelin, 2026-12-22)**
 
 ## A cena
 
 **Sete anos atrás, maio:** o anúncio de Harlow Yards, no pavilhão de vendas. **16 planos, ~48 s de imagem** (o roteiro estima 0:50). Uma versão só (N87). Depois do último plano: **CUT TO BLACK** e o título.
 
 - **Intenção:** **o público vê o que Claire nunca viu.** A foto de arquivo que fechou o EP04 ganha vida: o aperto de mão, o flash. E, ao fundo, **Olivia estava lá**: ergue a câmera para Hollis, não fotografa, olha Claire e vai embora. Claire procura alguém na sala e encontra só a porta balançando.
-- **A foto V202 é a âncora da cena.** O SH06 é o momento exato da foto: o mesmo enquadramento, Hollis e Claire diante da maquete. O pavilhão, a maquete, o terno de Hollis e o vestido de Claire saem dela.
+- **A foto V202 é a âncora da cena.** O SH06 é o momento exato da foto: o mesmo enquadramento, Hollis e Claire diante da maquete. O pavilhão, a maquete, o paletó de Hollis e o blazer de Claire saem dela.
 - **Duas linhas de olhar que nunca se encontram:** Claire olha para o flash; Olivia olha para Claire. Quando Claire procura, Olivia já saiu.
 - **Linguagem das lembranças (V144):** mais quente, grão de filme, luz natural de primavera entrando pelo vidro do pavilhão. **A cena não começa num rosto do presente** (é o cold open, antes do título); a regra de moldura da V144 vale para as lembranças dentro das cenas.
-- **Claire aos 28 (V174):** **sem franja**, testa à mostra, cabelo castanho-escuro longo e solto, batom vinho, argolas douradas; **o vestido escuro da V202**; sem relógio, sem anel. Feliz de verdade: é o melhor dia da carreira dela até então.
+- **Claire aos 28 (V174):** **sem franja**, testa à mostra, cabelo castanho-escuro longo e solto, batom vinho, argolas douradas; **o blazer preto sobre a blusa preta da V202**; sem relógio, sem anel. Feliz de verdade: é o melhor dia da carreira dela até então.
 - **Olivia aos 26 (V188):** cabelo loiro-escuro **longo e solto**, sardas, **a pinta abaixo do lábio do lado esquerdo dela**; a jaqueta de lona cor de areia da V147 sobre a camiseta cinza; **a câmera de médio formato com visor por cima** no pescoço (V148); argolas, colares finos; **sem crachá, sem taça**. Uma tatuagem de câmera no antebraço esquerdo (coberta pela jaqueta).
-- **Hollis, sete anos mais novo:** o rosto da V197, **terno azul-marinho** como na V202, anel de sinete dourado na mão direita. À vontade, um homem que nunca se atrasou.
-- **O pavilhão:** vidro do chão ao teto, luz de primavera; no centro, **a maquete de Harlow Yards** sob um toldo branco (torres, pátios, árvores pequenas); convidados de terno, taças de champanhe; **a porta de vidro dupla no fundo**, com o sol da rua.
+- **Hollis, sete anos mais novo:** o rosto da V197, **paletó azul-marinho, camisa branca aberta, sem gravata, lenço branco no bolso**, como na V202; cabelo grisalho ondulado penteado para trás, barba grisalha curta; anel de sinete dourado na mão direita. À vontade, um homem que nunca se atrasou.
+- **O pavilhão (o da V202):** janelas do chão ao teto com árvores verdes lá fora, colunas e painéis de madeira clara, um abajur aceso ao fundo, luz de primavera; no centro, **a maquete branca de Harlow Yards** sobre um balcão de madeira (prédios brancos, pátios, árvores pequenas); convidados de terno, taças de champanhe; **a porta de vidro dupla no fundo**, com o sol da rua.
 - **O fotógrafo da empresa:** figurante, sempre de costas ou fora de foco, câmera digital com flash.
 - **Câmera:** os planos de Claire e Hollis estáveis, compostos como foto institucional (o mundo dele). **Os planos de Olivia levemente na mão**, discretos, de longe, por entre os convidados (o mundo dela). O POV pelo visor é quadrado, o formato 6x6 dos negativos de Olivia.
 - **Som:** o murmúrio dos convidados, taças, aplausos educados; **o flash** (o estalo e o zumbido de recarga); a porta de vidro abrindo e o barulho da rua entrando por um segundo.
@@ -50,7 +50,7 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01E05_CO_SH##_KF_V01.png`. 
 | Keyframe | Serve a | Base e anexos |
 | --- | --- | --- |
 | SH06 | SH06 | **a V202** com a cor das lembranças (V144): mais quente, grão de filme. Primeiro passo, porque ela dá o pavilhão, a maquete e os figurinos para o resto |
-| SH04 | SH04 | Claire aos 28 realista (V174) primeiro, a V202 (o vestido, o pavilhão atrás) |
+| SH04 | SH04 | Claire aos 28 realista (V174) primeiro, a V202 (o blazer preto, o pavilhão atrás) |
 | SH16 | SH16 | o SH04 aprovado: o mesmo rosto, o sorriso fixo e os olhos parados |
 | SH14 | SH14 | o SH04 aprovado e a V202 (a maquete ao lado) |
 | SH11 | SH11 | Olivia aos 26 realista (V188) primeiro, a câmera de médio formato (V148), a jaqueta da V147, o pavilhão da V202 ao fundo, desfocado |
@@ -70,9 +70,9 @@ A ordem começa pela V202 (o mundo da cena), depois os rostos (Claire e Olivia),
 
 ## Continuidade a conferir em cada keyframe
 
-- **Claire aos 28:** **sem franja**, testa à mostra; batom vinho; argolas douradas; **o vestido escuro da V202**; **sem relógio, sem anel, sem colar**; sem sardas.
+- **Claire aos 28:** **sem franja**, testa à mostra; batom vinho; argolas douradas; **o blazer preto sobre a blusa preta da V202**; **sem relógio, sem anel, sem colar**; sem sardas.
 - **Olivia aos 26:** cabelo **longo, solto, loiro-escuro**; sardas; **a pinta abaixo do lábio, do lado esquerdo dela (direito da imagem)**; a jaqueta de lona cor de areia; **a câmera de médio formato com visor por cima**; argolas e colares finos; **sem relógio, sem anel, sem crachá**.
-- **Hollis:** o rosto da V197; o terno azul-marinho da V202; **o anel de sinete dourado na mão direita**.
+- **Hollis:** o rosto da V197; o paletó azul-marinho, a camisa branca aberta e o lenço no bolso da V202; **o anel de sinete dourado na mão direita**.
 - **A maquete de Harlow Yards** igual à da V202 em todos os planos.
 - **Nenhum texto legível** na cena: sem placas, sem crachás com nome, sem logotipo da Whitcombe.
 - **A cor:** a das lembranças (V144), quente, com grão; primavera, luz natural; **nunca** a luz cinza do presente.
