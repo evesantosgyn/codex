@@ -102,3 +102,17 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o quadrado de vidro despolido dentro da caixa preta do visor; Hollis (grisalho, barba, paletó azul-marinho) e Claire (cabelo escuro, blazer preto) reconhecíveis; **a imagem espelhada** (Hollis à direita); nenhum texto ou número.
+
+## SH10 · Insert: o dedo no disparador, que não aperta
+
+- **O plano:** insert, 100 mm, de lado: a mão de Olivia aos 26 na câmera de médio formato; **a ponta do dedo indicador encostada no botão do disparador**, sem apertar. O instante antes de não fotografar.
+- **Anexar, nesta ordem:** `TSBU_S01E05_CO_SH08_KF_V01.png` (as mãos, a câmera, a jaqueta, a luz) e `S01E03_LOOK_OLIVIA-26_CAMISA_V01.png` (a câmera)
+
+```
+A real photograph, a film still, an extreme close-up insert, 100mm, from the side, of the same medium-format camera and the same young woman's hands as in the FIRST image, in the same warm spring light and film color: the old black-and-chrome medium-format camera with a waist-level viewfinder on top, held at chest height; her right hand on the side of the camera, her INDEX FINGERTIP resting lightly ON the round shutter release button, touching it but NOT pressing it, the finger still, hesitating. Her hands: young, with short natural nails, a few freckles, no rings, no watch, a thin gold necklace barely visible above; the cuff of the sand-colored canvas jacket at her wrist. The background is a soft warm blur of the pavilion and the bright glass door.
+Light: soft warm spring daylight from behind, a gentle highlight on the chrome and on her knuckles.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, soft film grain; real skin texture, real metal and leatherette; very shallow depth of field, the fingertip and the button sharp. NOT a 3D render, NOT CGI, no HDR. 16:9. No faces. No text anywhere, no numbers, no logos or brands on the camera.
+```
+
+**O que vou conferir:** a ponta do dedo encostada **no** botão, sem afundar; a mesma câmera do SH08; sem anel, sem relógio; o punho da jaqueta cor de areia; nenhuma marca ou número na câmera.
