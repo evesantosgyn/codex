@@ -24,3 +24,18 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o rosto igual ao da V174 (sem franja, sem sardas); o riso aberto de verdade; o blazer preto; nada no pescoço, nos pulsos e nas mãos; a cor quente do SH06.
+
+## SH16 · Claire, close: o sorriso fica, os olhos param
+
+- **O plano:** o último plano do cold open. Claire, close, 85 mm, junto da maquete; ela acabou de achar a porta de vidro vazia no fundo do pavilhão. **O sorriso de foto continua; só os olhos param.**
+- **Anexar, nesta ordem:** `claire_REALISTA_28-anos_V01.png` (o rosto) e `TSBU_S01E05_CO_SH04_KF_V01.png` (o mesmo momento, a roupa, a luz e a cor)
+
+```
+A real photograph, a film still, close-up, 85mm, the same young woman, clothes, room, light and warm film color as in the SECOND image, and exactly the face of the woman in the FIRST image: CLAIRE, NO bangs, her forehead fully visible, long dark-brown wavy hair loose past her shoulders, brown eyes, strong straight dark eyebrows, clear skin with no freckles, wine-colored lipstick, small gold hoop earrings; the black blazer over a black top; no necklace, no watch, no rings. A tighter close-up than the SECOND image, her face filling more of the frame. She is still SMILING, the polite smile of someone being photographed, her lips closed or barely parted, the corners of her mouth still up; but her EYES have stopped: still, unfocused for a second, looking past the camera toward the far back of the room, at something that is no longer there. The smile stays on her mouth; only the eyes have gone quiet. No tears.
+Behind her, very soft: the tall windows with green spring trees, the warm lamp, the white architectural model.
+Light: soft natural spring daylight from the tall windows, warm, gentle, the same as the SECOND image.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; natural skin texture with pores, real hair with flyaways; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
+
+**O que vou conferir:** o mesmo rosto do SH04; **a boca ainda sorrindo e os olhos parados** (o contraste é o plano); o olhar para o fundo da sala, à direita da tela, como no SH04; nada no pescoço, nos pulsos e nas mãos.
