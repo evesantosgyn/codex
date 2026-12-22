@@ -1,0 +1,221 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E05 COLD OPEN May",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E05_CO_SH01_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE (28)",
+                                       "HOLLIS"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "O pavilhão; o aperto de mão, pequeno"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E05_CO_SH02_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A maquete de Harlow Yards, de cima"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E05_CO_SH03_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "CLAIRE (28)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "HOLLIS: Smile like you planned it.",
+                         "cap":  "O aperto de mão: \"Smile like you planned it.\""
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E05_CO_SH04_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE (28)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "CLAIRE: I did plan it.",
+                         "cap":  "Claire ri: \"I did plan it.\""
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E05_CO_SH05_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "CLAIRE (28)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "O fotógrafo; o FLASH"
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E05_CO_SH06_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "CLAIRE (28)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A foto de arquivo, viva"
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E05_CO_SH07_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA (26)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia, sozinha junto da porta"
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E05_CO_SH08_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA (26)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ela ergue a câmera e olha pelo visor"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E05_CO_SH09_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "POV pelo visor: Hollis, a mão no ombro de Claire"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E05_CO_SH10_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "O dedo no disparador. Não aperta"
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E05_CO_SH11_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA (26)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ela baixa a câmera; olha Claire"
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E05_CO_SH12_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE (28)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "POV de Olivia: Claire rindo, a mão de Hollis no ombro"
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E05_CO_SH13_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA (26)"
+                                   ],
+                         "dur":  2,
+                         "usar":  "0,0–2,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia empurra a porta e sai"
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E05_CO_SH14_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE (28)"
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Um segundo flash; ela procura alguém"
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E05_CO_SH15_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "POV de Claire: a porta, vazia"
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SH16",
+                         "kf":  "TSBU_S01E05_CO_SH16_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE (28)"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "O sorriso fica. Só os olhos param → CUT TO BLACK"
+                     }
+                 ],
+    "dur_total":  48,
+    "cortes":  "uma versão só (N87)",
+    "musica":  "nenhuma na cena; o título entra em silêncio no preto (N90)"
+}
