@@ -125,3 +125,19 @@ Light: the screen glows cold white-blue in a dark room; a faint warm reflection 
 
 LOOK: a real photograph of a real screen, a still from a film shot on 35mm film with an ARRI camera; visible screen texture, natural reflections, muted colors, soft film grain, very shallow depth of field with the focus on the date. NOT a 3D render, NOT a flat screenshot, no HDR. 16:9. The ONLY readable text is "May 6": no year, no other words, no logos.
 ```
+## SH13 · Insert: o celular acende com "Olivia"
+
+- **O plano:** insert, 100 mm, o celular de Claire (o do EP03) deitado na mesa, ao lado da carta dobrada e da tira de negativo. A tela acende na tela de bloqueio: a hora **7:48**, **Saturday**, e uma notificação só com o nome **Olivia** (sem texto da mensagem).
+- **Anexar, nesta ordem:** `TSBU_S01E03_SC009_SH18_KF_V04.png` (o celular, a tela de bloqueio, o estilo da notificação) e `TSBU_S01E04_SC008_SH03_KF_V01.png` (a mesa desta noite: a carta, a tira, a foto)
+
+```
+A real photograph, a film still, insert, 100mm, the same smartphone as in the FIRST image, lying face up on the dark wooden desk of the SECOND image, at night, right beside the folded cream letter and the strip of three orange film negatives; the framed photograph lying face up a little farther, soft. The phone screen has just lit up: the same lock screen style as in the FIRST image, with EXACTLY these words and nothing else readable:
+7:48
+Saturday
+and one notification card, the same style as in the FIRST image, with only the name
+Olivia
+on it; the line under the name is hidden (preview off), no message text. No other text, no other notifications.
+Light: night; the cold glow of the phone screen spills on the wood and the edge of the letter; the warm desk lamp from the side; deep shadow around.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; real textures (wood grain, glass, paper, film negative); low-key night light, cold screen light against warm practical lamp, muted colors, soft film grain, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. The ONLY readable text is "7:48", "Saturday" and "Olivia": no message, no logos or brands.
+```
