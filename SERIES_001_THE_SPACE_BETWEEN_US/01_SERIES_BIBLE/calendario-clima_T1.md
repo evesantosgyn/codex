@@ -7,6 +7,7 @@
 > - EP02: terça, "four days after the pilot".
 > - EP03: "Friday of the first week, three days after Episode 02"; a chuva começa na SC008.
 > - EP04: "Saturday of the first week, the day after Episode 03".
+> - EP05: "Monday, October 27. Two days after Episode 04" (N89).
 >
 > **Regras:**
 > - As datas não levam **ano**: na tela, nunca aparece um ano inventado (V152).
@@ -21,6 +22,7 @@
 | EP02 | Terça | 21 de outubro | Do amanhecer à noite | 9 °C de manhã, chegando a 15 °C; céu aberto e frio; sol baixo de outono; **golden hour na escada da fábrica (~17h30)**; noite clara e seca |
 | EP03 | Sexta | 24 de outubro | Do amanhecer à noite | 11 °C, céu encoberto e branco, luz difusa e sem sombra dura; a tarde escurece cedo; **chuva começa ao anoitecer (SC008)** e segue na SC009 |
 | EP04 | Sábado | 25 de outubro | Manhã até a noite | 9 °C de manhã, céu limpo, claro e frio depois da chuva da véspera; luz fria e azulada nas janelas, **nunca dourada de manhã**; o pôr do sol da fábrica ~17h55 (dourado, baixo); noite fria, 8 °C |
+| EP05 | Segunda | 27 de outubro | Manhã até a noite | 11 °C, céu encoberto e cinza o dia todo, luz difusa de dia útil; **a janela em arco sem dourado** (o contrário do sábado); noite fria e seca, 9 °C, sem chuva |
 
 ## Lembranças (sete anos atrás)
 

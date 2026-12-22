@@ -6,7 +6,7 @@
 **Language:** English
 **Estimated runtime:** ~14:20 of scenes; ~16:00 with the silences (studio rule §13). **One version only (N87):** the UNCUT scene SC004B is part of the episode, written in full.
 
-> **Status:** PROPOSTA (2026-12-22), aguardando aprovação. Base: escaleta V1 aprovada (N88); N87 (cenas UNCUT obrigatórias, uma versão só); N67 (a fundação, Harlow Yards, Hollis indicou o estúdio); N78 e N83 (os beijos).
+> **Status:** ✅ APROVADO (2026-12-22, N89). Base: escaleta V1 aprovada (N88); N87 (cenas UNCUT obrigatórias, uma versão só); N67 (a fundação, Harlow Yards, Hollis indicou o estúdio); N78 e N83 (os beijos).
 >
 > **Regra de interpretação (§13, V70/V71), vale para toda fala entre Claire e Olivia:** ~2 palavras por segundo; pausa típica de 1,5–2 s entre as falas. As marcações *(a beat)* e *(a long beat)* são silêncios de verdade. Só Maya e June são rápidas, e só quando o assunto é leve. Hollis fala devagar porque nunca precisou ter pressa.
 
