@@ -112,3 +112,16 @@ Light: the screen glows cold white-blue in a dark room; a faint warm reflection 
 
 LOOK: a real photograph of a real screen, a still from a film shot on 35mm film with an ARRI camera; slight screen texture, natural reflections, muted colors, soft film grain, shallow depth of field with the focus on the photo and the caption. NOT a 3D render, NOT a flat screenshot, no HDR. 16:9. The ONLY readable text is the caption and "May 6": no year, no other words, no logos or brands, no browser or site names.
 ```
+## SH10 · Insert: a data
+
+- **O plano:** insert de detalhe, 100 mm, quase macro: só a linha da data **May 6** na tela, e a borda de cima da foto do anúncio desfocada logo abaixo. O detalhe que pesa.
+- **Anexar:** `TSBU_S01E04_SC008_SH08_KF_V01.png` (a tela, a data, a fonte)
+
+```
+A real photograph, a film still, extreme close insert, 100mm macro, on the same laptop screen as in the image, at night: the camera has pushed in on the small date line above the photo. The frame holds only these words, in the same dark serif font, sharp and readable, EXACTLY:
+May 6
+Just below it, out of focus, the top edge of the archive photo (soft warm shapes of windows and hair); around it, the white page glowing. The fine pixel texture of the screen is visible.
+Light: the screen glows cold white-blue in a dark room; a faint warm reflection of a desk lamp on one side of the glass.
+
+LOOK: a real photograph of a real screen, a still from a film shot on 35mm film with an ARRI camera; visible screen texture, natural reflections, muted colors, soft film grain, very shallow depth of field with the focus on the date. NOT a 3D render, NOT a flat screenshot, no HDR. 16:9. The ONLY readable text is "May 6": no year, no other words, no logos.
+```
