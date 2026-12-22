@@ -63,3 +63,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02 (franja, sobrancelhas, batom vinho, sem sardas); a xícara perto da boca, na mão direita (sem relógio); os olhos baixos, contida; o casaco abotoado, a gola alta, o pingente; a luz cinza; nada legível.
+
+## SH04 · Insert: o polegar toca a notificação
+
+- **O plano:** insert, 100 mm, câmera parada, o mesmo ângulo do SH02. **A mão direita de Claire** (sem relógio, sem anel, a manga do casaco cinza-chumbo e um fio da gola alta preta no punho) entra no quadro e **o polegar toca a notificação** de Olivia na tela bloqueada. A tela e os textos iguais ao SH02.
+- **Chat:** o mesmo do SH02.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC001_SH02_KF_V01.png` (o celular, a tela e o mármore) e `TSBU_S01E05_SC001_SH03_KF_V01.png` (a mão, a manga e a pele)
+
+```
+EDIT THE FIRST IMAGE. Keep exactly the same phone, the same angle, the same marble, the same grey light and exactly the same lock screen with exactly the same text: "7:02", "Monday", the notification banner with the green messages icon, "Olivia" and "Saturday, 7:48 PM".
+Add ONLY a woman's RIGHT hand entering the frame from the bottom right: the hand of the woman in the SECOND image, the same skin tone, short natural nails with no polish; the cuff of the long charcoal wool coat sleeve at the wrist and a thin edge of the black turtleneck cuff under it; NO watch, NO ring, NO bracelet on this hand. Her thumb rests lightly on the "Olivia" notification banner, touching it, about to open it; the other fingers relaxed, curved under the side of the phone.
+LOOK: a real photograph, a still from a film shot on 35mm film; natural skin texture with real knuckles and fine lines, real wool texture. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The only readable text is the text already on the screen, unchanged. No logos or brands.
+```
+
+**O que vou conferir:** a mão direita sem relógio e sem anel; a manga cinza-chumbo e a gola alta preta no punho; o polegar na notificação; os textos da tela iguais ao SH02; cinco dedos certos.
