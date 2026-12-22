@@ -158,3 +158,15 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o mesmo pavilhão da V202 (janelas altas, árvores, madeira clara, abajur); a maquete no centro; Hollis e Claire pequenos, apertando as mãos, reconhecíveis pela roupa e pelo cabelo; **nenhuma faixa, placa ou logotipo**; a cor quente.
+
+## SH02 · Insert: a maquete, de cima
+
+- **O plano:** insert, 50 mm, câmera parada, de cima e levemente inclinada: a maquete branca de Harlow Yards (torres, pátios, árvores pequenas). Na borda do quadro, a mão de um convidado passa com uma taça de champanhe.
+- **Anexar:** `TSBU_S01E05_CO_SH01_KF_V01.png` (a maquete, o balcão, a luz, a cor)
+
+```
+A real photograph, a film still, an insert shot, 50mm, static camera, looking down at a slight angle onto the large white architectural model from the FIRST image, in the same warm spring light and film color: clean white apartment buildings of different heights, small courtyards and paths, rows of tiny model trees with green and yellow foliage, all on a white base with the edge of the wooden counter visible. Soft warm daylight from the tall windows falls across the model, casting long gentle shadows of the little buildings. At the lower edge of the frame, out of focus, a guest's hand passes holding a champagne glass. Fills the frame with the model, no people's faces.
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; real materials (matte white card, wood); shallow depth of field, the center sharp and the far edges soft. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No text anywhere: no labels, no street names, no signs, no logos on the model.
+```
+
+**O que vou conferir:** a mesma maquete do SH01 (prédios brancos, árvores pequenas); a luz quente com sombras longas; a mão com a taça na borda, desfocada; **nenhum texto ou etiqueta na maquete**.
