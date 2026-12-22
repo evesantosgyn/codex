@@ -71,3 +71,21 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o rosto igual ao da V188 (sardas, **a pinta abaixo do lábio do lado esquerdo dela**, cabelo longo e solto); a jaqueta cor de areia; **a câmera de médio formato com visor por cima**, baixada no peito; sem relógio, anel ou crachá; **o olhar para a esquerda** (onde Claire está); os olhos tristes e secos.
+
+**Troca de rosto usada no SH11 (chat novo, anexos: V188 e a segunda passagem):** "Edit the SECOND image. Keep everything in it exactly the same... Replace ONLY her face with the face of the woman in the FIRST image... her wider, rounder face shape, full cheeks, soft jaw, her exact nose (shorter, softer tip)..."
+
+## SH08 · Olivia aos 26, médio: ergue a câmera e olha pelo visor
+
+- **O plano:** o mesmo lugar e a mesma luz do SH11, médio da cintura para cima, 85 mm, câmera levemente na mão. **Antes do SH11:** Olivia ergue a câmera de médio formato até a altura do peito e **olha para baixo, dentro do visor por cima**, mirando Hollis do outro lado da sala.
+- **Anexar, nesta ordem:** `olivia_REALISTA_26-anos_V01.png` (o rosto) e `TSBU_S01E05_CO_SH11_KF_V01.png` (a roupa, a câmera, o lugar, a luz)
+- Se o rosto desviar, fazer a troca de rosto num chat novo, como no SH11.
+
+```
+A real photograph, a film still, medium shot from the waist up, 85mm, slightly handheld, the same young woman, clothes, camera, place, light and warm film color as in the SECOND image, and exactly the face of the woman in the FIRST image: OLIVIA, a wide, rounded face with full cheeks, a short nose with a soft tip, full lips, green eyes, freckles, the small mole just below her lower lip on HER left side (the right side of the image); long dark-blonde hair in loose wide waves; the sand-colored canvas jacket over the gray t-shirt, thin necklaces, small hoop earrings; no watch, no rings, no badge. She holds the medium-format camera with both hands at the height of her chest, its waist-level viewfinder hood open on top, and she looks DOWN into the viewfinder, her head bowed over it, concentrating, framing someone across the room; her mouth closed; a strand of hair falls forward. She stands near the tall glass door at the back of the room, apart from the guests.
+Behind her, very soft: the glass door with bright spring daylight from the street, a blurred guest in a suit.
+Light: soft warm spring daylight from the glass door behind her, a gentle rim light on her hair; some soft light reflected up from the viewfinder onto her face.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; natural skin texture with pores and freckles, real hair with flyaways; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands; no readable brand on the camera.
+```
+
+**O que vou conferir:** o rosto do SH11 (largo, nariz curto, a pinta do lado esquerdo dela); **a câmera erguida no peito e os olhos para baixo, dentro do visor**; o capuz do visor aberto; nenhuma marca legível; a mesma roupa e o mesmo fundo do SH11.
