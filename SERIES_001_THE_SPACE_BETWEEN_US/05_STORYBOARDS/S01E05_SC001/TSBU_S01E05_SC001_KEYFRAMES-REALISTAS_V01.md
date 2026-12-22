@@ -95,3 +95,20 @@ LOOK: a real photograph, a still from a film shot on 35mm film; real glass refle
 ```
 
 **O que vou conferir:** a frase letra a letra, com os três pontos finais; um balão só, à esquerda; "Olivia" no topo e "Saturday 7:48 PM"; o campo vazio, sem teclado; a mão sem relógio e sem anel.
+
+## SH06 · Claire, close: ela lê, e lê de novo
+
+- **O plano:** close, 85 mm, câmera parada, o mesmo eixo do SH03. **A xícara já pousada** (a mão direita está no celular, fora do quadro, embaixo). Ela lê: os olhos baixos na tela, **parados no começo da frase**, como quem volta a ler. A boca fechada, um pouco mais apertada; as sobrancelhas tensas. **Um brilho frio e fraco da tela de baixo** no queixo e nos olhos, somado à luz cinza da janela. Sem lágrima.
+- **Chat:** o mesmo do SH01 e SH03 (o chat de Claire).
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC001_SH03_KF_V01.png` (a base) e `claire_REALISTA_retrato_V02.png` (o rosto)
+
+```
+EDIT THE FIRST IMAGE. Keep exactly the same woman (exactly the face of the SECOND image: curtain bangs, strong dark eyebrows, brown eyes, wine-colored lipstick, gold hoops), the same charcoal coat, black turtleneck, red teardrop pendant, the same framing, the same kitchen background out of focus and the same cold grey window light.
+Change only:
+- The espresso cup is gone: her hands are down, out of frame, holding her phone below the frame.
+- She is reading a message on the phone: her eyes looking down at the screen, focused and still, as if going back to the start of the sentence to read it again; her lips pressed together a little more; a faint tension between her eyebrows. A contained face, no tears, no smile.
+- A faint, cold, bluish-white glow from the phone screen below lights the underside of her chin, her lower lip and the lower edge of her eyes, very subtle, added to the grey daylight.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; natural skin texture with pores; real hair. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin. 16:9. No text anywhere.
+```
+
+**O que vou conferir:** o mesmo rosto do SH03 e da V02; sem a xícara; os olhos na tela, lendo; o brilho frio e fraco da tela embaixo do rosto; contida, sem lágrima; o figurino igual.
