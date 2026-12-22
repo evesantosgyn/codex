@@ -1,6 +1,6 @@
 # S01E05 — WHAT YOU DIDN'T KNOW · Escaleta V1
 
-**Status:** PROPOSTA (2026-12-22), aguardando aprovação · **Duração-alvo:** ~12:30 de cenas, ~14:00 com as pausas da §13 · cold open + 8 cenas · **mais 1 cena extra UNCUT (opcional, N53)**
+**Status:** PROPOSTA (2026-12-22), aguardando aprovação · **Duração-alvo:** ~14:20 de cenas, ~16:00 com as pausas da §13 · cold open + 9 cenas, **uma delas UNCUT, dentro do episódio (N87)** · **uma versão só**
 **Tempo da história:** **segunda-feira, 27 de outubro**, dois dias depois do EP04. As regras de Claire ("no personal conversations during work hours") voltam a valer, e ela quebra a própria regra.
 
 ## O que a bíblia pede (cânone)
@@ -86,6 +86,14 @@ Quanto da sua vida foi decidido por pessoas que diziam estar cuidando de você?
 - **Cânone revelado:** a investigação, a pressão, a ligação com Harlow Yards. **Não revelado:** os sete anos de silêncio (EP06–EP07) e a identidade da fonte (SC005).
 - **Função:** a parte da verdade que a bíblia pede, com a falha de Olivia intacta.
 
+### SC004B — The Night Before May · 2:00 · INT. CLAIRE'S APARTMENT — BEDROOM — NIGHT (SETE ANOS ATRÁS) · **UNCUT, R4 (N87)**
+- **Lembrança de Olivia (cor da V144).** Entra pela lágrima da SC004 e sai pela lágrima.
+- **O quarto de Claire** (o quarto que não mudou, V150), a noite antes do anúncio de Harlow Yards. Claire aos 28, sem franja, feliz, ensaia o discurso na cama, de camisa branca (V143), as folhas do discurso no lençol. **Olivia sabe e não diz.**
+- Claire puxa Olivia para a cama no meio do discurso. **O beijo (N78, N83):** longo, de boca aberta, ocupando vários planos. Olivia de olhos abertos por um segundo, por cima do ombro de Claire. Depois fecha.
+- **A cena de amor (R4, padrão N60/N61):** a última noite das duas antes de maio; fragmentos, closes de corpo, as folhas do discurso caindo da cama; a luz da cidade pela janela.
+- **Antes do amanhecer:** Olivia acordada, olhando Claire dormir (o eco de "Morning Light"). Estende a mão para acordá-la, para contar. **Recolhe a mão.**
+- **Saída:** a lágrima de Olivia, de volta na janela em arco.
+- **Função:** a lágrima da SC004 ganha o peso da noite em que Olivia poderia ter contado e não contou.
 ### SC005 — Out of Spite · 1:45 · INT. ABEL'S APARTMENT — ABOVE THE CANDLE SHOP — EVENING
 - Claire atravessa a rua da fábrica e sobe ao apartamento de Abel (locação do EP04). Ele abre a porta de cardigã, óculos na mão.
 - Claire pergunta pelas cartas. Abel serve chá antes de responder (como no EP04).
@@ -130,28 +138,17 @@ Quanto da sua vida foi decidido por pessoas que diziam estar cuidando de você?
 
 ---
 
-## Cena extra UNCUT (N53) · proposta opcional
-
-### SC004_UC01 — The Night Before May · lembrança de Olivia · ~0:50 ORIGINAL / ~2:00 UNCUT
-- **Onde entra:** dentro da SC004, quando Olivia diz *"three weeks after my source was exposed"*. Entra pela lágrima e sai pela lágrima.
-- **Sete anos atrás, o quarto de Claire** (o quarto que não mudou, V150), a noite antes do anúncio. Claire, feliz, ensaia o discurso de Harlow Yards na cama. Olivia sabe e não diz.
-- **Na ORIGINAL (COMMON, R2–R3):** Claire puxa Olivia para a cama no meio do discurso; o beijo (padrão N78 e N83: longo, de boca aberta, o beijo ocupando vários planos). Olivia de olhos abertos por um segundo, por cima do ombro de Claire.
-- **Na UNCUT (R4, padrão N60/N61):** a noite continua. A última noite das duas antes de maio. Olivia acorda antes do amanhecer e olha Claire dormir (o eco do "Morning Light").
-- **Por quê:** a lágrima de Olivia na SC004 ganha o peso da noite em que ela poderia ter contado.
-
----
-
 ## Mapa de ritmo
 | Bloco | Tom | Tempo |
 |---|---|---|
 | Cold open | maio, a porta vazia | 0:50 |
 | SC001–SC002 | frio, preciso: o papel | 2:00 |
 | SC003 | Hollis: calor com veneno; a mentira | 2:00 |
-| SC004 (+ UC01) | a conversa longa; a lágrima | 2:30 (UNCUT +2:00) |
+| SC004–SC004B | a conversa longa; a lágrima; a noite antes de maio (UNCUT) | 4:30 |
 | SC005 | Abel: a fonte | 1:45 |
 | SC006 | comédia com uma verdade | 1:30 |
 | SC007–SC008 | custo → a porta | 1:45 |
-| **Total ORIGINAL** | | **~12:20** (~14:00 com as pausas) |
+| **Total (versão única, N87)** | | **~14:20** (~16:00 com as pausas) |
 
 ## Continuidade e cânone conferidos
 - **Segunda, 27 de outubro** (proposta para o calendário N70; clima a definir: sugestão de céu encoberto, 11 °C, noite fria e seca).
@@ -167,10 +164,11 @@ Quanto da sua vida foi decidido por pessoas que diziam estar cuidando de você?
 - **Novas:** o **pavilhão de vendas de Harlow Yards** sete anos atrás (o cenário da V202 já existe: a maquete, as janelas); **o apartamento sublocado de Olivia** (corredor e porta).
 - **Personagens:** Hollis em cena pela primeira vez (rosto V197; precisa de corpo e look); **a assistente de Claire** (uma fala, pode ficar fora de quadro, só voz); o fotógrafo da empresa (figurante, de costas).
 - **Objetos:** a carta da fundação (texto curto e legível no insert); a mensagem de Olivia (tela, como no EP04); os dois cafés de Hollis.
+- **Cena UNCUT (SC004B):** o quarto de sete anos atrás (V150), a camisa branca (V143), Claire aos 28 (V145), Olivia aos 26 (V147). **A política do Flow para R4 ainda não foi testada** (pendência das cenas de amor).
 - **Figurino:** segunda de trabalho para Claire (alfaiataria, a definir); Olivia no L1 de trabalho; Claire e Olivia sete anos atrás no cold open (V145, V147).
 
 ## Para aprovação
-1. A escaleta (cold open + 8 cenas, ~12:20) e o **espelho "quem decide por você"** (Hollis e Olivia).
+1. A escaleta (cold open + 9 cenas com a SC004B, ~14:20) e o **espelho "quem decide por você"** (Hollis e Olivia).
 2. **O cold open "May":** Olivia estava no anúncio de Harlow Yards e foi embora sem fotografar.
 3. **Cânone novo, Abel foi a fonte exposta** (os três quadros cortados; a loja que ele perdeu). **Opção mais leve:** a fonte foi um vizinho de Abel, e ele só conta quem.
 4. **Olivia mente para Hollis** ("Have we met?" / "No.") na frente de Claire.
@@ -183,7 +181,7 @@ Quanto da sua vida foi decidido por pessoas que diziam estar cuidando de você?
    - "She came back for the letters. Seven years late. But she came."
    - "You're not angry that she left. You're angry that she was right about him."
    - "Then start with the part about you."
-8. **A cena extra UNCUT "The Night Before May"** (opcional).
+8. **A cena UNCUT "The Night Before May" (SC004B)**, dentro do episódio (N87).
 9. **Calendário:** segunda, 27 de outubro, para o calendário N70.
 
-Depois da aprovação: roteiro completo em inglês (V1), revisão no padrão de 6 dimensões e, se aprovada, o roteiro da cena extra.
+Depois da aprovação: roteiro completo em inglês (V1), **com a SC004B escrita dentro dele** (N87), e revisão no padrão de 6 dimensões.
