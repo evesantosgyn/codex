@@ -39,3 +39,20 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** o mesmo rosto do SH04; **a boca ainda sorrindo e os olhos parados** (o contraste é o plano); o olhar para o fundo da sala, à direita da tela, como no SH04; nada no pescoço, nos pulsos e nas mãos.
+
+**Correção usada no SH16 (mesmo chat):** "Keep everything exactly the same... Change ONLY her eyes and the direction of her gaze... the EYES must NOT smile: no crinkles at the corners... a blank fixed stare... Her gaze goes LEVEL... not up."
+
+## SH14 · Claire, médio, junto da maquete: o segundo flash, os olhos procurando
+
+- **O plano:** médio, 50 mm, Claire de pé ao lado da maquete. **Um segundo flash** acaba de estourar (a luz branca no rosto e na maquete). Ela ainda sorri para a foto e, por cima do ombro do fotógrafo, **procura alguém na sala**: os olhos já saíram da câmera.
+- **Anexar, nesta ordem:** `claire_REALISTA_28-anos_V01.png` (o rosto), `TSBU_S01E05_CO_SH04_KF_V01.png` (o mesmo momento e a cor) e `TSBU_S01E05_CO_SH06_KF_V01.png` (a maquete e o pavilhão, num plano mais aberto)
+
+```
+A real photograph, a film still, medium shot from the waist up, 50mm, inside the same sales pavilion as in the THIRD image, on a spring afternoon, seven years ago, with the same warm film color. CLAIRE, exactly the face of the woman in the FIRST image and the same woman as in the SECOND image: NO bangs, her forehead fully visible, long dark-brown wavy hair loose past her shoulders, brown eyes, strong straight dark eyebrows, clear skin with no freckles, wine-colored lipstick, small gold hoop earrings; the black blazer over a black top; no necklace, no watch, no rings. She stands alone beside the large white architectural model of white apartment buildings and tiny trees on the wooden counter, her body turned toward the camera for a photograph, her hands loosely together in front of her. A camera FLASH has just gone off: a brief hard white light on her face, her blazer and the white model, brighter than the daylight. She is still SMILING for the photograph, but her EYES have left the camera: they look past it, to the right of the frame, searching the far back of the room for someone.
+Behind her: the tall windows with green spring trees, a warm lamp; a few blurred guests in suits holding champagne glasses.
+Light: soft warm spring daylight from the windows, plus the white burst of the flash from the front.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; natural skin texture with pores, real hair; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
+
+**O que vou conferir:** o rosto do SH04; **o flash** (a luz branca de frente, sem deixar o rosto estourado); o sorriso ainda para a foto e **os olhos procurando à direita**; a maquete branca igual à da V202; as mãos sem anel e os pulsos sem relógio.
