@@ -47,3 +47,19 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o mesmo celular do EP04; o mármore e a luz cinza do SH01; os textos letra a letra ("7:02", "Monday", "Olivia", "Saturday, 7:48 PM"); nenhuma prévia da mensagem; nada mais legível.
+
+## SH03 · Claire, close, os olhos descem para o celular (serve também ao SH08)
+
+- **O plano:** close, 85 mm, câmera parada. Claire de pé, a xícara de espresso perto da boca, ainda sem beber; **os olhos baixam para o celular** no mármore (fora do quadro, embaixo) e ficam. Contida, sem lágrima. A luz cinza da janela de lado. O mesmo close serve ao SH08 (o fôlego depois de não responder).
+- **Chat:** o mesmo do SH01 (o chat de Claire).
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `claire_REALISTA_corpo-segunda_V01.png` (a roupa) e `TSBU_S01E05_SC001_SH01_KF_V01.png` (a cozinha e a luz)
+
+```
+A real photograph, a film still, a close-up, 85mm, static camera, in the kitchen of the THIRD image at 7 a.m. on an overcast Monday. CLAIRE, exactly the face of the woman in the FIRST image, the same person: curtain bangs, dark-brown wavy hair loose, brown eyes, strong dark eyebrows, clear skin with no freckles, wine-colored lipstick, small gold hoop earrings; wearing the clothes of the SECOND image: the charcoal wool coat buttoned, the high collar of the black turtleneck, the small dark-red teardrop pendant on a thin gold chain. She holds a small white espresso cup close to her lips with her right hand, not drinking yet. Her eyes lower to her phone lying on the marble below the frame, and stay there: a contained, still face, her lips closed, a faint tension between her eyebrows; no tears, no smile.
+Behind her, soft and out of focus: the dark wood cabinets, the glass pendant lights switched off, the grey window light.
+Light: cold, soft, grey daylight from the windows at the side, shaping her face gently; no warm light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain; natural skin texture with pores, real hair with flyaways; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere.
+```
+
+**O que vou conferir:** o rosto da V02 (franja, sobrancelhas, batom vinho, sem sardas); a xícara perto da boca, na mão direita (sem relógio); os olhos baixos, contida; o casaco abotoado, a gola alta, o pingente; a luz cinza; nada legível.
