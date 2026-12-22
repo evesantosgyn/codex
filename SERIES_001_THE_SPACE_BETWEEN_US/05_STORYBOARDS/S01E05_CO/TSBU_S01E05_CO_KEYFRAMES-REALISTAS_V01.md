@@ -116,3 +116,17 @@ LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an
 ```
 
 **O que vou conferir:** a ponta do dedo encostada **no** botão, sem afundar; a mesma câmera do SH08; sem anel, sem relógio; o punho da jaqueta cor de areia; nenhuma marca ou número na câmera.
+
+## SH12 · POV de Olivia: Claire rindo, a mão de Hollis no ombro dela
+
+- **O plano:** o que Olivia vê depois de baixar a câmera, de longe, 135 mm, câmera levemente na mão, **por entre cabeças e ombros desfocados** de convidados em primeiro plano. Claire de perfil três quartos, rindo, iluminada, sem saber que é olhada; **a mão de Hollis no ombro dela**, com o anel de sinete dourado.
+- **Anexar, nesta ordem:** `claire_REALISTA_28-anos_V01.png` (o rosto), `TSBU_S01E05_CO_SH04_KF_V01.png` (Claire rindo, a roupa, a cor) e `TSBU_S01E05_CO_SH06_KF_V01.png` (Hollis, a maquete)
+
+```
+A real photograph, a film still, a long-lens shot, 135mm, slightly handheld, seen from far across a crowded sales pavilion on a spring afternoon, seven years ago, in the same warm film color as the SECOND image. In the foreground, out of focus, the dark shoulders and the back of the heads of two guests in suits frame the shot on the left and right, leaving a gap in the middle. Through the gap, in sharp focus: CLAIRE, exactly the face of the woman in the FIRST image and the same woman as in the SECOND image, NO bangs, long dark-brown wavy hair, wine-colored lipstick, gold hoops, the black blazer over a black top, seen in three-quarter profile, LAUGHING, her head slightly tilted, lit by the warm daylight, unaware she is being watched. Beside her, partly cut by the frame, the silver-haired, grey-bearded man in the navy jacket from the THIRD image: only his shoulder, his arm and his hand are visible; his hand rests on Claire's shoulder, a gold signet ring on his finger. Behind them, the edge of the white architectural model and the tall windows with spring trees.
+Light: soft warm spring daylight; Claire's face bright; the foreground heads darker.
+
+LOOK: a real photograph, a memory, a still from a film shot on 35mm film with an ARRI camera; warm nostalgic color, slightly lifted blacks, soft film grain; compressed long-lens perspective, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No text anywhere, no readable signs, logos or brands.
+```
+
+**O que vou conferir:** o rosto de Claire igual ao do SH04, rindo; **a mão de Hollis no ombro dela, com o anel de sinete**; as cabeças desfocadas em primeiro plano; o rosto de Hollis fora do quadro ou cortado; a lente longa (o fundo comprimido).
