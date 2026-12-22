@@ -163,3 +163,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mão esquerda com o relógio segurando o casaco aberto, do mesmo lado do SH09; o celular apagado e a carta creme juntos no bolso; os dedos da mão direita só encostando na carta; a gola alta preta e o pingente; a luz cinza (sem o abajur quente do EP04); nada escrito à vista.
+
+## SH11 · Médio: o último gole
+
+- **O plano:** médio, 50 mm, câmera parada, de frente, na ponta da ilha (o eixo do SH01, mais perto). **O celular já não está no mármore** (está no bolso). Claire bebe o resto do espresso **num gole só**: a xícara inclinada nos lábios, a cabeça um pouco para trás, os olhos fechados; o pires na mão esquerda (com o relógio). Cansada, fechada. Depois, no vídeo, ela pousa a xícara.
+- **Chat:** o mesmo do SH01 (o chat de Claire).
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `claire_REALISTA_corpo-segunda_V01.png` (a roupa) e `TSBU_S01E05_SC001_SH01_KF_V01.png` (a cozinha, a luz e a pose)
+
+```
+A real photograph, a film still, a medium shot from the waist up, 50mm, static camera, from the front, at the near corner of the marble island in the kitchen of the THIRD image, the same cold grey Monday-morning light, the pendant lights off. CLAIRE, exactly the face of the woman in the FIRST image (curtain bangs, strong dark eyebrows, wine-colored lipstick, gold hoops), wearing exactly the clothes of the SECOND image: the long charcoal wool coat buttoned, the black turtleneck, the red teardrop pendant.
+She drinks the rest of her espresso in one swallow: the small white cup tilted at her lips in her RIGHT hand (no watch, no ring), her head tipped back slightly, her eyes closed; her LEFT hand, with the silver watch with the white dial and black strap, holds the white saucer low, near the marble. A tired, closed face. The marble island in front of her is empty: NO phone on it; the bronze bowl of green apples further along the island.
+Behind her, soft and out of focus: the dark cabinets, the espresso machine, the grey window with the city.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain; natural skin texture, real wool. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin. 16:9. No text anywhere, no logos.
+```
+
+**O que vou conferir:** o rosto da V02; a xícara na mão direita, inclinada nos lábios, os olhos fechados; o pires na mão esquerda, com o relógio; **nenhum celular no mármore**; o casaco abotoado; a cozinha e a luz do SH01.
