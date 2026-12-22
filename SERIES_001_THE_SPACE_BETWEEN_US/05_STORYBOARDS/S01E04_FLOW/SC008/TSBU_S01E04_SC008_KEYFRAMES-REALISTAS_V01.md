@@ -97,3 +97,18 @@ Light: the screen glows cold white-blue in a dark room; a faint warm reflection 
 
 LOOK: a real photograph of a real screen, a still from a film shot on 35mm film with an ARRI camera; slight screen texture, natural reflections, muted colors, soft film grain, shallow depth of field so the article text stays soft. NOT a 3D render, NOT a flat screenshot, no HDR. 16:9. The ONLY readable text is "Hollis Whitcombe" in the search field: all headlines and article text blurred and unreadable; no logos or brands, no browser or site names.
 ```
+## SH08 · Insert da tela: a foto do anúncio e a legenda
+
+- **O plano:** insert da tela, 85 mm: um artigo aberto com a foto de arquivo do anúncio (V202) e, embaixo, a legenda exata (V152): **Whitcombe Development Group names Claire Bennett, 28, lead architect of Harlow Yards.** e a data **May 6** (sem ano). Só a legenda e a data legíveis.
+- **Anexar, nesta ordem:** `TSBU_S01E04_SC008_SH07_KF_V01.png` (a tela, o navegador, a luz) e `S01E04_PROP_FOTO-ANUNCIO_V02.png` (a foto do anúncio, a imagem exata que aparece no artigo)
+
+```
+A real photograph, a film still, insert, 85mm, close on the same laptop screen as in the FIRST image, at night. The browser now shows one opened news article: in the middle of the page, a large archive photo that is EXACTLY the SECOND image, unchanged, the same people, the same faces, the same framing. Directly under the photo, a caption in a clean dark serif font, sharp and readable, EXACTLY this text and nothing more:
+Whitcombe Development Group names Claire Bennett, 28, lead architect of Harlow Yards.
+Above the photo, small, a date line that reads EXACTLY:
+May 6
+Everything else on the page (the headline above, the body text below, menus) is soft and blurred, NOT readable. A sliver of the laptop bezel at the edges.
+Light: the screen glows cold white-blue in a dark room; a faint warm reflection of a desk lamp on the glass.
+
+LOOK: a real photograph of a real screen, a still from a film shot on 35mm film with an ARRI camera; slight screen texture, natural reflections, muted colors, soft film grain, shallow depth of field with the focus on the photo and the caption. NOT a 3D render, NOT a flat screenshot, no HDR. 16:9. The ONLY readable text is the caption and "May 6": no year, no other words, no logos or brands, no browser or site names.
+```
