@@ -1,6 +1,6 @@
 # S01E05 SC001 "Unread" — Decupagem cinematográfica
 
-2026-12-22 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), o calendário do EP05 (segunda, 27 de outubro, encoberto, ~11 °C), a cozinha de Claire (EP01, V18, V20, V21, V33), Claire realista de hoje (`claire_REALISTA_retrato_V02.png`), o celular e a carta da SC008 do EP04, texto em tela (V152) · **keyframes no ChatGPT** · **PROPOSTA, para aprovação**
+2026-12-22 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), o calendário do EP05 (segunda, 27 de outubro, encoberto, ~11 °C), a cozinha de Claire (EP01, V18, V20, V21, V33), Claire realista de hoje (`claire_REALISTA_retrato_V02.png`), o celular e a carta da SC008 do EP04, texto em tela (V152) · **keyframes no ChatGPT** · **APROVADA (N91, Evelin, 2026-12-22)**
 
 ## A cena
 
