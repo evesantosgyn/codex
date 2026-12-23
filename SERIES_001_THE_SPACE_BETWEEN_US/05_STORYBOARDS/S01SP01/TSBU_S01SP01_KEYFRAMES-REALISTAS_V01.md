@@ -211,3 +211,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Claire à esquerda e Olivia à direita (o eixo); os rostos do SH05 e do SH04; a mão de Olivia no rosto de Claire, o polegar no queixo; as testas encostadas, os olhos fechados, o instante antes do beijo; as mãos de Claire no suéter; a bola ao lado dos rostos.
+## SC003-SH12 · O beijo, close (o segundo beijo)
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH11_KF_V01.png` (as duas, o beijo, a luz)
+
+```
+A real photograph, a close-up film still, 16:9, 85mm lens, shallow depth of field, static camera at their eye level, the same two women, the same faces, hair, sweaters, earrings, the same warm Christmas tree light and the same film look as the attached image, but closer: framed tight on their two faces in profile, Claire on the LEFT, Olivia on the RIGHT. They are KISSING now, a slow, deep, tender second kiss, eyes closed, Olivia's hand still on Claire's jaw; Claire's fingers curled into the moss-green knit of Olivia's sweater at her collarbone. The soft lights of the tree pass across their cheeks and in warm out-of-focus bokeh all around them; a single strand of Olivia's blonde hair falls between their faces. Intimate, unhurried, completely in love.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** os mesmos rostos e figurinos do SH11; Claire à esquerda, Olivia à direita; o beijo de fato, lento; os dedos de Claire no suéter verde-musgo; a luz da árvore passando nos rostos.
