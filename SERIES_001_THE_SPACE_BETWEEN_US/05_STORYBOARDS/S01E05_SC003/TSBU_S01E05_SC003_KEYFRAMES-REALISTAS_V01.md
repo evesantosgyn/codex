@@ -251,3 +251,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o ombro, a nuca prateada e o copo de Hollis desfocados à ESQUERDA; Olivia nítida no fundo, a câmera no olho apontada para ele; June ao lado; as duas de capacete; o andaime e a lâmpada; a luz branca.
+## SH19 · Olivia, médio, de longe: baixa a câmera
+
+- **O plano:** médio (da cintura para cima), **135 mm**, câmera parada, de longe, do lado de Hollis. **Olivia acabou de baixar a câmera do olho**: a câmera preta à altura do peito, nas duas mãos, ainda ligada. **O rosto descoberto**, olhando para Hollis, **à ESQUERDA do quadro**. **Pega**: os olhos um pouco mais abertos, a boca entreaberta, o corpo parado; não sorri. Capacete branco, o coque, **a pinta no queixo visível**. June fora de foco na borda direita, ou fora de quadro. Atrás, desfocados, o andaime, a escada e a lâmpada quente.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `olivia_REALISTA_corpo-L1_V01.png` (o rosto e a pinta), `TSBU_S01E05_SC003_SH02_KF_V01.png` (Olivia, a câmera e o fundo) e `TSBU_S01E05_SC003_SH18_KF_V01.png` (o lugar e a luz)
+
+```
+A real photograph, a film still, a medium shot from the waist up, 135mm long lens, static camera, from far across the old brick factory hall of the THIRD image. OLIVIA, exactly the woman of the FIRST image, the same face and the small mole on her chin, her dark-blonde wavy hair in a messy bun under a WHITE hard hat, the olive-green open jacket over the black top, the green canvas bag across her body, as in the SECOND image. She has JUST LOWERED the small black video camera from her eye: she holds it in both hands at chest height, still on. Her face is now uncovered, turned toward someone far away on the LEFT of the frame: CAUGHT. Her eyes a little wider, her lips slightly parted, her body suddenly still; no smile; a jolt she is trying not to show.
+At the RIGHT edge of the frame, soft and out of focus, a bit of June's beige shirt and clipboard. Behind Olivia, soft: the metal scaffolding, the aluminium ladder, the red brick, the warm blur of the work lamp.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; long-lens compression, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logo on the camera.
+```
+
+**O que vou conferir:** o rosto da V214 e a pinta; o coque sob o capacete; a câmera baixada à altura do peito; os olhos para a ESQUERDA; a cara de pega, sem sorriso; June desfocada na borda; o fundo do SH02; a luz branca.
