@@ -129,3 +129,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma sala da V222, no mesmo ângulo; as duas pequenas no quadro, no tapete diante da árvore; Claire à esquerda, sem franja, de suéter creme; Olivia à direita, de suéter verde-musgo, com sardas; os dois presentes entre elas; a luz só da árvore.
+## CO-SH02 (= SC003-SH18) · Insert: a mão de Olivia pendura a bola
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH01_KF_V01.png` (a árvore e a luz); (2) `S01SP01_PROP_BOLA-NEGATIVO_V01.png` (a bola)
+
+```
+A real photograph, a close-up insert film still, 16:9, 100mm macro lens, shallow depth of field, static camera: a branch of the same small Christmas tree as the FIRST image, with its warm white fairy lights glowing out of focus around it, the same warm light and the same film look. A young woman's hand, slender fingers with no rings, the cuff of a moss-green knit sweater at the wrist, enters from the RIGHT and hangs EXACTLY the bauble of the SECOND image on the branch: the same clear thin glass, the same gold cap and loop, the same red thread, and inside the same 35mm film negative strip rolled in a loose spiral, its four frames dark and NOT readable. The film strip inside catches the light of the tree. Behind, out of focus, the window with snow and a few city lights.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** a mesma bola da V216 (vidro, tampa, fio vermelho, negativo ilegível); a mão sem anéis, com o punho verde-musgo, entrando pela direita; as luzes da árvore desfocadas.

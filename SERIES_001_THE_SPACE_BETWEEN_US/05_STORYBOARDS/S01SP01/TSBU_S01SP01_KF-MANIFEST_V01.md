@@ -22,3 +22,4 @@ Decupagem aprovada (N96). Prompts: `TSBU_S01SP01_KEYFRAMES-REALISTAS_V01.md`. Pa
 
 | Plano | Arquivo | Data | Observações | SHA-256 |
 |---|---|---|---|---|
+| SC003-SH01 (= CO-SH01) | `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_SC003_SH01_KF_V01.png` | 2026-12-23 | A sala da V222; as duas no tapete diante da árvore, ombro com ombro; Claire à esquerda (suéter creme, meias, sem franja, argolas aceitas), Olivia à direita (verde-musgo, descalça); dois presentes; a bola na árvore. Aceito: o rosto de Claire mais suave que a ref. aos 28 (reforçar as sobrancelhas nos closes). ChatGPT, uma passagem, chat novo. Sem retoque | `3d3f50037f21edd0d2ded04a27ed7443773d7e5d10e6cc76391895d39383a8cf` |
