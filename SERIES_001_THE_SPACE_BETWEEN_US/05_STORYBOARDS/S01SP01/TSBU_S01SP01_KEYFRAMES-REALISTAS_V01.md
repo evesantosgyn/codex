@@ -255,3 +255,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mão sem anéis com o punho verde-musgo, entrando pela esquerda; o mesmo cartão (o papel, a borda rasgada) **virado para baixo, sem nada visível**; os outros cartões desfocados atrás.
+## SC003-SH16 · Close a dois no sofá: "Promise me next year."
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH13_KF_V01.png` (o sofá, a manta, as posições); (2) `TSBU_S01SP01_SC003_SH12_KF_V01.png` (os rostos de perto)
+
+```
+A real photograph, a close two-shot film still, 16:9, 85mm lens, shallow depth of field, static camera at their eye level, the same two women, the same sofa, the same chunky knit throw and the same warm Christmas light and film look as the FIRST image, now much closer: OLIVIA on the LEFT, reclined on the patterned cushions, her moss-green sweater, dark-blonde hair spread on the cushion; CLAIRE on the RIGHT, lying on Olivia's chest under the throw, her cheek on Olivia's collarbone, long dark wavy hair, no bangs, cream sweater, the faces EXACTLY those of the SECOND image. Claire's eyes are half closed, heavy with sleep, a soft drowsy smile, her lips just parted, speaking very quietly; Olivia's hand rests in Claire's hair, her chin near Claire's forehead, her own eyes open, looking down at her. The tree lights glow in warm bokeh behind them; the little lit window of the balsa house makes a tiny warm spot out of focus at the bottom of the frame.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** Olivia à esquerda, Claire à direita (como no SH13); os rostos do SH12; Claire meio adormecida, falando baixinho; a mão de Olivia no cabelo; Olivia de olhos abertos, olhando para ela; a manta e as luzes.
