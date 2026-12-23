@@ -37,3 +37,19 @@ LOOK: a real photograph, shot on 35mm film with an ARRI camera; neutral natural 
 ```
 
 **O que vou conferir:** o rosto e a pinta do retrato; o coque bagunçado; a jaqueta verde-oliva aberta sobre a blusa preta; a calça cargo e as botas; a bolsa verde; sem anéis e sem relógio; o fundo cinza da V199.
+## Passo 1 · June no L2, corpo inteiro realista
+
+- **A foto:** corpo inteiro, de pé, de frente, fundo cinza neutro de estúdio, como a V201. **O rosto do retrato realista V02**; o cabelo castanho-escuro liso **na altura da clavícula, solto**; **o look L2 (EP02)**: a camisa-jaqueta bege de sarja, aberta, sobre a camiseta branca; a calça cargo preta; os tênis brancos; **o crachá no cordão preto** (sem texto legível); a prancheta na mão esquerda. Nada verde-oliva.
+- **Chat:** novo.
+- **Anexar, nesta ordem:** `june_REALISTA_retrato_V02.png` (o rosto), `june_REALISTA_corpo-sabado_V01.png` (o corpo, a pose e o fundo) e `S01E02_LOOK_JUNE_V01.png` (a roupa do L2)
+
+```
+A real photograph, a full-length studio portrait, standing, facing the camera, on the same plain neutral grey studio background and in the same soft even light as the SECOND image, like a casting photo.
+JUNE, exactly the face of the woman in the FIRST image, the same person: the same eyes, brows, nose and mouth; the same body and posture as in the SECOND image. Her dark-brown, almost black, straight hair worn loose, at collarbone length, soft layers.
+Wardrobe, exactly the outfit of the woman in the THIRD image (copy only the clothes, NOT that face): a beige cotton twill overshirt worn OPEN over a plain white crew-neck T-shirt; black cargo trousers; white sneakers; an ID badge on a black lanyard around her neck, the badge blank, nothing readable on it. A brown clipboard held in her LEFT hand, its paper blank. A small silver watch on her left wrist. Nothing olive-green.
+A calm, level, practical face; a hint of dry irony in the eyes.
+
+LOOK: a real photograph, shot on 35mm film with an ARRI camera; neutral natural colors, soft grain, natural skin texture with pores; NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. Vertical 2:3. No readable text, no logos or brands.
+```
+
+**O que vou conferir:** o rosto da V02; o cabelo liso solto na clavícula; a camisa-jaqueta bege aberta sobre a camiseta branca; a calça cargo preta e os tênis brancos; o crachá sem texto; a prancheta; nada verde-oliva; o fundo cinza da V201.
