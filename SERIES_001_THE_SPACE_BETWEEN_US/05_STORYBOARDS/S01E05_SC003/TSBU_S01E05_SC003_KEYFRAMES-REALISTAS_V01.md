@@ -221,3 +221,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto do SH07; os olhos para a DIREITA, na altura dos olhos; o copo na mão DIREITA com o anel; o sorriso pequeno de boca fechada, sincero; o fundo do SH07; a luz branca.
+## SH17 · Hollis, médio, de lado: ergue o copo
+
+- **O plano:** médio (da cintura para cima), 50 mm, câmera parada, **Hollis de perfil, olhando para a DIREITA do quadro**, para o fundo do salão, onde está a câmera de Olivia. Ele repara nela e **ergue o copo de café na mão direita** (o anel), à altura do rosto, num brinde simpático e à vontade, o sorriso largo de anfitrião. Sem capacete. **Claire fora de quadro.** Atrás, desfocados, o tijolo, as colunas e as janelas em arco.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH12_KF_V01.png` (o rosto, o copo e o anel) e `TSBU_S01E05_SC003_SH01_KF_V01.png` (o salão e a luz)
+
+```
+A real photograph, a film still, a medium shot from the waist up, 50mm lens, static camera at eye level, inside the old brick factory hall of the SECOND image. HOLLIS, exactly the man of the FIRST image, the same face (silver hair, short almost white beard, light blue eyes), NO hard hat, the navy overcoat open, the white open-collar shirt. He is seen in PROFILE, facing the RIGHT of the frame, looking far across the hall toward the far end, where someone is filming him. He has just noticed the camera: he raises the brown paper coffee cup in his RIGHT hand up to face height toward it, a friendly, easy salute, like a toast, the gold signet ring on his hand; a broad, genial, host's smile, completely at ease.
+Behind him, soft and out of focus: the red brick wall, the black cast-iron columns, the tall arched windows with grey daylight.
+Light: the flat, cold, white light of an overcast noon from the arched windows; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with real wrinkles; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logo on the cup.
+```
+
+**O que vou conferir:** o rosto do SH12; de perfil, olhando para a DIREITA; o copo erguido na mão DIREITA, o anel; o sorriso largo de anfitrião; sem capacete; sem Claire no quadro; a luz branca.
