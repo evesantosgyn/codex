@@ -64,3 +64,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mão esquerda virando a página com o relógio; a direita com o lápis no ar, sem relógio; sem anéis; cinco dedos em cada mão; as mangas cinza-chumbo; nada legível nas páginas.
+## SH05 · Claire, close, os olhos param (serve também ao SH12)
+
+- **O plano:** close, 85 mm, câmera parada, um pouco mais baixo que os olhos dela. Claire olhando para baixo, para o fichário (fora do quadro). **Os olhos pararam numa linha.** Uma ruga mínima entre as sobrancelhas, a boca fechada, o rosto imóvel: a dúvida virando golpe. Sem lágrima. O mesmo close serve ao SH12 (os olhos vão de uma folha à outra).
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `claire_REALISTA_corpo-segunda_V01.png` (a roupa) e `TSBU_S01E05_SC002_SH03_KF_V01.png` (a sala, o casaco e a luz)
+
+```
+A real photograph, a film still, a close-up, 85mm, static camera, slightly below her eye line, in the glass office of the THIRD image on an overcast Monday morning. CLAIRE, exactly the face of the woman in the FIRST image, the same person: curtain bangs, dark-brown wavy hair loose, brown eyes, strong dark eyebrows, clear skin, wine-colored lipstick, small gold hoop earrings; the high collar of the black turtleneck and the charcoal grey wool coat of the THIRD image, the small dark-red teardrop pendant on a thin gold chain. She looks DOWN at a page below the frame, and her eyes have STOPPED on one line: perfectly still, a tiny crease of doubt between her eyebrows, her lips closed, her breath held; the first moment of being hit by something she just read. No tears, no smile, no open mouth.
+Behind her, soft and out of focus: the floor-to-ceiling window with the grey Manhattan skyline; at the edge of the frame, the warm blur of the brass desk lamp.
+Light: cold, soft, grey daylight from the window at her side, shaping her face; a faint warm touch from the lamp on the other cheek.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto da V02 e a franja; os olhos baixos, parados; a ruga de dúvida, a boca fechada, sem lágrima; a gola alta preta, o casaco cinza-chumbo, o pingente vermelho; a janela cinza e a luminária desfocadas.
