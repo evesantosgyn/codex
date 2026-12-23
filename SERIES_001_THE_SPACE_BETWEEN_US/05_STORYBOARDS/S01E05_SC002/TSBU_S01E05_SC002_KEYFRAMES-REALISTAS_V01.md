@@ -50,3 +50,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02 e a franja; **o casaco cinza-chumbo** (não preto), abotoado; o lápis na mão direita, no ar, sem escrever; o relógio só no pulso esquerdo, sem anéis; a luminária acesa e a janela cinza; as páginas ilegíveis.
+## SH04 · Insert: as mãos no fichário
+
+- **O plano:** insert, 100 mm, câmera parada, de cima e um pouco de frente. As mãos de Claire no fichário aberto: **a mão esquerda (o relógio de mostrador branco) vira uma página**; a mão direita segura o lápis **parado, no ar**. As páginas do contrato com texto ilegível, as abas coloridas na borda. As mangas do casaco cinza-chumbo.
+- **Chat:** o mesmo do SH01.
+- **Anexar:** `TSBU_S01E05_SC002_SH03_KF_V01.png` (as mãos, o fichário, o casaco e a luz)
+
+```
+A real photograph, a film still, a close insert shot, 100mm, static camera, from above and slightly in front: CLAIRE's two hands on the open black ring binder of the FIRST image, on the dark walnut desk. Her LEFT hand, with the silver watch with a white dial and a black leather strap on that wrist, lifts the corner of a white page and turns it. Her RIGHT hand holds the wooden pencil still, its tip lifted above the page, not writing; her right wrist bare; NO rings on any finger. Five fingers on each hand, short natural nails, no nail polish. The cuffs of the charcoal grey wool coat and the black knit turtleneck at the wrists, exactly as in the FIRST image. The pages are a typed contract with lines of small text, all BLURRED and unreadable; the edges of the coloured divider tabs at the side.
+Light: cold, soft grey daylight from the windows; a small warm touch of the brass lamp from one side on the paper.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture, real paper and wool textures, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. No readable text anywhere: every line on the pages blurred, no logos or brands.
+```
+
+**O que vou conferir:** a mão esquerda virando a página com o relógio; a direita com o lápis no ar, sem relógio; sem anéis; cinco dedos em cada mão; as mangas cinza-chumbo; nada legível nas páginas.
