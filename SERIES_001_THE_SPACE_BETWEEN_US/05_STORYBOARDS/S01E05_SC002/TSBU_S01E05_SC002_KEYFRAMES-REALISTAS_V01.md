@@ -35,3 +35,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o texto letra a letra, com os dois pontos do meio (·); a etiqueta branca na lombada preta; a mesa de nogueira; a luminária quente e a luz cinza desfocadas; nada mais legível.
+## SH03 · Claire, médio, lendo (serve também ao SH07)
+
+- **O plano:** médio, 50 mm, câmera parada, dentro da sala, de frente para Claire, um pouco de lado. Ela lê o fichário aberto com método, **o lápis na mão direita, parado, sem escrever**; a mão esquerda (o relógio) na borda da página. Concentrada. Atrás dela, as janelas com o skyline cinza; a luminária de latão acesa no canto. O mesmo plano serve ao SH07 (ela para, não se mexe).
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `claire_REALISTA_corpo-segunda_V01.png` (a roupa e a cor do casaco) e `TSBU_S01E05_SC002_SH01_KF_V01.png` (a sala e a luz)
+
+```
+A real photograph, a film still, a medium shot, 50mm, static camera, inside the glass office of the THIRD image on an overcast Monday morning, facing CLAIRE across her dark walnut desk, slightly from the side. CLAIRE, exactly the face of the woman in the FIRST image, the same person: curtain bangs, dark-brown wavy hair loose, brown eyes, strong dark eyebrows, clear skin with no freckles, wine-colored lipstick, small gold hoop earrings, the small dark-red teardrop pendant on a thin gold chain over a black turtleneck. She wears exactly the coat of the SECOND image: a medium CHARCOAL GREY wool coat, clearly grey and lighter than the black turtleneck, buttoned. She sits reading the thick black ring binder lying open on the desk, methodically, the way an architect reads a plan; her eyes down on the page. In her RIGHT hand a wooden pencil, held still, its tip lifted ABOVE the page, not writing. Her LEFT hand rests on the edge of the page; on that LEFT wrist only, a silver watch with a white dial and a black leather strap; NO rings; her right wrist bare. Focused, composed, a calm professional face.
+On the desk: the brass desk lamp with a dome shade, switched ON, at the edge of the frame; a closed laptop; the vase of white flowers. Behind her, out of focus: floor-to-ceiling windows with the Manhattan skyline in flat grey morning light.
+Light: cold, soft, grey daylight from the windows behind and beside her; a small warm touch of the brass lamp on her hands and the pages.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture, real wool, paper and wood textures; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere: the pages of the binder blank or blurred, no logos or brands.
+```
+
+**O que vou conferir:** o rosto da V02 e a franja; **o casaco cinza-chumbo** (não preto), abotoado; o lápis na mão direita, no ar, sem escrever; o relógio só no pulso esquerdo, sem anéis; a luminária acesa e a janela cinza; as páginas ilegíveis.
