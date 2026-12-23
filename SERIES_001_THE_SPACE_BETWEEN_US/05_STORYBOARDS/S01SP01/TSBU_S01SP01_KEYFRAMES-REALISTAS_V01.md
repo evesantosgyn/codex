@@ -38,3 +38,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma casinha (formas, janelas, porta, fita); a madeira amarelada; o canto direito do telhado amassado; a janela amarela apagada; a fita desbotada; a luz fria da noite no parapeito.
+## Passo 1 · PROP 4 · A caixa de Natal
+
+- **O que é:** a caixa que Maya acha na prateleira de cima do armário. Fica aberta no chão da entrada na SC001 (SH05) e na SC002.
+- **Chat:** o mesmo da bola.
+- **Anexar:** `S01SP01_PROP_BOLA-NEGATIVO_V01.png` (a bola, que fica dentro da caixa, embrulhada)
+
+```
+A real photograph, a film still, 3:2 landscape, 50mm lens, seen from above at a steep angle: an old opened cardboard moving box on a pale wooden floor, its flaps open, the edges soft and worn, old yellowed packing tape still on one flap, a faint marker scribble on the side that is NOT readable. Inside the box, packed with care years ago: a tangle of tiny old Christmas fairy lights with green wire, a coil of tarnished silver tinsel garland, and several small ornaments each wrapped in crumpled old newspaper; the newspaper is grey and yellowed, its print too small and blurred to read. One small bundle of newspaper is half unwrapped and you can just see the gold cap and the clear glass of the bauble from the attached image peeking out. Flat, cool, overcast daylight from a window, no sun, soft shadows.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; cool, muted colors, soft grain, real cardboard and paper textures. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere, no logos, no people.
+```
+
+**O que vou conferir:** a caixa velha de mudança, com a fita amarelada e a escrita ilegível; as luzinhas, o festão prateado e os embrulhos de jornal ilegível; a bola aparecendo num embrulho meio aberto; a luz fria e encoberta do dia.
