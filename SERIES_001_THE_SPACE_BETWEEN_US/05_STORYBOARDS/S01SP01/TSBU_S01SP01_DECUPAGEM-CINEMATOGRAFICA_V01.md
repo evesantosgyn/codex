@@ -97,8 +97,8 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_<CENA>_SH##_KF_V01.p
 | SH01 | 4 s | Geral da sala · 24 mm | *Match cut* da bola: a mesma bola na árvore, agora vestida; a sala de sete anos atrás no escuro; a neve; **as duas no tapete diante da árvore**, pequenas | — | a música entra | SH01 |
 | SH02 | 5 s | As duas no tapete, médio a dois · 35 mm | Sentadas juntas, os dois presentes entre elas; Claire empurra o dela; Olivia desembrulha | ternura | o papel | SH02 |
 | SH03 | 4 s | Insert: a casinha nas mãos de Olivia · 100 mm | A mão de Claire entra e aperta o interruptor atrás: **a janelinha amarela acende** | — | um clique | SH03 |
-| SH04 | 4 s | Olivia aos 26, close · 85 mm | Olha a janela acesa. Depois para Claire (à **direita**) | EXP-O: encantada | OLIVIA: *"Is this our building?"* | SH04 |
-| SH05 | 4 s | Claire aos 28, close · 85 mm | Olha para Olivia (à **esquerda**) | ternura | CLAIRE: *"It's our window. Fourth from the left."* | SH05 |
+| SH04 | 4 s | Olivia aos 26, close · 85 mm | Olha a janela acesa. Depois para Claire (à **esquerda**: no SH01 e no SH02 Claire está à esquerda) | EXP-O: encantada | OLIVIA: *"Is this our building?"* | SH04 |
+| SH05 | 4 s | Claire aos 28, close · 85 mm | Olha para Olivia (à **direita**) | ternura | CLAIRE: *"It's our window. Fourth from the left."* | SH05 |
 | SH06 | 3 s | = SH04 | Gira a casinha nas mãos | comovida | OLIVIA: *"You made me a house."* | SH04 (reaproveitado) |
 | SH07 | 5 s | = SH05 | **Um tempo.** | séria, inteira | CLAIRE: *"I made you a place to come back to."* | SH05 (reaproveitado) |
 | SH08 | 3 s | = SH04 | Olivia **não consegue responder** por um segundo | comovida, culpa escondida | silêncio | SH04 (reaproveitado) |
