@@ -206,3 +206,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto do SH05; o copo nas duas mãos; os pulsos cobertos; os olhos para a ESQUERDA; a boca séria, sem sorriso; o mesmo fundo do SH05.
+## SH12 · Hollis, close: "I put your name in a room. The work did the rest."
+
+- **O plano:** close, 85 mm, câmera parada, Hollis de três quartos, **olhando para Claire, à DIREITA do quadro**. Sem capacete. **O copo de café na mão direita**, à altura do peito, **o anel de sinete visível**. **Sincero, caloroso, um pouco orgulhoso**: o sorriso pequeno e generoso de quem fez um favor e não quer crédito. Também serve para o SH14 e o SH15 (a expressão precisa aguentar as três falas).
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH07_KF_V01.png` (o rosto, o close e o fundo) e `TSBU_S01E05_SC003_SH10_KF_V01.png` (o copo e o lugar)
+
+```
+A real photograph, a film still, a close-up, 85mm lens, static camera at eye level, the same man, the same framing and the same background as the FIRST image: HOLLIS, the same face, silver hair, short almost white beard, light blue eyes, the deep laugh lines, NO hard hat, the navy overcoat and the white open-collar shirt. He now looks straight at someone just off-screen on the RIGHT of the frame, at eye level, no longer looking up. He holds one brown paper coffee cup from the SECOND image in his RIGHT hand at chest height, the gold signet ring on his ring finger visible. A sincere, warm, quietly proud expression: a small, generous, closed-mouth smile, his eyes kind and direct, a man who did a favor and does not want the credit; easy, fatherly, completely sure of himself.
+Behind him, soft and out of focus: the red brick, the tall arched windows with grey daylight, a black iron column, as in the FIRST image.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores and real wrinkles; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logo on the cup.
+```
+
+**O que vou conferir:** o rosto do SH07; os olhos para a DIREITA, na altura dos olhos; o copo na mão DIREITA com o anel; o sorriso pequeno de boca fechada, sincero; o fundo do SH07; a luz branca.
