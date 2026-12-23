@@ -50,3 +50,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a caixa velha de mudança, com a fita amarelada e a escrita ilegível; as luzinhas, o festão prateado e os embrulhos de jornal ilegível; a bola aparecendo num embrulho meio aberto; a luz fria e encoberta do dia.
+## Passo 1 · PROP 5 · O cartão "— H."
+
+- **O que é:** o cartão de Natal de Hollis, no aparador da sala de sete anos atrás, que Olivia vira para baixo na SC003 (SH14, SH15).
+- **Chat:** o mesmo da bola.
+- **Anexar:** `S01SP01_PROP_CASINHA-NOVA_V01.png` (a luz quente da noite de Natal)
+
+```
+A real photograph, a film still, 3:2 landscape, 100mm macro lens, shallow depth of field, the same warm Christmas-night light and the same film look as the attached image: a single thick folded greeting card, heavy cream-colored cotton paper with a deckled edge, standing open on a dark wooden sideboard among a few other blurred cards. At the top of the inside, a small blind-embossed letterhead crest, white on cream, so subtle that it CANNOT be read: no letters can be made out. Below, a few lines of elegant handwriting in dark blue fountain-pen ink that are too soft and out of focus to read, and at the bottom, in sharp focus, only a short signature: a long dash and a capital H, like "— H.". Warm light from the Christmas tree falls across it from the left; the rest is soft dark bokeh.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, real paper texture. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. Nothing readable except the dash and the H; no logos, no people.
+```
+
+**O que vou conferir:** o papel grosso cor de creme; o timbre em relevo ilegível; a escrita fora de foco; **só "— H." legível**; a luz quente da árvore.
