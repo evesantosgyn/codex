@@ -281,3 +281,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto do SH12; os olhos para longe, à DIREITA; os olhos um pouco estreitos e a cabeça inclinada, curioso; o sorriso quase sumido; sem capacete; o fundo do SH12; a luz branca.
+## SH21 · June, close de perfil: olha para Olivia
+
+- **O plano:** close de perfil, 85 mm, câmera parada. **June de perfil, virada para a ESQUERDA do quadro**, onde está Olivia (fora de quadro, ou só uma borda verde-oliva desfocada). **EXP-J-17, o desconforto:** os olhos vão de lado para Olivia, **o maxilar aperta um pouco**, as mãos continuam na prancheta. Ela sabe de alguma coisa. Capacete branco, o cabelo escuro liso solto, as argolas pequenas de ouro. Atrás, desfocados, o andaime e a lâmpada quente.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `june_REALISTA_retrato_V02.png` (o rosto), `TSBU_S01E05_SC003_SH02_KF_V01.png` (June de capacete, o look e o fundo) e `TSBU_S01E05_SC003_SH19_KF_V01.png` (o lugar, a luz e Olivia ao lado)
+
+```
+A real photograph, a film still, a close-up in PROFILE, 85mm lens, static camera at eye level, inside the old brick factory hall of the THIRD image. JUNE, exactly the woman of the FIRST image, the same face: straight dark hair loose at collarbone length under a WHITE hard hat, small gold hoop earrings, the beige open overshirt over the white T-shirt and the blank badge on the black lanyard, as in the SECOND image. She is seen in profile, facing the LEFT of the frame, where Olivia stands just beside her (at the left edge only a soft blur of olive-green jacket). June's eyes slide sideways to Olivia; a flicker of discomfort: her jaw tightens slightly, her lips pressed, her hands still holding the clipboard low; she knows something and is keeping it to herself.
+Behind her, soft and out of focus: the metal scaffolding, the red brick, the warm blur of the work lamp.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere: nothing on the badge or the clipboard.
+```
+
+**O que vou conferir:** o rosto da V02 de perfil; de perfil para a ESQUERDA; os olhos de lado para Olivia; o maxilar apertado, a boca fechada; capacete, argolas, camisa bege, crachá em branco; o fundo do SH02; a luz branca.
