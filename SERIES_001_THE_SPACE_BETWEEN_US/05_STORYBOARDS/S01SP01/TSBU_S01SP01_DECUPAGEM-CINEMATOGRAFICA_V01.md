@@ -1,5 +1,5 @@
 # S01SP01 "Another Time" (Especial de Natal) — Decupagem cinematográfica
-2026-12-23 · Showrunner GL AI · base: roteiro V1 aprovado (N95), escaleta (N94), uma versão só (N87), N83 (os beijos longos e os quadros de intimidade), V144 (a cor das lembranças), V151 (o apartamento de sete anos atrás), V160 (o quarto de Olivia). **Lançamento: 25 de dezembro.** Proposta para aprovação.
+2026-12-23 · Showrunner GL AI · base: roteiro V1 aprovado (N95), escaleta (N94), uma versão só (N87), N83 (os beijos longos e os quadros de intimidade), V144 (a cor das lembranças), V151 (o apartamento de sete anos atrás), V160 (o quarto de Olivia). **Lançamento: 25 de dezembro.** **APROVADA (N96, Evelin, 2026-12-23).**
 
 ## O especial
 **Domingo, 26 de outubro.** Maya acha a caixa de Natal no armário de Claire. Sozinha, Claire abre a caixa e lembra **o último Natal das duas**, sete anos atrás. À noite, Olivia, depois que June vai embora, tira da bolsa a casinha que Claire fez e a põe no parapeito.
