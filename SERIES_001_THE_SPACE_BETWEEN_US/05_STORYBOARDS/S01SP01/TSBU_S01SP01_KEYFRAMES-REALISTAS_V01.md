@@ -233,3 +233,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma sala da V222; as duas deitadas no sofá sob a manta, Claire no peito de Olivia; a casinha acesa sozinha na mesa de centro; a árvore e a neve; a luz só da árvore e da janelinha.
+## SC003-SH14 · Olivia no aparador, diante dos cartões
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `S01SP01_LOC_APTO-7ANOS_SALA-NATAL_V01.png` (a sala e o aparador à direita); (2) `TSBU_S01SP01_SC003_SH04_KF_V01.png` (o rosto e o figurino de Olivia); (3) `S01SP01_PROP_CARTAO-H_V01.png` (o cartão)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, static camera at standing eye level, in the same living room as the FIRST image, the same warm darkness and the same film look, by the dark wooden sideboard on the right of the room, near the lit Christmas tree, a few Christmas cards standing on it. OLIVIA at 26, EXACTLY the woman of the SECOND image, the same face, freckles, the small mole on her chin, dark-blonde hair loose and messy from the sofa, the moss-green knit sweater, barefoot, a folded spare knit blanket over one arm: she had got up to fetch it and has STOPPED in front of the cards. She stands in profile, facing the sideboard (toward the RIGHT of the frame), looking down at EXACTLY the cream card of the THIRD image standing open among the other cards; her face is still, the smile gone, a quiet guilt she cannot show, a held breath. The warm tree light falls on her from the left; behind her, out of focus on the left, the sofa in the dark.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. Nothing readable on the cards except perhaps the dash and the H.
+```
+
+**O que vou conferir:** o rosto de Olivia do SH04; o suéter verde-musgo, descalça, a manta no braço; o aparador com os cartões à direita; **o cartão cor de creme da V220** entre eles; a expressão parada, culpada, sem sorriso.
