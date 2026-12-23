@@ -357,3 +357,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o mesmo ponto de vista e a mesma porta do SH03; Hollis de costas saindo pelo vão; o sobretudo e o cabelo prateado; a porta começando a fechar; a luz cinza da rua; nada legível.
+## SH28 · Insert: o café cheio no cavalete
+
+- **O plano:** insert, 100 mm, câmera parada, de cima e de lado, **o tampo do cavalete com as plantas enroladas e abertas** (sem nada legível). **A mão de Claire pousa o copo de café cheio, com a tampa, sobre as plantas**, e os dedos estão soltando. **A manga do casaco cinza-chumbo e a gola alta preta cobrem o pulso** (o relógio não aparece). Sem anéis. Ela não bebeu.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` (o cavalete e as plantas), `TSBU_S01E05_SC003_SH11_KF_V01.png` (o copo e a manga) e `TSBU_S01E05_SC003_SH01_KF_V01.png` (a luz)
+
+```
+A real photograph, a film still, an insert close-up, 100mm lens, static camera, looking down at an angle at the wooden drafting table on sawhorses of the FIRST image: large architectural plan sheets, some rolled, one open and pinned flat, nothing readable on them, only faint blue lines. A woman's hand, CLAIRE's, slim, no rings, short natural nails, sets down the brown paper coffee cup with its white lid from the SECOND image on the open plan, the cup full and untouched; her fingers just letting go of it. The cuff of the charcoal grey wool coat and the black turtleneck sleeve cover her wrist completely.
+Background: soft and out of focus, an arched window with grey daylight and the red brick.
+Light: the flat, cold, white light of an overcast noon from the arched window beside the table; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real paper, wood and skin textures; very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere: nothing on the plans, no logo on the cup, no visible watch.
+```
+
+**O que vou conferir:** o cavalete e as plantas da referência; o copo de tampa branca pousado sobre a planta; os dedos soltando; a mão sem anéis; o pulso coberto, sem relógio; nada legível nas plantas; a luz branca.
