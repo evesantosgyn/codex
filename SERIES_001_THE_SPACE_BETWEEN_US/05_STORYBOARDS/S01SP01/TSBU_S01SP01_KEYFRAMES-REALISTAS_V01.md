@@ -359,3 +359,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma bola da V216 (a tampa dourada, o fio vermelho, a tira de negativo enrolada); **os quadros ilegíveis**; meio fora do jornal; a mão de Maya parada, com o anel e o punho caramelo; o festão e as luzinhas desfocados.
+## SC001-SH14 · Maya, close: a piada morre
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH06_KF_V01.png` (Maya ajoelhada, a luz); (2) `TSBU_S01SP01_SC001_SH13_KF_V01.png` (a bola no jornal)
+
+```
+A real photograph, a close-up film still, 16:9, 85mm lens, shallow depth of field, static camera at her eye level, the same woman MAYA kneeling by the same Christmas box as the FIRST image (short curly brown hair, freckles, gold hoops, the caramel coat collar over the navy hood), the same grey overcast Sunday light. The joke has died before it reached her mouth: her face has gone completely still and serious, the grin gone, her eyes lowered, looking DOWN at the glass bauble in the box below the frame, NOT at Claire; she understands something she was never told. At the bottom edge of the frame her hands, with the thin gold ring, slowly fold the yellowed newspaper back over EXACTLY the bauble of the SECOND image, wrapping it again. A quiet, tender, grown-up silence.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de Maya; o sorriso que sumiu, o rosto sério; **os olhos baixos, na bola, não em Claire**; as mãos com o anel embrulhando a bola de novo, na borda de baixo; a luz cinza.
