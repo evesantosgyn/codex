@@ -266,3 +266,13 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Olivia à esquerda, Claire à direita (como no SH13); os rostos do SH12; Claire meio adormecida, falando baixinho; a mão de Olivia no cabelo; Olivia de olhos abertos, olhando para ela; a manta e as luzes.
+## SC003-SH17 · Close de Olivia: "Next year."
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH16_KF_V01.png` (as duas, o sofá, a luz)
+
+```
+Keep EXACTLY the same woman OLIVIA of the attached image (blonde wavy hair, freckles, small mole on her chin, gold hoops, moss-green sweater), the same sofa, the same warm Christmas light and film look, but a single close-up of her face only, 85mm lens, shallow depth of field. Claire's dark hair is a soft out-of-focus shape at the bottom right of the frame, resting on her chest. Olivia's eyes are now OPEN, and she does NOT look down at Claire: she looks off-frame to the RIGHT, toward the lit Christmas tree, its warm lights reflected in her eyes. She says "Next year" very softly, almost without moving her lips; a promise she already knows she may not keep: love and a quiet ache in her face, her eyes glistening but no tears falling. A real 35mm film still, natural skin texture with pores, soft grain. No text.
+```
+
+**O que vou conferir:** o rosto de Olivia; os olhos abertos, olhando para a árvore à direita, não para Claire; a luz das luzinhas nos olhos; o amor e a dor contidos, sem lágrima caindo; o cabelo de Claire desfocado embaixo.
