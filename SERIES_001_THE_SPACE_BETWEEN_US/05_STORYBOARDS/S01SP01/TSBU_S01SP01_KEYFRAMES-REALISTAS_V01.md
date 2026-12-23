@@ -74,3 +74,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto e a franja da V02; o batom bem leve; as argolas e o pingente; o relógio só no pulso esquerdo; sem anéis; o suéter aveia e a calça grafite; descalça; a luz encoberta.
+## Passo 1 · LOCAÇÃO 1 · A sala de sete anos atrás, noite de Natal
+
+- **O que é:** a plate do CO e da SC003. A sala da V151, à noite, com a árvore pequena acesa junto à janela e a neve lá fora.
+- **Chat:** novo.
+- **Anexar:** (1) `S01_LOC_APTO-7ANOS_SALA_V01.png` (a sala); (2) `S01SP01_PROP_BOLA-NEGATIVO_V01.png` (a luz quente)
+
+```
+A real photograph, a wide film still, 16:9, 24mm lens, static camera at standing eye level: EXACTLY the same living room as the FIRST image, the same walls, the same windows, the same old sofa, the same rug and furniture in the same places, but on CHRISTMAS EVE AT NIGHT, seven years ago. A small real Christmas tree, about 1.5 m tall, stands near the window, simply decorated with warm white fairy lights, a few handmade ornaments and a little silver tinsel; its lights are the main light in the room, warm and soft, the same warm light as the SECOND image. Through the windows: night, the city lit in the distance, and fine snow falling, a little snow on the outside sill. The rest of the room is in soft darkness, warm shadows; a throw blanket on the sofa, a low coffee table, a sideboard by the wall with a few greeting cards standing on it. NO people.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, gentle halation around the small lights. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR, no fake bokeh overlay. No text anywhere.
+```
+
+**O que vou conferir:** a mesma sala da V151 (paredes, janelas, sofá, tapete); a árvore pequena junto à janela, como única luz forte; a neve fina e a cidade lá fora; o aparador com os cartões; sem pessoas.
