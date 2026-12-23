@@ -191,3 +191,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Hollis à ESQUERDA, Claire à DIREITA, de perfil; o café passando da mão direita dele (o anel) para a dela; ele caloroso, ela com o sorriso só de boca; os pulsos dela cobertos; ela de capacete, ele sem; a luz branca.
+## SH11 · Claire, close: "Did you recommend me to the foundation?"
+
+- **O plano:** close, 85 mm, câmera parada, Claire de três quartos, **olhando para Hollis, à ESQUERDA do quadro**. Capacete branco, a franja. **O copo de café nas duas mãos**, à altura do peito, sem beber; **os pulsos cobertos pelas mangas**. O sorriso educado se foi: **os olhos firmes nele, a boca séria**, a pergunta que ela ensaiou. Também serve para o SH13 e o SH16.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH05_KF_V01.png` (o rosto e o close) e `TSBU_S01E05_SC003_SH10_KF_V01.png` (o copo, o casaco, o lugar e a luz)
+
+```
+A real photograph, a film still, a close-up, 85mm lens, static camera at eye level, the same woman, the same framing and the same background as the FIRST image: CLAIRE, the same face, her long dark-brown wavy hair with bangs under the WHITE hard hat, wine-red lipstick, gold hoops, the red teardrop pendant, the black turtleneck and the charcoal grey coat. She now holds the brown paper coffee cup from the SECOND image in both hands at chest height, not drinking; the coat sleeves cover her wrists. Three-quarter view, she looks straight at someone just off-screen on the LEFT of the frame. The polite smile is GONE: her mouth is serious and still, her eyes steady and direct, a question she has rehearsed and is now asking, calm, controlled, a little cold.
+Behind her, soft and out of focus: the black iron column, the window with grey daylight, the red brick, as in the FIRST image.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logo on the cup, no visible watch.
+```
+
+**O que vou conferir:** o rosto do SH05; o copo nas duas mãos; os pulsos cobertos; os olhos para a ESQUERDA; a boca séria, sem sorriso; o mesmo fundo do SH05.
