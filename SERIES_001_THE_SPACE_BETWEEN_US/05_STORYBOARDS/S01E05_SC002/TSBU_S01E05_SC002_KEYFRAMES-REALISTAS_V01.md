@@ -122,3 +122,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a carta da fundação à direita, igual à do SH06, com a assinatura; a carta velha à esquerda, creme, gasta, meio dobrada, sem texto aparecendo; as duas folhas bem diferentes (nova e branca, velha e amarelada); a mão esquerda com o relógio, a direita sem nada; cinco dedos em cada mão.
+## SH10 · Insert de cima: as duas folhas lado a lado, o alto
+
+- **O plano:** insert de cima, 100 mm, câmera parada. **As duas folhas lado a lado na nogueira, o alto de cada uma.** À esquerda, **a carta velha já aberta e lisa**, a frente para cima, exatamente como a V153: o timbre **"WHITCOMBE" / "DEVELOPMENT GROUP"** em azul-marinho, **"April 28,"** e **"FINAL NOTICE TO VACATE"**, as dobras em cruz, o amarelado. À direita, o alto da carta da fundação no fichário: branca, nova, **o emblema e o nome da fundação desfocados**. Sem mãos.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `S01E04_PROP_CARTA_V01.png` (a carta velha com o texto exato), `TSBU_S01E05_SC002_SH06_KF_V01.png` (a carta da fundação) e `TSBU_S01E05_SC002_SH09_KF_V01.png` (a mesa e a posição das folhas)
+
+```
+A real photograph, a film still, a close insert shot from directly above, 100mm, static camera, on the dark walnut desk of the THIRD image in the cold grey morning light. Two letters side by side, only their TOP halves in the frame, no hands. On the LEFT, the old letter of the FIRST image, now unfolded and lying flat, face up, with its fold creases making a cross and its yellowed cream paper, its printed text EXACTLY as in the FIRST image, letter by letter: the navy-blue serif letterhead "WHITCOMBE" and below it "DEVELOPMENT GROUP" with the thin rule under it, the typed date "April 28," and the typed title "FINAL NOTICE TO VACATE"; the paragraph lines below blurred and unreadable. On the RIGHT, in the open black ring binder, the top of the crisp, bright white foundation letter of the SECOND image: the small round emblem and the foundation's name BLURRED and unreadable, the first lines blurred. The contrast between the old yellowed paper and the new white paper is clear.
+Light: cold, soft grey daylight from above; a small warm touch of the brass lamp from one side.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real old and new paper textures, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The ONLY readable text is "WHITCOMBE", "DEVELOPMENT GROUP", "April 28," and "FINAL NOTICE TO VACATE", spelled exactly; everything else blurred; no logos or brands.
+```
+
+**O que vou conferir:** os quatro textos da carta velha letra a letra (WHITCOMBE, DEVELOPMENT GROUP, April 28, FINAL NOTICE TO VACATE), iguais aos da V153; as dobras e o amarelado; o timbre da fundação desfocado; a folha branca nova à direita; sem mãos; nada mais legível.
