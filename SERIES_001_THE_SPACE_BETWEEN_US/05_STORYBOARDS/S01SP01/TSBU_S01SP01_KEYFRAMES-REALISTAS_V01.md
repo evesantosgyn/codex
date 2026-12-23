@@ -62,3 +62,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o papel grosso cor de creme; o timbre em relevo ilegível; a escrita fora de foco; **só "— H." legível**; a luz quente da árvore.
+## Passo 1 · LOOK · Claire em casa, domingo
+
+- **O que é:** o look de Claire no presente do especial (SC001, SC002, SC004). Em casa, num domingo sem sair.
+- **Chat:** novo.
+- **Anexar:** (1) `claire_REALISTA_retrato_V02.png` (o rosto); (2) `claire_REALISTA_corpo_V02.png` (o corpo e as joias)
+
+```
+A real photograph, a full-body film still, 2:3 portrait, 50mm lens, static camera at chest height. CLAIRE, exactly the woman of the FIRST image, the same face, the same body as the SECOND image: her long dark-brown wavy hair loose with her soft bangs, a very light wine-red lipstick, almost no other makeup; her small gold hoop earrings and the small red teardrop pendant on a fine gold chain; a thin gold watch ONLY on her LEFT wrist; no rings. She wears a soft, slightly oversized oatmeal-colored knit sweater, the sleeves pushed a little up her forearms, and good-quality dark charcoal-grey sweatpants; BAREFOOT on a pale wooden floor. She stands in her minimalist apartment kitchen with dark stone counters, holding a white coffee mug in both hands, looking just off camera, calm and contained, a Sunday at home. Flat, cool, overcast daylight from a large window, no sun.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; cool, muted colors, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** o rosto e a franja da V02; o batom bem leve; as argolas e o pingente; o relógio só no pulso esquerdo; sem anéis; o suéter aveia e a calça grafite; descalça; a luz encoberta.
