@@ -392,3 +392,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o contraplano do SH01 (da cozinha para a entrada); Claire de costas na ilha, em primeiro plano, a xícara ao lado; a porta fechada; a caixa sozinha no chão da entrada; o armário aberto; a luz cinza.
+## SC002-SH02 · Claire em pé diante da caixa, de baixo: para, olha, volta
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH17_KF_V01.png` (a entrada, a caixa, Claire); (2) `TSBU_S01SP01_SC001_SH02_KF_V01.png` (o rosto e o figurino de Claire)
+
+```
+A real photograph, a medium film still, 16:9, 35mm lens, static camera LOW, near the floor just beside the open cardboard Christmas box, looking UP at her, in the same apartment entrance and the same grey overcast Sunday light as the FIRST image. The edge of the open box with its tinsel in the near foreground at the bottom of the frame, slightly out of focus. CLAIRE, EXACTLY the woman of the SECOND image (dark wavy hair with bangs, the oatmeal knit sweater, charcoal sweatpants, barefoot, the watch on her LEFT wrist, the small red drop pendant), has stopped ONE STEP away from the box and stands looking down at it, her arms at her sides, her bare feet on the dark wood floor; her face closed and unreadable, holding her breath, about to turn back. The dark ceiling corner and the closed front door behind her.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** a câmera baixa, de junto da caixa, olhando para cima; a borda da caixa em primeiro plano; Claire em pé a um passo, olhando para a caixa; o rosto fechado; descalça; o relógio no pulso esquerdo; a entrada e a luz cinza.
