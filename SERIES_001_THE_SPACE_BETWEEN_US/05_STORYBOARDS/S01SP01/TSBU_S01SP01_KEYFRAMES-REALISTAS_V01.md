@@ -200,3 +200,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto do CO-SH03 (sobrancelhas grossas e retas); sem franja, sem batom; o suéter creme; **o olhar para a direita** (Olivia); a ternura séria, sem riso; o mesmo tamanho de quadro do SH04.
+## SC003-SH11 · O beijo junto à árvore, a dois (take A)
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH02_KF_V01.png` (as duas, os figurinos, a sala); (2) `TSBU_S01SP01_SC003_SH05_KF_V01.png` (o rosto de Claire); (3) `TSBU_S01SP01_SC003_SH04_KF_V01.png` (o rosto de Olivia)
+
+```
+A real photograph, a medium two-shot film still, 16:9, 50mm lens, static camera at standing eye level, in the same living room, the same warm Christmas tree light and the same film look as the FIRST image. The two women of the FIRST image stand close together right beside the lit Christmas tree, framed from the waist up: on the LEFT, CLAIRE at 28 with EXACTLY the face of the SECOND image, thick straight dark eyebrows, long wavy dark-brown hair, NO bangs, no lipstick, small gold hoops, the big cream knit sweater; on the RIGHT, OLIVIA at 26 with EXACTLY the face of the THIRD image, freckles, the small mole on her chin, dark-blonde hair loose, the moss-green knit sweater. Claire has just turned from the tree and found Olivia already there. Olivia's right hand holds Claire's face, her thumb resting on Claire's chin; their foreheads touch, eyes closed, noses almost touching, lips a breath apart, breathing together, the moment just before the kiss. Claire's hands hold the front of Olivia's sweater. The bauble with the film strip hangs on the branch beside their faces; the tree lights glow on their skin and in soft bokeh around them, the snowy window behind.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** Claire à esquerda e Olivia à direita (o eixo); os rostos do SH05 e do SH04; a mão de Olivia no rosto de Claire, o polegar no queixo; as testas encostadas, os olhos fechados, o instante antes do beijo; as mãos de Claire no suéter; a bola ao lado dos rostos.
