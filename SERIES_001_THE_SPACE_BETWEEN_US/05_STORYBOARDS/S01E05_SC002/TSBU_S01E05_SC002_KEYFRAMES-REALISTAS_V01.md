@@ -108,3 +108,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02 de três quartos; a mão esquerda abrindo a lapela, com o relógio; a direita tirando a carta creme dobrada, sem relógio nem anel; o celular ainda no bolso; o lápis largado na mesa; o casaco cinza-chumbo; nada legível.
+## SH09 · Insert de cima: ela desdobra a carta velha
+
+- **O plano:** insert de cima, 100 mm, câmera parada, a mesa de nogueira. À direita, **o fichário aberto na carta da fundação** (a folha branca do SH06, só a metade de baixo no quadro, a assinatura azul visível). À esquerda, **as mãos de Claire abrindo a carta velha** na mesa: a folha creme amarelada ainda meio dobrada, as marcas da dobra em cruz, o texto **ainda escondido pela dobra**. A mão esquerda com o relógio, a direita sem nada.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `S01E04_PROP_CARTA_V01.png` (a carta velha), `TSBU_S01E05_SC002_SH06_KF_V01.png` (a carta da fundação e o fichário) e `TSBU_S01E05_SC002_SH08_KF_V01.png` (as mãos, as mangas e a carta dobrada)
+
+```
+A real photograph, a film still, a close insert shot from directly above, 100mm, static camera, on the dark walnut desk in the cold grey morning light. On the RIGHT side of the frame, the open black ring binder of the SECOND image, showing the lower half of the crisp white foundation letter with the blue handwritten signature of the SECOND image. On the LEFT side, CLAIRE's two hands, with the charcoal grey wool sleeves and black knit cuffs of the THIRD image, are UNFOLDING the old cream-coloured letter of the THIRD image flat on the desk: the old yellowed paper of the FIRST image, still half folded, its fold creases making a cross, a coffee ring stain on one corner; its printed text still hidden inside the fold, nothing readable yet. Her LEFT hand wears the silver watch with a white dial and a black leather strap; her RIGHT wrist bare; NO rings. Five fingers on each hand, short natural nails, no polish.
+Light: cold, soft grey daylight from above; a small warm touch of the brass lamp from one side.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real old paper, new paper, wool and wood textures; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. No readable text anywhere except, if visible, the signature "Hollis Whitcombe" on the white letter; no logos or brands.
+```
+
+**O que vou conferir:** a carta da fundação à direita, igual à do SH06, com a assinatura; a carta velha à esquerda, creme, gasta, meio dobrada, sem texto aparecendo; as duas folhas bem diferentes (nova e branca, velha e amarelada); a mão esquerda com o relógio, a direita sem nada; cinco dedos em cada mão.
