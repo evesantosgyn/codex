@@ -1,0 +1,217 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E05 SC002 The File",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E05_SC002_SH01_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Através do vidro: a equipe chegando; Claire lê, de casaco"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E05_SC002_SH02_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A lombada: FACTORY CONVERSION · PHASE II · CULTURAL FOUNDATION"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E05_SC002_SH03_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Ela lê com método; o lápis que não usa"
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E05_SC002_SH04_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "As mãos: a esquerda vira a página; o lápis parado"
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E05_SC002_SH05_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Close: os olhos param numa linha"
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E05_SC002_SH06_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "A carta da fundação: \"...on the recommendation of Mr. Hollis Whitcombe.\""
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E05_SC002_SH03_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire não se mexe"
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E05_SC002_SH08_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Ela tira a carta velha do bolso de dentro"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E05_SC002_SH09_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Ela desdobra a carta velha ao lado da nova"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E05_SC002_SH10_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "As duas folhas lado a lado: WHITCOMBE · FINAL NOTICE TO VACATE"
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E05_SC002_SH11_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A mesma assinatura nas duas"
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E05_SC002_SH05_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Os olhos vão de uma folha à outra"
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E05_SC002_SH13_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "ASSISTENTE (V.O., interfone): \"Mr. Whitcombe called. He\u0027s stopping by the site at noon.\"",
+                         "cap":  "O interfone acende"
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E05_SC002_SH14_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "ASSISTENTE (V.O.): \"He\u0027s bringing coffee.\" / CLAIRE: \"Of course he is.\"",
+                         "cap":  "\"He\u0027s bringing coffee.\" / \"Of course he is.\""
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E05_SC002_SH08_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Ela dobra as duas folhas juntas e guarda no peito"
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SH16",
+                         "kf":  "TSBU_S01E05_SC002_SH01_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Através do vidro: lá fora a manhã; dentro, ela parada"
+                     }
+                 ],
+    "dur_total":  64,
+    "cortes":  "uma versão só (N87)",
+    "musica":  "nenhuma (o ato 1 não tem trilha; N92)"
+}
