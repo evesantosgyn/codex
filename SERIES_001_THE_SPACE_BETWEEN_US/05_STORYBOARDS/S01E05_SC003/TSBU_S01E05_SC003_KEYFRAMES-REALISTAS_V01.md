@@ -176,3 +176,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mão DIREITA dele com o anel no anelar; a mão ESQUERDA dela com o relógio no pulso esquerdo e sem anéis; o gesto de levantar a mão dele do ombro; o casaco cinza-chumbo e a manga azul-marinho; mãos com cinco dedos certos; nada legível.
+## SH10 · Os dois, frente a frente: o café
+
+- **O plano:** médio, 50 mm, câmera parada, de lado, os dois de perfil frente a frente. **Hollis à ESQUERDA, Claire à DIREITA**, um passo entre eles. **Ele não repara** no gesto dela: sorri, caloroso, e **estende um dos cafés** com a mão direita (o anel); o outro copo na mão esquerda. **Ela pega o copo** com o sorriso educado, contido. Claire de capacete branco; Hollis sem. **Os pulsos dela cobertos pelas mangas do casaco** (o relógio não aparece).
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH04_KF_V01.png` (Hollis), `TSBU_S01E05_SC003_SH05_KF_V01.png` (Claire) e `TSBU_S01E05_SC003_SH01_KF_V01.png` (o salão e a luz)
+
+```
+A real photograph, a film still, a medium shot, 50mm lens, static camera at eye level, side view, inside the old brick factory hall of the THIRD image. HOLLIS on the LEFT of the frame, exactly the man of the FIRST image (silver hair, short almost white beard, the navy overcoat open, white open-collar shirt, NO hard hat), and CLAIRE on the RIGHT of the frame, exactly the woman of the SECOND image (long dark-brown wavy hair with bangs under a WHITE hard hat, wine-red lipstick, gold hoops, the charcoal grey wool coat), facing each other in profile, one step apart. Hollis, oblivious, beaming, warm, holds out one brown paper coffee cup to her with his RIGHT hand, the gold signet ring visible; the other cup in his left hand. Claire takes the cup, her fingers on it, with the polite closed-mouth smile of the SECOND image, her eyes not smiling; the long sleeves of her coat cover her wrists.
+Behind them, soft: the black iron columns, the long hall, the scaffolding with the warm work lamp far away.
+Light: the flat, cold, white light of an overcast noon from the arched windows; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logos on the cups, no visible watch.
+```
+
+**O que vou conferir:** Hollis à ESQUERDA, Claire à DIREITA, de perfil; o café passando da mão direita dele (o anel) para a dela; ele caloroso, ela com o sorriso só de boca; os pulsos dela cobertos; ela de capacete, ele sem; a luz branca.
