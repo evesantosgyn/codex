@@ -50,3 +50,4 @@ Decupagem aprovada (N96). Prompts: `TSBU_S01SP01_KEYFRAMES-REALISTAS_V01.md`. Pa
 | SC001-SH17 (= SC002-SH01) | `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_SC001_SH17_KF_V01.png` | 2026-12-23 | Geral da cozinha para a entrada: Claire de costas na ilha em primeiro plano, a xícara ao lado; a porta fechada; a caixa sozinha no chão da entrada, **à esquerda**. Aceito: o corredor mais comprido que no SH01. ChatGPT, uma passagem, no chat do presente. Sem retoque | `144fe7e6de70c8ec87191058c4bc64a6de52a8c1e4ddd9554e9d19e188311413` |
 
 **SC001 completa: 9 keyframes novos.**
+| SC002-SH02 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_SC002_SH02_KF_V01.png` | 2026-12-23 | Câmera baixa junto da caixa; Claire em pé a um passo, descalça (pés conferidos no zoom), olhando para a caixa, rosto fechado; relógio no pulso esquerdo. ChatGPT, uma passagem, no chat do presente. Sem retoque | `1503b458a9c8d4c575e91e7f81fd3838b9a215c6c12c3ff64b7ef58f6f8ebf85` |

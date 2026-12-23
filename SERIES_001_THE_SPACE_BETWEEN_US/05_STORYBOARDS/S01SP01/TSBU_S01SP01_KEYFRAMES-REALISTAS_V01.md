@@ -403,3 +403,13 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a câmera baixa, de junto da caixa, olhando para cima; a borda da caixa em primeiro plano; Claire em pé a um passo, olhando para a caixa; o rosto fechado; descalça; o relógio no pulso esquerdo; a entrada e a luz cinza.
+## SC002-SH03 · Claire na ilha: as mãos espalmadas, respira
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH02_KF_V01.png` (Claire na ilha, a cozinha, a luz)
+
+```
+Keep EXACTLY the same woman CLAIRE, the same face with bangs, the same oatmeal knit sweater, pendant, hoops, watch on her LEFT wrist, the same kitchen, marble island, amber pendants, grey city window and the same grey overcast Sunday light as the attached image, the same 50mm medium framing from the waist up. But now the mug is gone from her hands: she stands at the island leaning on it with BOTH hands spread flat on the cold marble, arms straight, shoulders a little raised, her head slightly bowed, eyes closed, taking one slow deep breath to gather herself before she goes back to the box. A private, contained struggle. A real 35mm film still, muted cool colors, soft grain, natural skin texture. No text.
+```
+
+**O que vou conferir:** a mesma Claire e a mesma cozinha do SH02; as duas mãos espalmadas no mármore, os braços esticados; a cabeça baixa, os olhos fechados; a respiração contida; o relógio no pulso esquerdo.
