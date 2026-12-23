@@ -287,3 +287,20 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** os mesmos rostos e figurinos do SH12; Claire à esquerda, Olivia à direita; os lábios separados a um sopro, as testas encostadas; os olhos fechados; o sorriso pequeno de Claire; as mãos nos mesmos lugares.
+---
+
+# Passo 3 · Keyframes do presente (domingo, 26 de outubro)
+
+**Um chat NOVO no ChatGPT para o presente** (outra luz, outros figurinos). Domingo encoberto, ~10 °C, luz difusa e fria pelas janelas, sem sol.
+
+## SC001-SH01 · Maya no armário, Claire ao fundo na ilha
+
+- **Chat:** NOVO ("presente").
+- **Anexar:** (1) `S01SP01_LOC_APTO-ENTRADA-ARMARIO_V01.png` (a entrada e o armário); (2) `maya_REALISTA_retrato_V01.jpg` (o rosto de Maya); (3) `maya_REALISTA_corpo-sabado_V01.png` (a roupa de Maya); (4) `S01SP01_LOOK_CLAIRE-DOMINGO_V01.png` (Claire hoje)
+
+```
+A real photograph, a wide film still, 16:9, 28mm lens, static camera at standing eye level, inside EXACTLY the apartment entrance of the FIRST image, looking from the entrance toward the kitchen, on a grey overcast Sunday morning: soft, cool, diffuse daylight from the windows, no sun. In the FOREGROUND on the LEFT, the tall closet with its sliding door open: MAYA, EXACTLY the woman of the SECOND image (short curly brown hair, green eyes, freckles, small gold hoops), wearing the clothes of the THIRD image (navy zip jacket, grey t-shirt, black leggings, white sneakers) under a long CARAMEL wool coat that she keeps on, stands on her tiptoes with both arms inside the top shelf of the closet, among boxes and garment bags, rummaging. In the BACKGROUND on the RIGHT, across the room, at the light marble kitchen island with dark wood cabinets and amber pendant lights, CLAIRE, EXACTLY the woman of the FOURTH image (oatmeal knit sweater, charcoal sweatpants, barefoot, dark wavy hair with bangs), stands holding a coffee mug in both hands, small in the frame, in soft focus. A quiet, slightly comic Sunday.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** a entrada e o armário da V223 (à esquerda); Maya na ponta dos pés, os braços na prateleira de cima, de casaco caramelo; o rosto de Maya; Claire ao fundo à direita na ilha, com o café, de aveia e franja; a luz cinza de domingo.
