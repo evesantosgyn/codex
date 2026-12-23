@@ -161,3 +161,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V213 (o mesmo do SH04); sem capacete; os olhos para cima e para a DIREITA; o sorriso caloroso com as rugas nos olhos; as janelas desfocadas atrás; a luz branca.
+## SH09 · Insert: a mão dela tira a mão dele do ombro
+
+- **O plano:** insert, 100 mm, câmera parada, bem perto, **o ombro direito de Claire** (o casaco cinza-chumbo de lã) **e a mão DIREITA de Hollis** pousada nele, **com o anel de sinete de ouro no anelar**, a manga azul-marinho do sobretudo. **A mão ESQUERDA de Claire**, vindo de baixo, **com o relógio de pulseira preta no pulso esquerdo**, **sem anéis**, segura os dedos dele com delicadeza e **levanta a mão dele do ombro**. Educado, firme. Ao fundo, desfocadas, as mechas do cabelo dela e o salão.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH06_KF_V01.png` (a mão no ombro, o anel, o casaco) e `claire_REALISTA_corpo-segunda_V01.png` (o relógio no pulso esquerdo de Claire)
+
+```
+A real photograph, a film still, an extreme close-up insert, 100mm macro-like lens, static camera, the same moment as the FIRST image, seen very close. Claire's RIGHT shoulder in the charcoal grey wool coat, a few strands of her long dark-brown wavy hair falling on it; resting on that shoulder, Hollis's RIGHT hand, an older man's hand with visible veins and wrinkles, the gold signet ring on his ring finger, the cuff of the navy wool overcoat and a bit of white shirt cuff. Claire's LEFT hand comes up from below and gently takes his fingers, lifting his hand OFF her shoulder: a polite, deliberate, firm gesture. Her left hand: slim, no rings, short natural nails, the small black leather strap watch with a round silver face on her LEFT wrist, the black turtleneck sleeve and the charcoal coat cuff, as in the SECOND image.
+Background: soft and out of focus, the hall's grey light and dark iron.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real skin texture on the hands, real wool texture; very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere: nothing engraved readable on the ring, nothing readable on the watch face.
+```
+
+**O que vou conferir:** a mão DIREITA dele com o anel no anelar; a mão ESQUERDA dela com o relógio no pulso esquerdo e sem anéis; o gesto de levantar a mão dele do ombro; o casaco cinza-chumbo e a manga azul-marinho; mãos com cinco dedos certos; nada legível.
