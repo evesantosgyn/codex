@@ -21,3 +21,19 @@ LOOK: a real photograph, shot on 35mm film with an ARRI camera; neutral natural 
 ```
 
 **O que vou conferir:** o mesmo rosto da V197, mais velho; o cabelo todo prateado; a barba quase branca; o sobretudo azul-marinho aberto sobre o terno; a camisa branca sem gravata; o anel na mão direita; o fundo cinza.
+## Passo 1 · Olivia no L1, corpo inteiro realista
+
+- **A foto:** corpo inteiro, de pé, de frente, fundo cinza neutro de estúdio, como a V199. **O rosto do retrato realista** (P09, **a pinta**), **o coque bagunçado** com mechas soltas; **o look L1 (V76)**: a jaqueta verde-oliva de algodão encerado, aberta, sobre a blusa preta de gola redonda; a calça cargo escura com o cinto preto; as botas pretas de amarrar. A bolsa de câmera de lona verde a tiracolo. Sem anéis, sem relógio.
+- **Chat:** novo.
+- **Anexar, nesta ordem:** `olivia_REALISTA_retrato_V01.jpg` (o rosto), `olivia_REALISTA_corpo-sabado_V01.png` (o corpo, a foto e o fundo) e `S01E03_LOOK_OLIVIA_V01.png` (a roupa do L1)
+
+```
+A real photograph, a full-length studio portrait, standing, facing the camera, on the same plain neutral grey studio background and in the same soft even light as the SECOND image, like a casting photo.
+OLIVIA, exactly the face of the woman in the FIRST image, the same person: the same eyes, nose, mouth and the small mole on her face exactly where it is in the FIRST image; the same body and posture as in the SECOND image. Her dark-blonde wavy hair pulled up in a loose, messy bun, a few strands falling around her face.
+Wardrobe, exactly the outfit of the woman in the THIRD image (copy only the clothes, NOT that face): an olive-green waxed cotton field jacket, worn OPEN, over a plain black crew-neck top; dark grey-black cargo trousers with a black leather belt; black lace-up leather boots. A green canvas camera bag on a strap across her body. No rings, no watch, no other jewelry.
+A calm, open, slightly tired face; hands relaxed at her sides.
+
+LOOK: a real photograph, shot on 35mm film with an ARRI camera; neutral natural colors, soft grain, natural skin texture with pores; NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. Vertical 2:3. No readable text, no logos or brands.
+```
+
+**O que vou conferir:** o rosto e a pinta do retrato; o coque bagunçado; a jaqueta verde-oliva aberta sobre a blusa preta; a calça cargo e as botas; a bolsa verde; sem anéis e sem relógio; o fundo cinza da V199.
