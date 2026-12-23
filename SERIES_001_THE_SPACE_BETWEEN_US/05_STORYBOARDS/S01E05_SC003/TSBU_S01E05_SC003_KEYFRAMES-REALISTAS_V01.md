@@ -146,3 +146,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Hollis à ESQUERDA, Claire à DIREITA; de três quartos por trás, os perfis visíveis; **o braço DIREITO dele, com o anel, nos ombros dela**; os dois cafés na mão esquerda; ele sorrindo para cima, ela rígida; ela de capacete, ele sem; a luz branca.
+## SH07 · Hollis, close: "Too much glass."
+
+- **O plano:** close, 85 mm, câmera parada, **de três quartos pela frente do lado direito do quadro**. Hollis **ainda olha para cima, para as janelas altas, à DIREITA do quadro**, e sorri: o sorriso caloroso, divertido, de quem lembra um amigo morto com carinho. Sem capacete. O sobretudo azul-marinho, a camisa branca. Atrás dele, desfocados, o tijolo, as janelas em arco, a luz cinza.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH04_KF_V01.png` (o rosto de Hollis) e `TSBU_S01E05_SC003_SH06_KF_V01.png` (o lugar, a luz e o olhar para cima)
+
+```
+A real photograph, a film still, a close-up, 85mm lens, static camera, inside the old brick factory hall of the SECOND image. HOLLIS, exactly the man of the FIRST image, the same face: silver hair, short almost white beard, light blue eyes, the deep laugh lines; NO hard hat; the navy overcoat, the white open-collar shirt. Three-quarter front view; his chin a little raised, his eyes looking UP and to the RIGHT of the frame at the tall arched windows and the steel, as in the SECOND image. A warm, amused, affectionate smile, the corners of his eyes creased, as if remembering an old friend with fondness and a little mischief: a man about to make a joke.
+Behind him, soft and out of focus: the red brick, the tall black-framed arched windows with grey daylight, a black iron column.
+Light: the flat, cold, white light of an overcast noon from the windows, falling on his raised face; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores and real wrinkles; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto da V213 (o mesmo do SH04); sem capacete; os olhos para cima e para a DIREITA; o sorriso caloroso com as rugas nos olhos; as janelas desfocadas atrás; a luz branca.
