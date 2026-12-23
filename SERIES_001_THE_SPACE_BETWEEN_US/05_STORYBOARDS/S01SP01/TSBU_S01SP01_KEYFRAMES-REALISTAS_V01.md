@@ -315,3 +315,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de Claire (V02) com franja; o suéter aveia, o pingente, o relógio só no pulso esquerdo; o café nas duas mãos; **o olhar para a esquerda**, para a entrada; a expressão contida; a cozinha e a luz do SH01.
+## SC001-SH03 (= SH15) · Maya no armário, médio: "I'm going as old money."
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH01_KF_V01.png` (o armário, a luz, Maya); (2) `maya_REALISTA_retrato_V01.jpg` (o rosto de Maya)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, static camera at her eye level, at the same open closet in the same apartment entrance and the same grey overcast Sunday light as the FIRST image. MAYA, EXACTLY the woman of the SECOND image (short curly brown hair, green eyes, freckles, small gold hoops, a thin plain gold ring), in the same long caramel wool coat over the navy jacket as the FIRST image, stands side-on to the camera, framed from the waist up, both hands still up on the boxes of the top shelf, and looks back over her RIGHT shoulder toward the RIGHT side of the frame, toward Claire in the kitchen off-frame: a dry, deadpan, comic look, one eyebrow slightly raised, as she explains herself. The hanging coats and garment bags inside the closet beside her, the dark sliding door at the left edge.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de Maya; o casaco caramelo; as mãos nas caixas da prateleira de cima; **o olhar por cima do ombro para a direita**, para Claire; o humor seco; o armário do SH01.
