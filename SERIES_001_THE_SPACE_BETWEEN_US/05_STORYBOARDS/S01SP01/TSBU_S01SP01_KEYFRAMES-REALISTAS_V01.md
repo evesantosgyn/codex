@@ -86,3 +86,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma sala da V151 (paredes, janelas, sofá, tapete); a árvore pequena junto à janela, como única luz forte; a neve fina e a cidade lá fora; o aparador com os cartões; sem pessoas.
+## Passo 1 · LOCAÇÃO 2 · O armário da entrada, hoje
+
+- **O que é:** a plate da SC001 e da SC002. A entrada do apartamento de Claire hoje (a do EP04 SC001-SH05), com o armário de correr aberto e a prateleira de cima cheia. Da entrada se vê a cozinha (a ilha de mármore claro, os pendentes âmbar) ao fundo, à direita.
+- **Chat:** novo.
+- **Anexar:** (1) `TSBU_S01E04_SC001_SH05_KF_V03.png` (a entrada: a porta de madeira escura, o espelho redondo, o aparador); (2) `TSBU_S01E04_SC001_SH01_KF_V03.png` (a cozinha)
+
+```
+A real photograph, a wide film still, 16:9, 28mm lens, static camera at standing eye level, inside the entrance hall of the apartment of the FIRST image: the same dark wood front door with the brass handle, the same round brass mirror, the same console table with the red branches in a vase, the same dark wood floor and the same light. On the LEFT wall of the entrance: a tall built-in closet with dark wood sliding doors, one door slid fully OPEN. Inside the closet: coats on hangers, two long garment bags, and a high TOP SHELF crowded with old cardboard boxes, a hat box and folded blankets, almost touching the ceiling. In the background, to the RIGHT, the kitchen of the SECOND image is visible through the open space: the light marble island, the amber glass pendant lights (off), the bowl of green apples, the tall windows with the grey city. Flat, cool, overcast daylight, no sun. NO people.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; cool, muted colors, soft grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** a porta, o espelho e o aparador do EP04; o armário de correr aberto à esquerda, com a prateleira de cima cheia de caixas; a cozinha ao fundo, à direita; a luz encoberta; sem pessoas.
