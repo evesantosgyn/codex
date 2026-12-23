@@ -20,3 +20,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o open space em primeiro plano desfocado, sem rostos; a parede de vidro com caixilhos pretos; Claire nítida, sentada, **de casaco abotoado**, o fichário aberto, o lápis na mão direita; a luminária de latão acesa; a janela cinza com o skyline, sem sol; nada legível.
+
+## SH02 · Insert: a lombada do fichário
+
+- **O plano:** insert, 100 mm, câmera parada, de lado e um pouco de cima. O fichário preto grosso deitado na mesa de nogueira; **na lombada, uma etiqueta branca com o texto exato "FACTORY CONVERSION · PHASE II · CULTURAL FOUNDATION"**. A luz cinza da janela e o brilho quente da luminária de latão no canto do quadro, desfocado.
+- **Chat:** o mesmo do SH01.
+- **Anexar:** `TSBU_S01E05_SC002_SH01_KF_V01.png` (a mesa, o fichário e a luz)
+
+```
+A real photograph, a film still, a close insert shot, 100mm, static camera, slightly from the side and above: the thick black ring binder from the FIRST image, lying on the dark walnut desk of the FIRST image, its SPINE facing the camera, filling most of the frame. On the spine, a neat white printed label with black capital letters, in one line, spelling EXACTLY: "FACTORY CONVERSION · PHASE II · CULTURAL FOUNDATION" (with the two small middle dots). The edges of the white contract pages and a few coloured divider tabs visible above the spine. In the soft background, out of focus: the warm glow of the brass desk lamp in one corner and the cold grey window light.
+Light: cold grey daylight from the windows, a small warm reflection of the brass lamp on the walnut.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real paper, vinyl and wood textures, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The ONLY readable text in the image is "FACTORY CONVERSION · PHASE II · CULTURAL FOUNDATION", spelled exactly; the divider tabs and pages blank or unreadable; no logos or brands.
+```
+
+**O que vou conferir:** o texto letra a letra, com os dois pontos do meio (·); a etiqueta branca na lombada preta; a mesa de nogueira; a luminária quente e a luz cinza desfocadas; nada mais legível.
