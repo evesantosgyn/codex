@@ -173,3 +173,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma casinha da V217; as mãos de Olivia com o punho verde-musgo; a mão de Claire entrando pela esquerda, com o punho creme, no interruptor de trás; **só a quarta janela da esquerda, no terceiro andar, acesa**; o papel pardo aberto em volta.
+## SC003-SH04 (= SH06, SH08, SH10) · Olivia aos 26, close
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `olivia_REALISTA_26-anos_V01.png` (o rosto); (2) `TSBU_S01SP01_SC003_SH02_KF_V01.png` (o figurino e a luz); (3) `TSBU_S01SP01_SC003_SH03_KF_V01.png` (a casinha acesa)
+
+```
+A real photograph, a close-up film still, 16:9, 85mm lens, shallow depth of field, static camera at her eye level. OLIVIA at 26, EXACTLY the woman of the FIRST image, the same face: her freckles, the small mole on her chin, her eyes, nose and lips; her dark-blonde hair loose and a little messy, small gold hoop earrings; the moss-green knit sweater of the SECOND image. She sits on the rug and holds up EXACTLY the little balsa-wood building of the THIRD image near her chest, low in the frame, its single yellow window glowing; the warm glow of that little window and of the Christmas tree lights her face from below and from the left. She has just lifted her eyes from the little window and looks off-frame to the RIGHT (toward Claire), enchanted, moved, lips slightly parted, eyes shining, about to speak. The dark warm room soft behind her, a few out-of-focus tree lights.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** o rosto da referência aos 26, com as sardas e a pinta; o suéter verde-musgo; a casinha acesa embaixo, no quadro; **o olhar para a direita** (Claire); encantada e comovida.
