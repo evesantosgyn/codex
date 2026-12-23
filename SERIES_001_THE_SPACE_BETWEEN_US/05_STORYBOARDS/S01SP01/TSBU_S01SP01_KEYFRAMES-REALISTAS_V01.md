@@ -151,3 +151,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da referência aos 28, com as **sobrancelhas grossas e retas**; sem franja, sem batom; o suéter creme; a bola da V216 no canto direito; **o riso aberto, verdadeiro**; a luz quente da árvore.
+## SC003-SH02 · As duas no tapete, médio a dois, Olivia desembrulha
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH01_KF_V01.png` (a cena); (2) `TSBU_S01SP01_CO_SH03_KF_V01.png` (o rosto de Claire); (3) `olivia_REALISTA_26-anos_V01.png` (o rosto de Olivia)
+
+```
+A real photograph, a medium two-shot film still, 16:9, 35mm lens, static camera low at their eye level, in the same room, the same Christmas tree light and the same film look as the FIRST image. The two women of the FIRST image sit on the rug in front of the Christmas tree, closer now, framed from the knees up: on the LEFT, CLAIRE at 28 with EXACTLY the face of the SECOND image, thick straight dark eyebrows, long wavy dark-brown hair, NO bangs, no lipstick, small gold hoops, the big cream knit sweater; on the RIGHT, OLIVIA at 26 with EXACTLY the face of the THIRD image, freckles, the small mole on her chin, dark-blonde hair loose, the moss-green knit sweater. Claire has just pushed a small box wrapped in brown kraft paper and twine across the rug to Olivia; Olivia holds it in her lap and pulls the twine, beginning to unwrap it, smiling; Claire watches her face, not the present, nervous and tender, her sleeves over her hands. The tree glows behind them on the right.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** Claire à esquerda, com o rosto do CO-SH03; Olivia à direita, com as sardas e a pinta; o presente de papel pardo no colo de Olivia; Claire olhando para o rosto dela, não para o presente; a árvore atrás, à direita.
