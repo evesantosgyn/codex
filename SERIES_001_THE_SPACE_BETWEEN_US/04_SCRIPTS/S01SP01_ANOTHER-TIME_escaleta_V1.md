@@ -1,6 +1,6 @@
 # S01 · ESPECIAL DE NATAL — ANOTHER TIME · Escaleta V1
 
-**Status:** PROPOSTA para aprovação (2026-12-23) · **Lançamento:** 25 de dezembro · **Duração-alvo:** ~7:30 (~8:30 com as pausas) · cold open + 4 cenas · **uma versão só (N87)** · código de arquivos **S01SP01**
+**Status:** ✅ APROVADA (2026-12-23, N94) · **Lançamento:** 25 de dezembro · **Duração-alvo:** ~7:30 (~8:30 com as pausas) · cold open + 4 cenas · **uma versão só (N87)** · código de arquivos **S01SP01**
 **Tempo da história:** **domingo, 26 de outubro**, o dia entre o EP04 (sábado, 25) e o EP05 (segunda, 27), que nunca foi mostrado. A lembrança é **o último Natal das duas**, na noite de 24 de dezembro, cinco meses antes de Olivia partir (15 de maio, N56).
 
 ## A ideia (Evelin, 2026-12-23)
@@ -35,7 +35,7 @@ Naquele Natal, as duas fizeram um enfeite uma para a outra:
 - **Toque e beijo:** só na lembrança (SC003). A cena de amor segue a **N83**: beijos longos, que tomam vários quadros, e mais quadros de intimidade (mãos, respiração, a manta, as luzes da árvore no rosto).
 - **Riso:** Claire não ri aberto na T1. **Proposta:** na lembrança ela ri aberto, como no B-roll aprovado da SC009 do EP02 (V134). É a prova do que ela perdeu.
 - **Choro:** Claire nível 1 no fim da SC002 (os olhos brilham, sem lágrima). Olivia nível 1 na SC004.
-- **Música:** a primeira do especial entra na lembrança (SC003): **piano original**, quente, com sinos muito leves. Volta no fim da SC004, mais nua. **Nenhuma canção de Natal conhecida** (direitos).
+- **Música (N94):** canções de Natal **de domínio público**, em gravação ou arranjo próprio (a composição é livre; as gravações comerciais não são). **"Silent Night"** entra na lembrança (SC003), piano quente com sinos muito leves. **"In the Bleak Midwinter"** fecha a SC004, piano nu.
 
 ---
 
