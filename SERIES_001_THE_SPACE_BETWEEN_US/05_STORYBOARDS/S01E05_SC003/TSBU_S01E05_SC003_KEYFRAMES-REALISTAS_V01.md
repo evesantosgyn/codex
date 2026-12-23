@@ -296,3 +296,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02 de perfil; de perfil para a ESQUERDA; os olhos de lado para Olivia; o maxilar apertado, a boca fechada; capacete, argolas, camisa bege, crachá em branco; o fundo do SH02; a luz branca.
+## SH22 · Olivia, close: "No."
+
+- **O plano:** close, **135 mm**, câmera parada, de longe, o mesmo eixo do SH19. **EXP-O-21, a meia-verdade:** um segundo de silêncio antes da palavra. **Os olhos não encaram Hollis**: vão para baixo e um pouco para a ESQUERDA, um ponto no chão entre os dois; **os lábios apertados**, a culpa muito parada. Capacete branco, o coque, **a pinta no queixo visível**. A câmera baixada, fora de quadro.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `olivia_REALISTA_corpo-L1_V01.png` (o rosto e a pinta) e `TSBU_S01E05_SC003_SH19_KF_V01.png` (o close, o capacete, o fundo e a luz)
+
+```
+A real photograph, a film still, a close-up, 135mm long lens, static camera, from far across the hall, the same woman, the same angle and the same background as the SECOND image, closer: OLIVIA, exactly the woman of the FIRST image, the same face, light freckles and the small mole on her chin clearly visible, her dark-blonde wavy hair in a messy bun with loose strands under the WHITE hard hat, the olive-green jacket collar. A half-truth: the moment just before she says one word. Her eyes do NOT meet his: they drop and slide a little to the LEFT of the frame, to a point on the floor; her lips pressed tight together, her face very still, guilt held in, a lie she has decided to tell. The camera is lowered, out of the frame.
+Behind her, soft and out of focus: the metal scaffolding, the aluminium ladder, the red brick, the warm blur of the work lamp, as in the SECOND image.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; long-lens compression, very shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto da V214 e a pinta; o coque sob o capacete; os olhos baixos e para a ESQUERDA, sem encarar; os lábios apertados; o fundo do SH19; a luz branca.
