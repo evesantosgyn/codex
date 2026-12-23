@@ -326,3 +326,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de Maya; o casaco caramelo; as mãos nas caixas da prateleira de cima; **o olhar por cima do ombro para a direita**, para Claire; o humor seco; o armário do SH01.
+## SC001-SH05 · Insert: a caixa aberta no chão
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `S01SP01_PROP_CAIXA-NATAL_V01.png` (a caixa); (2) `TSBU_S01SP01_SC001_SH01_KF_V01.png` (o piso da entrada, a luz)
+
+```
+A real photograph, an overhead insert film still, 16:9, 50mm lens, camera looking straight down, on the dark wood floor of the same apartment entrance and in the same grey overcast Sunday light as the SECOND image. EXACTLY the old cardboard Christmas box of the FIRST image sits open on the floor, its flaps folded back: inside, a tangle of old gold tinsel, a coil of small Christmas string lights with their green wire, and several small objects wrapped in yellowed old newspaper. A little dust on the cardboard. Nothing in motion. The newspaper print is soft and completely unreadable.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real cardboard and paper texture. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** a mesma caixa da V219; aberta, vista de cima; o festão, as luzinhas, os embrulhos de jornal; o piso escuro e a luz cinza; nenhum texto legível.
