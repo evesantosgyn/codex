@@ -348,3 +348,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de Maya do SH03; o casaco caramelo; ajoelhada junto à mesma caixa; o punhado de luzinhas; a alegria, como quem pegou Claire no pulo; **o olhar para a direita**.
+## SC001-SH13 · Insert: a bola meio fora do jornal
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `S01SP01_PROP_BOLA-NEGATIVO_V01.png` (a bola); (2) `TSBU_S01SP01_SC001_SH06_KF_V01.png` (a caixa, a mão de Maya com o anel, o casaco)
+
+```
+A real photograph, a close-up insert film still, 16:9, 100mm macro lens, shallow depth of field, static camera, inside the same open cardboard Christmas box of the SECOND image, in the same grey overcast Sunday light. A woman's hand (the thin plain gold ring, the cuff of a caramel wool coat at the wrist, as in the SECOND image) has just pulled back a sheet of yellowed old newspaper and has STOPPED, frozen: half out of the newspaper lies EXACTLY the clear glass bauble of the FIRST image, its gold cap and red thread, and inside it the loosely coiled strip of 35mm film negative, its frames dark and completely unreadable. The gold tinsel and the green wire of the lights out of focus around it. Silence; nothing moves.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real glass reflections and paper texture. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere; the newspaper print is soft and unreadable.
+```
+
+**O que vou conferir:** a mesma bola da V216 (a tampa dourada, o fio vermelho, a tira de negativo enrolada); **os quadros ilegíveis**; meio fora do jornal; a mão de Maya parada, com o anel e o punho caramelo; o festão e as luzinhas desfocados.
