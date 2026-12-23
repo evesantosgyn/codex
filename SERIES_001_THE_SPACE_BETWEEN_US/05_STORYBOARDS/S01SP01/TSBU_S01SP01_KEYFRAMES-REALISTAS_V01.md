@@ -189,3 +189,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 Keep EXACTLY this same image: the same woman, the same face, freckles and mole, the same hair, sweater, earrings, the same little building with the same lit window, the same light and background. Change ONLY her eyes and head: she turns her head slightly and looks off-frame to the LEFT side of the frame, toward the person sitting on her left, with the same enchanted, moved expression, lips slightly parted. Do not mirror or flip the image.
 ```
+## SC003-SH05 (= SH07) · Claire aos 28, close, olha para Olivia
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `claire_REALISTA_28-anos_V01.png` (o rosto); (2) `TSBU_S01SP01_CO_SH03_KF_V01.png` (o rosto aprovado, o figurino, a luz); (3) `TSBU_S01SP01_SC003_SH04_KF_V01.png` (o enquadramento do contraplano)
+
+```
+A real photograph, a close-up film still, 16:9, 85mm lens, shallow depth of field, static camera at her eye level, the reverse angle of the THIRD image, the same framing size, the same warm light and the same film look. CLAIRE at 28, EXACTLY the woman of the FIRST and SECOND images, the same face: thick straight dark eyebrows, dark-brown eyes, her nose, lips and jaw; long dark-brown wavy hair loose, NO bangs, no makeup, no lipstick, small gold hoop earrings; the big cream knit sweater of the SECOND image, sleeves over her hands. She sits on the rug and looks off-frame to the RIGHT side of the frame, toward Olivia, with deep tenderness: a small, quiet, serious smile, her eyes soft and full, completely open, a woman who means every word. The warm glow of the Christmas tree and of a little lit window lights her face from below and from the right; the dark warm room soft behind her on the left, a sofa with a knit throw out of focus.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** o rosto do CO-SH03 (sobrancelhas grossas e retas); sem franja, sem batom; o suéter creme; **o olhar para a direita** (Olivia); a ternura séria, sem riso; o mesmo tamanho de quadro do SH04.
