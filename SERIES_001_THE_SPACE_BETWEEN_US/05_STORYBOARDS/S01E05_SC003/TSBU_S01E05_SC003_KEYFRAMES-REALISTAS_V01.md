@@ -266,3 +266,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V214 e a pinta; o coque sob o capacete; a câmera baixada à altura do peito; os olhos para a ESQUERDA; a cara de pega, sem sorriso; June desfocada na borda; o fundo do SH02; a luz branca.
+## SH20 · Hollis, close: "Have we met?"
+
+- **O plano:** close, 85 mm, câmera parada, Hollis de três quartos, **olhando para longe, à DIREITA do quadro** (Olivia, no fundo do salão). **Ele estuda o rosto dela.** O sorriso de anfitrião se desfaz devagar: **os olhos se estreitam um pouco, a cabeça inclinada**, curioso, quase lembrando. Não hostil, não ameaçador: intrigado. Sem capacete. O copo baixado, fora de quadro.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH12_KF_V01.png` (o rosto, o close e o fundo) e `TSBU_S01E05_SC003_SH17_KF_V01.png` (a direção do olhar para o fundo do salão)
+
+```
+A real photograph, a film still, a close-up, 85mm lens, static camera at eye level, the same man, the same framing and the same background as the FIRST image: HOLLIS, the same face, silver hair, short almost white beard, light blue eyes, the deep wrinkles, NO hard hat, the navy overcoat and the white open-collar shirt. Three-quarter view, he looks FAR away to the RIGHT of the frame, across the hall, toward the woman with the camera, as in the SECOND image. His host's smile is slowly fading: his eyes narrow slightly, his head tilts a little, his brow lifts; he is studying her face, curious, almost remembering something, intrigued, not hostile, not threatening. His hands are lowered, out of the frame.
+Behind him, soft and out of focus: the red brick, the tall arched windows with grey daylight, a black iron column, as in the FIRST image.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores and real wrinkles; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto do SH12; os olhos para longe, à DIREITA; os olhos um pouco estreitos e a cabeça inclinada, curioso; o sorriso quase sumido; sem capacete; o fundo do SH12; a luz branca.
