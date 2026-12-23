@@ -1,0 +1,491 @@
+{
+    "versao":  "V01",
+    "cena":  "S01E05 SC003 Godfather",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "SH01",
+                         "kf":  "TSBU_S01E05_SC003_SH01_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE",
+                                       "OLIVIA",
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "O salão em obra; Claire no cavalete; Olivia e June no fundo"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "SH02",
+                         "kf":  "TSBU_S01E05_SC003_SH02_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA",
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png",
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia, o olho no visor, filma as portas de carga; June ao lado"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "SH03",
+                         "kf":  "TSBU_S01E05_SC003_SH03_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A porta grande abre: a silhueta com dois copos"
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "SH04",
+                         "kf":  "TSBU_S01E05_SC003_SH04_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "HOLLIS: \"There she is.\"",
+                         "cap":  "Hollis entra, olha o salão como dono; vê Claire: \"There she is.\""
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SH05",
+                         "kf":  "TSBU_S01E05_SC003_SH05_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire o vê; o sorriso educado chega devagar"
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SH06",
+                         "kf":  "TSBU_S01E05_SC003_SH06_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png",
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  6,
+                         "usar":  "0,0–6,0 s",
+                         "fala":  "HOLLIS: \"Look at this place. Your father would have hated it.\"",
+                         "cap":  "O braço nos ombros dela: \"Look at this place. Your father would have hated it.\""
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SH07",
+                         "kf":  "TSBU_S01E05_SC003_SH07_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "HOLLIS: \"Too much glass.\"",
+                         "cap":  "\"Too much glass.\""
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SH08",
+                         "kf":  "TSBU_S01E05_SC003_SH06_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png",
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Claire tira a mão dele do ombro, com delicadeza, e sai de baixo"
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SH09",
+                         "kf":  "TSBU_S01E05_SC003_SH09_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "A mão dela tira a mão dele, com o anel"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SH10",
+                         "kf":  "TSBU_S01E05_SC003_SH10_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png",
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ele estende um café; ela pega"
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SH11",
+                         "kf":  "TSBU_S01E05_SC003_SH11_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "CLAIRE: \"Did you recommend me to the foundation?\"",
+                         "cap":  "\"Did you recommend me to the foundation?\""
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SH12",
+                         "kf":  "TSBU_S01E05_SC003_SH12_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "HOLLIS: \"I put your name in a room. The work did the rest.\"",
+                         "cap":  "\"I put your name in a room. The work did the rest.\""
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SH13",
+                         "kf":  "TSBU_S01E05_SC003_SH11_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "CLAIRE: \"Like Harlow Yards.\"",
+                         "cap":  "\"Like Harlow Yards.\""
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SH14",
+                         "kf":  "TSBU_S01E05_SC003_SH12_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ele olha para ela; o sorriso não muda"
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SH15",
+                         "kf":  "TSBU_S01E05_SC003_SH12_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  6,
+                         "usar":  "0,0–6,0 s",
+                         "fala":  "HOLLIS: \"Like Harlow Yards. You were twenty-eight. Somebody had to open the door.\"",
+                         "cap":  "\"Like Harlow Yards. You were twenty-eight. Somebody had to open the door.\""
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SH16",
+                         "kf":  "TSBU_S01E05_SC003_SH11_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ela sustenta o olhar; não diz nada"
+                     },
+                     {
+                         "g":  "G17",
+                         "sh":  "SH17",
+                         "kf":  "TSBU_S01E05_SC003_SH17_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Ele repara na câmera lá longe e ergue o copo"
+                     },
+                     {
+                         "g":  "G18",
+                         "sh":  "SH18",
+                         "kf":  "TSBU_S01E05_SC003_SH18_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "OLIVIA",
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png",
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  "HOLLIS: \"The documentary. Be kind to us.\"",
+                         "cap":  "Por cima do ombro de Hollis: \"The documentary. Be kind to us.\""
+                     },
+                     {
+                         "g":  "G19",
+                         "sh":  "SH19",
+                         "kf":  "TSBU_S01E05_SC003_SH19_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA",
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia baixa a câmera do olho"
+                     },
+                     {
+                         "g":  "G20",
+                         "sh":  "SH20",
+                         "kf":  "TSBU_S01E05_SC003_SH20_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "HOLLIS: \"Have we met?\"",
+                         "cap":  "\"Have we met?\""
+                     },
+                     {
+                         "g":  "G21",
+                         "sh":  "SH21",
+                         "kf":  "TSBU_S01E05_SC003_SH21_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "June olha para Olivia"
+                     },
+                     {
+                         "g":  "G22",
+                         "sh":  "SH22",
+                         "kf":  "TSBU_S01E05_SC003_SH22_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  "OLIVIA: \"No.\"",
+                         "cap":  "Um segundo. \"No.\""
+                     },
+                     {
+                         "g":  "G23",
+                         "sh":  "SH23",
+                         "kf":  "TSBU_S01E05_SC003_SH23_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Claire ouve; os olhos vão para Olivia"
+                     },
+                     {
+                         "g":  "G24",
+                         "sh":  "SH24",
+                         "kf":  "TSBU_S01E05_SC003_SH24_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA",
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia olha para o chão"
+                     },
+                     {
+                         "g":  "G25",
+                         "sh":  "SH25",
+                         "kf":  "TSBU_S01E05_SC003_SH17_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png"
+                                    ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  "HOLLIS: \"I\u0027d remember. Sunday. Your mother\u0027s. Don\u0027t be late, she counts.\"",
+                         "cap":  "\"I\u0027d remember. Sunday. Your mother\u0027s. Don\u0027t be late, she counts.\""
+                     },
+                     {
+                         "g":  "G26",
+                         "sh":  "SH26",
+                         "kf":  "TSBU_S01E05_SC003_SH10_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "HOLLIS",
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "hollis_REALISTA_corpo-hoje_V01.png",
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "usar":  "0,0–4,0 s",
+                         "fala":  null,
+                         "cap":  "Ele beija o rosto dela e vai; ela não devolve"
+                     },
+                     {
+                         "g":  "G27",
+                         "sh":  "SH27",
+                         "kf":  "TSBU_S01E05_SC003_SH27_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "Hollis sai; a porta fecha; a furadeira volta"
+                     },
+                     {
+                         "g":  "G28",
+                         "sh":  "SH28",
+                         "kf":  "TSBU_S01E05_SC003_SH28_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "usar":  "0,0–3,0 s",
+                         "fala":  null,
+                         "cap":  "O café cheio pousado nas plantas"
+                     },
+                     {
+                         "g":  "G29",
+                         "sh":  "SH29",
+                         "kf":  "TSBU_S01E05_SC003_SH24_KF_V01.png",
+                         "classe":  "CANON (N87)",
+                         "chars":  [
+                                       "OLIVIA",
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  5,
+                         "usar":  "0,0–5,0 s",
+                         "fala":  null,
+                         "cap":  "Olivia ergue a câmera; as mãos não estão firmes; baixa"
+                     }
+                 ],
+    "dur_total":  106,
+    "cortes":  "uma versão só (N87)",
+    "musica":  "nenhuma (o ato 1 não tem trilha; N93)"
+}
