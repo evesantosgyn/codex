@@ -70,3 +70,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o salão da GERAL (as janelas em arco só na esquerda e no fundo, o andaime e as tábuas na direita); a luz branca sem feixes; Claire de costas, de capacete e casaco cinza-chumbo, no cavalete; Olivia e June pequenas no fundo, de capacete, a câmera no olho; os operários sem rosto; nada legível.
+## SH02 · Olivia e June no meio do salão, médio
+
+- **O plano:** médio, 85 mm, câmera parada, do lado da entrada, de longe. **Olivia de três quartos**, o olho no visor da câmera preta, filmando; **June ao lado, um passo atrás**, a prancheta, os olhos na prancheta. Atrás delas, desfocados, o andaime, a escada e a parede de tijolo; a lâmpada de trabalho quente desfocada. As duas de capacete branco.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `olivia_REALISTA_corpo-L1_V01.png` (Olivia), `june_REALISTA_corpo-L2_V01.png` (June) e `TSBU_S01E05_SC003_SH01_KF_V01.png` (o lugar e a luz)
+
+```
+A real photograph, a film still, a medium shot, 85mm lens, static camera, from a distance across the factory hall of the THIRD image, at the same spot where the two women stand in the THIRD image. OLIVIA, exactly the woman of the FIRST image, the same face and the small mole on her chin, three-quarters to camera, her dark-blonde wavy hair in a messy bun with loose strands under a WHITE hard hat; the olive-green open jacket over the black top, the green canvas bag across her body; her right eye pressed to the viewfinder of a small black video camera with no brand, filming something across the hall, her left eye closed. Beside her and one step behind, JUNE, exactly the woman of the SECOND image, the same face, in a WHITE hard hat, her straight dark hair loose at collarbone length, the beige open overshirt over the white T-shirt, the blank badge on the black lanyard, her eyes down on the clipboard in her left hand.
+Behind them, soft and out of focus: the metal scaffolding, an aluminium ladder, the old red brick wall, the warm blur of the work lamp.
+Light: the flat, white, cold light of an overcast noon from the arched windows on the left; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere: nothing on the camera, the badge or the clipboard.
+```
+
+**O que vou conferir:** o rosto e a pinta de Olivia; o coque sob o capacete; o olho no visor; June com o rosto da V02, a prancheta e o crachá em branco; o fundo do SH01 desfocado; a luz branca.
