@@ -150,3 +150,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** as duas assinaturas iguais à da V153 (a forma, a inclinação, o traço final); a velha desbotada, a nova escura; o nome datilografado embaixo das duas; a mancha de café na velha; as duas na mesma altura; nada mais legível.
+## SH13 · Insert: o interfone na mesa
+
+- **O plano:** insert, 100 mm, câmera parada, na altura da mesa. **Um telefone de mesa preto, discreto, com alto-falante**, na nogueira; **uma luzinha verde acesa** num botão (a assistente chamando). No canto do quadro, desfocadas, as duas folhas lado a lado. A luminária de latão quente desfocada atrás.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC002_SH03_KF_V01.png` (a mesa e a luz) e `TSBU_S01E05_SC002_SH11_KF_V01.png` (as duas folhas)
+
+```
+A real photograph, a film still, a close insert shot, 100mm, static camera, at desk level, on the dark walnut desk of the FIRST image in the cold grey morning light. In sharp focus: a sleek, discreet black office desk phone with a built-in speaker and a small row of buttons, no screen text; one small GREEN light glowing on a button, as an internal call comes in. In the soft foreground corner, out of focus: the edges of the two letters of the SECOND image lying side by side, the old yellowed one and the new white one. Behind, out of focus: the warm glow of the brass desk lamp and the grey window.
+Light: cold, soft grey daylight; the warm blur of the brass lamp; the tiny green glow on the phone.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real plastic, paper and wood textures, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. No readable text anywhere: no numbers or labels on the phone buttons, no brand, nothing readable on the letters.
+```
+
+**O que vou conferir:** o telefone preto discreto, sem marca e sem números legíveis; a luzinha verde acesa; as duas folhas desfocadas no canto; a nogueira, a luminária quente e a luz cinza.
