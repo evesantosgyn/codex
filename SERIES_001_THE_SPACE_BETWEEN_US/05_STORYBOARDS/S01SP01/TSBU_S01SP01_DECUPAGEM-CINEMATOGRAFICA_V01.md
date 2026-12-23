@@ -104,12 +104,13 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_<CENA>_SH##_KF_V01.p
 | SH08 | 3 s | = SH04 | Olivia **não consegue responder** por um segundo | comovida, culpa escondida | silêncio | SH04 (reaproveitado) |
 | SH09 | 5 s | = CO-SH03 | Claire ergue a bola contra as luzes da árvore; **ri aberto** | riso aberto (N94) | CLAIRE: *"You put us in a bauble."* | CO-SH03 (reaproveitado) |
 | SH10 | 4 s | = SH04 | | | OLIVIA: *"So you'd have to look at us every year."* | SH04 (reaproveitado) |
-| SH11 | 12 s (A+B) | **O beijo**, a dois, junto à árvore · 50 mm | Claire pendura a bola e se vira; **Olivia já está ali**. A mão no rosto, o polegar no queixo. A testa encostada, a respiração. Take A até a testa; take B o segundo beijo | entrega | a música por baixo | SH11 |
-| SH12 | 8 s | O beijo, close · 85 mm | O segundo beijo, mais devagar; **as luzes da árvore passando nos rostos**; os dedos de Claire no suéter de Olivia | entrega | respirações | SH12 |
-| SH13 | 6 s | O sofá, geral · 35 mm | Mais tarde. A manta, as pernas entrelaçadas, Claire deitada no peito de Olivia; **a casinha acesa na mesa de centro** | paz | a neve | SH13 |
+| SH11 | **16 s (A+B, 8 s cada)** | **O beijo**, a dois, junto à árvore · 50 mm | Claire pendura a bola e se vira; **Olivia já está ali**. A mão no rosto, o polegar no queixo. A testa encostada, a respiração. **Take A:** da testa ao primeiro beijo; **take B:** o beijo inteiro, sem pressa (N83, N97) | entrega | a música por baixo | SH11 |
+| SH12 | **16 s (A+B, 8 s cada)** | O beijo, close · 85 mm | O segundo beijo, mais devagar e mais fundo; **as luzes da árvore passando nos rostos**; os dedos de Claire no suéter de Olivia (N97) | entrega | respirações | SH12 |
+| **SH12B** | **8 s** | **O depois do beijo**, close a dois · 85 mm | **Novo (N97).** As testas encostadas de novo, os olhos fechados, a respiração; um sorriso pequeno de Claire; a mão de Olivia ainda no rosto dela. Fica no ar | entrega, paz | respirações, a música | SH12B |
+| SH13 | **10 s** (N97) | O sofá, geral · 35 mm | Mais tarde. A manta, as pernas entrelaçadas, Claire deitada no peito de Olivia; **a casinha acesa na mesa de centro** | paz | a neve | SH13 |
 | SH14 | 5 s | Olivia no aparador, médio · 50 mm | Ela foi pegar a outra manta. Para diante dos cartões. **Um. Dois segundos.** | EXP-O: a culpa, parada | silêncio | SH14 |
 | SH15 | 3 s | Insert: o cartão "— H." · 100 mm | A mão de Olivia **vira o cartão para baixo** | — | o papel | SH15 |
-| SH16 | 6 s | As duas no sofá, close a dois · 50 mm | Olivia volta, deita, puxa Claire de novo; Claire se aninha sem abrir os olhos | Claire em paz | CLAIRE (meio dormindo): *"Promise me next year."* | SH16 |
+| SH16 | **8 s** (N97) | As duas no sofá, close a dois · 50 mm | Olivia volta, deita, puxa Claire de novo; Claire se aninha sem abrir os olhos | Claire em paz | CLAIRE (meio dormindo): *"Promise me next year."* | SH16 |
 | SH17 | 4 s | Olivia, close, no sofá · 85 mm | Olha a árvore, **não Claire** | EXP-O-21: a meia-verdade | OLIVIA: *"Next year."* | SH17 |
 | SH18 | 3 s | = CO-SH04 | A bola gira no galho | — | a música termina | CO-SH02 (reaproveitado) |
 
@@ -132,9 +133,9 @@ Keyframes novos em `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_<CENA>_SH##_KF_V01.p
 | SH14 | 8 s | Insert: o parapeito · 85 mm | A mão de Olivia **põe a casinha no parapeito**, virada para fora. Solta. Fica. A escada de incêndio, um pedaço de cidade. **Corte para o preto** | — | a música até o fim | SH14 |
 
 ## Totais
-- **Planos:** 4 (CO) + 17 (SC001) + 8 (SC002) + 18 (SC003) + 14 (SC004) = **61 planos**.
-- **Imagem:** CO 17 s · SC001 62 s · SC002 32 s · SC003 88 s · SC004 60 s = **~4:20 de imagem** (~5:30–6:00 com as pausas e o título).
-- **Keyframes novos: 39.** CO 2 (SH02, SH03) · SC001 9 · SC002 6 · SC003 12 · SC004 10. O CO-SH01 reaproveita o SC003-SH01; o CO-SH04 e o SC003-SH18 reaproveitam o CO-SH02.
+- **Planos:** 4 (CO) + 17 (SC001) + 8 (SC002) + 19 (SC003) + 14 (SC004) = **62 planos** (N97: +SH12B).
+- **Imagem:** CO 17 s · SC001 62 s · SC002 32 s · SC003 **115 s** (N97: a cena de amor estendida) · SC004 60 s = **~4:47 de imagem** (~6:00–6:30 com as pausas e o título).
+- **Keyframes novos: 40.** CO 2 (SH02, SH03) · SC001 9 · SC002 6 · SC003 13 (com o SH12B, N97) · SC004 10. O CO-SH01 reaproveita o SC003-SH01; o CO-SH04 e o SC003-SH18 reaproveitam o CO-SH02.
 - **Antes dos keyframes:** 5 props, 1 look (Claire em casa, domingo) e 3 fotos de locação (o armário da entrada hoje; a sala de sete anos atrás com a árvore e a neve, à noite; o quarto de Olivia à noite).
 
 ## Ordem de trabalho (para o dia 25)

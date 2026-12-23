@@ -276,3 +276,14 @@ Keep EXACTLY the same woman OLIVIA of the attached image (blonde wavy hair, frec
 ```
 
 **O que vou conferir:** o rosto de Olivia; os olhos abertos, olhando para a árvore à direita, não para Claire; a luz das luzinhas nos olhos; o amor e a dor contidos, sem lágrima caindo; o cabelo de Claire desfocado embaixo.
+## SC003-SH12B · O depois do beijo (novo, N97)
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH12_KF_V01.png` (o close do beijo, os rostos, a luz); (2) `TSBU_S01SP01_SC003_SH11_KF_V01.png` (as testas encostadas)
+
+```
+Keep EXACTLY the same two women, faces, hair, sweaters, earrings, the same warm Christmas tree light and the same film look as the FIRST image, the same close framing, 85mm lens, shallow depth of field, Claire on the LEFT, Olivia on the RIGHT. The moment just AFTER the kiss: their lips have just parted, only a breath apart; their foreheads rest together again, as in the SECOND image; both keep their eyes closed, breathing together, not wanting to move. A small, soft, open smile on Claire's lips, wholly happy; Olivia's hand still holds Claire's jaw, her thumb on her chin; Claire's fingers still curled into the moss-green knit at Olivia's collarbone. The tree lights glow in warm bokeh around their faces. Tender, quiet, completely in love.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** os mesmos rostos e figurinos do SH12; Claire à esquerda, Olivia à direita; os lábios separados a um sopro, as testas encostadas; os olhos fechados; o sorriso pequeno de Claire; as mãos nos mesmos lugares.
