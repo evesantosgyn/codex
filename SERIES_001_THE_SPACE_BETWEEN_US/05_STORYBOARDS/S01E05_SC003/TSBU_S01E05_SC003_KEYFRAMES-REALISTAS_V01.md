@@ -100,3 +100,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a porta de ferro meio aberta no tijolo do salão; o retângulo de luz cinza da rua; a silhueta com os dois copos; o rosto ainda escuro, só o prateado do cabelo; nada legível.
+## SH04 · Hollis entrando, médio: "There she is."
+
+- **O plano:** médio (da cintura para cima), 50 mm, câmera parada, de dentro do salão. Hollis acabou de passar pela porta (desfocada atrás dele, o vão claro). **Sem capacete.** O sobretudo azul-marinho aberto, a camisa branca sem gravata, um copo de café em cada mão. **Ele vê Claire, fora de quadro, à DIREITA**, e **o rosto abre**: um sorriso largo e caloroso, os olhos azuis acesos, como quem encontra a afilhada.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `hollis_REALISTA_corpo-hoje_V01.png` (Hollis hoje) e `TSBU_S01E05_SC003_SH03_KF_V01.png` (a porta, o salão e a luz)
+
+```
+A real photograph, a film still, a medium shot from the waist up, 50mm lens, static camera at eye level, inside the old brick factory hall of the SECOND image, just past the big steel door. HOLLIS, exactly the man of the FIRST image, the same face: silver hair combed back, a short almost white beard, light blue eyes, about 68; NO hard hat. The navy blue wool overcoat worn OPEN over the navy suit, the white shirt with an open collar, no tie; a brown paper coffee cup with a lid in EACH hand, the gold signet ring on his RIGHT hand. He has just stepped in; his body still facing the camera, his head and eyes turned a little to the RIGHT of the frame, toward someone he has just recognized off-screen: his whole face OPENS in a broad, warm, delighted smile, eyes bright, the smile of a godfather finding his goddaughter. A man completely at ease, as if the building were his.
+Behind him, out of focus: the half-open steel door and the bright grey rectangle of the street, the red brick wall.
+Light: the flat, cold, white light of the hall on his face, from the arched windows on the left; the doorway bright behind him; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores and real wrinkles; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logos on the cups.
+```
+
+**O que vou conferir:** o rosto da V213; sem capacete; o sobretudo aberto, a camisa sem gravata; os dois copos; o anel na mão direita; os olhos para a DIREITA do quadro; o sorriso que abre; a porta desfocada atrás.
