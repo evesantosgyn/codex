@@ -98,3 +98,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a porta, o espelho e o aparador do EP04; o armário de correr aberto à esquerda, com a prateleira de cima cheia de caixas; a cozinha ao fundo, à direita; a luz encoberta; sem pessoas.
+## Passo 1 · LOCAÇÃO 3 · O quarto de Olivia, à noite
+
+- **O que é:** a plate da SC004. O quarto da V160, da porta, numa noite de domingo, sem nenhuma lâmpada acesa.
+- **Chat:** novo.
+- **Anexar:** (1) `TSBU_LOC_QUARTO-OLIVIA_DA-PORTA_AMANHECER_V01.png` (o quarto, da porta); (2) `S01SP01_PROP_CASINHA-GASTA_V01.png` (a luz fria da noite na janela)
+
+```
+A real photograph, a wide film still, 16:9, 28mm lens, static camera at standing eye level from the doorway: EXACTLY the same small rented room as the FIRST image, the same walls, the same window, the same iron bed, the same chair by the window, the same two open suitcases on the floor and the same canvas bag by the door, everything in the same place, but at NIGHT. NO lamp is on in the room. The only light comes through the window: the cold pale-orange glow of a street lamp outside and the blue night of the city, the same cold night light as the SECOND image, with the black iron fire escape outside the window; long soft shadows across the floor and the bed; the bare walls in blue-grey darkness. The window sill is empty. NO people.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; cold, muted colors, soft grain, deep but readable shadows. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** o mesmo quarto da V160 (a cama de ferro, a cadeira, as malas, a bolsa, as paredes vazias); nenhuma lâmpada acesa; a luz do poste e da noite pela janela; a escada de incêndio; o parapeito vazio; sem pessoas.
