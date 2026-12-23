@@ -85,3 +85,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto e a pinta de Olivia; o coque sob o capacete; o olho no visor; June com o rosto da V02, a prancheta e o crachá em branco; o fundo do SH01 desfocado; a luz branca.
+## SH03 · Insert: a porta grande abrindo
+
+- **O plano:** 35 mm, câmera parada, de dentro do salão, perto da entrada, olhando para **a porta grande de ferro**, que está **meio aberta, para dentro**. Pelo vão, o retângulo de **luz cinza da rua** (céu encoberto, a calçada molhada de garoa seca, sem gente). **No vão, a silhueta de um homem** de sobretudo longo, contra a luz, **com dois copos de café de papel**, um em cada mão; o rosto ainda escuro, ilegível. O tijolo e o piso de madeira do SH01 em volta.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH01_KF_V01.png` (o salão e a luz) e `hollis_REALISTA_corpo-hoje_V01.png` (a silhueta de Hollis)
+
+```
+A real photograph, a film still, a shot with a 35mm lens, static camera at eye level, from inside the old brick factory hall of the FIRST image, near the entrance, looking at the big old steel entrance door set in the red brick wall: the heavy door, painted dark grey and worn, is swung half OPEN inward. Through the gap, a bright rectangle of flat grey daylight from the street outside: an overcast sky, a bit of empty grey pavement. Standing IN the doorway, against that light, almost a SILHOUETTE: a tall man in a long, open, dark overcoat, the man of the SECOND image, holding a brown paper coffee cup with a lid in EACH hand; his face still in shadow, unreadable, only the silver of his hair catching the light.
+Around the door: the exposed red brick, a black cast-iron column at the edge of the frame, the worn wooden floor of the FIRST image.
+Light: inside, the flat, cold, white light of the hall, a little darker than outside; the doorway the brightest part of the frame; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real steel, brick and wood textures. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere: no signs, no logos on the cups.
+```
+
+**O que vou conferir:** a porta de ferro meio aberta no tijolo do salão; o retângulo de luz cinza da rua; a silhueta com os dois copos; o rosto ainda escuro, só o prateado do cabelo; nada legível.
