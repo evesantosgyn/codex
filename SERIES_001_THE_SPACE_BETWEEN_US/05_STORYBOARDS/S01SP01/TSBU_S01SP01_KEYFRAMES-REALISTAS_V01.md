@@ -140,3 +140,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma bola da V216 (vidro, tampa, fio vermelho, negativo ilegível); a mão sem anéis, com o punho verde-musgo, entrando pela direita; as luzes da árvore desfocadas.
+## CO-SH03 (= SC003-SH09) · Claire aos 28, close, ri aberto com a bola
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `claire_REALISTA_28-anos_V01.png` (o rosto); (2) `TSBU_S01SP01_SC003_SH01_KF_V01.png` (o figurino e a luz); (3) `TSBU_S01SP01_CO_SH02_KF_V01.png` (a bola)
+
+```
+A real photograph, a close-up film still, 16:9, 85mm lens, shallow depth of field, static camera at eye level. CLAIRE at 28, EXACTLY the woman of the FIRST image, the same face: her strong, thick, straight dark eyebrows, her dark-brown eyes, her nose, her lips, her jaw; long dark-brown wavy hair loose, NO bangs, no makeup, no lipstick, small gold hoop earrings; the big cream knit sweater of the SECOND image. She leans in close to EXACTLY the bauble of the THIRD image hanging on the Christmas tree in front of her, in the lower right of the frame, the film strip inside it catching the light; she has just understood what is inside, and she LAUGHS OPENLY, a real, full, surprised laugh, eyes creased, teeth showing, her head tipped slightly back, completely happy. Her face is lit warm by the tree lights from the right; the dark warm room soft behind her on the left.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, natural skin texture with pores, gentle halation. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** o rosto da referência aos 28, com as **sobrancelhas grossas e retas**; sem franja, sem batom; o suéter creme; a bola da V216 no canto direito; **o riso aberto, verdadeiro**; a luz quente da árvore.
