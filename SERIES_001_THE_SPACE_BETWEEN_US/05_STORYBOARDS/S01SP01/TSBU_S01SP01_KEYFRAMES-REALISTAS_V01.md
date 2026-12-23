@@ -162,3 +162,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Claire à esquerda, com o rosto do CO-SH03; Olivia à direita, com as sardas e a pinta; o presente de papel pardo no colo de Olivia; Claire olhando para o rosto dela, não para o presente; a árvore atrás, à direita.
+## SC003-SH03 · Insert: a casinha nas mãos de Olivia, a janela acende
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH02_KF_V01.png` (as mãos, as mangas e a luz); (2) `S01SP01_PROP_CASINHA-NOVA_V01.png` (a casinha)
+
+```
+A real photograph, a close-up insert film still, 16:9, 100mm macro lens, shallow depth of field, static camera, the same warm Christmas tree light and the same film look as the FIRST image. In Olivia's lap, held in her two hands (no rings, the cuffs of her moss-green knit sweater at her wrists), EXACTLY the tiny balsa-wood model building of the SECOND image: the same four storeys, the same windows, the same little double door, the same red ribbon loop, the unwrapped brown kraft paper and twine open around it. A second hand, Claire's, enters from the LEFT, the cuff of a cream knit sweater over her wrist, no rings, her fingertip pressing a tiny switch at the back of the model; at that moment the ONE window, fourth from the left on the third floor, glows warm yellow from inside; all other windows dark. The tree lights glow out of focus behind.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, real wood and paper textures. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** a mesma casinha da V217; as mãos de Olivia com o punho verde-musgo; a mão de Claire entrando pela esquerda, com o punho creme, no interruptor de trás; **só a quarta janela da esquerda, no terceiro andar, acesa**; o papel pardo aberto em volta.
