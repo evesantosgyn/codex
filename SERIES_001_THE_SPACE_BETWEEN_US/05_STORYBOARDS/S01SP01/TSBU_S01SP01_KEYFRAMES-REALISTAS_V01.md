@@ -244,3 +244,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de Olivia do SH04; o suéter verde-musgo, descalça, a manta no braço; o aparador com os cartões à direita; **o cartão cor de creme da V220** entre eles; a expressão parada, culpada, sem sorriso.
+## SC003-SH15 · Insert: a mão de Olivia vira o cartão para baixo
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `TSBU_S01SP01_SC003_SH14_KF_V01.png` (o aparador, os cartões, a luz); (2) `S01SP01_PROP_CARTAO-H_V01.png` (o cartão)
+
+```
+A real photograph, a close-up insert film still, 16:9, 100mm macro lens, shallow depth of field, static camera, on the same dark wooden sideboard among the same Christmas cards, the same warm light and the same film look as the FIRST image. A young woman's hand, no rings, the cuff of a moss-green knit sweater at the wrist, enters from the LEFT and lays EXACTLY the thick cream card of the SECOND image FACE DOWN on the sideboard: we see only the plain blank back of the card, its deckled edge, her fingertips still pressing it flat for a second. The other cards (a holly card, a tree card) stand out of focus behind it. Nothing on the card is visible.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, real paper texture. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** a mão sem anéis com o punho verde-musgo, entrando pela esquerda; o mesmo cartão (o papel, a borda rasgada) **virado para baixo, sem nada visível**; os outros cartões desfocados atrás.
