@@ -14,6 +14,9 @@ Decupagem aprovada (N96). Prompts: `TSBU_S01SP01_KEYFRAMES-REALISTAS_V01.md`. Pa
 | LOOK · Claire em casa, domingo (V221) | `06_GENERATED_ASSETS/IMAGES/S01SP01_LOOK_CLAIRE-DOMINGO_V01.png` | 2026-12-23 | Rosto V02, franja mais aberta; argolas, pingente; relógio só no pulso esquerdo; suéter aveia, moletom grafite, descalça. A cozinha não é a LOC01. ChatGPT, uma passagem, chat novo. Sem retoque | `0fe1e7e99ec68c9a0d586ecad4f0389f27cd5333bd9c02cae56795b52a48888d` |
 | LOCAÇÃO 1 · a sala de sete anos atrás, Natal (V222) | `06_GENERATED_ASSETS/IMAGES/S01SP01_LOC_APTO-7ANOS_SALA-NATAL_V01.png` | 2026-12-23 | A sala da V151 à noite; a árvore acesa à direita, junto à janela; neve; o aparador com os cartões; a mesa livre. ChatGPT, uma passagem, chat novo. Anexos: V151 sala e V216. Sem retoque | `a6de638a016bef818b4dda82956fb67df070c2fe49d5ccef0069d12a2a46219a` |
 | LOCAÇÃO 2 · o armário da entrada (V223) | `06_GENERATED_ASSETS/IMAGES/S01SP01_LOC_APTO-ENTRADA-ARMARIO_V01.png` | 2026-12-23 | A entrada do EP04; o armário de correr aberto à esquerda, a prateleira de cima com caixas; a cozinha ao fundo, à direita; luz encoberta. ChatGPT, uma passagem, chat novo. Anexos: EP04 SC001 SH05 e SH01. Sem retoque | `7322ad68cf9ad69f0a0b61dc7b1413ad595ec1f95206f0e923f11631e7d2f96b` |
+| LOCAÇÃO 3 · o quarto de Olivia à noite (V224) | `06_GENERATED_ASSETS/IMAGES/S01SP01_LOC_QUARTO-OLIVIA_NOITE_V01.png` | 2026-12-23 | A V160 da porta, à noite, sem lâmpada; o poste e a escada de incêndio na janela; **garoa no vidro (aprovada: a noite de domingo tem garoa; a janela de Claire também)**. ChatGPT, uma passagem, chat novo. Sem retoque | `29d35a50a772798496ad88b4f7067302b263adf0cd862806daf0b600523e3ef6` |
+
+**Passo 1 completo: 5 props, 1 look e 3 locações.**
 
 ## Keyframes
 

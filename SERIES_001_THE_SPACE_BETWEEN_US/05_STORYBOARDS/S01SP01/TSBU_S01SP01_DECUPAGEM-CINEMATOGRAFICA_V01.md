@@ -20,8 +20,8 @@
 |---|---|---|
 | **Lembrança, 24 de dezembro, noite** | Só as luzes da árvore, quentes; a cidade acesa lá fora; **neve fina** nas janelas; a casinha acesa por dentro; o resto da sala no escuro | V144, quente |
 | **Domingo, 26 de outubro, dia** | **Céu encoberto, cinza, ~10 °C** (proposta para o calendário: entre o sábado limpo do EP04 e a segunda encoberta do EP05); luz difusa pelas janelas, sem sol | fria, contida |
-| **Domingo, noite, apartamento de Claire** | A sala escura; só a cidade acesa pela janela e a luz do celular na bancada | fria, azul |
-| **Domingo, noite, quarto de Olivia** | O poste da rua pela janela, frio e alaranjado-pálido; a escada de incêndio em sombra; **nenhuma lâmpada acesa** no quarto (a ficha não tem abajur); o rosto de June e de Olivia na luz da janela | fria |
+| **Domingo, noite, apartamento de Claire** | A sala escura; só a cidade acesa pela janela e a luz do celular na bancada; **garoa no vidro (V224)** | fria, azul |
+| **Domingo, noite, quarto de Olivia** | **Garoa no vidro (V224).** O poste da rua pela janela, frio e alaranjado-pálido; a escada de incêndio em sombra; **nenhuma lâmpada acesa** no quarto (a ficha não tem abajur); o rosto de June e de Olivia na luz da janela | fria |
 
 ## Continuidade
 - **Claire hoje, em casa, domingo (LOOK NOVO):** suéter de tricô macio cor de aveia, calça de moletom cinza-escuro de boa qualidade, descalça, sem maquiagem pesada (batom vinho bem leve), **franja**, cabelo solto. As argolas e o pingente vermelho em gota. **O relógio só no pulso esquerdo.** Sem anéis.
