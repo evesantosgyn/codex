@@ -1,6 +1,6 @@
 # TSBU · S01E05 · SC002 "The File" · Handoff para o Pedro · V01
 
-**Pacote em revisão.** Depois de aprovado, vai para a pasta do pacote da SC002 no Drive (`1QvtGhUTG3PYdYClKPxxl7Z3-dk6GXNA5`), com as subpastas `KEYFRAMES/` e `PERSONAGENS/`.
+**Pacote APROVADO (Evelin, 2026-12-23).** É a segunda cena do EP05. Está salvo no Drive, na pasta do pacote da SC002 (`1QvtGhUTG3PYdYClKPxxl7Z3-dk6GXNA5`), com as subpastas `KEYFRAMES/` e `PERSONAGENS/`.
 
 > Proposta, não é decisão até o G2. Os keyframes estão no manifesto `TSBU_S01E05_SC002_KF-MANIFEST_V01.md`: 12 novos e 4 reaproveitados (SH07 = SH03, SH12 = SH05, SH15 = SH08, SH16 = SH01). A decupagem é `05_STORYBOARDS/S01E05_SC002/TSBU_S01E05_SC002_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N92). **Uma versão só (N87).**
 
