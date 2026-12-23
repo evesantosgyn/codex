@@ -53,3 +53,20 @@ LOOK: a real photograph, shot on 35mm film with an ARRI camera; neutral natural 
 ```
 
 **O que vou conferir:** o rosto da V02; o cabelo liso solto na clavícula; a camisa-jaqueta bege aberta sobre a camiseta branca; a calça cargo preta e os tênis brancos; o crachá sem texto; a prancheta; nada verde-oliva; o fundo cinza da V201.
+## SH01 · Geral do salão, da entrada para o fundo
+
+- **O plano:** geral, 24 mm, câmera parada, na altura dos olhos, da entrada olhando o salão inteiro até o fundo. A obra numa segunda encoberta: operários de capacete branco e colete, pequenos e sem rosto; **o andaime ao longo da parede da direita**, com as janelas tapadas por tábuas; **uma lâmpada de trabalho acesa** no andaime. **No fundo, pequenas, Olivia filmando a parede de tijolo e as velhas portas de carga, June ao lado.** **Em primeiro plano, à esquerda, Claire de costas**, de capacete branco e casaco cinza-chumbo, curvada sobre **o cavalete com as plantas**, junto a uma janela em arco.
+- **Chat:** novo.
+- **Anexar, nesta ordem:** `TSBU_LOC_FABRICA-SALAO_GERAL_MANHA-ENCOBERTA_V01.png` (o salão), `TSBU_LOC_FABRICA-SALAO_CAVALETE_MANHA-ENCOBERTA_V01.png` (o cavalete), `claire_REALISTA_corpo-segunda_V01.png` (Claire), `olivia_REALISTA_corpo-L1_V01.png` (Olivia) e `june_REALISTA_corpo-L2_V01.png` (June)
+
+```
+A real photograph, a film still, a wide shot, 24mm lens, static camera at eye level, from the entrance of the old brick factory hall of the FIRST image, looking all the way down the hall to the far end. The SAME space as the FIRST image: exposed red brick, two rows of black cast-iron columns, the worn wooden floor; tall ARCHED windows only on the LEFT wall and at the far end; on the RIGHT wall the windows are boarded up and a metal scaffolding runs along it, with one bright work lamp switched on hanging from it.
+A working Monday on the construction site: three or four workers in white hard hats and hi-vis vests, small, far away, out of focus, faces not visible; a ladder, a pile of timber.
+In the FOREGROUND on the LEFT, close to us, CLAIRE seen FROM BEHIND, the woman of the THIRD image, her long dark-brown wavy hair under a WHITE hard hat, the long charcoal grey wool coat buttoned, bending slightly over the drafting table on sawhorses of the SECOND image, with rolled architectural plans on it, next to an arched window.
+At the FAR END of the hall, SMALL in the frame, near the old brick wall with two big old wooden loading doors: OLIVIA, the woman of the FOURTH image, in a white hard hat and the olive-green open jacket, holding a small black video camera to her eye, filming the wall; JUNE, the woman of the FIFTH image, in a white hard hat, the beige overshirt and a clipboard, standing beside her.
+Light: the flat, white, cold light of an overcast late-October noon through the arched windows; NO sunbeams, NO sun patches, NO golden light; soft grey shadows; the single warm work lamp on the scaffolding.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real brick, iron and wood textures, deep focus. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere: no signs, no logos, nothing readable on the plans.
+```
+
+**O que vou conferir:** o salão da GERAL (as janelas em arco só na esquerda e no fundo, o andaime e as tábuas na direita); a luz branca sem feixes; Claire de costas, de capacete e casaco cinza-chumbo, no cavalete; Olivia e June pequenas no fundo, de capacete, a câmera no olho; os operários sem rosto; nada legível.
