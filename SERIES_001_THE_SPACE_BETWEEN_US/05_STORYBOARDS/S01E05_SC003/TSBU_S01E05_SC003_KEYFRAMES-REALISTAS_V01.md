@@ -236,3 +236,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto do SH12; de perfil, olhando para a DIREITA; o copo erguido na mão DIREITA, o anel; o sorriso largo de anfitrião; sem capacete; sem Claire no quadro; a luz branca.
+## SH18 · Por cima do ombro de Hollis: "The documentary. Be kind to us."
+
+- **O plano:** 85 mm, câmera parada, **por cima do ombro direito de Hollis**, olhando para o fundo do salão. **Em primeiro plano, à ESQUERDA, desfocados: o ombro do sobretudo azul-marinho, a nuca e o cabelo prateado**, a mão com o copo erguido. **No fundo, nítidas e pequenas** (a lente longa comprime o salão): **Olivia** com a câmera preta no olho, apontada para ele; **June** ao lado, a prancheta. As duas de capacete branco, junto ao andaime e à escada, como no SH02.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH17_KF_V01.png` (Hollis, o ombro, o copo), `TSBU_S01E05_SC003_SH02_KF_V01.png` (Olivia e June) e `TSBU_S01E05_SC003_SH01_KF_V01.png` (o salão e a luz)
+
+```
+A real photograph, a film still, an over-the-shoulder shot, 85mm long lens, static camera, inside the old brick factory hall of the THIRD image. In the FOREGROUND on the LEFT of the frame, very close and OUT OF FOCUS: the back of HOLLIS, the man of the FIRST image: the shoulder of his navy wool overcoat, the back of his neck and his silver hair, and his raised right hand holding the brown paper coffee cup up in a friendly salute. Through the long, compressed hall, at the far end, SHARP and small in the frame: OLIVIA, exactly the woman of the SECOND image, in the WHITE hard hat and olive-green jacket, the small black video camera held to her eye and pointed straight at him; JUNE beside her, exactly as in the SECOND image, white hard hat, beige overshirt, the clipboard; both near the scaffolding and the aluminium ladder, the warm work lamp beside them.
+The black cast-iron columns between them and us; the old wooden floor.
+Light: the flat, cold, white light of an overcast noon from the arched windows on the left; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain; long-lens compression, shallow depth of field with the foreground blurred. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere, no logo on the cup or the camera.
+```
+
+**O que vou conferir:** o ombro, a nuca prateada e o copo de Hollis desfocados à ESQUERDA; Olivia nítida no fundo, a câmera no olho apontada para ele; June ao lado; as duas de capacete; o andaime e a lâmpada; a luz branca.
