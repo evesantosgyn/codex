@@ -222,3 +222,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** os mesmos rostos e figurinos do SH11; Claire à esquerda, Olivia à direita; o beijo de fato, lento; os dedos de Claire no suéter verde-musgo; a luz da árvore passando nos rostos.
+## SC003-SH13 · O sofá, mais tarde, a casinha acesa na mesa
+
+- **Chat:** o mesmo do SH01.
+- **Anexar:** (1) `S01SP01_LOC_APTO-7ANOS_SALA-NATAL_V01.png` (a sala); (2) `TSBU_S01SP01_SC003_SH12_KF_V01.png` (as duas); (3) `S01SP01_PROP_CASINHA-NOVA_V01.png` (a casinha)
+
+```
+A real photograph, a wide film still, 16:9, 35mm lens, static camera at seated eye level, in EXACTLY the same living room as the FIRST image, the same taupe sofa with patterned cushions, the same low wooden coffee table, the same Christmas tree lit by the window on the right, the same snow outside, the same warm darkness. Later that night: the two women of the SECOND image lie together on the sofa under a big chunky knit throw, their legs entwined under it; OLIVIA (dark-blonde hair, moss-green sweater) lies along the sofa propped on the cushions; CLAIRE (long dark wavy hair, no bangs, cream sweater) lies on Olivia's chest, her head under Olivia's chin, eyes closed, peaceful; Olivia's arm around her, her hand in Claire's hair. On the coffee table in front of them, EXACTLY the little balsa-wood building of the THIRD image stands alone, its single yellow window glowing, a small warm light in the dark room; the torn brown kraft paper beside it. The tree lights and the little window are the only light.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, gentle halation, natural skin. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** a mesma sala da V222; as duas deitadas no sofá sob a manta, Claire no peito de Olivia; a casinha acesa sozinha na mesa de centro; a árvore e a neve; a luz só da árvore e da janelinha.
