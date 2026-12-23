@@ -337,3 +337,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a mesma caixa da V219; aberta, vista de cima; o festão, as luzinhas, os embrulhos de jornal; o piso escuro e a luz cinza; nenhum texto legível.
+## SC001-SH06 · Maya ajoelhada junto à caixa: "I thought you hated holidays."
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH03_KF_V01.png` (Maya, o casaco, o armário); (2) `TSBU_S01SP01_SC001_SH05_KF_V01.png` (a caixa)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, static camera low, at the eye level of a kneeling woman, on the dark wood floor of the same apartment entrance beside the same open closet, in the same grey overcast Sunday light. MAYA, EXACTLY the woman of the FIRST image (short curly brown hair, freckles, gold hoops, the thin gold ring, the long caramel wool coat still on, its hem spread on the floor), kneels beside EXACTLY the open Christmas box of the SECOND image and lifts a tangled fistful of the old string lights with their green wire up to her chest, delighted, a wide surprised grin, eyes bright, and looks off-frame to the RIGHT, toward Claire in the kitchen, as if she has caught her out. The tinsel and the newspaper bundles in the box in front of her.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de Maya do SH03; o casaco caramelo; ajoelhada junto à mesma caixa; o punhado de luzinhas; a alegria, como quem pegou Claire no pulo; **o olhar para a direita**.
