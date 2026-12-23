@@ -342,3 +342,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V214; os olhos no chão; os ombros fechados; a câmera baixa na mão ESQUERDA; os dedos da mão direita no pulso esquerdo; June desfocada na borda; o mesmo fundo do SH19; a luz branca.
+## SH27 · Geral, de dentro para a porta: Hollis sai
+
+- **O plano:** geral, 35 mm, câmera parada, **o mesmo ponto de vista do SH03**, um pouco mais aberto. **Hollis, de costas, saindo pelo vão da porta grande de ferro**, já quase do lado de fora, contra a luz cinza da rua: o sobretudo azul-marinho, o cabelo prateado, o copo na mão. A porta meio aberta, **começando a fechar**. No vídeo, a porta fecha e a luz da rua some; a furadeira volta.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH03_KF_V01.png` (a porta, o vão e a luz) e `TSBU_S01E05_SC003_SH06_KF_V01.png` (Hollis de costas)
+
+```
+A real photograph, a film still, a wide shot, 35mm lens, static camera at eye level, the SAME viewpoint as the FIRST image, a little wider: from inside the old brick factory hall, looking at the big old steel entrance door in the red brick wall. HOLLIS, the man of the SECOND image, seen FROM BEHIND: the long navy overcoat, his silver hair, a brown paper coffee cup in his hand, walking OUT through the half-open doorway, already almost outside, a dark figure against the bright rectangle of flat grey daylight from the street. The heavy dark grey steel door is starting to swing closed behind him.
+Inside: the exposed red brick, a black cast-iron column at the edge of the frame, the worn wooden floor with the pale reflection of the doorway light.
+Light: inside, the flat, cold, white light of the hall, darker than outside; the doorway the brightest part of the frame; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real steel, brick and wood textures. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere.
+```
+
+**O que vou conferir:** o mesmo ponto de vista e a mesma porta do SH03; Hollis de costas saindo pelo vão; o sobretudo e o cabelo prateado; a porta começando a fechar; a luz cinza da rua; nada legível.
