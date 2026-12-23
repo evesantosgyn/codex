@@ -26,3 +26,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** balsa e papel, feita à mão com precisão; quatro andares; **só a quarta janela da esquerda, no terceiro andar, acesa em amarelo**; a fita vermelha no telhado; a mesma luz da bola.
+## Passo 1 · PROP 3 · A casinha gasta, sete anos depois
+
+- **O que é:** a mesma casinha, que foi com Olivia na bolsa da câmera e ficou lá sete anos. Aparece na SC004 (SH09, SH10, SH12, SH14).
+- **Chat:** o mesmo da bola.
+- **Anexar:** `S01SP01_PROP_CASINHA-NOVA_V01.png` (a mesma casinha)
+
+```
+A real photograph, a product still from a film, 3:2 landscape, 85mm lens, shallow depth of field: EXACTLY the same tiny handmade balsa-wood model building as the attached image, the same shape, the same four storeys, the same windows, the same little double door, the same red ribbon loop, but SEVEN YEARS LATER, after living in the inside pocket of a canvas camera bag: the balsa wood turned slightly yellow and darker, a little grey dust in the window openings; the front RIGHT corner of the roof and cornice is crushed and bent in; one balsa strip between two floors is cracked; the red ribbon faded to a dull dark red and frayed. The yellow window, fourth from the left on the third floor, is now DARK: the yellow tracing paper still there but dull, slightly loose at one corner, no light behind it. It stands on a plain painted window sill, cold grey-blue night light from a window, a black iron fire escape softly out of focus behind it.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; cold, muted colors, soft grain, real worn wood and paper textures. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text, no logo, no people.
+```
+
+**O que vou conferir:** a mesma casinha (formas, janelas, porta, fita); a madeira amarelada; o canto direito do telhado amassado; a janela amarela apagada; a fita desbotada; a luz fria da noite no parapeito.
