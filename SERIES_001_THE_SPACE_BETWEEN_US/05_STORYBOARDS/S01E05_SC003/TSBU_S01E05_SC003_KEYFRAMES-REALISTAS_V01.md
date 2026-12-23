@@ -130,3 +130,19 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02; a franja sob o capacete; o batom vinho, as argolas, o pingente; o casaco abotoado e a gola alta; os olhos para a ESQUERDA; o sorriso só na boca.
+## SH06 · Os dois, médio: o braço nos ombros
+
+- **O plano:** médio, 35 mm, câmera parada, **de três quartos por trás**, os dois de pé lado a lado olhando **para cima, para o teto de aço e as janelas**. **Hollis à ESQUERDA, Claire à DIREITA.** **O braço DIREITO dele (o anel de sinete) por cima dos ombros dela**, como quando ela tinha oito anos; **os dois cafés juntos na mão esquerda dele**. Ele à vontade, a cabeça erguida, o perfil sorrindo; ela rígida sob o braço, o perfil com a máscara. Claire de capacete branco; Hollis sem capacete.
+- **Por que de três quartos por trás:** de frente, com Hollis à esquerda, o braço que passaria pelos ombros dela seria o esquerdo; o SH09 pede **a mão direita, com o anel**, saindo do ombro dela. Por trás, a mão direita dele fica do lado dela.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `TSBU_S01E05_SC003_SH04_KF_V01.png` (Hollis), `TSBU_S01E05_SC003_SH05_KF_V01.png` (Claire) e `TSBU_S01E05_SC003_SH01_KF_V01.png` (o salão e a luz)
+
+```
+A real photograph, a film still, a medium shot, 35mm lens, static camera, from slightly BEHIND the two of them, three-quarter back view, inside the old brick factory hall of the THIRD image. HOLLIS on the LEFT of the frame, exactly the man of the FIRST image (silver hair combed back, short almost white beard, the navy overcoat open, NO hard hat), and CLAIRE on the RIGHT of the frame, exactly the woman of the SECOND image (long dark-brown wavy hair under a WHITE hard hat, the charcoal grey wool coat), standing side by side, both looking UP at the steel roof trusses and the tall arched windows; we see their faces in three-quarter profile. HOLLIS has his RIGHT arm draped over Claire's shoulders, fatherly, easy, possessive, his right hand with the gold signet ring resting on her far shoulder; he holds BOTH brown paper coffee cups together in his LEFT hand. He looks up at the building with a broad, pleased, proprietary smile. Claire stands stiff under his arm, her shoulders a little raised, her face in profile composed, a polite mask, not leaning into him.
+Around them: the long hall, the black cast-iron columns, the scaffolding with the warm work lamp on the right, the old wooden floor.
+Light: the flat, cold, white light of an overcast noon from the arched windows; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture; real brick, iron and wool textures. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere, no logos on the cups.
+```
+
+**O que vou conferir:** Hollis à ESQUERDA, Claire à DIREITA; de três quartos por trás, os perfis visíveis; **o braço DIREITO dele, com o anel, nos ombros dela**; os dois cafés na mão esquerda; ele sorrindo para cima, ela rígida; ela de capacete, ele sem; a luz branca.
