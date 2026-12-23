@@ -1,5 +1,5 @@
 # S01E05 SC003 "Godfather" — Decupagem cinematográfica
-2026-12-23 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), N65 e N67 (Hollis, a fundação), a SC002 aprovada (N92; o look de segunda V212), o salão da fábrica (ficha `03_LOCATIONS/FABRICA_RESTAURACAO/ficha.md`, V161, V162, V171), Hollis realista (V197), a regra dos capacetes (N43). **PROPOSTA, para aprovação.**
+2026-12-23 · Showrunner GL AI · base: roteiro V1 (N89), escaleta (N88), uma versão só (N87), N65 e N67 (Hollis, a fundação), a SC002 aprovada (N92; o look de segunda V212), o salão da fábrica (ficha `03_LOCATIONS/FABRICA_RESTAURACAO/ficha.md`, V161, V162, V171), Hollis realista (V197), a regra dos capacetes (N43). **APROVADA (N93, Evelin, 2026-12-23).**
 
 ## A cena
 **Segunda ao meio-dia, no salão da fábrica em obra.** Operários de capacete, um andaime, uma furadeira lá em cima. No fundo do salão, Olivia filma a parede de tijolo e as velhas portas de carga, com June ao lado. A porta grande abre: **Hollis Whitcombe**, pela primeira vez em cena, com dois cafés de papel. Abraça Claire pelos ombros como quando ela tinha oito anos. Ela tira a mão dele, com educação. Pergunta. Ele confirma, quase orgulhoso. Então ele vê a câmera de Olivia: *"Have we met?"* Olivia: *"No."* **Claire ouve a mentira.**
