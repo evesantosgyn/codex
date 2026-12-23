@@ -326,3 +326,19 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto e o fundo do SH11; a cabeça parada e **os olhos para a DIREITA**; os olhos um pouco estreitos, a boca firme; o copo nas duas mãos; os pulsos fora de quadro; a luz branca.
+## SH24 · Olivia, médio, de longe: olha para o chão
+
+- **O plano:** médio (da cintura para cima), **135 mm**, câmera parada, de longe, **o mesmo eixo e o mesmo fundo do SH19**. **EXP-O-24, a vergonha:** os olhos no chão e não sobem; **os ombros se fecham para dentro**; **a câmera preta pende baixa na mão ESQUERDA**, junto ao quadril; **os dedos da mão direita tocam o lado de dentro do pulso esquerdo**, vazio. Capacete branco, o coque. **June desfocada na borda direita.** Também serve para o SH29 (ela ergue a câmera, as mãos tremendo).
+- **Diferença do SH22:** lá é close, a meia-verdade antes de falar; aqui é médio, o corpo inteiro se encolhe e o olhar não volta.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `olivia_REALISTA_corpo-L1_V01.png` (o rosto e o look) e `TSBU_S01E05_SC003_SH19_KF_V01.png` (o plano, a câmera, June na borda, o fundo e a luz)
+
+```
+A real photograph, a film still, a medium shot from the waist up, 135mm long lens, static camera, from far across the hall, the same angle, the same framing and the same background as the SECOND image: OLIVIA, exactly the woman of the FIRST image, the same face and the small mole on her chin, her dark-blonde wavy hair in a messy bun under the WHITE hard hat, the olive-green open jacket over the black top, the strap of the green canvas bag across her body. Shame: her eyes DOWN on the floor and they do not come up; her head bowed a little; her shoulders curling inward. The small black video camera hangs LOW in her LEFT hand at her hip, forgotten; the fingers of her RIGHT hand touch the bare inside of her LEFT wrist, a small, private, nervous gesture. At the RIGHT edge of the frame, soft and out of focus, a bit of June's beige shirt and clipboard.
+Behind her, soft: the metal scaffolding, the aluminium ladder, the red brick, the warm blur of the work lamp, as in the SECOND image.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; long-lens compression, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logo on the camera.
+```
+
+**O que vou conferir:** o rosto da V214; os olhos no chão; os ombros fechados; a câmera baixa na mão ESQUERDA; os dedos da mão direita no pulso esquerdo; June desfocada na borda; o mesmo fundo do SH19; a luz branca.
