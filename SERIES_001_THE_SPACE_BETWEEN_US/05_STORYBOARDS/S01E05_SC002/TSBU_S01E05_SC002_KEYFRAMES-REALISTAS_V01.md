@@ -93,3 +93,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a linha letra a letra, com as reticências no começo e o ponto final; a folha branca, nova, sem dobras nem manchas; o timbre desfocado; nenhuma data legível; a assinatura igual à da V153, em azul, e o nome datilografado; o fichário e a mesa do SH04.
+## SH08 · Claire, médio de lado, tira a carta do bolso (serve também ao SH15)
+
+- **O plano:** médio, 50 mm, câmera parada, **de lado** (perfil três quartos), na mesa. Claire soltou o lápis na mesa; **com a mão direita abre a lapela do casaco e tira a carta velha dobrada do bolso de dentro**; a mão esquerda (o relógio) segura a lapela. O celular fica no bolso. O rosto sério, fechado. Atrás, a janela cinza. O mesmo enquadramento serve ao SH15 (ela guarda as duas folhas no bolso).
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `TSBU_S01E05_SC002_SH03_KF_V01.png` (a roupa, a sala e a luz) e `TSBU_S01E05_SC001_SH10_KF_V01.png` (a mão no bolso de dentro, a carta creme)
+
+```
+A real photograph, a film still, a medium shot, 50mm, static camera, from her side in a three-quarter profile, inside the glass office of the SECOND image on an overcast Monday morning. CLAIRE, exactly the face of the woman in the FIRST image, the same person: curtain bangs, dark-brown wavy hair loose, brown eyes, strong dark eyebrows, wine-colored lipstick, small gold hoop earrings; exactly the clothes of the SECOND image: the charcoal grey wool coat buttoned, the black turtleneck, the small dark-red teardrop pendant. She sits at the dark walnut desk; the wooden pencil now lies on the desk beside the open black binder. With her LEFT hand she holds the left lapel of her coat open; on that LEFT wrist only, the silver watch with a white dial and a black leather strap. With her RIGHT hand, bare wrist, NO rings, she draws a small FOLDED cream-coloured old letter, folded in quarters, out of the inside pocket of the coat, exactly the folded letter and pocket of the THIRD image; the top edge of her black phone stays inside the pocket. Her face is serious and closed, her eyes down on the folded letter.
+Behind her, out of focus: the floor-to-ceiling window with the grey Manhattan skyline; the warm blur of the brass lamp at the edge of the frame.
+Light: cold, soft, grey daylight from the window; a faint warm touch from the lamp.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture, real wool and old paper textures; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. 16:9. No readable text anywhere: nothing readable on the folded letter or the binder.
+```
+
+**O que vou conferir:** o rosto da V02 de três quartos; a mão esquerda abrindo a lapela, com o relógio; a direita tirando a carta creme dobrada, sem relógio nem anel; o celular ainda no bolso; o lápis largado na mesa; o casaco cinza-chumbo; nada legível.
