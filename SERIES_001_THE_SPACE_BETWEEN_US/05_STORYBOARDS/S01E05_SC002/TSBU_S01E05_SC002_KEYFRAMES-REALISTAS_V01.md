@@ -164,3 +164,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o telefone preto discreto, sem marca e sem números legíveis; a luzinha verde acesa; as duas folhas desfocadas no canto; a nogueira, a luminária quente e a luz cinza.
+## SH14 · Claire, close, "Of course he is."
+
+- **O plano:** close, 85 mm, câmera parada, o mesmo eixo do SH05. Claire **com os olhos ainda nas cartas** (baixos, fora do quadro); a assistente acabou de falar pelo interfone. **Sarcasmo seco:** o rosto perfeitamente sério, **uma sobrancelha mal levantada**, o canto da boca firme, os lábios fechados, prontos para a fala. Não é sorriso, não é piada para a câmera.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto) e `TSBU_S01E05_SC002_SH05_KF_V01.png` (o close, a roupa e a luz)
+
+```
+A real photograph, a film still, a close-up, 85mm, static camera, the same framing, background and light as the SECOND image, in the glass office on an overcast Monday morning. CLAIRE, exactly the face of the woman in the FIRST image, the same person: curtain bangs, dark-brown wavy hair loose, brown eyes, strong dark eyebrows, wine-colored lipstick, small gold hoop earrings; the black turtleneck, the charcoal grey wool coat and the small dark-red teardrop pendant of the SECOND image. Her eyes are still DOWN on the letters below the frame; she does not look up. Dry sarcasm: a perfectly serious face, ONE eyebrow barely raised, the corner of her mouth firm, her lips closed and about to speak; the joke is in the stillness, not in the face. Not a smile, no teeth, no tears.
+Behind her, soft and out of focus: the floor-to-ceiling window with the grey Manhattan skyline; the warm blur of the brass desk lamp at the edge of the frame.
+Light: cold, soft, grey daylight from the window at her side; a faint warm touch from the lamp.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto da V02, no mesmo enquadramento do SH05; os olhos ainda baixos; uma sobrancelha mal levantada; a boca fechada, firme, sem sorriso; a gola alta, o casaco cinza-chumbo, o pingente; a janela e a luminária desfocadas.
