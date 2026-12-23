@@ -38,3 +38,4 @@ Decupagem aprovada (N96). Prompts: `TSBU_S01SP01_KEYFRAMES-REALISTAS_V01.md`. Pa
 | SC003-SH17 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_SC003_SH17_KF_V01.png` | 2026-12-23 | Close de Olivia, olhos abertos olhando para a DIREITA (a árvore), não para Claire; amor e dor contidos; o cabelo de Claire desfocado embaixo. ChatGPT, uma passagem (prompt curto), no chat do SH01. Sem retoque | `b3e84d341887bd2bb5a782475fb7677531fc6aa0dd2209833183ec2d8813bfa4` |
 
 **Passo 2 completo: os keyframes da lembrança (CO e SC003).**
+| SC003-SH12B (N97) | `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_SC003_SH12B_KF_V01.png` | 2026-12-23 | O depois do beijo: as testas e os narizes encostados, os lábios a um sopro, olhos fechados, o sorriso pequeno de Claire; as mãos como no SH12. ChatGPT, uma passagem, no chat do SH01. Sem retoque | `f0c2d201e8a2a789f3bee76032f0386700578ca7a3075b43703ff4514b529e3e` |
