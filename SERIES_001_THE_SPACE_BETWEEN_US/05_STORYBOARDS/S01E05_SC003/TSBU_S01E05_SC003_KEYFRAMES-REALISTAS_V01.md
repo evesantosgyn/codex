@@ -311,3 +311,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V214 e a pinta; o coque sob o capacete; os olhos baixos e para a ESQUERDA, sem encarar; os lábios apertados; o fundo do SH19; a luz branca.
+## SH23 · Claire, close: ouve, e os olhos vão para Olivia
+
+- **O plano:** close, 85 mm, câmera parada, **o mesmo enquadramento e fundo do SH11**. Claire ouve o "No." **A cabeça quase não se mexe; os olhos deixam Hollis (à ESQUERDA) e vão para o FUNDO do salão, à DIREITA do quadro**, para Olivia. **EXP-C-32, a desconfiança:** os olhos um pouco estreitos, pesando a palavra; a boca fechada, firme. O copo nas duas mãos, à altura do peito; os pulsos fora de quadro.
+- **Chat:** o mesmo do SH01.
+- **Anexar:** `TSBU_S01E05_SC003_SH11_KF_V01.png` (o rosto, o close, o copo e o fundo)
+
+```
+A real photograph, a film still, a close-up, 85mm lens, static camera at eye level, the same woman, the same framing, the same coffee cup in both hands and the same background as the FIRST image: CLAIRE, the same face, her long dark-brown wavy hair with bangs under the WHITE hard hat, wine-red lipstick, gold hoops, the red teardrop pendant, the black turtleneck and the charcoal grey coat. Now her head barely moves, but her EYES leave the man on the left and slide to the RIGHT of the frame, far into the depth of the hall, toward the young woman with the camera. Distrust: her eyes slightly narrowed, weighing a word she has just heard; her mouth closed and firm; still, controlled, thinking. Her wrists out of the frame.
+Behind her, soft and out of focus: the black iron column, the window with grey daylight, the red brick, as in the FIRST image.
+Light: the flat, cold, white light of an overcast noon; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere, no logo on the cup, no visible watch.
+```
+
+**O que vou conferir:** o rosto e o fundo do SH11; a cabeça parada e **os olhos para a DIREITA**; os olhos um pouco estreitos, a boca firme; o copo nas duas mãos; os pulsos fora de quadro; a luz branca.
