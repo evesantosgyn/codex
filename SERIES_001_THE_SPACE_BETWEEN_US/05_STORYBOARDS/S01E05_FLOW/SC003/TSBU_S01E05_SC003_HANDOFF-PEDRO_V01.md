@@ -1,6 +1,6 @@
 # TSBU · S01E05 · SC003 "Godfather" · Handoff para o Pedro · V01
 
-**Pacote para aprovação.** É a terceira cena do EP05. Quando for aprovado, vai para a pasta do pacote da SC003 no Drive (`1mTE3Ph4HLijB8ahgK3SqdhO-xujyrIcx`), com as subpastas `KEYFRAMES/` e `PERSONAGENS/`.
+**Pacote APROVADO (Evelin, 2026-12-23).** É a terceira cena do EP05. Está salvo no Drive, na pasta do pacote da SC003 (`1mTE3Ph4HLijB8ahgK3SqdhO-xujyrIcx`), com as subpastas `KEYFRAMES/` e `PERSONAGENS/`.
 
 > Proposta, não é decisão até o G2. Os keyframes estão no manifesto `TSBU_S01E05_SC003_KF-MANIFEST_V01.md`: 21 novos e 8 reaproveitados (SH08 = SH06, SH13 e SH16 = SH11, SH14 e SH15 = SH12, SH25 = SH17, SH26 = SH10, SH29 = SH24). A decupagem é `05_STORYBOARDS/S01E05_SC003/TSBU_S01E05_SC003_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N93). **Uma versão só (N87).**
 
