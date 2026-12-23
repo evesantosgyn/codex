@@ -304,3 +304,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a entrada e o armário da V223 (à esquerda); Maya na ponta dos pés, os braços na prateleira de cima, de casaco caramelo; o rosto de Maya; Claire ao fundo à direita na ilha, com o café, de aveia e franja; a luz cinza de domingo.
+## SC001-SH02 (= SH04, SH07) · Claire na ilha, médio: "I did."
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH01_KF_V01.png` (a cozinha, a luz, Claire ao fundo); (2) `S01SP01_LOOK_CLAIRE-DOMINGO_V01.png` (Claire hoje); (3) `claire_REALISTA_retrato_V02.png` (o rosto)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, static camera at her eye level, in the same kitchen as the FIRST image, the same grey overcast Sunday light, cool and diffuse from the big window, no sun. CLAIRE, EXACTLY the woman of the SECOND and THIRD images (dark wavy hair loose with soft bangs, very light wine lipstick, small gold hoops, a small red drop pendant, the oatmeal knit sweater, a watch only on her LEFT wrist, no rings), stands just in front of the light marble island, framed from the waist up, holding a coffee mug in both hands at her chest. She does not move; she looks off-frame to the LEFT, toward the entrance, calm, flat, a little guarded, the face of a woman who already knows what is in that closet. Behind her, softly out of focus, the marble island, the amber pendant lights, the big window with the grey city.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de Claire (V02) com franja; o suéter aveia, o pingente, o relógio só no pulso esquerdo; o café nas duas mãos; **o olhar para a esquerda**, para a entrada; a expressão contida; a cozinha e a luz do SH01.
