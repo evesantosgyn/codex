@@ -79,3 +79,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V02 e a franja; os olhos baixos, parados; a ruga de dúvida, a boca fechada, sem lágrima; a gola alta preta, o casaco cinza-chumbo, o pingente vermelho; a janela cinza e a luminária desfocadas.
+## SH06 · Insert: a carta da fundação
+
+- **O plano:** insert, 100 mm, câmera parada, de cima, um pouco inclinado. **Uma folha nova, branca e lisa**, presa no fichário aberto na mesa de nogueira. No alto, o timbre da fundação (**um emblema pequeno e um nome, desfocados e ilegíveis**). No meio, **a única linha nítida: "...the Board selected the studio on the recommendation of Mr. Hollis Whitcombe."** O resto do texto desfocado. No pé, **a mesma assinatura azul da carta da V153, "Hollis Whitcombe"**, e o nome datilografado embaixo. É a carta que serve de base aos SH09, SH10 e SH11.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `S01E04_PROP_CARTA_V01.png` (a assinatura de Hollis) e `TSBU_S01E05_SC002_SH04_KF_V01.png` (o fichário, a mesa e a luz)
+
+```
+A real photograph, a film still, a close insert shot, 100mm, static camera, from above at a slight angle: a single crisp, NEW, bright white sheet of heavy letter paper, perfectly flat, with no folds and no stains, held in the open black ring binder of the SECOND image, on the dark walnut desk, in the same cold grey morning light. It is a recent formal letter from a cultural foundation: at the top, a small round emblem and the foundation's name in elegant print, both BLURRED and unreadable; the paragraphs of the letter are blurred and unreadable too. In the middle of the page, ONE single line of black printed text is sharp and perfectly readable, spelled EXACTLY: "...the Board selected the studio on the recommendation of Mr. Hollis Whitcombe." Near the bottom of the page, in blue ink, a handwritten signature identical in shape to the signature in the FIRST image, "Hollis Whitcombe", and under it the printed name "Hollis Whitcombe". No date readable anywhere.
+Light: cold, soft grey daylight; a faint warm touch of the brass lamp from one side; the paper bright and clean, very different from the old yellowed letter in the FIRST image.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real paper texture, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The ONLY readable text is the line "...the Board selected the studio on the recommendation of Mr. Hollis Whitcombe." and the name "Hollis Whitcombe" in the signature and under it, spelled exactly; everything else blurred; no logos or brands.
+```
+
+**O que vou conferir:** a linha letra a letra, com as reticências no começo e o ponto final; a folha branca, nova, sem dobras nem manchas; o timbre desfocado; nenhuma data legível; a assinatura igual à da V153, em azul, e o nome datilografado; o fichário e a mesa do SH04.
