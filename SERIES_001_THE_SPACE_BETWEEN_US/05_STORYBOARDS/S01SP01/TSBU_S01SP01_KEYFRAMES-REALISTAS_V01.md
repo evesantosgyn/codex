@@ -370,3 +370,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de Maya; o sorriso que sumiu, o rosto sério; **os olhos baixos, na bola, não em Claire**; as mãos com o anel embrulhando a bola de novo, na borda de baixo; a luz cinza.
+## SC001-SH16 · Maya na porta, de costas: "You can't hate a thing that much..."
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH01_KF_V01.png` (a entrada, a porta escura com a maçaneta dourada); (2) `TSBU_S01SP01_SC001_SH03_KF_V01.png` (Maya, o casaco)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, static camera at standing eye level, in the same apartment entrance and the same grey overcast Sunday light as the FIRST image, looking toward the dark front door with its brass lever handle. MAYA, EXACTLY the woman of the SECOND image (short curly brown hair, the long caramel wool coat), stands at the front door with her BACK to the camera and to Claire, framed from the waist up, her right hand on the brass door handle, a long dark garment bag holding a fur coat folded over her left arm. She has STOPPED: her head slightly lowered and turned just a little toward her shoulder, so we glimpse the edge of her cheek, but she does NOT turn around. The round brass mirror and the console with red branches at the edge of the frame.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural texture. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** a porta da entrada do SH01 (escura, a maçaneta dourada); Maya de costas, de casaco caramelo; a mão na maçaneta; a capa do casaco de pele no braço; a cabeça só um pouco virada, sem se virar.
