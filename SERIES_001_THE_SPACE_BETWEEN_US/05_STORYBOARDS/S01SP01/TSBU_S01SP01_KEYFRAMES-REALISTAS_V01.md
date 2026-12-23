@@ -110,3 +110,22 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o mesmo quarto da V160 (a cama de ferro, a cadeira, as malas, a bolsa, as paredes vazias); nenhuma lâmpada acesa; a luz do poste e da noite pela janela; a escada de incêndio; o parapeito vazio; sem pessoas.
+---
+
+# Passo 2 · Keyframes da lembrança (CO e SC003)
+
+**Figurino da lembrança (24 de dezembro, sete anos atrás):**
+- **Claire aos 28:** o rosto de `claire_REALISTA_28-anos_V01.png`, **sem franja**, cabelo longo solto; **suéter creme de tricô grande**, as mangas sobre as mãos; meias de lã cinza; sem relógio; sem maquiagem, sem batom.
+- **Olivia aos 26:** o rosto de `olivia_REALISTA_26-anos_V01.png`, cabelo loiro-escuro mais comprido, solto; sardas; a pinta no queixo; **suéter de tricô verde-musgo**; descalça.
+
+## SC003-SH01 (= CO-SH01) · A sala, as duas no tapete diante da árvore
+
+- **Chat:** novo.
+- **Anexar:** (1) `S01SP01_LOC_APTO-7ANOS_SALA-NATAL_V01.png` (a sala); (2) `claire_REALISTA_28-anos_V01.png`; (3) `olivia_REALISTA_26-anos_V01.png`
+
+```
+A real photograph, a wide film still, 16:9, 24mm lens, static camera at standing eye level: EXACTLY the same living room as the FIRST image, the same angle, the same Christmas tree lit by the window on the right, the same snow outside, the same warm darkness, the same sofa, coffee table and rug. Two young women sit together on the rug in front of the Christmas tree, small in the frame, lit only by the tree lights: on the LEFT, CLAIRE at 28, exactly the woman of the SECOND image, the same face, long dark-brown wavy hair loose, NO bangs, no makeup, in a big cream knit sweater with the sleeves over her hands and grey wool socks; on the RIGHT, OLIVIA at 26, exactly the woman of the THIRD image, the same face, freckles, the small mole on her chin, her dark-blonde hair loose and longer, in a moss-green knit sweater, barefoot. They sit close, shoulders touching, legs folded, two small wrapped presents on the rug between them, faces turned to each other, warm and quiet. The bauble with the film strip hangs on the tree.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, gentle halation around the small lights, natural skin. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text anywhere.
+```
+
+**O que vou conferir:** a mesma sala da V222, no mesmo ângulo; as duas pequenas no quadro, no tapete diante da árvore; Claire à esquerda, sem franja, de suéter creme; Olivia à direita, de suéter verde-musgo, com sardas; os dois presentes entre elas; a luz só da árvore.
