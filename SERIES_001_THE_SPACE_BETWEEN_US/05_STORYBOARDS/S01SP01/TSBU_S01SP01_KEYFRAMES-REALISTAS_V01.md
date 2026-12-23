@@ -14,3 +14,15 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** vidro transparente, sem neve nem glitter; a tampa e a argola douradas, o fio vermelho; a tira de negativo enrolada dentro, com quatro quadros ilegíveis; o fundo quente e desfocado.
+## Passo 1 · PROP 2 · A casinha de balsa, nova e acesa
+
+- **O que é:** o enfeite que Claire fez para Olivia: uma maquete de arquiteta do prédio delas, com a janela delas acesa. Aparece na SC003 (nova e acesa) e, gasta, na SC004 (PROP 3).
+- **Chat:** o mesmo da bola.
+- **Anexar:** `S01SP01_PROP_BOLA-NEGATIVO_V01.png` (a luz, o fundo e a textura)
+
+```
+A real photograph, a product still from a film, 3:2 landscape, 85mm lens, shallow depth of field, the same warm light, the same dark background with the soft warm bokeh of a small Christmas tree, and the same film look as the attached image: a tiny handmade architectural model of an apartment building, the size of a hand, about 12 cm tall, made of pale balsa wood and white card, standing on a dark wooden coffee table. Four storeys, a flat roof with a thin cornice, rows of small square window openings cut out neatly, like an architect's study model: precise, delicate, clearly made by hand with a craft knife, tiny traces of glue at the joints. ONE window only, the fourth from the left on the third floor, is filled with yellow tracing paper and glows warm from inside, as if a tiny light were on behind it; all the other windows are dark empty openings. A small thin red ribbon loop on the roof, to hang it like a Christmas ornament.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; warm, soft grain, real wood and paper textures. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No text, no logo, no people, no snow.
+```
+
+**O que vou conferir:** balsa e papel, feita à mão com precisão; quatro andares; **só a quarta janela da esquerda, no terceiro andar, acesa em amarelo**; a fita vermelha no telhado; a mesma luz da bola.
