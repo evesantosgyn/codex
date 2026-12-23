@@ -115,3 +115,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto da V213; sem capacete; o sobretudo aberto, a camisa sem gravata; os dois copos; o anel na mão direita; os olhos para a DIREITA do quadro; o sorriso que abre; a porta desfocada atrás.
+## SH05 · Claire, close: o sorriso educado
+
+- **O plano:** close, 85 mm, câmera parada. Claire endireitou-se no cavalete e virou-se para a porta (Hollis fora de quadro, à ESQUERDA). **Capacete branco.** O casaco cinza-chumbo abotoado, a gola alta preta, as argolas de ouro, o pingente de gota vermelha. **O sorriso educado**, a boca sorri e os olhos não: contido, controlado, a filha de alguém que aprendeu a cumprimentar.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `claire_REALISTA_retrato_V02.png` (o rosto), `claire_REALISTA_corpo-segunda_V01.png` (o look) e `TSBU_S01E05_SC003_SH01_KF_V01.png` (o salão e a luz)
+
+```
+A real photograph, a film still, a close-up, 85mm lens, static camera at eye level, inside the old brick factory hall of the THIRD image. CLAIRE, exactly the woman of the FIRST image, the same face: her long dark-brown wavy hair with soft bangs coming out from under a WHITE hard hat, wine-red lipstick, small gold hoop earrings, a small red teardrop pendant at her throat; the long charcoal grey wool coat of the SECOND image buttoned, the black turtleneck. She has just straightened up from the drafting table and turned toward the door; she looks a little to the LEFT of the frame, toward someone off-screen. A POLITE smile: her mouth smiles, her eyes do not; controlled, composed, a well-brought-up daughter greeting an old family friend; something guarded behind it.
+Behind her, soft and out of focus: an arched window with grey daylight, the red brick, a black iron column.
+Light: the flat, cold, white light of an overcast noon from the arched window beside her; NO sunbeams, NO golden light.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores; shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. 16:9. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto da V02; a franja sob o capacete; o batom vinho, as argolas, o pingente; o casaco abotoado e a gola alta; os olhos para a ESQUERDA; o sorriso só na boca.
