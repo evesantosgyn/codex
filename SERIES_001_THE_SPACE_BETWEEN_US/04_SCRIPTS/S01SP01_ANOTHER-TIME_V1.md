@@ -6,7 +6,7 @@
 **Language:** English
 **Estimated runtime:** ~7:50 of scenes; ~8:30 with the silences (studio rule §13). **One version only (N87).** Release: December 25.
 
-> **Status:** PROPOSTA para aprovação (2026-12-23). Base: escaleta V1 aprovada (N94); N83 (os beijos longos e os quadros de intimidade); V144 (a cor das lembranças); V151 (o apartamento de sete anos atrás); V160 (o quarto de Olivia).
+> **Status:** ✅ APROVADO (2026-12-23, N95). Base: escaleta V1 aprovada (N94); N83 (os beijos longos e os quadros de intimidade); V144 (a cor das lembranças); V151 (o apartamento de sete anos atrás); V160 (o quarto de Olivia).
 >
 > **Regra de interpretação (§13, V70/V71), vale para toda fala entre Claire e Olivia:** ~2 palavras por segundo; pausa típica de 1,5–2 s entre as falas. As marcações *(a beat)* e *(a long beat)* são silêncios de verdade. Só Maya e June são rápidas, e só quando o assunto é leve.
 >
