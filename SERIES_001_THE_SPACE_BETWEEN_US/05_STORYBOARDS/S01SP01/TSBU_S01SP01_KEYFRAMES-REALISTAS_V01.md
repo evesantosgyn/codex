@@ -381,3 +381,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a porta da entrada do SH01 (escura, a maçaneta dourada); Maya de costas, de casaco caramelo; a mão na maçaneta; a capa do casaco de pele no braço; a cabeça só um pouco virada, sem se virar.
+## SC001-SH17 (= SC002-SH01) · Geral da cozinha para a entrada: a porta fechada
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC001_SH01_KF_V01.png` (a geografia: a entrada, o armário, a cozinha); (2) `TSBU_S01SP01_SC001_SH02_KF_V01.png` (Claire na ilha); (3) `TSBU_S01SP01_SC001_SH05_KF_V01.png` (a caixa)
+
+```
+A real photograph, a wide film still, 16:9, 28mm lens, static camera at standing eye level, the REVERSE angle of the FIRST image: from the kitchen looking back toward the apartment entrance, the same grey overcast Sunday light. In the FOREGROUND, CLAIRE, EXACTLY the woman of the SECOND image (dark wavy hair, oatmeal knit sweater, charcoal sweatpants, barefoot), seen from BEHIND at the light marble kitchen island, her back to the camera, the coffee mug on the marble beside her hand; she does not move. Across the room in the BACKGROUND, the dark front door is now CLOSED; Maya has gone. On the dark wood floor of the entrance, near the open sliding closet, EXACTLY the old open cardboard Christmas box of the THIRD image sits alone, small in the frame. The round brass mirror and the console with red branches beside the door. A still, empty, grey silence.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o contraplano do SH01 (da cozinha para a entrada); Claire de costas na ilha, em primeiro plano, a xícara ao lado; a porta fechada; a caixa sozinha no chão da entrada; o armário aberto; a luz cinza.
