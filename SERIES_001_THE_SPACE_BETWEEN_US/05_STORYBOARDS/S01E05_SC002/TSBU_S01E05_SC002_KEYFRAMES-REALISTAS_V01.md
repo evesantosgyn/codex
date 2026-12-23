@@ -136,3 +136,17 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** os quatro textos da carta velha letra a letra (WHITCOMBE, DEVELOPMENT GROUP, April 28, FINAL NOTICE TO VACATE), iguais aos da V153; as dobras e o amarelado; o timbre da fundação desfocado; a folha branca nova à direita; sem mãos; nada mais legível.
+## SH11 · Insert: as duas assinaturas
+
+- **O plano:** insert de cima, 100 mm, câmera parada, mais fechado. **O pé das duas folhas lado a lado:** à esquerda, a carta velha amarelada com a assinatura azul **desbotada** "Hollis Whitcombe" e o nome datilografado embaixo, a mancha de café perto; à direita, a carta da fundação, branca, com **a mesma assinatura, nítida e escura**, e o nome datilografado embaixo. **As duas assinaturas idênticas na forma.** Nada mais legível.
+- **Chat:** o mesmo do SH01.
+- **Anexar, nesta ordem:** `S01E04_PROP_CARTA_V01.png` (a assinatura velha), `TSBU_S01E05_SC002_SH06_KF_V01.png` (a assinatura nova) e `TSBU_S01E05_SC002_SH10_KF_V01.png` (as duas folhas lado a lado)
+
+```
+A real photograph, a film still, a close insert shot from directly above, 100mm, static camera, on the dark walnut desk in the cold grey morning light: the BOTTOM halves of the two letters of the THIRD image, side by side, no hands. On the LEFT, the old yellowed cream letter with its fold creases and the coffee ring stain: at the bottom, the handwritten signature "Hollis Whitcombe" in FADED blue ink, exactly as in the FIRST image, and under it the typed name "Hollis Whitcombe". On the RIGHT, the crisp new white foundation letter in the black binder: at the bottom, the SAME handwritten signature "Hollis Whitcombe", identical in shape, slant and flourish, in fresh dark blue ink, as in the SECOND image, and under it the printed name "Hollis Whitcombe". The two signatures sit at the same height, so the eye goes from one to the other. The paragraph lines above them blurred and unreadable.
+Light: cold, soft grey daylight from above; a small warm touch of the brass lamp from one side.
+
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real old and new paper and ink textures, shallow depth of field. NOT a 3D render, NOT CGI, no glossy plastic look. 16:9. The ONLY readable text is the two signatures and the two printed names "Hollis Whitcombe", spelled exactly; everything else blurred; no logos or brands.
+```
+
+**O que vou conferir:** as duas assinaturas iguais à da V153 (a forma, a inclinação, o traço final); a velha desbotada, a nova escura; o nome datilografado embaixo das duas; a mancha de café na velha; as duas na mesma altura; nada mais legível.
