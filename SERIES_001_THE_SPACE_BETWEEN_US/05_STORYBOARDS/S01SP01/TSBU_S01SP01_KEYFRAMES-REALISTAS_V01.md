@@ -560,3 +560,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o celular na ilha em primeiro plano, aceso e **ilegível**; Claire de costas, à janela, sem se virar; a cidade acesa na garoa; o apartamento escuro entre os dois.
+> **Nota (2026-12-24):** o limite do ChatGPT acabou. SH13 e SH14 vão para o **Gemini**, como edição de uma imagem aprovada (o Gemini edita melhor do que cria do zero). Nenhum dos dois mostra rosto. Prompts curtos, uma imagem-base por vez.
+
+### SC004-SH13 · versão Gemini
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH11_KF_V01.png`; (2) `TSBU_S01SP01_SC002_SH06_KF_V01.png`
+
+```
+Edit the FIRST image. Same apartment, same night, same rain on the window, same city lights, same colors and film look. Move the camera back behind the kitchen island: now we see the woman from BEHIND, standing at the tall window in the middle distance, her back to us, looking out at the city; we do not see her face. In the soft foreground, on the marble island, put the black phone and the white mug from the SECOND image; the phone screen glows, blurred and unreadable. The room between them is dark blue. Wide landscape 16:9 photo. No text.
+```
+
+### SC004-SH14 · versão Gemini
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH12_KF_V01.png`; (2) `S01SP01_PROP_CASINHA-GASTA_V01.png`
+
+```
+Edit the FIRST image into a close-up of the window sill, 85mm lens, same night, same orange streetlight, same rain drops on the glass, same black fire escape and red brick outside, same colors and film look. A woman's hand in a black sleeve places the small worn wooden house of the SECOND image on the inside window sill, turned to face OUT toward the street, and lets go. Its little windows are dark. No face in the frame. Wide landscape 16:9 photo. No text.
+```
