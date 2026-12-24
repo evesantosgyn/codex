@@ -549,3 +549,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Olivia à **esquerda**, de perfil três-quartos, olhando para a **direita** (a janela), espelhando Claire; a casinha gasta nas mãos; a escada de incêndio, o tijolo, a garoa, o poste; o quarto escuro atrás; o rosto parado, os olhos úmidos.
+## SC004-SH13 · Claire de costas à janela; o celular acende de novo na ilha
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH11_KF_V01.png` (Claire à janela, à noite, a cidade); (2) `TSBU_S01SP01_SC002_SH06_KF_V01.png` (o celular na ilha de mármore, a xícara)
+
+```
+A real photograph, a wide film still, 16:9, 35mm lens, static camera behind the kitchen island, in the same apartment at NIGHT as the FIRST image, every lamp off. In the soft foreground, on the cold marble island, EXACTLY the black smartphone of the SECOND image lies face up beside the white mug; its screen has just LIT UP again, a small glow on the marble, the screen out of focus and UNREADABLE. Beyond it, in the middle of the frame, CLAIRE stands with her BACK to us at the tall black-framed window, exactly the woman of the FIRST image (dark wavy hair, the oatmeal knit sweater), the bauble in her hands in front of her (not visible), looking out at the city lit up in the rain far below, drizzle drops on the glass. She does not turn around. The dark apartment between them, in deep blue shadow.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, deep cool blues, warm specks of city light, the small cold glow of the phone, soft grain. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere, the phone screen blurred.
+```
+
+**O que vou conferir:** o celular na ilha em primeiro plano, aceso e **ilegível**; Claire de costas, à janela, sem se virar; a cidade acesa na garoa; o apartamento escuro entre os dois.
