@@ -125,7 +125,7 @@ Vieram das correções que a Evelin pediu ao Pedro na Parte 1 do EP04 (prints do
 
 ### 6. A mesma pessoa duas vezes no quadro
 
-Na SC005 (6:53 e 7:13), Olivia apareceu duas vezes: no centro e no ombro desfocado do primeiro plano, que era de Claire. A pós resolveu com zoom para empurrar a sobra para fora do quadro.
+Na SC005 (6:53, 7:13 e 7:23), Olivia apareceu duas vezes: no centro e no ombro desfocado do primeiro plano, que era de Claire. A pós resolveu com zoom para empurrar a sobra para fora do quadro.
 
 - Em todo plano **por cima do ombro**, o ombro do primeiro plano é nomeado com a pessoa e os traços que a separam: *"The blurred shoulder and hair on the LEFT edge belong to CLAIRE: long dark-brown hair, dark charcoal coat. It is NOT Olivia."*
 - WHO IS IN THE FRAME diz o número exato: *"Exactly two people: Claire (foreground, back of her head and shoulder only) and Olivia. There is only ONE Olivia in the frame."*
@@ -146,13 +146,6 @@ Na porta de saída da SC004 (5:25), uma figura escura de capuz surgiu atrás de 
 
 - Em todo plano com porta, corredor, janela ou fundo escuro: *"Nobody else is in the frame at any moment. No figure appears in the background, in the doorway or in the shadows; nobody enters."*
 - Fundos escuros com cabideiro, casacos pendurados ou silhuetas viram gente: descrever o fundo com objetos nomeados (*"coats hanging on hooks, empty, no one wearing them"*).
-
-### 9. Expressão exagerada
-
-Na SC005 (7:23), Olivia ficou com uma expressão estranha ("Olivia doida").
-
-- Toda expressão leva a **intensidade de 0 a 3** e um limite: *"intensity 1 of 3: subtle, natural, restrained. No exaggerated, theatrical, wide-eyed or comic expression; no grimace."*
-- **G2:** olhar o take em velocidade normal e no quadro a quadro; uma careta de meio segundo também descarta o take.
 
 ## Teste final antes de gerar
 
