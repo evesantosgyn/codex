@@ -446,3 +446,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a ilha de mármore e a xícara; o celular virado para cima; **só "Olivia" e "1 new message"**, sem prévia da mensagem nem foto; ninguém tocando; a luz cinza.
+## SC002-SH07 · Claire, close: olha para o celular, não levanta; os olhos brilham
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC002_SH04_KF_V01.png` (Claire ajoelhada na caixa, a entrada, a luz); (2) `TSBU_S01SP01_SC002_SH05_KF_V01.png` (a bola na mão)
+
+```
+A real photograph, a close-up film still, 16:9, 85mm lens, shallow depth of field, static camera at her eye level, the same woman CLAIRE kneeling by the same Christmas box in the same apartment entrance and the same grey overcast Sunday light as the FIRST image (dark wavy hair with bangs, the oatmeal knit sweater, gold hoops, the red drop pendant). She holds EXACTLY the glass bauble of the SECOND image low in both hands at her chest, just visible at the bottom edge of the frame. She has turned her head and looks back over her RIGHT shoulder, off-frame to the RIGHT, toward the kitchen island where her phone has just lit up; a long, still look; she does not get up. Her eyes are GLISTENING with held-back tears, wet and bright, but no tear falls; her lips pressed together, her jaw tight. Contained, private, aching.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de Claire com franja; a bola nas mãos, na borda de baixo; **o olhar por cima do ombro para a direita**, para a cozinha; os olhos úmidos, sem lágrima caindo; a boca fechada, contida.
