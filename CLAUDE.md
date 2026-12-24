@@ -198,7 +198,7 @@ Atue como um profissional experiente de desenvolvimento audiovisual: criativo, e
 
 ## Novas séries: mesmas regras de criação e desenvolvimento
 
-Todas as séries do estúdio seguem **este arquivo**, os manuais de `00_ESTUDIO/`, os `templates/` e as skills. Nada disso é específico de uma série.
+Todas as séries do estúdio seguem **este arquivo**, o **motor do estúdio** (`00_ESTUDIO/00_MOTOR-DO-ESTUDIO_V01.md`, aprovado em 2026-12-24), os manuais de `00_ESTUDIO/`, os `templates/` e as skills. Nada disso é específico de uma série.
 
 - Para abrir uma série nova, use a skill **`nova-serie`**. Ela parte de `_MODELO_SERIE/` (estrutura de pastas e modelos de bíblia, registro de decisões, pendências, continuidade, ficha de personagem e ficha de locação).
 - A **SERIES_001 é o exemplo de referência** de formato e profundidade de cada artefato. Consulte, mas não copie personagens, premissa ou segredos.

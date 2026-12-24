@@ -2,7 +2,7 @@
 
 > **O que é:** o motor completo do estúdio, da concepção de uma série nova até a publicação e a leitura do público. Destilado de *The Space Between Us* (SERIES_001): quatro episódios, um especial e mais de 320 decisões registradas.
 > **Para que serve:** abrir uma série nova (SERIES_002 em diante) com o mesmo nível de qualidade, sem herdar o cânone da TSBU.
-> **Data:** 2026-12-24 · **Aprovação:** Evelin.
+> **Data:** 2026-12-24 · **APROVADO** por Evelin em 2026-12-24.
 > **Regra de ouro:** a IA é o meio de produção. **A história e a experiência emocional do público são o produto.**
 
 ---
