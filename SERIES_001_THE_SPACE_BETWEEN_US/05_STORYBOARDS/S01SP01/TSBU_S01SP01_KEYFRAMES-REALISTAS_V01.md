@@ -527,3 +527,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a casinha da V218 (o canto amassado perto da lente); as mãos com as mangas pretas; o polegar no interruptor atrás; **todas as janelas APAGADAS**; a luz do poste raspando a madeira.
+## SC004-SH11 · Claire à janela da sala, à noite: a bola na mão
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC002_SH07_KF_V01.png` (Claire, o rosto, o figurino); (2) `TSBU_S01SP01_SC001_SH02_KF_V01.png` (o apartamento, a janela grande com a cidade); (3) `TSBU_S01SP01_SC002_SH05_KF_V01.png` (a bola)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, shallow depth of field, static camera, inside the same apartment of the SECOND image, now at NIGHT, every lamp off. CLAIRE, EXACTLY the woman of the FIRST image (dark wavy hair with bangs, the oatmeal knit sweater, gold hoops, the red drop pendant, the watch on her LEFT wrist), stands on the RIGHT of the frame in three-quarter profile, facing LEFT toward the tall black-framed window, holding EXACTLY the glass bauble of the THIRD image in her hand low against her chest. Through the window on the left, far below, the city is lit up in the rain: thousands of small warm windows, fine drizzle drops on the glass. The city glow lights her face softly; the dark apartment falls into shadow behind her on the right. Her face contained, still, the eyes wet but no tear; alone.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, deep cool blues, warm specks of city light, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** Claire à **direita**, de perfil três-quartos, olhando para a **esquerda** (a janela); a bola na mão; a cidade acesa lá embaixo, com garoa no vidro; o apartamento escuro atrás; o rosto contido, os olhos úmidos. (No SH12, Olivia fica espelhada: à esquerda, olhando para a direita.)
