@@ -494,3 +494,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de Olivia (V214); o coque loiro; a blusa preta, sem a jaqueta (pendurada na cadeira); a caixa fechada no joelho; **o olhar para a direita**; cansada; a janela com a garoa e o poste atrás.
+## SC004-SH08 · June na porta, médio: "Text her. Or don't. But eat."
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH02_KF_V01.png` (June, o figurino, a luz); (2) `TSBU_S01SP01_SC004_SH01_KF_V01.png` (o quarto, a porta com a maçaneta redonda de latão, a bolsa de lona)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, shallow depth of field, static camera from inside the room, the same night bedroom and the same low-key light as the SECOND image (orange streetlight, blue night, no lamp on). JUNE, EXACTLY the woman of the FIRST image (her face, dark straight hair at the collarbone, small hoops, the open caramel coat over the dark hoodie), stands at the half-open bedroom door, about to leave, her hand on the round brass doorknob of the SECOND image. She has turned back and looks RIGHT, off-frame, at Olivia, with a gentle, caring, slightly tired half-smile, saying a last kind thing. The dim hallway behind the door, the canvas bag on the floor beside the door at the bottom edge of the frame.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, muted cool blues and warm orange from the street, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de June (o mesmo do SH02); o casaco caramelo aberto; a mão na maçaneta redonda de latão; **o olhar para a direita**, de volta para Olivia; carinhosa; a bolsa de lona junto à porta; a luz da noite.
