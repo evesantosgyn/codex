@@ -68,6 +68,57 @@ Exemplo completo: `SERIES_001_THE_SPACE_BETWEEN_US/05_STORYBOARDS/S01E03_FLOW/CO
 
 Se o rosto muda de posição no plano (levanta, vira, sai da sombra), anexe o keyframe de fim (`_KF-END_`) como último quadro. Se não muda, trave em PERFORMANCE e em AVOID: "Her head stays <lowered/in profile> for the whole shot; she never turns her face toward the camera." No G2, compare o último quadro com o retrato.
 
+## Lições do EP04 montado (N98): regras fixas
+
+Vieram da análise da Parte 1 do EP04 (8:02, 127 planos). Valem para todo pacote novo, de imagem e de vídeo.
+
+### 1. Objeto que muda de estado: nunca o gesto inteiro num plano só
+
+Relógio que sai do pulso, porta que fecha, luz que acende, embrulho que abre, cartão que vira. O motor às vezes mostra o estado final cedo demais, e a mão continua o gesto sobre o nada (o relógio do EP04, que "dançou" já fora do pulso).
+
+- Cada plano mostra **até** a mudança **ou a partir** dela. O corte esconde a passagem.
+- O estado fica travado em WHAT NEVER HAPPENS, com o lado e o objeto: *"The watch stays ON her LEFT wrist for the whole shot; it is never taken off in this shot."*
+- Se o gesto precisa aparecer, a geração termina **no começo** do gesto, e o plano seguinte começa com o estado novo, com o seu próprio keyframe.
+- Quando o estado muda dentro do plano de propósito, escrever o segundo exato e o estado antes e depois: *"0.0–3.0 s: the window is dark. 3.0 s: a click; from then on the window glows."*
+
+### 2. O rosto não pode mudar entre as cenas nem dentro do plano
+
+No EP04, Claire saiu com outro rosto na SC001 (mais fino, mais velho, sobrancelhas fracas, sem franja), e com o rosto certo no cold open, na SC004 e na SC005.
+
+- **Anexar a referência da personagem em todo plano em que o rosto se lê**, inclusive nos médios e gerais, não só nos closes.
+- A linha de identidade começa pelos **traços que mais derivam**, antes do figurino:
+    - **Claire:** sobrancelhas escuras grossas e retas, franja (hoje), rosto cheio de maçãs marcadas, sem sardas;
+    - **Olivia:** sardas, a pinta no queixo, cabelo loiro-escuro ondulado;
+    - **Maya:** cachos curtos castanhos, olhos verdes, sardas leves;
+    - **June:** cabelo liso escuro na altura da clavícula, sardas leves.
+- Frase fixa em todo prompt com rosto: *"Same face as the attached <NAME> from the first to the last frame: the face does not age, thin, soften or change; the brows, the nose and the jaw stay exactly the same."*
+- **G2:** comparar o primeiro, o meio e o último quadro de cada take com o retrato, lado a lado. Se uma cena inteira derivar, refazer a cena toda com a referência, não plano a plano.
+
+### 3. Cortes limpos: nada de quadro intruso
+
+No EP04 entraram 6 quadros (0,2 s) de outro plano aos 0:45.
+
+- O LAST FRAME de todo prompt termina num **quadro parado de 1 a 2 s**, sem ação, para o montador ter onde cortar.
+- **QC do corte (G3):** antes de exportar, rodar a detecção de cortes; **nenhum plano com menos de 0,5 s** sem estar escrito na decupagem.
+
+### 4. Som: o silêncio também é escrito
+
+No EP04, o silêncio da vinheta (1:31 a 1:43) é **escolha artística da casa**: a música cresce e se prolonga no fim, e o silêncio do título é a pausa antes. O público gostou. Fica como assinatura.
+
+- O handoff diz, trecho a trecho, onde há **música, ambiente ou silêncio de propósito**, incluindo o silêncio da vinheta.
+- **QC do corte (G3):** um silêncio acima de 3 s que não estiver escrito no handoff vira pergunta para a Evelin, não correção automática.
+
+### 5. Beijo e intimidade: nunca tímido
+
+No cold open do EP04, os beijos saíram curtos e contidos perto da série de referência. A correção já virou regra (N75, N78, N83, N97) e entra em todo prompt de beijo:
+
+- **Duração:** em cada geração de 8 s, os lábios ficam juntos **de 4 a 5 s ou mais**, escrito segundo a segundo. Um beijo de cena principal tem **take A + take B** (16 s), com o B feito com **Estender** a partir do A aprovado.
+- **Corpo, não só lábios (N78):** quatro fases escritas no prompt: (1) o quase-beijo, testas e respiração; (2) o primeiro contato, lento; (3) o aprofundamento, com as cabeças mudando de ângulo e as mãos se movendo (rosto, maxilar, nuca, cabelo, a roupa puxada para perto); (4) a separação lenta, as testas ainda encostadas.
+- **O depois também é plano (N97):** testas encostadas, olhos fechados, o sorriso pequeno. É onde o público respira com elas.
+- **Linguagem neutra e fotográfica (N77):** descrever o que está no quadro, sem as palavras que disparam o filtro.
+- **Proibido:** *"a short kiss", "a peck", "a quick kiss"*, e separar antes do segundo 6.
+- **G2:** medir no take quantos segundos os lábios ficam juntos. Menos de 4 s, refazer.
+
 ## Teste final antes de gerar
 
 Leia o prompt como se você fosse o Omni e não conhecesse a história. Troque toda palavra que poderia virar algo errado na tela e preencha todo lugar vazio que poderia ser inventado.
