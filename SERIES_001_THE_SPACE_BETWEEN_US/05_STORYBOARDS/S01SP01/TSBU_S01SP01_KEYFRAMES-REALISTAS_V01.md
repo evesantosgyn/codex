@@ -457,3 +457,18 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de Claire com franja; a bola nas mãos, na borda de baixo; **o olhar por cima do ombro para a direita**, para a cozinha; os olhos úmidos, sem lágrima caindo; a boca fechada, contida.
+# SC004 · O quarto de Olivia, domingo à noite (chat da noite)
+
+## SC004-SH01 · Geral do quarto, da porta: June na cama, Olivia na cadeira
+
+- **Chat:** NOVO, "chat da noite" (luz e figurinos diferentes do domingo de dia).
+- **Anexar:** (1) `S01SP01_LOC_QUARTO-OLIVIA_NOITE_V01.png` (V224, o quarto à noite, da porta); (2) `olivia_REALISTA_corpo-L1_V01.png` (V214, Olivia, look L1); (3) `june_REALISTA_corpo-sabado_V01.png` (June, look de sábado); (4) `june_REALISTA_retrato_V02.png` (o rosto de June)
+
+```
+A real photograph, a wide film still, 16:9, 28mm lens, static camera standing in the doorway, EXACTLY the small bare bedroom of the FIRST image, from the same angle, at night, in the same light: no lamp on, only the orange streetlight and the blue night coming through the window with the fire escape right outside and fine drizzle on the glass; the empty walls, the two open suitcases on the floor, the radiator, the blinds.
+On the RIGHT, sitting on the edge of the bed: JUNE, exactly the woman of the THIRD and FOURTH images (her face, her dark straight hair at the collarbone, small hoops), in exactly the clothes of the THIRD image with her coat open, two takeaway food boxes beside her on the blanket, one open on her knee with chopsticks; she looks LEFT at Olivia, practical and caring.
+On the LEFT, on the wooden chair by the window: OLIVIA, exactly the woman of the SECOND image (her face, her hair, the clothes of the SECOND image but WITHOUT the olive-green jacket, which hangs on the back of the chair), sitting a little hunched, a closed takeaway box untouched on her knee, her eyes tired, looking down. The canvas bag on the floor near the door in the foreground. Quiet, the city outside.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, muted cool blues and warm orange from the street, soft grain, natural skin texture. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o quarto da V224 no mesmo ângulo, sem lâmpada, com a garoa e a escada de incêndio; June à **direita**, na cama, com as duas caixas, olhando para a esquerda; Olivia à **esquerda**, na cadeira, sem a jaqueta (pendurada na cadeira), com a caixa fechada no joelho; os rostos certos; a bolsa de lona junto à porta.
