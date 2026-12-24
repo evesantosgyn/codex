@@ -1,0 +1,997 @@
+{
+    "versao":  "V01",
+    "episodio":  "S01SP01 Another Time (especial de Natal)",
+    "geracoes":  [
+                     {
+                         "g":  "G01",
+                         "sh":  "CO-SH01",
+                         "kf":  "TSBU_S01SP01_SC003_SH01_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "A sala de sete anos atrás; a árvore acesa; a neve"
+                     },
+                     {
+                         "g":  "G02",
+                         "sh":  "CO-SH02",
+                         "kf":  "TSBU_S01SP01_CO_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "A mão de Olivia pendura a bola; o negativo gira"
+                     },
+                     {
+                         "g":  "G03",
+                         "sh":  "CO-SH03",
+                         "kf":  "TSBU_S01SP01_CO_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png"
+                                    ],
+                         "dur":  6,
+                         "fala":  "OLIVIA (off): \"Now you can\u0027t get rid of me.\"",
+                         "cap":  "Claire aos 28 ri aberto; Olivia (off): \"Now you can\u0027t get rid of me.\""
+                     },
+                     {
+                         "g":  "G04",
+                         "sh":  "CO-SH04",
+                         "kf":  "TSBU_S01SP01_CO_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "A bola gira sozinha; corte seco para o preto"
+                     },
+                     {
+                         "g":  "G05",
+                         "sh":  "SC001-SH01",
+                         "kf":  "TSBU_S01SP01_SC001_SH01_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA",
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png",
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  "MAYA: \"Your grandmother\u0027s fur. You said top shelf.\"",
+                         "cap":  "Maya no armário; Claire ao fundo: \"Your grandmother\u0027s fur. You said top shelf.\""
+                     },
+                     {
+                         "g":  "G06",
+                         "sh":  "SC001-SH02",
+                         "kf":  "TSBU_S01SP01_SC001_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "CLAIRE: \"I did.\"",
+                         "cap":  "\"I did.\""
+                     },
+                     {
+                         "g":  "G07",
+                         "sh":  "SC001-SH03",
+                         "kf":  "TSBU_S01SP01_SC001_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  "MAYA: \"Friday is a costume party, Claire. I\u0027m going as old money.\"",
+                         "cap":  "\"Friday is a costume party, Claire. I\u0027m going as old money.\""
+                     },
+                     {
+                         "g":  "G08",
+                         "sh":  "SC001-SH04",
+                         "kf":  "TSBU_S01SP01_SC001_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  2,
+                         "fala":  "CLAIRE: \"Left side.\"",
+                         "cap":  "\"Left side.\""
+                     },
+                     {
+                         "g":  "G09",
+                         "sh":  "SC001-SH05",
+                         "kf":  "TSBU_S01SP01_SC001_SH05_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "A caixa aberta no chão"
+                     },
+                     {
+                         "g":  "G10",
+                         "sh":  "SC001-SH06",
+                         "kf":  "TSBU_S01SP01_SC001_SH06_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "MAYA: \"I thought you hated holidays.\"",
+                         "cap":  "\"I thought you hated holidays.\""
+                     },
+                     {
+                         "g":  "G11",
+                         "sh":  "SC001-SH07",
+                         "kf":  "TSBU_S01SP01_SC001_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  2,
+                         "fala":  "CLAIRE: \"I do.\"",
+                         "cap":  "\"I do.\""
+                     },
+                     {
+                         "g":  "G12",
+                         "sh":  "SC001-SH08",
+                         "kf":  "TSBU_S01SP01_SC001_SH06_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  3,
+                         "fala":  "MAYA: \"Then whose are these?\"",
+                         "cap":  "\"Then whose are these?\""
+                     },
+                     {
+                         "g":  "G13",
+                         "sh":  "SC001-SH09",
+                         "kf":  "TSBU_S01SP01_SC001_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "CLAIRE: \"From another time.\"",
+                         "cap":  "Um tempo. \"From another time.\""
+                     },
+                     {
+                         "g":  "G14",
+                         "sh":  "SC001-SH10",
+                         "kf":  "TSBU_S01SP01_SC001_SH06_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  2,
+                         "fala":  "MAYA: \"You don\u0027t do Christmas.\"",
+                         "cap":  "\"You don\u0027t do Christmas.\""
+                     },
+                     {
+                         "g":  "G15",
+                         "sh":  "SC001-SH11",
+                         "kf":  "TSBU_S01SP01_SC001_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "fala":  "CLAIRE: \"I don\u0027t do Christmas anymore.\"",
+                         "cap":  "\"I don\u0027t do Christmas anymore.\""
+                     },
+                     {
+                         "g":  "G16",
+                         "sh":  "SC001-SH12",
+                         "kf":  "TSBU_S01SP01_SC001_SH06_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "MAYA: \"Well, another time is about to get a—\"",
+                         "cap":  "\"Well, another time is about to get a—\" e para"
+                     },
+                     {
+                         "g":  "G17",
+                         "sh":  "SC001-SH13",
+                         "kf":  "TSBU_S01SP01_SC001_SH13_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "A bola meio fora do jornal"
+                     },
+                     {
+                         "g":  "G18",
+                         "sh":  "SC001-SH14",
+                         "kf":  "TSBU_S01SP01_SC001_SH14_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  null,
+                         "cap":  "A piada morre; ela embrulha a bola de novo"
+                     },
+                     {
+                         "g":  "G19",
+                         "sh":  "SC001-SH15",
+                         "kf":  "TSBU_S01SP01_SC001_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "MAYA: \"Left side. Got it.\"",
+                         "cap":  "\"Left side. Got it.\""
+                     },
+                     {
+                         "g":  "G20",
+                         "sh":  "SC001-SH16",
+                         "kf":  "TSBU_S01SP01_SC001_SH16_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "MAYA"
+                                   ],
+                         "anexos":  [
+                                        "maya_REALISTA_corpo-sabado_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  "MAYA: \"You can\u0027t hate a thing that much and keep it on the top shelf.\"",
+                         "cap":  "\"You can\u0027t hate a thing that much and keep it on the top shelf.\""
+                     },
+                     {
+                         "g":  "G21",
+                         "sh":  "SC001-SH17",
+                         "kf":  "TSBU_S01SP01_SC001_SH17_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "A porta fecha; a caixa fica"
+                     },
+                     {
+                         "g":  "G22",
+                         "sh":  "SC002-SH01",
+                         "kf":  "TSBU_S01SP01_SC001_SH17_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "Claire põe a xícara na ilha e anda até a caixa"
+                     },
+                     {
+                         "g":  "G23",
+                         "sh":  "SC002-SH02",
+                         "kf":  "TSBU_S01SP01_SC002_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "Para diante da caixa; vira e volta"
+                     },
+                     {
+                         "g":  "G24",
+                         "sh":  "SC002-SH03",
+                         "kf":  "TSBU_S01SP01_SC002_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "As mãos no mármore; respira; vai de novo"
+                     },
+                     {
+                         "g":  "G25",
+                         "sh":  "SC002-SH04",
+                         "kf":  "TSBU_S01SP01_SC002_SH04_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  null,
+                         "cap":  "Ajoelhada, desembrulha o jornal"
+                     },
+                     {
+                         "g":  "G26",
+                         "sh":  "SC002-SH05",
+                         "kf":  "TSBU_S01SP01_SC002_SH05_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "A bola na palma, contra a janela"
+                     },
+                     {
+                         "g":  "G27",
+                         "sh":  "SC002-SH06",
+                         "kf":  "TSBU_S01SP01_SC002_SH06_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "O celular acende: \"Olivia\", \"1 new message\""
+                     },
+                     {
+                         "g":  "G28",
+                         "sh":  "SC002-SH07",
+                         "kf":  "TSBU_S01SP01_SC002_SH07_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  null,
+                         "cap":  "Olha para o celular; não levanta; os olhos brilham"
+                     },
+                     {
+                         "g":  "G29",
+                         "sh":  "SC002-SH08",
+                         "kf":  "TSBU_S01SP01_SC002_SH05_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "A bola gira nos dedos; a luz esquenta (match cut)"
+                     },
+                     {
+                         "g":  "G30",
+                         "sh":  "SC003-SH01",
+                         "kf":  "TSBU_S01SP01_SC003_SH01_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "A mesma bola na árvore; as duas no tapete"
+                     },
+                     {
+                         "g":  "G31",
+                         "sh":  "SC003-SH02",
+                         "kf":  "TSBU_S01SP01_SC003_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  null,
+                         "cap":  "Claire empurra o presente; Olivia desembrulha"
+                     },
+                     {
+                         "g":  "G32",
+                         "sh":  "SC003-SH03",
+                         "kf":  "TSBU_S01SP01_SC003_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "A casinha; a janelinha amarela acende"
+                     },
+                     {
+                         "g":  "G33",
+                         "sh":  "SC003-SH04",
+                         "kf":  "TSBU_S01SP01_SC003_SH04_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "OLIVIA: \"Is this our building?\"",
+                         "cap":  "\"Is this our building?\""
+                     },
+                     {
+                         "g":  "G34",
+                         "sh":  "SC003-SH05",
+                         "kf":  "TSBU_S01SP01_SC003_SH05_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "CLAIRE: \"It\u0027s our window. Fourth from the left.\"",
+                         "cap":  "\"It\u0027s our window. Fourth from the left.\""
+                     },
+                     {
+                         "g":  "G35",
+                         "sh":  "SC003-SH06",
+                         "kf":  "TSBU_S01SP01_SC003_SH04_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  3,
+                         "fala":  "OLIVIA: \"You made me a house.\"",
+                         "cap":  "\"You made me a house.\""
+                     },
+                     {
+                         "g":  "G36",
+                         "sh":  "SC003-SH07",
+                         "kf":  "TSBU_S01SP01_SC003_SH05_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  "CLAIRE: \"I made you a place to come back to.\"",
+                         "cap":  "Um tempo. \"I made you a place to come back to.\""
+                     },
+                     {
+                         "g":  "G37",
+                         "sh":  "SC003-SH08",
+                         "kf":  "TSBU_S01SP01_SC003_SH04_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "Olivia não consegue responder"
+                     },
+                     {
+                         "g":  "G38",
+                         "sh":  "SC003-SH09",
+                         "kf":  "TSBU_S01SP01_CO_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  "CLAIRE: \"You put us in a bauble.\"",
+                         "cap":  "\"You put us in a bauble.\""
+                     },
+                     {
+                         "g":  "G39",
+                         "sh":  "SC003-SH10",
+                         "kf":  "TSBU_S01SP01_SC003_SH04_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "OLIVIA: \"So you\u0027d have to look at us every year.\"",
+                         "cap":  "\"So you\u0027d have to look at us every year.\""
+                     },
+                     {
+                         "g":  "G40",
+                         "sh":  "SC003-SH11A",
+                         "kf":  "TSBU_S01SP01_SC003_SH11_KF_V01.png",
+                         "take":  "A",
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  8,
+                         "fala":  null,
+                         "cap":  "O beijo, take A: a testa encostada até o primeiro beijo"
+                     },
+                     {
+                         "g":  "G41",
+                         "sh":  "SC003-SH11B",
+                         "kf":  "TSBU_S01SP01_SC003_SH11_KF_V01.png",
+                         "take":  "B",
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  8,
+                         "fala":  null,
+                         "cap":  "O beijo, take B: o beijo inteiro, sem pressa (estender o take A)"
+                     },
+                     {
+                         "g":  "G42",
+                         "sh":  "SC003-SH12A",
+                         "kf":  "TSBU_S01SP01_SC003_SH12_KF_V01.png",
+                         "take":  "A",
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  8,
+                         "fala":  null,
+                         "cap":  "O segundo beijo, close, take A"
+                     },
+                     {
+                         "g":  "G43",
+                         "sh":  "SC003-SH12B-take",
+                         "kf":  "TSBU_S01SP01_SC003_SH12_KF_V01.png",
+                         "take":  "B",
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  8,
+                         "fala":  null,
+                         "cap":  "O segundo beijo, take B (estender o take A)"
+                     },
+                     {
+                         "g":  "G44",
+                         "sh":  "SC003-SH12B",
+                         "kf":  "TSBU_S01SP01_SC003_SH12B_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE28",
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_28-anos_V01.png",
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  8,
+                         "fala":  null,
+                         "cap":  "O depois do beijo: testas, olhos fechados, o sorriso"
+                     },
+                     {
+                         "g":  "G45",
+                         "sh":  "SC003-SH13",
+                         "kf":  "TSBU_S01SP01_SC003_SH13_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26",
+                                       "CLAIRE28"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png",
+                                        "claire_REALISTA_28-anos_V01.png"
+                                    ],
+                         "dur":  10,
+                         "fala":  null,
+                         "cap":  "O sofá, mais tarde; a casinha acesa na mesa"
+                     },
+                     {
+                         "g":  "G46",
+                         "sh":  "SC003-SH14",
+                         "kf":  "TSBU_S01SP01_SC003_SH14_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  null,
+                         "cap":  "Olivia no aparador, diante do cartão \"— H.\""
+                     },
+                     {
+                         "g":  "G47",
+                         "sh":  "SC003-SH15",
+                         "kf":  "TSBU_S01SP01_SC003_SH15_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "A mão vira o cartão para baixo"
+                     },
+                     {
+                         "g":  "G48",
+                         "sh":  "SC003-SH16",
+                         "kf":  "TSBU_S01SP01_SC003_SH16_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26",
+                                       "CLAIRE28"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png",
+                                        "claire_REALISTA_28-anos_V01.png"
+                                    ],
+                         "dur":  8,
+                         "fala":  "CLAIRE: \"Promise me next year.\"",
+                         "cap":  "\"Promise me next year.\""
+                     },
+                     {
+                         "g":  "G49",
+                         "sh":  "SC003-SH17",
+                         "kf":  "TSBU_S01SP01_SC003_SH17_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA26"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_26-anos_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "OLIVIA: \"Next year.\"",
+                         "cap":  "\"Next year.\" (olhando a árvore)"
+                     },
+                     {
+                         "g":  "G50",
+                         "sh":  "SC003-SH18",
+                         "kf":  "TSBU_S01SP01_CO_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  3,
+                         "fala":  null,
+                         "cap":  "A bola gira no galho"
+                     },
+                     {
+                         "g":  "G51",
+                         "sh":  "SC004-SH01",
+                         "kf":  "TSBU_S01SP01_SC004_SH01_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA",
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png",
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "O quarto à noite; June na cama, Olivia na cadeira"
+                     },
+                     {
+                         "g":  "G52",
+                         "sh":  "SC004-SH02",
+                         "kf":  "TSBU_S01SP01_SC004_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  "JUNE: \"You haven\u0027t eaten since yesterday.\"",
+                         "cap":  "\"You haven\u0027t eaten since yesterday.\""
+                     },
+                     {
+                         "g":  "G53",
+                         "sh":  "SC004-SH03",
+                         "kf":  "TSBU_S01SP01_SC004_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  2,
+                         "fala":  "OLIVIA: \"I ate.\"",
+                         "cap":  "\"I ate.\""
+                     },
+                     {
+                         "g":  "G54",
+                         "sh":  "SC004-SH04",
+                         "kf":  "TSBU_S01SP01_SC004_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "fala":  "JUNE: \"Coffee is not a food group.\"",
+                         "cap":  "\"Coffee is not a food group.\""
+                     },
+                     {
+                         "g":  "G55",
+                         "sh":  "SC004-SH05",
+                         "kf":  "TSBU_S01SP01_SC004_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "JUNE: \"You still carry it.\"",
+                         "cap":  "Segue o olhar até a bolsa: \"You still carry it.\""
+                     },
+                     {
+                         "g":  "G56",
+                         "sh":  "SC004-SH06",
+                         "kf":  "TSBU_S01SP01_SC004_SH03_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  3,
+                         "fala":  "OLIVIA: \"It\u0027s just a thing.\"",
+                         "cap":  "\"It\u0027s just a thing.\""
+                     },
+                     {
+                         "g":  "G57",
+                         "sh":  "SC004-SH07",
+                         "kf":  "TSBU_S01SP01_SC004_SH02_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "JUNE"
+                                   ],
+                         "anexos":  [
+                                        "june_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  3,
+                         "fala":  "JUNE: \"Seven years is not just a thing.\"",
+                         "cap":  "\"Seven years is not just a thing.\""
+                     },
+                     {
+                         "g":  "G58",
+                         "sh":  "SC004-SH08",
+                         "kf":  "TSBU_S01SP01_SC004_SH08_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "JUNE",
+                                       "OLIVIA"
+                                   ],
+                         "anexos":  [
+                                        "june_REALISTA_retrato_V02.png",
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  4,
+                         "fala":  "JUNE: \"Text her. Or don\u0027t. But eat.\"",
+                         "cap":  "\"Text her. Or don\u0027t. But eat.\""
+                     },
+                     {
+                         "g":  "G59",
+                         "sh":  "SC004-SH09",
+                         "kf":  "TSBU_S01SP01_SC004_SH09_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  6,
+                         "fala":  null,
+                         "cap":  "Sozinha, tira a casinha gasta da bolsa (a música entra)"
+                     },
+                     {
+                         "g":  "G60",
+                         "sh":  "SC004-SH10",
+                         "kf":  "TSBU_S01SP01_SC004_SH10_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "O interruptor; nada"
+                     },
+                     {
+                         "g":  "G61",
+                         "sh":  "SC004-SH11",
+                         "kf":  "TSBU_S01SP01_SC004_SH11_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+                                        "claire_REALISTA_retrato_V02.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  null,
+                         "cap":  "Claire à janela, à noite, a bola na mão"
+                     },
+                     {
+                         "g":  "G62",
+                         "sh":  "SC004-SH12",
+                         "kf":  "TSBU_S01SP01_SC004_SH12_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "OLIVIA"
+                                   ],
+                         "anexos":  [
+                                        "olivia_REALISTA_corpo-L1_V01.png"
+                                    ],
+                         "dur":  5,
+                         "fala":  null,
+                         "cap":  "Olivia à janela do quarto, a casinha na mão"
+                     },
+                     {
+                         "g":  "G63",
+                         "sh":  "SC004-SH13",
+                         "kf":  "TSBU_S01SP01_SC004_SH13_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+                                       "CLAIRE"
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  4,
+                         "fala":  null,
+                         "cap":  "O celular acende de novo; Claire não se vira"
+                     },
+                     {
+                         "g":  "G64",
+                         "sh":  "SC004-SH14",
+                         "kf":  "TSBU_S01SP01_SC004_SH14_KF_V01.png",
+                         "take":  null,
+                         "chars":  [
+
+                                   ],
+                         "anexos":  [
+
+                                    ],
+                         "dur":  8,
+                         "fala":  null,
+                         "cap":  "A casinha no parapeito; corte para o preto"
+                     }
+                 ],
+    "dur_total":  285,
+    "cortes":  "uma versão só (N87)",
+    "musica":  "Silent Night (SC003) e In the Bleak Midwinter (SC004-SH09 ao fim), domínio público, na montagem"
+}
