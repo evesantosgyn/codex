@@ -435,3 +435,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** a bola da V216 na palma; a mão com o punho aveia e o relógio; a janela com a cidade cinza desfocada; a luz atravessando o vidro; **os quadrinhos ilegíveis**.
+## SC002-SH06 · Insert: o celular acende na ilha
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC002_SH03_KF_V01.png` (a ilha de mármore, a cozinha, a luz)
+
+```
+A real photograph, a close-up insert film still, 16:9, 100mm macro lens, shallow depth of field, static camera at a low angle near the surface, on the same light marble kitchen island as the attached image, in the same grey overcast Sunday light. A black smartphone lies face up on the cold marble beside the white coffee mug. Its lock screen has just LIT UP with a single plain notification: the name "Olivia" and below it "1 new message". Nothing else on the screen: no preview of the message, no photo, no time widget, a plain dark wallpaper. Nobody touches it. The amber pendant light and the grey window soft and out of focus behind.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, the screen glow soft and real. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. The ONLY readable text in the image is "Olivia" and "1 new message".
+```
+
+**O que vou conferir:** a ilha de mármore e a xícara; o celular virado para cima; **só "Olivia" e "1 new message"**, sem prévia da mensagem nem foto; ninguém tocando; a luz cinza.
