@@ -472,3 +472,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o quarto da V224 no mesmo ângulo, sem lâmpada, com a garoa e a escada de incêndio; June à **direita**, na cama, com as duas caixas, olhando para a esquerda; Olivia à **esquerda**, na cadeira, sem a jaqueta (pendurada na cadeira), com a caixa fechada no joelho; os rostos certos; a bolsa de lona junto à porta.
+## SC004-SH02 · June na cama, médio: "You haven't eaten since yesterday."
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH01_KF_V01.png` (o quarto, a luz, June); (2) `june_REALISTA_retrato_V02.png` (o rosto de June)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, shallow depth of field, static camera at her seated eye level, EXACTLY the same night bedroom, the same orange streetlight and blue night light, as the FIRST image, now closer on JUNE: exactly the woman on the bed in the FIRST image, with the face of the SECOND image (dark straight hair at the collarbone, small gold hoops, light freckles), the same open caramel coat over the dark hoodie, sitting on the edge of the bed with the open takeaway box and chopsticks on her knee, the second box beside her on the blanket. She looks LEFT, off-frame, at Olivia, practical and caring, a small worried frown, about to speak. Behind her the bare grey wall and the pillow, soft.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, muted cool blues and warm orange from the street, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de June (V02); o casaco caramelo aberto e o moletom; a caixa e os hashis no joelho; **o olhar para a esquerda**; prática e carinhosa; a mesma luz da noite.
