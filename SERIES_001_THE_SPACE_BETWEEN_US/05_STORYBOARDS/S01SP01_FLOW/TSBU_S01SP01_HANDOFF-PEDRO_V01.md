@@ -1,6 +1,6 @@
 # TSBU · S01SP01 "Another Time" (Especial de Natal) · Handoff para o Pedro · V01
 
-**Pacote para aprovação (Evelin).** É o especial de Natal inteiro: cold open + 4 cenas. **Lançamento: 25 de dezembro.** Depois de aprovado, fica salvo no Drive, na pasta do pacote (`1UHtheW4Z6cnPtNMGVa02XqUrdGqz7Nhd`), com as subpastas `KEYFRAMES/` e `PERSONAGENS/`.
+**Pacote APROVADO (Evelin, 2026-12-24).** É o especial de Natal inteiro: cold open + 4 cenas. **Lançamento: 25 de dezembro.** Está salvo no Drive, na pasta do pacote (`1UHtheW4Z6cnPtNMGVa02XqUrdGqz7Nhd`), com as subpastas `KEYFRAMES/` e `PERSONAGENS/`.
 
 > Proposta, não é decisão até o G2. Os keyframes estão no manifesto `05_STORYBOARDS/S01SP01/TSBU_S01SP01_KF-MANIFEST_V01.md`: **40 novos**, todos aprovados. A decupagem é `05_STORYBOARDS/S01SP01/TSBU_S01SP01_DECUPAGEM-CINEMATOGRAFICA_V01.md` (N96, N97). **Uma versão só (N87).**
 
