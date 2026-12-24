@@ -18,7 +18,7 @@ Fonte: planilha exportada do YouTube Studio e prints (Evelin, 24/12). Total: 84.
 4. **Dividir em partes custa caro:** a Parte 2 fez 30% da Parte 1, e o "completo" do EP03 também ficou em 5 mil. O mesmo episódio em três vídeos divide o público.
 5. **Público:** 87% mulheres, 35+ anos, 36% na TV, EUA à frente, 17,5% com legenda em inglês. 0% de espectadoras frequentes.
 
-## Decisões propostas (a aprovar)
+## Decisões (APROVADAS, Evelin, 24/12 — N101)
 - Abertura: o gancho mais forte do episódio nos primeiros 30–60 s; o "previously" curto vem depois do gancho.
 - Um formato de lançamento por episódio (parte única ou partes, sem repetir o completo depois).
 - Fixar o EP01 como trailer do canal e na tela final de todos os vídeos; playlist da temporada em ordem.
