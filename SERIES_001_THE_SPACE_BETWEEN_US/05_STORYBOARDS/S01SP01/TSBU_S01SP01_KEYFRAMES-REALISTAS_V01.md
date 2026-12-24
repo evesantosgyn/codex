@@ -413,3 +413,14 @@ Keep EXACTLY the same woman CLAIRE, the same face with bangs, the same oatmeal k
 ```
 
 **O que vou conferir:** a mesma Claire e a mesma cozinha do SH02; as duas mãos espalmadas no mármore, os braços esticados; a cabeça baixa, os olhos fechados; a respiração contida; o relógio no pulso esquerdo.
+## SC002-SH04 · Claire ajoelhada, abre a caixa e desembrulha o jornal
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `TSBU_S01SP01_SC002_SH02_KF_V01.png` (Claire, a entrada, a luz); (2) `TSBU_S01SP01_SC001_SH05_KF_V01.png` (a caixa)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, static camera at the eye level of a kneeling woman, on the dark wood floor of the same apartment entrance in the same grey overcast Sunday light as the FIRST image. CLAIRE, EXACTLY the woman of the FIRST image (dark wavy hair with bangs, the oatmeal knit sweater, the red drop pendant, gold hoops, the watch on her LEFT wrist, barefoot, kneeling, sitting back on her heels), kneels at EXACTLY the open cardboard Christmas box of the SECOND image and slowly unwraps a small bundle of yellowed old newspaper in her hands, her eyes lowered on it, careful, almost afraid of what is inside, her lips pressed together. The tinsel and the string lights in the box in front of her; the closed front door soft behind her. The newspaper print is soft and completely unreadable.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, natural skin texture with pores, real paper texture. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** Claire ajoelhada, sentada nos calcanhares; a mesma caixa; o embrulho de jornal nas mãos, sendo aberto devagar; os olhos baixos, com cuidado e medo; o relógio no pulso esquerdo; nenhum texto legível no jornal.

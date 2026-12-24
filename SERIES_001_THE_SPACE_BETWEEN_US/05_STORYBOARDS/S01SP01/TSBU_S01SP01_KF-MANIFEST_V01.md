@@ -51,3 +51,4 @@ Decupagem aprovada (N96). Prompts: `TSBU_S01SP01_KEYFRAMES-REALISTAS_V01.md`. Pa
 
 **SC001 completa: 9 keyframes novos.**
 | SC002-SH02 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_SC002_SH02_KF_V01.png` | 2026-12-23 | Câmera baixa junto da caixa; Claire em pé a um passo, descalça (pés conferidos no zoom), olhando para a caixa, rosto fechado; relógio no pulso esquerdo. ChatGPT, uma passagem, no chat do presente. Sem retoque | `1503b458a9c8d4c575e91e7f81fd3838b9a215c6c12c3ff64b7ef58f6f8ebf85` |
+| SC002-SH03 | `06_GENERATED_ASSETS/IMAGES/TSBU_S01SP01_SC002_SH03_KF_V01.png` | 2026-12-23 | Claire na ilha, as duas mãos espalmadas no mármore, cabeça baixa, olhos fechados, respira; relógio no pulso esquerdo. Aceito: ela atrás da ilha (no SH02, na frente). ChatGPT, uma passagem (chave curta), no chat do presente. Sem retoque | `3b61e60a7aa16cf5c13e922576f38f0e771c0801641ffb02e57f9e31d5e92046` |
