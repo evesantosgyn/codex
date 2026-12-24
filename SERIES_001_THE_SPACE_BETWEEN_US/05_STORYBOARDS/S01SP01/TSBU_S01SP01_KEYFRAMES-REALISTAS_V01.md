@@ -424,3 +424,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Claire ajoelhada, sentada nos calcanhares; a mesma caixa; o embrulho de jornal nas mãos, sendo aberto devagar; os olhos baixos, com cuidado e medo; o relógio no pulso esquerdo; nenhum texto legível no jornal.
+## SC002-SH05 · Insert: a bola na palma, contra a janela
+
+- **Chat:** o do presente.
+- **Anexar:** (1) `S01SP01_PROP_BOLA-NEGATIVO_V01.png` (a bola); (2) `TSBU_S01SP01_SC002_SH04_KF_V01.png` (a mão de Claire, o suéter, o relógio); (3) `TSBU_S01SP01_SC001_SH02_KF_V01.png` (a janela grande com a cidade cinza)
+
+```
+A real photograph, a close-up insert film still, 16:9, 100mm macro lens, shallow depth of field, static camera. A woman's hand (the cuff of an oatmeal knit sweater, a slim watch with a brown leather strap on the wrist, no rings), as in the SECOND image, holds EXACTLY the clear glass bauble of the FIRST image up in her open palm, against the big window of the THIRD image: the grey overcast city out of focus behind it, cool, diffuse daylight coming through the glass of the bauble. Inside the bauble, the loosely coiled strip of 35mm film negative, its four little frames backlit but still dark, soft and completely UNREADABLE, no faces can be made out. The gold cap and the red thread catch a little light. Silence.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; muted cool colors, soft grain, real glass reflections. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** a bola da V216 na palma; a mão com o punho aveia e o relógio; a janela com a cidade cinza desfocada; a luz atravessando o vidro; **os quadrinhos ilegíveis**.
