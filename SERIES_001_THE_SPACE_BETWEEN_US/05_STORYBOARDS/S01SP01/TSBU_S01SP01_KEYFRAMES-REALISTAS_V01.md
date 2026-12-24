@@ -505,3 +505,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de June (o mesmo do SH02); o casaco caramelo aberto; a mão na maçaneta redonda de latão; **o olhar para a direita**, de volta para Olivia; carinhosa; a bolsa de lona junto à porta; a luz da noite.
+## SC004-SH09 · Olivia ajoelhada na bolsa: tira a casinha gasta
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH03_KF_V01.png` (Olivia, o figurino, a luz); (2) `TSBU_S01SP01_SC004_SH08_KF_V01.png` (a bolsa de lona junto à porta); (3) `S01SP01_PROP_CASINHA-GASTA_V01.png` (V218, a casinha gasta)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, shallow depth of field, static camera at the eye level of a kneeling woman, the same night bedroom with the same low-key light (no lamp on, only the orange streetlight and the blue night from the window, drizzle on the glass) as the FIRST image. The bedroom door is now CLOSED; she is alone. OLIVIA, EXACTLY the woman of the FIRST image (her face, messy blonde bun, black long-sleeve top, dark trousers, boots), kneels on the wooden floor by EXACTLY the olive canvas bag with brown leather straps of the SECOND image. She has opened its inner pocket and is slowly taking out EXACTLY the small worn balsa-wood house ornament of the THIRD image, holding it carefully in both hands, looking down at it, her face very still, a quiet ache. The streetlight from the window catches the side of her face and the little house.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, muted cool blues and warm orange from the street, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** Olivia ajoelhada, sozinha, a porta fechada; a mesma bolsa de lona com as alças de couro; **a casinha gasta da V218** (o canto amassado) nas duas mãos; o rosto parado, a dor quieta; a luz do poste no rosto e na casinha.
