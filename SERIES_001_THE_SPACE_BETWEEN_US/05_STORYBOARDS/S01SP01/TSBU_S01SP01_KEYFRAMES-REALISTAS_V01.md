@@ -538,3 +538,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Claire à **direita**, de perfil três-quartos, olhando para a **esquerda** (a janela); a bola na mão; a cidade acesa lá embaixo, com garoa no vidro; o apartamento escuro atrás; o rosto contido, os olhos úmidos. (No SH12, Olivia fica espelhada: à esquerda, olhando para a direita.)
+## SC004-SH12 · Olivia à janela do quarto, à noite: a casinha na mão
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH09_KF_V01.png` (Olivia, a casinha, o quarto, a janela); (2) `TSBU_S01SP01_SC004_SH11_KF_V01.png` (o espelho: o enquadramento e a luz de Claire)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, shallow depth of field, static camera, the MIRROR composition of the SECOND image: in the same small night bedroom as the FIRST image, OLIVIA, EXACTLY the woman of the FIRST image (messy blonde bun, black long-sleeve top), stands on the LEFT of the frame in three-quarter profile, facing RIGHT toward the bedroom window on the right, holding EXACTLY the small worn balsa-wood house of the FIRST image in both hands low against her chest. Through the window: the black iron fire escape right outside, the red-brick wall of the building across, drizzle drops on the glass, the orange streetlight glowing and lighting her face softly; the bare room falls into blue shadow behind her on the left. Her face still, tired, the eyes wet but no tear; alone.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, deep cool blues and warm orange from the street, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** Olivia à **esquerda**, de perfil três-quartos, olhando para a **direita** (a janela), espelhando Claire; a casinha gasta nas mãos; a escada de incêndio, o tijolo, a garoa, o poste; o quarto escuro atrás; o rosto parado, os olhos úmidos.
