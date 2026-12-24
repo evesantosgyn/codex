@@ -483,3 +483,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** o rosto de June (V02); o casaco caramelo aberto e o moletom; a caixa e os hashis no joelho; **o olhar para a esquerda**; prática e carinhosa; a mesma luz da noite.
+## SC004-SH03 · Olivia na cadeira, médio: "I ate."
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH01_KF_V01.png` (o quarto, a luz, Olivia na cadeira); (2) `olivia_REALISTA_corpo-L1_V01.png` (o rosto e o look de Olivia)
+
+```
+A real photograph, a medium film still, 16:9, 50mm lens, shallow depth of field, static camera at her seated eye level, EXACTLY the same night bedroom and the same light as the FIRST image, now closer on OLIVIA: exactly the woman on the wooden chair by the window in the FIRST image, with the face of the SECOND image (her messy blonde bun, her face), in the same black long-sleeve top and dark trousers, WITHOUT the olive-green jacket, which hangs on the back of the chair behind her. She sits a little hunched, the closed takeaway box untouched on her knee under her hands. She has just raised her tired eyes and looks RIGHT, off-frame, at June, a flat, tired half-answer, a small defensive tightness at the mouth. Behind her the window: the fire escape, the drizzle on the glass, the orange streetlight glowing and lighting the side of her face, the blue night.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, muted cool blues and warm orange from the street, soft grain, natural skin texture with pores. NOT a 3D render, NOT CGI, no glossy plastic look, no airbrushed skin, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** o rosto de Olivia (V214); o coque loiro; a blusa preta, sem a jaqueta (pendurada na cadeira); a caixa fechada no joelho; **o olhar para a direita**; cansada; a janela com a garoa e o poste atrás.
