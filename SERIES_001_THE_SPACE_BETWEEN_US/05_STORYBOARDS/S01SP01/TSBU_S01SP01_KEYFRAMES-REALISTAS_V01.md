@@ -516,3 +516,14 @@ LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI came
 ```
 
 **O que vou conferir:** Olivia ajoelhada, sozinha, a porta fechada; a mesma bolsa de lona com as alças de couro; **a casinha gasta da V218** (o canto amassado) nas duas mãos; o rosto parado, a dor quieta; a luz do poste no rosto e na casinha.
+## SC004-SH10 · Insert: a casinha gasta nas mãos; o interruptor, nada
+
+- **Chat:** o da noite.
+- **Anexar:** (1) `TSBU_S01SP01_SC004_SH09_KF_V01.png` (as mãos, a casinha, a luz); (2) `S01SP01_PROP_CASINHA-GASTA_V01.png` (V218, a casinha)
+
+```
+A real photograph, a close-up insert film still, 16:9, 100mm macro lens, shallow depth of field, static camera. EXACTLY the small worn balsa-wood house ornament of the SECOND image (four floors, the crushed corner of the roof, the single glazed window, the red loop) held in a woman's two hands, as in the FIRST image (the sleeves of a black long-sleeve top), in the same low-key night light: the orange streetlight from the window grazing the wood, the rest in blue shadow. She has turned it slightly; her thumb presses the tiny switch on the back of the house. NOTHING happens: all the little windows stay DARK, no light inside, the battery long dead. The crushed corner close to the lens. The dark room soft behind.
+LOOK: a real photograph, a still from a film shot on 35mm film with an ARRI camera; low-key night light, muted cool blues and warm orange from the street, soft grain, real worn wood texture. NOT a 3D render, NOT CGI, no glossy plastic look, no HDR. No readable text anywhere.
+```
+
+**O que vou conferir:** a casinha da V218 (o canto amassado perto da lente); as mãos com as mangas pretas; o polegar no interruptor atrás; **todas as janelas APAGADAS**; a luz do poste raspando a madeira.
