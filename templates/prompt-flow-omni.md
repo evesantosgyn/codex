@@ -77,6 +77,7 @@ Vieram da análise da Parte 1 do EP04 (8:02, 127 planos). Valem para todo pacote
 Relógio que sai do pulso, porta que fecha, luz que acende, embrulho que abre, cartão que vira. O motor às vezes mostra o estado final cedo demais, e a mão continua o gesto sobre o nada (o relógio do EP04, que "dançou" já fora do pulso).
 
 - Cada plano mostra **até** a mudança **ou a partir** dela. O corte esconde a passagem.
+- O motor tende a **inverter** a ação: no bruto do cold open do EP04 (0:32–0:35), o plano de tirar o relógio saiu com o relógio já fora, pendurado na mão, **voltando** para o pulso. Por isso, o estado inicial é escrito no primeiro segundo (*"0.0 s: the watch is ON her LEFT wrist, strap buckled"*) e o final no último.
 - O estado fica travado em WHAT NEVER HAPPENS, com o lado e o objeto: *"The watch stays ON her LEFT wrist for the whole shot; it is never taken off in this shot."*
 - Se o gesto precisa aparecer, a geração termina **no começo** do gesto, e o plano seguinte começa com o estado novo, com o seu próprio keyframe.
 - Quando o estado muda dentro do plano de propósito, escrever o segundo exato e o estado antes e depois: *"0.0–3.0 s: the window is dark. 3.0 s: a click; from then on the window glows."*
@@ -146,6 +147,14 @@ Na porta de saída da SC004 (5:25), uma figura escura de capuz surgiu atrás de 
 
 - Em todo plano com porta, corredor, janela ou fundo escuro: *"Nobody else is in the frame at any moment. No figure appears in the background, in the doorway or in the shadows; nobody enters."*
 - Fundos escuros com cabideiro, casacos pendurados ou silhuetas viram gente: descrever o fundo com objetos nomeados (*"coats hanging on hooks, empty, no one wearing them"*).
+
+### 9. O objeto muda de forma entre os planos
+
+No take bruto do cold open do EP04, a mesa de luz era **retangular** nos planos gerais e **redonda** nos inserts do relógio e das mãos (0:33 e 1:20 do bruto). Esses inserts saíram no corte final.
+
+- Todo objeto que aparece em mais de um plano leva **forma, material e medida** em todos os prompts, inclusive nos inserts: *"the light table: a RECTANGULAR glowing glass top, about 120 × 80 cm, with a brushed steel frame and square corners; never round."*
+- Nos inserts, anexar o keyframe do insert **e** dizer de qual plano geral ele é parte.
+- **G2:** comparar a forma do objeto no insert com a do plano geral.
 
 ## Teste final antes de gerar
 
