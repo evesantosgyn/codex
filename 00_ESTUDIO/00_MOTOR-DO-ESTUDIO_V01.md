@@ -217,7 +217,7 @@ J. PÚBLICO    ─ leitura dos dados → decisões para os próximos episódios
 
 **Pós**
 - Som em quatro camadas: diálogo, ambiente, efeitos, música. Ambiente de cada locação sempre; todo insert com som; respiração e tecido nas cenas íntimas.
-- **Música nunca no prompt do Flow.** Trilha **100% própria** da Evelin; Claude sugere a folha de cues por cena (entra/sai em segundos, clima, instrumentação, andamento, dinâmica, onde respira e onde cresce); nunca nomeia faixa de terceiros. Domínio público só com gravação ou arranjo próprio.
+- **Música nunca no prompt do Flow** ("no music" no SOUND e no AVOID). Trilha **100% própria**: as canções são da Evelin; a **música incidental é do Pedro, na montagem** (N102), guiada pela folha de cues que o Claude escreve por cena (entra/sai em segundos, clima, instrumentação, andamento, dinâmica, onde respira e onde cresce); nunca nomeia faixa de terceiros. Domínio público só com gravação ou arranjo próprio.
 - A música entra **nas pausas** dos picos. **Assinatura da casa:** silêncio na vinheta e a música crescendo e se prolongando no fim. Silêncio total no máximo uma vez por episódio.
 - Ritmo conferido com números antes da entrega: palavras/s, pausas de 1,5–2 s (até 3 s nos picos), reações com a fala da outra por cima.
 - Texto, fotos antigas e telas que não vieram no keyframe entram na pós, nunca gerados no Flow.

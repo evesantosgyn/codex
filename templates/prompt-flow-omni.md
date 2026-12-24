@@ -162,7 +162,7 @@ Leia o prompt como se você fosse o Omni e não conhecesse a história. Troque t
 
 ## Trilha incidental (N100)
 
-Todo pacote do Flow leva, no handoff, uma **folha de cues** da trilha incidental como sugestão para a composição da Evelin (trilha 100% própria):
+Todo pacote do Flow leva, no handoff, uma **folha de cues** da trilha incidental para o **Pedro**, que faz e coloca a música incidental na montagem (N102). As canções são da Evelin. **Nenhuma música entra no prompt do Flow.**
 
 | Cue | Planos | Entra (s) | Sai (s) | Clima | Instrumentação | Andamento | Dinâmica / respiro |
 |---|---|---|---|---|---|---|---|
