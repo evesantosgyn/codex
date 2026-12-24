@@ -159,3 +159,14 @@ No take bruto do cold open do EP04, a mesa de luz era **retangular** nos planos 
 ## Teste final antes de gerar
 
 Leia o prompt como se você fosse o Omni e não conhecesse a história. Troque toda palavra que poderia virar algo errado na tela e preencha todo lugar vazio que poderia ser inventado.
+
+## Trilha incidental (N100)
+
+Todo pacote do Flow leva, no handoff, uma **folha de cues** da trilha incidental como sugestão para a composição da Evelin (trilha 100% própria):
+
+| Cue | Planos | Entra (s) | Sai (s) | Clima | Instrumentação | Andamento | Dinâmica / respiro |
+|---|---|---|---|---|---|---|---|
+
+- Marcar os silêncios escolhidos (a vinheta em silêncio é assinatura da casa).
+- Marcar onde a música cresce e se prolonga no fim.
+- Nunca nomear faixa de terceiros; descrever o som.
