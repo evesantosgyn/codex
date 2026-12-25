@@ -170,3 +170,7 @@ Todo pacote do Flow leva, no handoff, uma **folha de cues** da trilha incidental
 - Marcar os silêncios escolhidos (a vinheta em silêncio é assinatura da casa).
 - Marcar onde a música cresce e se prolonga no fim.
 - Nunca nomear faixa de terceiros; descrever o som.
+
+## Beijo como diálogo (N103)
+
+10. **Troca de iniciativa.** Antes do contato, a decisão em quadro (largar o objeto, procurar a outra). Cada fase muda algo: outro ângulo de cabeça, outra mão, outro ponto de contato (nuca, roupa, rosto); nunca a mesma posição depois da pausa. Uma inicia, a outra procura o beijo seguinte, e o gesto de uma muda o que a outra faz. A mão continua de onde parou: escrever a posição dela no LAST FRAME de um take e no FIRST FRAME do seguinte. Fechar com a reação de quem recebeu a iniciativa. No prompt, dizer quem inicia cada beijo. **G2 sem som:** quem iniciou o primeiro? quem procurou o segundo? que gesto mudou a outra? a mão continuou no lugar?

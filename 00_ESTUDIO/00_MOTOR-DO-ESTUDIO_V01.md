@@ -202,6 +202,7 @@ J. PÚBLICO    ─ leitura dos dados → decisões para os próximos episódios
 - **Ninguém aparece do nada:** "nobody appears in the background, in the doorway or in the shadows".
 - **Intimidade em linguagem fotográfica neutra:** enquadramento, roupa, gesto segundo a segundo, luz; nunca "sexual", "nudity", "made love".
 - **Beijo nunca tímido:** lábios juntos 4–5 s+ por geração; fases (quase-beijo → beijo encostando numa superfície → aprofundamento com corpos colados e mãos a cada 1–2 s → testas e sorriso → depois); sequência de 15 a 25 s (até ~40 s na cena de amor) com 6 a 10 cortes de 2–4 s, de 3–4 takes em ângulos diferentes, cada um com keyframe; planos longos em take A + B.
+- **Beijo como diálogo (N103):** a decisão aparece antes do contato; cada fase muda algo (ângulo, mão, ponto de contato); **a iniciativa troca de lado**; a mão continua de onde parou entre os planos; fecha com a reação de quem recebeu. G2 sem som: quem iniciou, quem procurou o seguinte, que gesto mudou a outra.
 
 **O pacote entregue ao Pedro:** prompts G01…Gnn, `shots.json`, storyboard, animatic, manifesto com SHA, decupagem, referências, **handoff** (ordem de geração com inserts primeiro, checklist do G2, falas com tempos, luz e cor, som em quatro camadas, **folha de cues da trilha**, notas de montagem, desvios aceitos, estimativa de créditos ×1,5) e ZIP. Gerador modelo: `templates/flow-package/gen-modelo.ps1` e `sb-modelo.ps1`. No Drive: pasta da cena com subpastas KEYFRAMES/ e PERSONAGENS/.
 
