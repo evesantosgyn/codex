@@ -175,6 +175,7 @@ J. PÚBLICO    ─ leitura dos dados → decisões para os próximos episódios
 - Em cada plano algo muda (tamanho, ângulo, mão, contato); nada de reciclar quadros ou desacelerar para encher tempo.
 - Diálogo íntimo com ~1/3 de inserts sem rosto e a fala por cima (ritmo, menos créditos, menos deriva de rosto).
 - **Um keyframe por ângulo e por insert, já na decupagem.** Pressão de fora fecha a sequência com um corte para ela.
+- **V12 (N105):** ângulos do mesmo instante com o mesmo ID de momento (a alternativa não soma tempo); troca de iniciativa com dois ângulos; conferir contraplano; **fase do keyframe conferida contra a imagem** (keyframe e prompt com o mesmo estado inicial); não prolongar beijo breve; reação de quem escuta obrigatória; posição final permite a entrada do seguinte.
 
 **Keyframes**
 - **Todo plano tem keyframe aprovado** antes do vídeo: rosto, figurino, objetos, luz e posição. **Keyframe neutro gera vídeo neutro**: a imagem já carrega a emoção.

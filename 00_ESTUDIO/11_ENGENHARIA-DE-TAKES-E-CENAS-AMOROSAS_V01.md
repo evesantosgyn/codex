@@ -114,3 +114,20 @@ Ternura, urgência e hesitação pedem ritmos distintos. Não impor dois beijos,
 | Sequência amorosa principal | 8 a 10 (≈15 com perdas) |
 | Encontro menor | 2 a 4 |
 | Inserts de clima e objeto | baratos, sem risco de identidade; prefira-os para dar ritmo |
+
+---
+
+## 8. Complemento V12 do produtor (aprovado por Evelin em 2026-12-25, N105)
+
+1. **ID de momento.** Ângulos diferentes do mesmo instante recebem o mesmo ID de momento (ex.: M03 para SH03 e SH03B). O ângulo alternativo **não soma tempo** na previsão dos 30–45 s; a montagem escolhe um ou intercala os dois. Diferencie cobertura alternativa de ação nova.
+2. **Ângulo alternativo da troca de iniciativa.** Todo momento de troca de iniciativa recebe dois ângulos do mesmo gesto, com entrada e saída compatíveis.
+3. **Conferência de contraplano:** lado de tela, direção dos olhos, altura, qual mão é de quem e ponto de contato, antes de fechar o keyframe.
+4. **A fase do keyframe é conferida contra a imagem.** Se o prompt diz que a mão "chega" ao rosto, o keyframe de partida não pode já ter a mão no rosto (isso é chegada). Keyframe e prompt dizem o mesmo estado inicial; senão o motor tenta repetir a ação e a mão dança.
+5. **Não presuma que a referência será reproduzida no primeiro quadro:** o prompt descreve a posição inicial mesmo com keyframe.
+6. **Não prolongue um beijo breve previsto no roteiro.** A sequência longa existe só quando a cena pede.
+7. **Quem escuta também atua:** a reação de quem ouve em silêncio é marcada como obrigatória no plano.
+8. **Emenda planejada:** a posição final de um plano precisa permitir a entrada do seguinte; deixe margem antes e depois de cada gesto.
+9. **Resolução:** keyframes em 16:9, de preferência 1920×1080 ou maiores (mínimo aceitável ~1672×941).
+
+### Campos extras na planilha de planos
+`Bloco · Momento (ID) · Função (principal / alternativa simultânea / insert) · Obrigatório · Tempo útil estimado (alternativas = 0) · Fase do keyframe · Entrada · Gatilho · Ação e tempos · Reação · Saída e emenda`
