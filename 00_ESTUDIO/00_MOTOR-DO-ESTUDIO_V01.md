@@ -169,6 +169,13 @@ J. PÚBLICO    ─ leitura dos dados → decisões para os próximos episódios
 - **Planos de reação** (R) para cada fala-chave; **fragmentos** de olhos, boca e mãos nas cenas de amor e mágoa.
 - Eixo registrado (quem à esquerda, para onde olha); "trapaça" de eixo só registrada.
 
+**Engenharia de takes (N104)**
+- Cenas ricas em takes: planos de 2 a 4 s; um só plano longo (6–8 s) por momento principal; cada geração de 8 s rende 1 a 2 planos.
+- **Sequência amorosa principal: 30 a 45 s úteis, 12 a 15 planos, 8 a 10 gerações**: aproximação, resposta, troca de iniciativa, intensificação, consequência. Mistura: ~40% rostos (close, close extremo), ~25% planos a duas, abertos ou reflexo, ~20% inserts de mãos e corpo, ~15% clima e objetos. Encontros menores no seu ritmo, sem fórmula.
+- Em cada plano algo muda (tamanho, ângulo, mão, contato); nada de reciclar quadros ou desacelerar para encher tempo.
+- Diálogo íntimo com ~1/3 de inserts sem rosto e a fala por cima (ritmo, menos créditos, menos deriva de rosto).
+- **Um keyframe por ângulo e por insert, já na decupagem.** Pressão de fora fecha a sequência com um corte para ela.
+
 **Keyframes**
 - **Todo plano tem keyframe aprovado** antes do vídeo: rosto, figurino, objetos, luz e posição. **Keyframe neutro gera vídeo neutro**: a imagem já carrega a emoção.
 - O keyframe leva o número do **primeiro plano em que aparece**; planos podem reaproveitar.
@@ -201,7 +208,7 @@ J. PÚBLICO    ─ leitura dos dados → decisões para os próximos episódios
 - **Boca:** fala começa num segundo exato ≥ 1,0 s, boca fechada antes e depois.
 - **Ninguém aparece do nada:** "nobody appears in the background, in the doorway or in the shadows".
 - **Intimidade em linguagem fotográfica neutra:** enquadramento, roupa, gesto segundo a segundo, luz; nunca "sexual", "nudity", "made love".
-- **Beijo nunca tímido:** lábios juntos 4–5 s+ por geração; fases (quase-beijo → beijo encostando numa superfície → aprofundamento com corpos colados e mãos a cada 1–2 s → testas e sorriso → depois); sequência de 15 a 25 s (até ~40 s na cena de amor) com 6 a 10 cortes de 2–4 s, de 3–4 takes em ângulos diferentes, cada um com keyframe; planos longos em take A + B.
+- **Beijo nunca tímido:** lábios juntos 4–5 s+ por geração; fases (quase-beijo → beijo encostando numa superfície → aprofundamento com corpos colados e mãos a cada 1–2 s → testas e sorriso → depois); na sequência principal, 30 a 45 s úteis com 12 a 15 planos (N104); beijos menores mais curtos, de 3–4 takes em ângulos diferentes, cada um com keyframe; planos longos em take A + B.
 - **Beijo como diálogo (N103):** a decisão aparece antes do contato; cada fase muda algo (ângulo, mão, ponto de contato); **a iniciativa troca de lado**; a mão continua de onde parou entre os planos; fecha com a reação de quem recebeu. G2 sem som: quem iniciou, quem procurou o seguinte, que gesto mudou a outra.
 
 **O pacote entregue ao Pedro:** prompts G01…Gnn, `shots.json`, storyboard, animatic, manifesto com SHA, decupagem, referências, **handoff** (ordem de geração com inserts primeiro, checklist do G2, falas com tempos, luz e cor, som em quatro camadas, **folha de cues da trilha**, notas de montagem, desvios aceitos, estimativa de créditos ×1,5) e ZIP. Gerador modelo: `templates/flow-package/gen-modelo.ps1` e `sb-modelo.ps1`. No Drive: pasta da cena com subpastas KEYFRAMES/ e PERSONAGENS/.
