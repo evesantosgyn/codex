@@ -169,7 +169,7 @@ J. PÚBLICO    ─ leitura dos dados → decisões para os próximos episódios
 - **Planos de reação** (R) para cada fala-chave; **fragmentos** de olhos, boca e mãos nas cenas de amor e mágoa.
 - Eixo registrado (quem à esquerda, para onde olha); "trapaça" de eixo só registrada.
 
-**Engenharia de takes (N104)**
+**Engenharia de takes (N104)** — documento completo, autônomo para qualquer série: `00_ESTUDIO/11_ENGENHARIA-DE-TAKES-E-CENAS-AMOROSAS_V01.md`
 - Cenas ricas em takes: planos de 2 a 4 s; um só plano longo (6–8 s) por momento principal; cada geração de 8 s rende 1 a 2 planos.
 - **Sequência amorosa principal: 30 a 45 s úteis, 12 a 15 planos, 8 a 10 gerações**: aproximação, resposta, troca de iniciativa, intensificação, consequência. Mistura: ~40% rostos (close, close extremo), ~25% planos a duas, abertos ou reflexo, ~20% inserts de mãos e corpo, ~15% clima e objetos. Encontros menores no seu ritmo, sem fórmula.
 - Em cada plano algo muda (tamanho, ângulo, mão, contato); nada de reciclar quadros ou desacelerar para encher tempo.
